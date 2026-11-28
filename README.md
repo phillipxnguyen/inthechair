@@ -14,7 +14,12 @@ There is no build step and nothing to install. The site is `index.html` with its
 4. A Broken Front Tooth
 5. A Child's First Dental Treatment
 
-Every chapter has the same nine parts: A. Scenario, B. Patient profile, C. Clinical background, D. Main conversation in fifteen stages, E. Alternative responses, F. Branching conversations, G. Difficult communication situations, H. Useful collocations, I. Follow-up and complications.
+The book is in parts:
+
+- **Part One · Around the clinic** follows a visit place by place: on the phone, at the front desk, first questions, examination and X-rays, explaining what we found, options, costs and consent, during treatment, aftercare and follow-up, and when something goes wrong. Each place opens with a drawing of it and the people you meet there, then its key phrases (gathered from every case's phrasebook), then the scene from each of the five cases at that point of the visit.
+- **Part Three · Case files** keeps each case whole: scenario, patient, clinical background, other responses, branches, difficult moments and follow-up. Its main conversation is a list of the fifteen stages, each with the Part One page where it is told; tap one to go there.
+
+(Part Two, "When the patient says…", is next.)
 
 ## The book
 
