@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the offline copy of Chair Time.
+"""Build the offline copy of In the Chair.
 
 Usage: python3 build.py <exported-data-dir> <output-dir>
   <exported-data-dir> holds topics/*.json, translations/*.json and meta/book.json
@@ -25,7 +25,7 @@ os.makedirs(os.path.join(out, "app"))
 
 # data.js
 with open(os.path.join(out, "app", "data.js"), "w", encoding="utf-8") as f:
-    f.write("/* Chapters and translations exported from the Chair Time library. */\n")
+    f.write("/* Chapters and translations exported from the In the Chair library. */\n")
     f.write("window.CHAIRSIDE_DATA = ")
     json.dump({"topics": topics, "translations": translations, "meta": meta}, f, ensure_ascii=False)
     f.write(";\n")
@@ -44,7 +44,7 @@ with open(os.path.join(out, "app", "index.html"), "w", encoding="utf-8") as f:
 
 # launchers
 mac = """#!/bin/bash
-# Double-click to open Chair Time in your browser.
+# Double-click to open In the Chair in your browser.
 cd "$(dirname "$0")/app"
 PORT=8777
 if ! lsof -i :$PORT >/dev/null 2>&1; then
@@ -52,18 +52,18 @@ if ! lsof -i :$PORT >/dev/null 2>&1; then
   sleep 1
 fi
 open "http://localhost:$PORT/index.html"
-echo "Chair Time is open at http://localhost:$PORT"
+echo "In the Chair is open at http://localhost:$PORT"
 echo "Keep this window open while you read. Close it to stop."
 wait
 """
-p = os.path.join(out, "Open Chair Time (Mac).command")
+p = os.path.join(out, "Open In the Chair (Mac).command")
 open(p, "w").write(mac)
 os.chmod(p, os.stat(p).st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
 
 win = ("@echo off\r\ncd /d \"%~dp0app\"\r\n"
-       "start \"Chair Time server\" /min python -m http.server 8777\r\n"
+       "start \"In the Chair server\" /min python -m http.server 8777\r\n"
        "timeout /t 2 >nul\r\nstart \"\" http://localhost:8777/index.html\r\n")
-open(os.path.join(out, "Open Chair Time (Windows).bat"), "w").write(win)
+open(os.path.join(out, "Open In the Chair (Windows).bat"), "w").write(win)
 
 # sources
 src = os.path.join(out, "source")

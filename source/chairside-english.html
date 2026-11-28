@@ -1,4 +1,4 @@
-<title>Chair Time</title>
+<title>In the Chair</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+SC:wght@400;600&family=Noto+Serif+KR:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -372,7 +372,7 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 </style>
 
 <header class="bar"><div class="wrap">
-  <div class="brand">Chair Time <small>What Patients Need</small></div>
+  <div class="brand">In the Chair <small>What Patients Need</small></div>
   <nav class="views" aria-label="Views">
     <button data-view="book">The Book</button>
     <button data-view="practice">Role-play</button>
@@ -669,7 +669,7 @@ const Book = (() => {
   /* ---- front matter ---- */
   function titleHTML(){
     const m = S.meta; const langs = availableLangs();
-    return `<div class="tp"><div class="emb" style="color:var(--pg-gold)">${TOOTH}</div><h1>${esc(m.title)}</h1><div class="dia">◆</div><div class="st">${esc(m.subtitle)}</div><div class="vol">Volume I · ${new Date().getFullYear()}${langs.length ? " · English" + langs.map(l => " · " + LANGS[l].name).join("") : ""}</div>${m.author ? `<div class="au">${esc(m.author)}</div>` : ""}<div class="press">Chair Time</div></div>`;
+    return `<div class="tp"><div class="emb" style="color:var(--pg-gold)">${TOOTH}</div><h1>${esc(m.title)}</h1><div class="dia">◆</div><div class="st">${esc(m.subtitle)}</div><div class="vol">Volume I · ${new Date().getFullYear()}${langs.length ? " · English" + langs.map(l => " · " + LANGS[l].name).join("") : ""}</div>${m.author ? `<div class="au">${esc(m.author)}</div>` : ""}<div class="press">In the Chair</div></div>`;
   }
   function availableLangs(){ return Object.keys(LANGS).filter(k => sorted().some(t => { const r = trFor(t, k); return r && r.complete; })); }
   function aboutHTML(){
@@ -766,7 +766,7 @@ const Book = (() => {
     cF.innerHTML = `<div class="coverart"><div class="frame"><div class="emblem">${TOOTH}</div><div class="ct">${esc(m.title)}</div><div class="crule"></div><div class="cs">${esc(m.subtitle)}</div>
       <div class="ced">${langs.length ? `Bilingual edition · English${langs.map(l => ` · <span>${esc(LANGS[l].name)}</span>`).join("")}` : "English edition"}</div>
       <div class="cbtns">${S.loaded ? `<button class="cbtn" data-cover="open">Open the book</button>${last > 3 ? `<button class="cbtn" data-cover="last">Continue at p. ${esc(pages[last] ? pages[last].folio : "")}</button>` : ""}` : `<span class="cloading">Binding the chapters…</span>`}</div></div>
-      <div class="cpub">${esc(m.author || "Chair Time")}</div></div><div class="fx"></div>`;
+      <div class="cpub">${esc(m.author || "In the Chair")}</div></div><div class="fx"></div>`;
     cB.innerHTML = `<div class="sheet l k-endpaper"></div><div class="fx"></div>`;
   }
 

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build the GitHub Pages site for Chair Time.
+"""Build the GitHub Pages site for In the Chair.
 
 Usage: python3 make_web.py <exported-data-dir> <site-dir>
 
 <exported-data-dir> holds topics/*.json, translations/*.json and meta/book.json,
-one JSON file per database document exported from the Chair Time library.
+one JSON file per database document exported from the In the Chair library.
 <site-dir> is the git working tree of the inthechair repo; everything in it
 except .git is replaced.
 """
@@ -34,7 +34,7 @@ pwa = ('<meta name="description" content="A bilingual textbook of doctor–patie
        '<meta name="theme-color" content="#123F45">\n'
        '<meta name="apple-mobile-web-app-capable" content="yes">\n'
        '<meta name="mobile-web-app-capable" content="yes">\n'
-       '<meta name="apple-mobile-web-app-title" content="Chair Time">\n'
+       '<meta name="apple-mobile-web-app-title" content="In the Chair">\n'
        '<meta name="apple-mobile-web-app-status-bar-style" content="default">\n'
        '<link rel="manifest" href="manifest.webmanifest">\n'
        '<link rel="icon" type="image/svg+xml" href="icons/icon.svg">\n'
@@ -56,8 +56,8 @@ src_icons = os.path.join(ROOT, "web-icons")
 for f in ("icon.svg", "icon-192.png", "icon-512.png", "apple-touch-icon.png"):
     shutil.copy(os.path.join(src_icons, f), os.path.join(icons, f))
 manifest = {
-    "name": "Chair Time — What Patients Need",
-    "short_name": "Chair Time",
+    "name": "In the Chair — What Patients Need",
+    "short_name": "In the Chair",
     "description": "Doctor–patient conversations for the international dental clinic",
     "start_url": "./",
     "scope": "./",
@@ -72,7 +72,7 @@ manifest = {
 }
 json.dump(manifest, open(os.path.join(site, "manifest.webmanifest"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 open(os.path.join(site, "sw.js"), "w", encoding="utf-8").write(f"""// Keeps the book readable offline. Online, the newest files are always fetched first.
-const CACHE = "chairtime-{version}";
+const CACHE = "inthechair-{version}";
 const CORE = ["./", "index.html", "data.js", "claude-local.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg"];
 self.addEventListener("install", e => {{ e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); }});
 self.addEventListener("activate", e => {{ e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); }});

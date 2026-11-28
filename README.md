@@ -1,4 +1,4 @@
-# Chair Time
+# In the Chair
 
 *What Patients Need* is a bilingual textbook of doctor–patient conversations for the international dental clinic. Each chapter is one complete clinical case, from the first phone call to the follow-up visit, with branches for anxious, sceptical, quiet or cost-worried patients, difficult moments, a phrasebook and complications.
 

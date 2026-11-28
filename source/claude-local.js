@@ -1,5 +1,5 @@
 /*
- * Chair Time — local runtime.
+ * In the Chair — local runtime.
  *
  * On claude.ai the page gets its database, read-aloud, speech input and downloads
  * from the Artifact runtime through window.claude.use(name). This file provides the
