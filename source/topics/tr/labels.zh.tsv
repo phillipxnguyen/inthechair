@@ -1,0 +1,54 @@
+Receptionist	前台
+Patient	患者
+Dentist	牙医
+Patient (impatient)	患者（不耐烦）
+Patient (cost-focused)	患者（关心费用）
+Patient (vague)	患者（说不清楚）
+Patient (minimizing)	患者（轻描淡写）
+Patient (uncertain)	患者（不确定）
+Patient (over-sharing)	患者（说个不停）
+Patient (can't describe the pain)	患者（描述不出疼痛）
+Patient (very quiet)	患者（很少说话）
+Patient (unexpected question)	患者（问题出乎意料）
+Patient (confused)	患者（一头雾水）
+Patient (skeptical)	患者（将信将疑）
+Patient (wants extraction)	患者（想直接拔牙）
+Patient (wants antibiotics only)	患者（只想吃抗生素）
+Patient (refusing to sign)	患者（不肯签字）
+Patient (rushed)	患者（很赶时间）
+Patient (anxious mid-procedure)	患者（治疗中紧张）
+Patient (talkative mid-procedure)	患者（治疗中话多）
+Patient (insisting)	患者（坚持己见）
+Patient (embarrassed)	患者（不好意思）
+Patient (doesn't know)	患者（不清楚）
+Patient (defensive)	患者（有抵触情绪）
+Patient (on blood thinners)	患者（服用抗凝药）
+Patient (pregnant)	患者（怀孕中）
+Patient (overwhelmed)	患者（信息太多）
+Patient (wants quick fix)	患者（想要快速解决）
+Patient (worried about pain)	患者（担心疼痛）
+Patient (refusing)	患者（拒绝治疗）
+Patient (anxious)	患者（紧张）
+Patient (gagging)	患者（干呕）
+Patient (wants to wait)	患者（想晚点再来）
+Patient (parent calling)	患者家长（代打电话）
+Patient (asthma worsened by ibuprofen)	患者（布洛芬会诱发哮喘）
+Patient (polite "yes")	患者（出于礼貌说"好"）
+Patient (confused by terms)	患者（听不懂术语）
+Patient (wants all four out)	患者（想把四颗都拔掉）
+Patient (wants pills only)	患者（只想吃药）
+Patient (frightened by nerve risk)	患者（害怕伤到神经）
+Patient (wants family to decide)	患者（想让家人决定）
+Patient's mother	患者母亲
+Patient (can't find the piece)	患者（找不到断片）
+Patient's partner	患者伴侣
+Hygienist	洁牙师
+Patient's father	患者父亲
+Patient's mother (anxious)	患者母亲（焦虑）
+Patient's mother (cost-focused)	患者母亲（关心费用）
+Patient's mother (skeptical)	患者母亲（将信将疑）
+Patient's mother (confused)	患者母亲（一头雾水）
+Patient's mother (wants general anaesthesia)	患者母亲（想要全身麻醉）
+Patient's mother (wants family to decide)	患者母亲（想让家人决定）
+Patient (talkative)	患者（话多）
+Patient's grandmother	患者外婆

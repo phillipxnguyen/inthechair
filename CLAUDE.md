@@ -1,0 +1,11 @@
+# Chair Time
+
+The site, *Chair Time*, publishes the book *What Patients Need*. It is `index.html` plus `data.js` (chapters and translations) and `claude-local.js` (browser storage, read-aloud, speech input, downloads). The user runs it from GitHub Pages, built from `main`. `README.md` documents what users see.
+
+The master copy of the chapters lives in the user's Chair Time library artifact on claude.ai (https://claude.ai/artifact/LRfA43QR6SsS86ga2kAWg6). This repo is a published snapshot.
+
+## Rules
+
+- **New chapters come with Chinese and Korean.** Translations are written by hand at book quality, as a mirror Markdown file with the same structure as the English (same headings, list lengths, table rows, English `**Speaker:**` labels). Check them with `source/topics/tr/assemble.js` before publishing; it must report every unit aligned. Add any new speaker label to `labels.zh.tsv` and `labels.ko.tsv`.
+- **Rebuild, don't hand-edit `data.js`.** Export the library, then run `python3 source/make_web.py <export-dir> .`.
+- Keep `README.md` (chapter list and features) in step with every user-visible change.

@@ -1,0 +1,27 @@
+{
+  "name": "Chair Time — What Patients Need",
+  "short_name": "Chair Time",
+  "description": "Doctor–patient conversations for the international dental clinic",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E2E8E6",
+  "theme_color": "#123F45",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
