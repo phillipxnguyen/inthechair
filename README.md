@@ -19,16 +19,19 @@ Every chapter has the same nine parts: A. Scenario, B. Patient profile, C. Clini
 ## The book
 
 - A cloth-bound book that opens and turns its pages in 3D. Drag a page corner, tap the outer edge, or use ← and →. Space turns forward; Home goes to the contents.
-- Two pages side by side on a computer, one page on a phone. Running heads, page numbers, a contents page with page numbers you can click, and an opener page for each chapter with a case summary.
+- Pages keep a real textbook's shape, 7 wide by 10 tall (the B5 / 7 × 10 in trim of language coursebooks), at every window size. Two pages side by side on a computer, one page on a phone or in a small window. Running heads, page numbers, a contents page with page numbers you can click, and an opener page for each chapter with a case summary.
 - **Editions:** English, English · 中文, English · 한국어, or the translation alone. The Chinese and Korean translations are written as people speak in the clinic, line by line under the English.
 - **Workbook:** choose your role (dentist, patient or receptionist). Your lines become ruled blanks, with the translation as a cue in a bilingual edition; say the line, then tap to check.
-- A bookmark ribbon, text size (A− A+), page sound, and the page you were reading is remembered.
+- **Listen:** the Listen button reads the open pages aloud, line by line, highlighting each line and turning the page by itself until you press Stop (turning a page by hand also stops it). Each speaker has their own voice when the computer has more than one. Tap a speaker's name (or the small speaker beside it) to hear just that line.
+- **Voices:** the same choice as wikiPhidia: novelty voices are skipped, and natural voices come first (in Edge, Microsoft's "Online (Natural)" voices), then Google and Premium voices. A voice that does not start within 3 seconds is replaced by one installed on the computer.
+- **Look words up:** with the mouse you can select text on a page (dragging on text selects it instead of turning the page; turn pages from the margins, the arrows or the keys), so the wikiPhidia browser extension shows a word's meaning and can save it to your Vocabulary.
+- A bookmark ribbon, text size (A− A+), page-turn sound (the page icon), and the page you were reading is remembered.
 
 ## Study tools
 
 | Tool | What it does |
 | --- | --- |
-| Role-play | One chapter section at a time. Hide the dentist, patient or staff lines; show them blurred, as first letters or as a translation cue; go line by line with the other lines read aloud; type or say your line and get a match score with the missed words marked. |
+| Role-play | One chapter section at a time. Each line has a round speaker button (press it again to stop); Play scene reads the whole section and becomes Stop while it plays. Hide the dentist, patient or staff lines; show them blurred, as first letters or as a translation cue; go line by line with the other lines read aloud; type or say your line and get a match score with the missed words marked. |
 | Phrasebook | Every expression from every chapter's section H, searchable, with translations. |
 | Manuscript | Chapter status (draft, reviewed, book-ready), which chapters go in the book, title and author, and export of the whole manuscript as Markdown or print-ready HTML, in English or English with a translation. |
 | Import | Paste a chapter written by another AI (copy the format instructions from the page first). It is checked and tidied, then bound into the book. |

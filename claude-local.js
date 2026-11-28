@@ -64,40 +64,105 @@
     }
   };
 
-  /* ---------- read aloud ---------- */
+  /* ---------- read aloud ----------
+   * Same voice choice as wikiPhidia: skip the novelty voices (Albert, Bad News, Zarvox…), and prefer
+   * "Natural"/"Neural" voices (Edge's Microsoft … Online (Natural)), then "Online", then Google, then
+   * Premium/Enhanced, in the exact language first. A voice that hasn't started after 3 s is cancelled
+   * and the line is spoken again with a voice installed on the computer. Long lines are spoken one
+   * sentence at a time, because Chrome cuts off long utterances. Each role gets its own voice when the
+   * computer has more than one good voice: the dentist the best one, the patient and staff the next. */
   let tts = null;
   if ("speechSynthesis" in window) {
-    let onLine = null, voices = [];
-    const load = () => { voices = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang)); };
-    load(); speechSynthesis.onvoiceschanged = load;
-    const slot = { glassy: 0, rounded: 1, airy: 2, buttery: 3 };
+    const ODD = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Organ|Pipe Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Junior|Ralph|Fred|Kathy|Princess|Agnes|Bruce|Vicki|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
+    const LANG = { en: "en-US", zh: "zh-CN", ko: "ko-KR", vi: "vi-VN" };
+    let voices = [];
+    const load = () => { voices = speechSynthesis.getVoices(); };
+    load();
+    if ("onvoiceschanged" in speechSynthesis) speechSynthesis.addEventListener("voiceschanged", load);
+    const norm = v => v.lang.toLowerCase().replace("_", "-");
+    const sameLang = lang => {
+      if (!voices.length) load();
+      const pre = lang.split("-")[0].toLowerCase(), same = voices.filter(v => norm(v).startsWith(pre)), plain = same.filter(v => !ODD.test(v.name));
+      return plain.length ? plain : same;
+    };
+    const RANK = [/natural|neural/i, /online/i, /google/i, /premium|enhanced/i];
+    const rank = v => { const i = RANK.findIndex(re => re.test(v.name)); return i < 0 ? RANK.length : i; };
+    function ranked(lang) {
+      const exact = lang.toLowerCase();
+      const en = /^en/.test(exact) ? v => /^en-(us|gb)/.test(norm(v)) ? 0 : 1 : () => 0;
+      return sameLang(lang).slice().sort((a, b) => rank(a) - rank(b) || (norm(a) === exact ? 0 : 1) - (norm(b) === exact ? 0 : 1) || en(a) - en(b));
+    }
+    const SLOT = { glassy: 0, rounded: 1, airy: 2, buttery: 0 };
+    function voiceFor(lang, slot) {
+      const list = ranked(lang);
+      if (!list.length) return null;
+      const top = list.filter(v => rank(v) === rank(list[0]));
+      const pool = top.length > 1 ? top : list;
+      return pool[(SLOT[slot] || 0) % pool.length];
+    }
+    const chunks = text => {
+      const out = [];
+      String(text || "").split(/(?<=[.!?。！？…])\s+/).forEach(s => {
+        s = s.trim(); if (!s) return;
+        const last = out[out.length - 1];
+        if (last && last.length + s.length < 160) out[out.length - 1] = last + " " + s; else out.push(s);
+      });
+      return out;
+    };
+    let onLine = null, run = 0, cancelAt = 0;
+    const cancel = () => { cancelAt = performance.now(); speechSynthesis.cancel(); };
+    function say(text, lang, voice, rate, token) {
+      return new Promise((resolve, reject) => {
+        let tries = 0;
+        const go = v => {
+          if (token !== run) return reject({ code: "cancelled", message: "Stopped" });
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = lang; u.rate = rate; if (v) u.voice = v;
+          let started = false, done = false;
+          const end = ok => { if (done) return; done = true; clearTimeout(dog); ok ? resolve() : reject({ code: "cancelled", message: "Stopped" }); };
+          u.onstart = () => { started = true; };
+          u.onend = () => end(token === run);
+          u.onerror = e => {
+            if (done) return;
+            if (token !== run || e.error === "canceled" || e.error === "interrupted") return end(false);
+            done = true; clearTimeout(dog); resolve();
+          };
+          if (speechSynthesis.paused) speechSynthesis.resume();
+          speechSynthesis.speak(u);
+          const dog = setTimeout(() => {
+            if (started || done || token !== run) return;
+            done = true; u.onend = u.onerror = null; speechSynthesis.cancel();
+            const local = sameLang(lang).find(x => x.localService && x !== v);
+            if (tries++ < 1) setTimeout(() => go(local || null), 120); else resolve();
+          }, 3000);
+        };
+        const wait = Math.round(cancelAt + 120 - performance.now());
+        if (wait > 0) setTimeout(() => go(voice), wait); else go(voice);
+      });
+    }
     tts = {
+      local: true,
       onLine(fn) { onLine = fn; return () => { if (onLine === fn) onLine = null; }; },
       onState() { return () => {}; },
       onPosition() { return () => {}; },
-      stop() { speechSynthesis.cancel(); },
+      speaking() { return speechSynthesis.speaking || speechSynthesis.pending; },
+      stop() { run++; cancel(); },
       pause() { speechSynthesis.pause(); },
       resume() { speechSynthesis.resume(); },
-      speak(what, opts) {
-        speechSynthesis.cancel();
+      async speak(what, opts) {
+        const token = ++run;
+        if (speechSynthesis.speaking || speechSynthesis.pending) cancel();
         const lines = typeof what === "string" ? [{ text: what }] : what;
-        return new Promise((resolve, reject) => {
-          let i = 0;
-          const nextLine = () => {
-            if (i >= lines.length) { resolve({ playedMs: 0 }); return; }
-            const l = lines[i];
-            const u = new SpeechSynthesisUtterance(l.text);
-            u.lang = (opts && opts.language) || "en-GB";
-            u.rate = (opts && opts.rate) || 1;
-            if (voices.length) u.voice = voices[(slot[l.voice] || 0) % voices.length];
-            const idx = i;
-            u.onstart = () => { if (onLine) onLine({ line: idx, id: l.id }); };
-            u.onend = () => { i++; nextLine(); };
-            u.onerror = e => { if (e.error === "canceled" || e.error === "interrupted") reject({ code: "cancelled", message: "Stopped" }); else { i++; nextLine(); } };
-            speechSynthesis.speak(u);
-          };
-          nextLine();
-        });
+        const rate = (opts && opts.rate) || 1;
+        for (let i = 0; i < lines.length; i++) {
+          const l = lines[i];
+          const code = l.lang || (opts && opts.language) || "en";
+          const lang = LANG[code] || code;
+          const voice = voiceFor(lang, l.voice);
+          if (onLine) onLine({ line: i, id: l.id });
+          for (const part of chunks(l.text)) await say(part, lang, voice, rate, token);
+        }
+        return { playedMs: 0 };
       }
     };
   }
