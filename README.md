@@ -19,6 +19,8 @@ Every chapter has the same nine parts: A. Scenario, B. Patient profile, C. Clini
 ## The book
 
 - A cloth-bound book that opens and turns its pages in 3D. Drag a page corner, tap the outer edge, or use ← and →. Space turns forward; Home goes to the contents.
+- **Illustrated cast:** the clinic's people (Dr. Patel, Aisha at reception, Tom the hygienist, Dr. Chen the surgeon) and each chapter's patients and family are drawn in simple black-and-white line art. Each chapter has a page introducing who you will meet, its opener shows the dentist and the patient with the patient's first line in a speech bubble, and every line of dialogue has its speaker's face in the margin.
+- **Easy to find your way:** every section has a coloured tab (the case, the conversation, communication, language, after the visit), stages and branches have their own labels, difficult situations are set apart in boxes, and the phrasebook is laid out as a word list: each expression in colour with its example under it.
 - Pages keep a real textbook's shape, 7 wide by 10 tall (the B5 / 7 × 10 in trim of language coursebooks), at every window size. Two pages side by side on a computer, one page on a phone or in a small window. Running heads, page numbers, a contents page with page numbers you can click, and an opener page for each chapter with a case summary.
 - **Editions:** English, English · 中文, English · 한국어, or the translation alone. The Chinese and Korean translations are written as people speak in the clinic, line by line under the English.
 - **Workbook:** choose your role (dentist, patient or receptionist). Your lines become ruled blanks, with the translation as a cue in a bilingual edition; say the line, then tap to check.

@@ -169,10 +169,6 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .bk .dlg.dentist .who{color:var(--pg-dentist)} .bk .dlg.patient .who{color:var(--pg-patient)} .bk .dlg.staff .who{color:var(--pg-staff)}
 .bk .dlg .say{position:relative;min-width:0}
 .can-say .bk .dlg .who{position:relative;cursor:pointer}
-.can-say .book .page .sheet .pin{overflow:clip;overflow-clip-margin:28px}
-.can-say .bk .dlg .who::before{content:"";position:absolute;left:-2.1em;top:.6em;width:1.3em;height:1.3em;background:currentColor;opacity:.3;transition:opacity .15s;-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 6h2.5L8 3v10L4.5 10H2z'/><path d='M10.5 5.2a3.6 3.6 0 0 1 0 5.6M12.4 3.4a6 6 0 0 1 0 9.2' fill='none' stroke='black' stroke-width='1.4' stroke-linecap='round'/></svg>") center/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 6h2.5L8 3v10L4.5 10H2z'/><path d='M10.5 5.2a3.6 3.6 0 0 1 0 5.6M12.4 3.4a6 6 0 0 1 0 9.2' fill='none' stroke='black' stroke-width='1.4' stroke-linecap='round'/></svg>") center/contain no-repeat}
-.can-say .bk .dlg .who:hover::before,.bk .dlg.speaking .who::before{opacity:.95}
-.narrow.can-say .bk .dlg .who::before{left:auto;right:0;top:.15em}
 .bk .speaking .main,.bk .dlg.speaking .main{background:linear-gradient(transparent 8%,rgba(201,166,92,.28) 8%,rgba(201,166,92,.28) 92%,transparent 92%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .bk .dlg .say p{margin:0;text-align:left}
 .bk .dlg .hint{display:none}
@@ -232,6 +228,60 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .tcf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6em;font:italic .9em var(--book);color:var(--pg-soft);padding:.2em 0;cursor:pointer}
 .k-note .pin{display:flex;align-items:center}
 .measure{position:fixed;left:-20000px;top:0;visibility:hidden;pointer-events:none}
+.avt{display:inline-block;flex:none;vertical-align:middle}
+.avt.hd{border-radius:50%;overflow:hidden;background:#FBF9F3;box-shadow:inset 0 0 0 1px var(--pg-rule,#D8D1C2)}
+.avt.hd g.ln{stroke-width:1.7}
+.avt svg{display:block;width:100%;height:100%}
+.bk .dlg{position:relative}
+.bk .dlg>.avt{position:absolute;left:-2.15em;top:0;width:1.75em;height:1.75em}
+.can-say .bk .dlg>.avt{cursor:pointer}
+.bk .dlg.speaking>.avt{box-shadow:inset 0 0 0 1px var(--pg-rule),0 0 0 2px var(--pg-gold)}
+.narrow .bk .dlg>.avt{position:static;width:1.5em;height:1.5em;margin:0 .45em 0 0}
+.narrow .bk .dlg{grid-template-columns:minmax(0,1fr)}
+.narrow .bk .dlg .who{display:flex;align-items:center}
+.book .page .sheet .pin{overflow:clip;overflow-clip-margin:44px}
+.bk h2.sec{align-items:center;border-bottom:2px solid var(--sc,var(--pg-gold));padding-bottom:.4em}
+.bk h2.sec .lt{width:1.7em;height:1.7em;border:0;border-radius:.3em;background:var(--sc,var(--pg-gold));color:#fff;font:700 .66em/1 var(--read);transform:none}
+.bk h2.sec .kk{display:block;font:600 .4em/1.2 var(--read);letter-spacing:.2em;text-transform:uppercase;color:var(--sc,var(--pg-gold));margin-bottom:.2em}
+.bk h3.sub .stg{display:table;padding:.32em .7em;border-radius:999px;background:color-mix(in srgb,var(--sc,var(--pg-gold)) 13%,transparent);color:var(--sc,var(--pg-gold));letter-spacing:.14em;margin-bottom:.4em}
+.bk .voc{display:block;padding:.38em 0 .42em;border-bottom:1px dotted var(--pg-rule);margin:0}
+.bk .voc.first{border-top:1px dotted var(--pg-rule)}
+.bk .voc.last{margin-bottom:.8em}
+.bk .voc .term{display:block;font-weight:600;color:#3D4E9A}
+.bk .voc .ex{display:block;font-style:italic;color:var(--pg-ink);font-size:.94em}
+.bk .voc .tr{margin-top:.1em}
+.bk .gcard{border-left:3px solid #B0651A;background:rgba(176,101,26,.06);padding:.45em .7em;border-radius:0 .4em .4em 0;margin:1.1em 0 .6em}
+.op .chap{display:flex;align-items:stretch;margin:0 0 .7em}
+.op .chap .cn{background:var(--sc);color:#fff;font:600 2.3em/1 var(--book);padding:.12em .3em .08em;border-radius:.16em 0 0 .16em;font-variant-numeric:lining-nums}
+.op .chap .ck{display:flex;align-items:center;padding:0 .8em;border:1.5px solid var(--sc);border-left:0;border-radius:0 .3em .3em 0;font:600 .58em/1 var(--read);letter-spacing:.3em;text-transform:uppercase;color:var(--sc)}
+.op .scene{flex:none;position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:end;gap:.4em;margin:.1em 0 .8em;padding:.6em .4em 0;border-top:1.5px solid var(--pg-ink);border-bottom:1.5px solid var(--pg-ink);overflow:hidden}
+.op .scene .avt{width:5em;height:5em;margin-bottom:-1px}
+.op .scene>.avt:first-child svg{transform:scaleX(-1)}
+.op .scene .bub{align-self:center;position:relative;background:#fff;border:1.5px solid var(--pg-ink);border-radius:.8em;padding:.45em .65em;font:italic .74em/1.35 var(--read);color:var(--pg-ink);margin-bottom:1.4em}
+.op .scene .bub::after{content:"";position:absolute;right:-.55em;bottom:.7em;width:.9em;height:.9em;background:#fff;border-right:1.5px solid var(--pg-ink);border-bottom:1.5px solid var(--pg-ink);transform:rotate(-45deg)}
+.op .scene .bub b{display:block;font:600 .78em/1.2 var(--read);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--pg-patient);margin-bottom:.15em}
+.op .scene .bub .tr{font-style:normal;font-size:.92em}
+.narrow .op .scene .avt{width:3.6em;height:3.6em}
+.narrow .op .scene .bub{margin-bottom:.6em}
+.narrow .op .scene .bub .q{-webkit-line-clamp:2}
+.op .scene .bub .q{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.k-front .pin{display:flex;align-items:center}
+.fp{width:100%;text-align:center}
+.fp-panel{display:flex;justify-content:center;align-items:flex-start;gap:0;padding:0}
+.fp figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:.5em;flex:1 1 0;min-width:0;max-width:7em}
+.fp .avt{width:100%;aspect-ratio:1;height:auto;max-width:6em;border-bottom:2px solid var(--pg-ink);box-sizing:content-box;padding:0 .5em}
+.fp figcaption{text-align:center;font:600 .56em/1.3 var(--read);letter-spacing:.14em;text-transform:uppercase;color:var(--pg-soft)}
+.fp-cap{font:italic .85em/1.4 var(--book);color:var(--pg-soft);margin-top:1em!important;text-align:center!important}
+.tp .lineup{display:flex;gap:.4em;margin:.4em 0 .2em}
+.tp .lineup .avt{width:3.4em;height:3.4em}
+.tp .lineup{border-bottom:1.5px solid var(--pg-ink);gap:0!important}
+.ab .cast{grid-template-columns:auto auto 1fr;align-items:center;gap:.35em .6em}
+.ab .cast .avt{width:2em;height:2em}
+.tc .n{display:inline-grid;place-items:center;width:1.5em;height:1.5em;border-radius:.25em;background:#0E5F64;color:#fff;font:600 .8em/1 var(--read)!important}
+.tc .t .avt{width:1.5em;height:1.5em;margin-right:.1em}
+.md .dlg .who .avt{width:28px;height:28px;margin:0 0 4px auto;display:block}
+@media (max-width:820px){.md .dlg .who .avt{display:inline-block;margin:0 8px 0 0}}
+
 .measure .sheet{width:var(--pw);height:var(--ph);position:relative}
 
 /* book controls */
@@ -437,6 +487,90 @@ const ROLE_NAME = { dentist: "Dentist", patient: "Patient", staff: "Staff" };
 const STATUS = { draft: "Draft", reviewed: "Reviewed", ready: "Book-ready" };
 const SAY_ICON = '<svg class="i-say" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 5.2a3.6 3.6 0 0 1 0 5.6M12.4 3.4a6 6 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
 const STOP_ICON = '<svg class="i-stop" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="4" width="8" height="8" rx="1.5" fill="currentColor"/></svg>';
+
+const AV_LOOK = {
+  dentist: { style: "bun", top: "coat", glasses: true, mask: true },
+  surgeon: { style: "cap", top: "scrubs", mask: true },
+  hygienist: { style: "light", top: "scrubs" },
+  reception: { style: "curly", top: "collar", headset: true }
+};
+function hashOf(s){ let h = 7; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+function avatarSVG(o, crop){
+  const K = "#1E1C1A", PA = "#FBF9F3", child = o.age === "child", old = o.age === "old";
+  const body = child ? "M14 60c.6-7 5-11.2 12.5-12.8l3.5 3 3.5-3c7.5 1.6 11.9 5.8 12.5 12.8z" : "M7 60c.8-9.6 7.6-15.6 19.5-17.8l3.5 3.6 3.5-3.6C45.4 44.4 52.2 50.4 53 60z";
+  const neck = child ? "M27 37.6v6M33 37.6v6" : "M26.4 35.6v6.8M33.6 35.6v6.8";
+  const head = "M20.5 24.5c0-7.5 4.2-12.5 9.5-12.5s9.5 5 9.5 12.5c0 6.8-3.6 12.5-9.5 12.5s-9.5-5.7-9.5-12.5z";
+  let back = "", front = "", top = "", acc = "";
+  const H = (d, f) => `<path d="${d}" fill="${f === undefined ? K : f}"/>`;
+  if (o.style === "bob") back = H("M19 26c-1.4-10 4-15.4 11-15.4s12.4 5.4 11 15.4l.6 8.6c-2.4 1.2-4.6.4-5.6-1.4H24c-1 1.8-3.2 2.6-5.6 1.4z");
+  if (o.style === "long") back = H("M19 26c-1.4-10 4-15.4 11-15.4S42.4 16 41 26l2 19H17z");
+  if (o.style === "bun") back = `<circle cx="30" cy="9.6" r="4.4" fill="${K}"/>`;
+  if (o.style === "gbun") back = `<circle cx="30" cy="9.8" r="4.2" fill="${PA}"/><path d="M27 8.4q3-1.6 6 0M26.8 11q3.2 1.4 6.4 0" fill="none"/>`;
+  if (o.style === "curly") back = `<g fill="${K}"><circle cx="21" cy="19" r="4"/><circle cx="25" cy="14" r="4.4"/><circle cx="31" cy="12.4" r="4.4"/><circle cx="36.6" cy="15" r="4.2"/><circle cx="39.6" cy="20.4" r="3.6"/><circle cx="20" cy="24.4" r="3"/><circle cx="40.2" cy="25.4" r="2.6"/></g>`;
+  if (o.style === "short") front = H("M20.4 23.5c-1-7.8 3.4-12.8 9.8-12.8 6.2 0 10.2 4.4 9.4 12.4-1.2-3.6-3.2-5.6-5.6-6.4-2.4 1.6-7.4 2.6-11.4 1.8-1 1.2-1.8 3-2.2 5z");
+  if (o.style === "fringe") front = H("M20.2 25c-1.6-9 3.6-14.6 10-14.6s11.4 5 9.6 14.2c-.8-3-2-5.4-3.6-6.6-1.8 1.4-3.6 2-5.4 1.8 1-.8 1.6-1.8 1.8-2.8-2.6 2.4-7 3.8-10.4 3.6-.8 1.4-1.6 2.8-2 4.4z");
+  if (o.style === "light") front = H("M20.6 23c-.6-7.4 3.8-11.6 9.6-11.6 5.8 0 9.6 4.2 9 11.4-1.6-3.2-3.6-5-6.2-5.6-2.2 1.4-7.2 2.2-10.6 1.6-.8 1.2-1.4 2.6-1.8 4.2z", PA) + `<path d="M25 13.4q2 2.4 1.4 4.6M30 12.4q1.6 2.6.8 5M34.6 13.6q1.4 2.2.6 4.4" fill="none"/>`;
+  if (o.style === "bun") front = H("M20.6 24c-.8-7.6 3.6-12.2 9.4-12.2s10.2 4.6 9.4 12.2c-1.6-4-5-6.6-9.4-6.6s-7.8 2.6-9.4 6.6z");
+  if (o.style === "gbun") front = H("M20.6 24c-.8-7.6 3.6-12.2 9.4-12.2s10.2 4.6 9.4 12.2c-1.6-4-5-6.6-9.4-6.6s-7.8 2.6-9.4 6.6z", PA) + `<path d="M23.6 15.4q2.4 2 3.4 4.6M30 13.4v4.4M36.4 15.4q-2.4 2-3.4 4.6" fill="none"/>`;
+  if (o.style === "bob" || o.style === "long") front = H("M21 21.5c1.6-5.6 5-8 9-8s7.6 2.2 9 7.8c-3.8-.4-7.2-2.4-8.8-5-1.8 2.8-5.2 4.6-9.2 5.2z");
+  if (o.style === "tuft") front = H("M20.6 23.6c-.6-7.6 3.8-11.8 9.6-11.8s10.2 4.2 9.4 11.6c-1.4-2.8-3.4-4.4-5.6-5-1.6 1.4-3.4 2-5.4 1.8.8-.6 1.2-1.4 1.4-2.2-2.6 1.8-5.6 2.6-8 2.4-.6 1-1.2 2-1.4 3.2z") + `<path d="M29.4 12c.2-2.6 2-3.8 3.6-3.4" fill="none"/>`;
+  if (o.style === "bald") front = `<path d="M20.8 25c-.6-2.4-.2-4.4 1-5.6M39.2 25c.6-2.4.2-4.4-1-5.6M26 16.6q4-1.4 8 0" fill="none"/>`;
+  if (o.style === "cap") front = H("M20 22.6c-.4-7.8 4.2-12.8 10-12.8s10.4 5 10 12.8z", PA) + `<path d="M20 22.6h20M23.4 14.6l3.6 7.2M28.2 12.4l4.8 9.8M33.4 12.8l4 8.2" fill="none"/>`;
+  if (o.top === "coat") top = `<path d="M26.4 42.2l-3.4 8.6 4.2 9.2M33.6 42.2l3.4 8.6-4.2 9.2M38.6 52.4h5.6" fill="none"/>`;
+  if (o.top === "scrubs") top = `<path d="M25.6 42.6 30 49l4.4-6.4M40.4 51.6v4.4h5v-4.4" fill="none"/>`;
+  if (o.top === "collar") top = `<path d="M26.4 42.2l.6 4.6 3-1.2 3 1.2.6-4.6M30 45.6V60" fill="none"/>`;
+  if (o.top === "hoodie") top = `<path d="M23.6 42.8c2 3.6 10.8 3.6 12.8 0M27.6 46.2v5.4M32.4 46.2v5.4" fill="none"/>`;
+  if (o.top === "stripes") top = `<path d="M15.6 53.6h28.8M14.6 57.6h30.8" fill="none"/>`;
+  if (o.top === "cardigan") top = `<path d="M26.4 42.2 30 54l3.6-11.8M30 56.6v.2M30 59v.2" fill="none"/>`;
+  const ey = child ? 26.4 : 25.8, er = child ? 1.25 : 1;
+  let face = `<circle cx="26" cy="${ey}" r="${er}" fill="${K}" stroke="none"/><circle cx="34" cy="${ey}" r="${er}" fill="${K}" stroke="none"/>`;
+  face += `<path d="M23.8 22.6q2-1.2 4 0M32.2 22.6q2-1.2 4 0" fill="none"/>`;
+  if (!child) face += `<path d="M30.4 26.8q-1.4 3.2.6 3.6" fill="none"/>`;
+  if (o.beard) face += H("M21 28.6c.4 5.4 4 8.4 9 8.4s8.6-3 9-8.4c-1.4 2-3.2 2.8-4.6 2.6-1 1.6-7.8 1.6-8.8 0-1.4.2-3.2-.6-4.6-2.6z");
+  face += `<path d="M27.6 32.2q2.4 1.8 4.8 0" fill="none" stroke="${o.beard ? PA : K}"/>`;
+  if (old) face += `<path d="M26 18.6q4-1 8 0M23.4 30.2q-1 1.2-.6 2.6M36.6 30.2q1 1.2.6 2.6" fill="none"/>`;
+  if (o.glasses || old) acc += `<g fill="none"><circle cx="26" cy="25.8" r="3.2"/><circle cx="34" cy="25.8" r="3.2"/><path d="M29.2 25.6h1.6M22.8 25.2l-2-.8M37.2 25.2l2-.8"/></g>`;
+  if (o.mask) acc += `<path d="M23.4 37q6.6 4 13.2 0l.4 3.4q-7 4.2-14 0z" fill="${PA}"/><path d="M23.4 37.4l-2.8-8.4M36.6 37.4l2.8-8.4" fill="none"/>`;
+  if (o.headset) acc += `<path d="M19.6 25c-.6-12.6 21.4-12.6 20.8 0" fill="none" stroke-width="2"/><rect x="17.6" y="23" width="3.6" height="6.2" rx="1.6" fill="${K}"/><path d="M19.4 29.4q.8 5.4 6.6 5.8" fill="none"/><circle cx="26.4" cy="35.2" r="1" fill="${K}"/>`;
+  const ears = `<path d="M20.6 25.4c-1.8-.6-2.6 1.6-1.4 3 .6.8 1.4 1 1.9.9M39.4 25.4c1.8-.6 2.6 1.6 1.4 3-.6.8-1.4 1-1.9.9" fill="${PA}"/>`;
+  const vb = crop ? "12 6 36 36" : "0 0 60 60";
+  return `<svg viewBox="${vb}" aria-hidden="true"><g class="ln" stroke="${K}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${back}<path d="${neck}" fill="none"/><path d="${body}" fill="${PA}"/>${top}${ears}<path d="${head}" fill="${PA}"/>${front}${face}${acc}</g></svg>`;
+}
+const avatar = (o, cls) => `<span class="avt${cls ? " " + cls : ""}">${avatarSVG(o, cls === "hd")}</span>`;
+function patientProfile(t){
+  if (t._pf) return t._pf;
+  const B = build(t); const bs = B.secs.find(x => x.key === "B"); const tb = bs && bs.blocks.find(b => b.t === "table");
+  let age = 35, sex = "";
+  if (tb) for (const r of tb.rows){ if (/^age/i.test(plain(r[0] || ""))){ const v = plain(r[1] || ""); const m = v.match(/\d+/); if (m) age = +m[0]; sex = /female|woman|girl/i.test(v) ? "f" : /male|man|boy/i.test(v) ? "m" : ""; } }
+  return (t._pf = { age, sex });
+}
+function personLook(kind, seed){
+  const h = hashOf(seed), tops = ["plain", "collar", "hoodie", "cardigan"];
+  const o = { top: tops[(h >>> 3) % tops.length] };
+  if (kind === "boy" || kind === "girl"){ o.age = "child"; o.style = kind === "girl" ? "bob" : "tuft"; o.top = "stripes"; }
+  else if (kind === "oldman"){ o.age = "old"; o.style = "bald"; }
+  else if (kind === "oldwoman"){ o.age = "old"; o.style = "gbun"; o.top = "cardigan"; }
+  else if (kind === "woman") o.style = (h >>> 9) % 2 ? "bob" : "long";
+  else { o.style = (h >>> 9) % 2 ? "short" : "fringe"; o.beard = (h >>> 11) % 3 === 0; }
+  return o;
+}
+function castOf(t, who){
+  const n = String(who || "").toLowerCase();
+  if (/surgeon|specialist|endodont|periodont|orthodont|dr\.? chen/.test(n)) return AV_LOOK.surgeon;
+  if (/^(dentist|doctor|dr\b)/.test(n)) return AV_LOOK.dentist;
+  if (/hygienist|nurse|assistant/.test(n)) return AV_LOOK.hygienist;
+  if (/receptionist|front desk|staff|manager|coordinator|interpreter|pharmacist/.test(n)) return AV_LOOK.reception;
+  const id = t ? t.id : "x", pf = t ? patientProfile(t) : { age: 35, sex: "" };
+  if (/grandmother|grandma/.test(n)) return personLook("oldwoman", id + "gm");
+  if (/grandfather|grandpa/.test(n)) return personLook("oldman", id + "gp");
+  if (/mother|mum|mom/.test(n)) return personLook("woman", id + "mo");
+  if (/father|dad/.test(n)) return personLook("man", id + "fa");
+  if (/partner|wife|husband/.test(n)) return personLook(pf.sex === "f" ? "man" : "woman", id + "pa");
+  const kind = pf.age < 13 ? (pf.sex === "f" ? "girl" : "boy") : pf.age >= 65 ? (pf.sex === "f" ? "oldwoman" : "oldman") : pf.sex === "f" ? "woman" : "man";
+  return personLook(kind, id + "pt");
+}
+const SEC_COLOR = { A: "#0E5F64", B: "#0E5F64", C: "#0E5F64", D: "#9C3047", E: "#9C3047", F: "#9C3047", G: "#B0651A", H: "#3D4E9A", I: "#2F7A4F" };
+const secColor = k => SEC_COLOR[k] || "#8C6A2A";
 const TOOTH = `<svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><circle cx="32" cy="32" r="29" stroke-opacity=".55"/><circle cx="32" cy="32" r="25.5" stroke-opacity=".3"/><path d="M20 19c4.6-3 8.1-1.7 12 0 4.4-1.7 7.7-3 12 0 4.6 3.2 4.4 10.3 1.5 16.6-1.8 4.2-1.7 8.8-3.1 13.4-1.1 3-4.4 3-4.8 0l-1.7-7.6c-.7-2.9-3.9-2.9-4.6 0l-1.7 7.6c-.4 3-3.7 3-4.8 0-1.4-4.6-1.3-9.2-3.1-13.4-2.9-6.3-3.1-13.4 1.6-16.6z"/><path d="M26 24c2 .9 4 .9 6 0 2 .9 4 .9 6 0" stroke-opacity=".6"/></g></svg>`;
 
 /* ---------- markdown → blocks ---------- */
@@ -515,7 +649,7 @@ function renderBlocks(blocks, ctx){
       } else {
         body = ctx.mode === "tr" && trSay ? `<p class="say">${inline(trSay)}</p>` : `<p class="say">${inline(b.say)}</p>${ctx.mode === "bi" && trSay ? `<span class="tr">${inline(trSay)}</span>` : ""}`;
       }
-      h += `<div class="dlg ${b.role}${hid ? " hidden" : ""}" data-key="${esc(key)}" data-role="${b.role}" data-en="${esc(b.say)}"${ctx.practice ? ` data-seq="${seq}"` : ""}><div class="who">${whoHtml}</div><div class="body">${body}</div>${tts && !hid && ctx.listen !== false ? `<button class="play" data-say="${esc(spoken(b.say))}" title="Listen" aria-label="Listen to this line">${SAY_ICON}${STOP_ICON}</button>` : ""}</div>`;
+      h += `<div class="dlg ${b.role}${hid ? " hidden" : ""}" data-key="${esc(key)}" data-role="${b.role}" data-en="${esc(b.say)}"${ctx.practice ? ` data-seq="${seq}"` : ""}><div class="who">${ctx.topic ? avatar(castOf(ctx.topic, b.who), "hd") : ""}${whoHtml}</div><div class="body">${body}</div>${tts && !hid && ctx.listen !== false ? `<button class="play" data-say="${esc(spoken(b.say))}" title="Listen" aria-label="Listen to this line">${SAY_ICON}${STOP_ICON}</button>` : ""}</div>`;
     }
   }
   return h;
@@ -635,7 +769,7 @@ const Book = (() => {
     const out = [];
     for (const s of B.secs){
       const st = X(tu, mode, lang, s.u, s.title);
-      out.push({ html: `<h2 class="sec"><span class="lt">${esc(s.key)}</span><span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true });
+      out.push({ html: `<h2 class="sec" style="--sc:${secColor(s.key)}"><span class="lt">${esc(s.key)}</span><span><span class="kk">${esc(family(s.key))}</span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true });
       let n = 0;
       for (const b of s.blocks){
         n++; const a = `${t.id}:${s.key}:${n}`;
@@ -643,11 +777,12 @@ const Book = (() => {
           const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)\s*[:.]\s*(.*)$/i); const x = X(tu, mode, lang, b.u, b.text);
           let html;
           if (m && mode !== "tr"){ html = `<span class="stg">${esc(m[1])}</span>${inline(m[2])}${x.sub}`; } else html = x.main + x.sub;
-          out.push({ html: `<h3 class="sub">${html}</h3>`, keep: true, sec: s.key, secTitle: s.title, anchor: a });
+          out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}">${html}</h3>`, keep: true, sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "p"){
           const x = X(tu, mode, lang, b.u, b.text); const short = plain(b.text).length < 90;
           out.push({ html: `<p class="${short ? "c" : ""} main">${x.main}${x.sub}</p>`, sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "ul" || b.t === "ol"){
+          if (s.key === "H"){ b.items.forEach((it, i) => { const src = mode === "tr" && tu && tu[b.u + i] ? tu[b.u + i] : it; const x = X(tu, mode, lang, b.u + i, it); const m = src.match(/^\*\*(.+?)\*\*\s*[:：]\s*(.*)$/); const body = m ? `<span class="term">${inline(m[1])}</span><span class="ex">${inline(m[2])}</span>` : `<span class="ex">${x.main}</span>`; out.push({ html: `<div class="voc main${i === 0 ? " first" : ""}${i === b.items.length - 1 ? " last" : ""}">${body}${x.sub}</div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); }); continue; }
           b.items.forEach((it, i) => { const x = X(tu, mode, lang, b.u + i, it); out.push({ html: `<div class="li${i === b.items.length - 1 ? " last" : ""}"><span class="mk">${b.t === "ol" ? (i + 1) + "." : "–"}</span><span class="main">${x.main}${x.sub}</span></div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); });
         } else if (b.t === "table"){
           const hdrRow = b.rows.length > 1 && b.rows[0].every(c => c && !/\*\*/.test(c)) && b.rows[0].length === 2 && /treatment|item|fee|cost|治疗|치료/i.test(b.rows[0].join(" "));
@@ -661,7 +796,7 @@ const Book = (() => {
           const whoMain = mode === "tr" && tu && tu[b.u] ? esc(tu[b.u]) : esc(b.who);
           const whoSub = mode === "bi" && tu && tu[b.u] ? `<span class="trw" lang="${lang}">${esc(tu[b.u])}</span>` : "";
           const hint = mode === "en" ? `<span class="hint" aria-hidden="true">${letters(b.say)}</span>` : "";
-          out.push({ html: `<div class="dlg ${b.role}" data-k="${a}" data-role="${b.role}"><span class="who" title="Listen">${whoMain}${whoSub}</span><div class="say"><p class="main">${y.main}</p>${hint}${y.sub ? y.sub.replace('<span class="tr"', '<span class="tr"') : ""}</div></div>`, sec: s.key, secTitle: s.title, anchor: a });
+          out.push({ html: `<div class="dlg ${b.role}" data-k="${a}" data-role="${b.role}">${avatar(castOf(t, b.who), "hd")}<span class="who" title="Listen">${whoMain}${whoSub}</span><div class="say"><p class="main">${y.main}</p>${hint}${y.sub ? y.sub.replace('<span class="tr"', '<span class="tr"') : ""}</div></div>`, sec: s.key, secTitle: s.title, anchor: a });
         }
       }
     }
@@ -693,7 +828,7 @@ const Book = (() => {
   /* ---- front matter ---- */
   function titleHTML(){
     const m = S.meta; const langs = availableLangs();
-    return `<div class="tp"><div class="emb" style="color:var(--pg-gold)">${TOOTH}</div><h1>${esc(m.title)}</h1><div class="dia">◆</div><div class="st">${esc(m.subtitle)}</div><div class="vol">Volume I · ${new Date().getFullYear()}${langs.length ? " · English" + langs.map(l => " · " + LANGS[l].name).join("") : ""}</div>${m.author ? `<div class="au">${esc(m.author)}</div>` : ""}<div class="press">In the Chair</div></div>`;
+    return `<div class="tp"><div class="emb" style="color:var(--pg-gold)">${TOOTH}</div><h1>${esc(m.title)}</h1><div class="dia">◆</div><div class="st">${esc(m.subtitle)}</div><div class="lineup">${["Dentist", "Receptionist", "Hygienist", "Surgeon"].map(k => avatar(castOf(null, k))).join("")}</div><div class="vol">Volume I · ${new Date().getFullYear()}${langs.length ? " · English" + langs.map(l => " · " + LANGS[l].name).join("") : ""}</div>${m.author ? `<div class="au">${esc(m.author)}</div>` : ""}<div class="press">In the Chair</div></div>`;
   }
   function availableLangs(){ return Object.keys(LANGS).filter(k => sorted().some(t => { const r = trFor(t, k); return r && r.complete; })); }
   function aboutHTML(){
@@ -704,7 +839,7 @@ const Book = (() => {
       <p><span class="sc">Study in two languages.</span> Choose an edition below the book${langs ? ` (${esc(langs)})` : ""}. The translation sits under each English line, written as people really speak in the clinic.</p>
       <p><span class="sc">Work the pages.</span> Turn on Workbook and pick your role. Your lines become ruled blanks; say the line aloud, then tap it to check. For timed, line-by-line practice with speech checking, use the Role-play studio.</p>
       <h4>The clinic</h4>
-      <div class="cast"><b>Dr. Priya Patel</b><span>General dentist</span><b>Aisha</b><span>Receptionist</span><b>Tom</b><span>Dental hygienist</span><b>Dr. Chen</b><span>Oral surgeon (referrals)</span></div>
+      <div class="cast">${[["Dentist", "Dr. Priya Patel", "General dentist"], ["Receptionist", "Aisha", "Receptionist"], ["Hygienist", "Tom", "Dental hygienist"], ["Surgeon", "Dr. Chen", "Oral surgeon (referrals)"]].map(([k, n, r]) => `${avatar(castOf(null, k), "hd")}<b>${n}</b><span>${r}</span>`).join("")}</div>
       <h4>This edition</h4>
       <p class="c">${ts.length} chapter${ts.length === 1 ? "" : "s"} · ${turns.toLocaleString()} speaking turns · ${words.toLocaleString()} English words. Printed ${new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.</p>
       <p class="c"><em>Clinical details are for communication training and follow common practice; they are not treatment advice for a particular patient.</em></p></div>`;
@@ -714,12 +849,20 @@ const Book = (() => {
     bl.push({ html: `<div class="tcf" data-goto="2"><span>How to use this book</span><span>${pages[2] ? pages[2].folio : "ii"}</span></div>` });
     metas.forEach((m, i) => {
       const t = m.t; const sec = k => m.secStart[k] != null ? `<a data-goto="${m.secStart[k]}">${label(k)} <b>${pages[m.secStart[k]] ? pages[m.secStart[k]].folio : "00"}</b></a>` : "";
-      bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n">${t.number}</span><span class="t">${esc(t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true });
+      bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n">${pad(t.number)}</span><span class="t">${avatar(castOf(t, "Patient"), "hd")}${esc(t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true });
       bl.push({ html: `<div class="tcs">${["D","F","G","H","I"].map(sec).filter(Boolean).join(" · ")}</div>` });
     });
     return bl;
   }
+  const family = k => ({ A: "The case", B: "The case", C: "The case", D: "The conversation", E: "The conversation", F: "The conversation", G: "Communication", H: "Language", I: "After the visit" }[k] || "");
   const label = k => ({ A: "Scenario", B: "Patient", C: "Background", D: "Main conversation", E: "Other responses", F: "Branches", G: "Difficult moments", H: "Phrasebook", I: "Follow-up" }[k] || k);
+  function frontHTML(t){
+    const B = build(t); const d = B.secs.find(x => x.key === "D"); const seen = new Map();
+    (d ? d.blocks : []).forEach(b => { if (b.t === "dlg"){ const k = b.who.replace(/\s*\(.*\)\s*$/, ""); if (!seen.has(k)) seen.set(k, b.role); } });
+    if (!seen.size) return `<div class="orn">❦</div>`;
+    const people = [...seen.keys()].slice(0, 5);
+    return `<div class="fp"><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet in chapter ${t.number}</p></div>`;
+  }
   function openerHTML(m){
     const t = m.t, B = build(t), ed = edition(), trr = trFor(t, ed.lang), tu = trr && !trr.stale ? trr.units : null;
     const val = (u, en) => (ed.mode === "tr" && tu && tu[u]) ? inline(tu[u]) : inline(en);
@@ -727,10 +870,14 @@ const Book = (() => {
     const bSec = B.secs.find(s => s.key === "B"); const tbl = bSec && bSec.blocks.find(b => b.t === "table");
     if (tbl){ for (let ri = 0; ri < tbl.rows.length; ri++){ const k = plain(tbl.rows[ri][0]).toLowerCase(); if (/^(name|age|nationality)/.test(k) && tbl.rows[ri][1]){ gl.push(`<b>${val(tbl.cells[ri][0], plain(tbl.rows[ri][0]))}</b><span>${val(tbl.cells[ri][1], tbl.rows[ri][1].split(". ")[0])}</span>`); } } }
     const cSec = B.secs.find(s => s.key === "C"); const dx = cSec && cSec.blocks.find(b => b.t === "p" && /^\*\*(working )?diagnosis:?\*\*/i.test(b.text));
-    if (dx){ const txt = (ed.mode === "tr" && tu && tu[dx.u]) ? tu[dx.u] : dx.text; const mm = txt.match(/^\*\*(.+?)\*\*\s*(.*)$/); gl.push(`<b>${inline(mm ? mm[1].replace(/[:：]\s*$/, "") : "Diagnosis")}</b><span>${inline(mm ? mm[2] : txt)}</span>`); }
+    if (dx){ const txt = (ed.mode === "tr" && tu && tu[dx.u]) ? tu[dx.u] : dx.text; const mm = txt.match(/^\*\*(.+?)\*\*\s*(.*)$/); if (!mm || mm[2].trim()) gl.push(`<b>${inline(mm ? mm[1].replace(/[:：]\s*$/, "") : "Diagnosis")}</b><span>${inline(mm ? mm[2] : txt)}</span>`); }
     const inch = B.secs.map(s => m.secStart[s.key] != null ? `<a data-goto="${m.secStart[s.key]}"><span class="l">${esc(s.key)}</span><span>${esc(label(s.key))}</span><span class="f">${pages[m.secStart[s.key]] ? pages[m.secStart[s.key]].folio : ""}</span></a>` : "").join("");
     const note = m.wanted && !m.translated ? `<div class="note">This chapter has no ${esc(LANGS[ed.lang].name)} translation yet, so it is printed in English.</div>` : "";
-    return `<div class="op"><div class="kick">Chapter</div><div class="num">${t.number}</div><div class="rule"></div><h1>${esc(t.title)}</h1>${t.subtitle ? `<p class="dek">${esc(t.subtitle)}</p>` : ""}
+    const dSec = B.secs.find(s => s.key === "D"); const first = dSec && dSec.blocks.find(b => b.t === "dlg" && b.role === "patient");
+    let scene = "";
+    if (first){ const q = (ed.mode === "tr" && tu && tu[first.u + 1]) ? inline(tu[first.u + 1]) : inline(first.say); const sub = ed.mode === "bi" && tu && tu[first.u + 1] ? `<span class="tr">${inline(tu[first.u + 1])}</span>` : "";
+      scene = `<div class="scene">${avatar(castOf(t, "Dentist"))}<div class="bub"><b>${esc(first.who)}</b><span class="q">“${q}”${sub}</span></div>${avatar(castOf(t, first.who))}</div>`; }
+    return `<div class="op" style="--sc:${secColor("D")}"><div class="chap"><span class="cn">${pad(t.number)}</span><span class="ck">Chapter</span></div><h1>${esc(t.title)}</h1>${t.subtitle ? `<p class="dek">${esc(t.subtitle)}</p>` : ""}${scene}
       ${gl.length ? `<div class="box"><div class="gh">Case at a glance</div><div class="gl">${gl.join("")}</div></div>` : ""}
       <div class="box"><div class="gh">In this chapter</div><div class="inch">${inch}</div></div>${note}
       <button class="rehearse" data-practice="${esc(t.id)}">Rehearse in the Role-play studio →</button></div>`;
@@ -749,7 +896,7 @@ const Book = (() => {
       const tocStart = pages.length; for (let k = 0; k < tocCount; k++) pages.push({ kind: "toc", html: "", anchors: ["toc"] });
       metas = [];
       for (const c of chapters){
-        if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="orn">❦</div>`, anchors: [] });
+        if (pages.length % 2 === 0) pages.push({ kind: "front", html: frontHTML(c.t), anchors: [] });
         const start = pages.length; pages.push({ kind: "opener", html: "", anchors: ["opener:" + c.t.id] });
         const secStart = {};
         c.pages.forEach(cp => { const idx = pages.length; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR }); });
@@ -842,12 +989,12 @@ const Book = (() => {
   function readable(){
     const ed = edition(); const sheets = single ? [pR] : [pL, pR];
     const out = [];
-    sheets.forEach(sh => sh.querySelectorAll(".pin h2.sec, .pin h3.sub, .pin p.main, .pin .li, .pin .row2, .pin .dlg, .pin .op h1").forEach(el => {
+    sheets.forEach(sh => sh.querySelectorAll(".pin h2.sec, .pin h3.sub, .pin p.main, .pin .li, .pin .voc, .pin .row2, .pin .dlg, .pin .op h1").forEach(el => {
       if (el.closest(".dlg") && !el.classList.contains("dlg")) return;
       if (el.classList.contains("dlg") && P.wb && el.classList.contains(P.wb) && !el.classList.contains("rv")) return;
       const src = el.classList.contains("dlg") ? el.querySelector(".say .main") : el;
       if (!src) return;
-      const c = src.cloneNode(true); c.querySelectorAll(".tr,.trw,.hint,.lt,.stg,.mk").forEach(x => x.remove());
+      const c = src.cloneNode(true); c.querySelectorAll(".tr,.trw,.hint,.lt,.stg,.mk,.kk,.avt").forEach(x => x.remove());
       const text = spoken(el.classList.contains("row2") ? [...c.children].map(x => x.textContent).join(". ") : c.textContent);
       if (text) out.push({ text, role: el.dataset.role || "staff", el, lang: ed.mode === "tr" && ed.lang ? ed.lang : "en" });
     }));
@@ -1009,7 +1156,7 @@ const Book = (() => {
       const t = e.target;
       const dl = t.closest(".dlg[data-k]");
       const blank = dl && P.wb && dl.classList.contains(P.wb) && !dl.classList.contains("rv");
-      if (dl && !blank && t.closest(".who") && opened){ if (dl.classList.contains("speaking")) stopSpeaking(); else readSpread(dl, true); return; }
+      if (dl && !blank && t.closest(".who,.avt") && opened){ if (dl.classList.contains("speaking")) stopSpeaking(); else readSpread(dl, true); return; }
       if (blank){ dl.classList.add("rv"); S.reveal.add(dl.dataset.k); return; }
       if (String(getSelection() || "").trim() || d.onText) return;
       if (!opened){ open(); return; }
@@ -1083,7 +1230,7 @@ function viewReader(practice){
   S.sec = sec.key;
   const s = B.stats; const lang = LANGS[P.lang] ? P.lang : ""; const tr = trFor(t, lang);
   const mode = !lang || !tr || tr.stale ? "en" : (practice ? "bi" : P.mode);
-  const ctx = { practice, keyBase: t.id + ":" + sec.key, tr: mode === "en" ? null : tr.units, mode };
+  const ctx = { practice, keyBase: t.id + ":" + sec.key, tr: mode === "en" ? null : tr.units, mode, topic: t };
   let rail = secs.map(x => `<button data-sec="${esc(x.key)}" aria-current="${x === sec}"><b>${esc(x.key)}</b>${esc(x.title)}</button>`).join("");
   rail += `<div class="tools"><span class="eyebrow">Chapter</span><select id="pickTopic" aria-label="Choose chapter">${sorted().map(x => `<option value="${esc(x.id)}"${x.id === t.id ? " selected" : ""}>${pad(x.number)} · ${esc(x.title)}</option>`).join("")}</select></div>`;
   const stageChips = sec.blocks.filter(b => b.t === "h3" || b.t === "h4").map((b, i) => { const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)/i); return `<button data-jump="s-${i}" title="${esc(plain(b.text))}">${esc(m ? m[1].replace(/Stage\s+/i, "") : String(i + 1))}</button>`; }).join("");
