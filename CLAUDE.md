@@ -8,4 +8,5 @@ The master copy of the chapters lives in the user's In the Chair library artifac
 
 - **New chapters come with Chinese and Korean.** Translations are written by hand at book quality, as a mirror Markdown file with the same structure as the English (same headings, list lengths, table rows, English `**Speaker:**` labels). Check them with `source/topics/tr/assemble.js` before publishing; it must report every unit aligned. Add any new speaker label to `labels.zh.tsv` and `labels.ko.tsv`.
 - **Rebuild, don't hand-edit `data.js`.** Export the library, then run `python3 source/make_web.py <export-dir> .`.
+- **Specialty chapters** (Part Two) are topics with `kind: "specialty"` in the library. Their sections are scenes, each ending with a `### Key phrases` list in the form `- **term**: "example"`. Case chapters (no `kind`) keep the fifteen-stage structure that Part One is built from.
 - Keep `README.md` (chapter list and features) in step with every user-visible change.

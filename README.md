@@ -14,12 +14,18 @@ There is no build step and nothing to install. The site is `index.html` with its
 4. A Broken Front Tooth
 5. A Child's First Dental Treatment
 
+Specialties (Part Two):
+
+- Orthodontics
+
 The book is in parts:
 
 - **Part One · Around the clinic** follows a visit place by place: on the phone, at the front desk, first questions, examination and X-rays, explaining what we found, options, costs and consent, during treatment, aftercare and follow-up, and when something goes wrong. Each place opens with a drawing of it and the people you meet there, then its key phrases (gathered from every case's phrasebook), then the scene from each of the five cases at that point of the visit.
 - **Part Three · Case files** keeps each case whole: scenario, patient, clinical background, other responses, branches, difficult moments and follow-up. Its main conversation is a list of the fifteen stages, each with the Part One page where it is told; tap one to go there.
 
-(Part Two, "When the patient says…", is next.)
+- **Part Two · By specialty** follows one field of dentistry from the first enquiry to the end of treatment, with many different patients and situations, and key phrases at the end of every section. The first specialty is **Orthodontics**: the first enquiry, the first consultation, records day, presenting the treatment plan, fitting day, living with braces, adjustment visits, clear aligners, children and early treatment, problems and emergencies, debond and retention, and difficult conversations (12 sections, about 50 situations).
+
+A reference part, "When the patient says…", is planned next.
 
 ## The book
 

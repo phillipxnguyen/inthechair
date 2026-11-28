@@ -589,6 +589,8 @@ const STOP_ICON = '<svg class="i-stop" viewBox="0 0 16 16" aria-hidden="true"><r
 const AV_LOOK = {
   dentist: { style: "bun", top: "coat", glasses: true, mask: true },
   surgeon: { style: "cap", top: "scrubs", mask: true },
+  ortho: { style: "bob", top: "coat", glasses: true },
+  manager: { style: "short", top: "collar", glasses: true },
   hygienist: { style: "light", top: "scrubs" },
   reception: { style: "curly", top: "collar", headset: true }
 };
@@ -654,11 +656,16 @@ function personLook(kind, seed){
 }
 function castOf(t, who){
   const n = String(who || "").toLowerCase();
-  if (/surgeon|specialist|endodont|periodont|orthodont|dr\.? chen/.test(n)) return AV_LOOK.surgeon;
+  if (/orthodont|dr\.? kim/.test(n)) return AV_LOOK.ortho;
+  if (/practice manager|^manager/.test(n)) return AV_LOOK.manager;
+  if (/surgeon|specialist|endodont|periodont|dr\.? chen/.test(n)) return AV_LOOK.surgeon;
   if (/^(dentist|doctor|dr\b)/.test(n)) return AV_LOOK.dentist;
   if (/hygienist|nurse|assistant/.test(n)) return AV_LOOK.hygienist;
   if (/receptionist|front desk|staff|manager|coordinator|interpreter|pharmacist/.test(n)) return AV_LOOK.reception;
   const id = t ? t.id : "x", pf = t ? patientProfile(t) : { age: 35, sex: "" };
+  if (/^child/.test(n)) return personLook(hashOf(id) % 2 ? "girl" : "boy", id + "ch");
+  if (/^daughter/.test(n)) return personLook("girl", id + "da");
+  if (/^son\b/.test(n)) return personLook("boy", id + "so");
   if (/grandmother|grandma/.test(n)) return personLook("oldwoman", id + "gm");
   if (/grandfather|grandpa/.test(n)) return personLook("oldman", id + "gp");
   if (/mother|mum|mom/.test(n)) return personLook("woman", id + "mo");
@@ -877,10 +884,11 @@ const Book = (() => {
   }
 
   /* ---- content → blocks ---- */
-  function sents(t, cjk){ const s0 = String(t || "").trim(); if (!s0) return []; const parts = cjk ? s0.split(/(?<=[。！？!?])/) : s0.split(/(?<=[.!?…]["”’)*]?)\s+(?=["“(*]?[A-Z0-9])/); return parts.map(x => x.trim()).filter(Boolean); }
+  function sents(t, how){ const s0 = String(t || "").trim(); if (!s0) return []; const parts = how === "zh" ? s0.split(/(?<=[。！？!?])/) : how === "ko" ? s0.split(/(?<=[.!?…。]["”’)*]?)\s+/) : s0.split(/(?<=[.!?…]["”’)*]?)\s+(?=["“(*]?[A-Z0-9])/); return parts.map(x => x.trim()).filter(Boolean); }
   function splitter(mainSrc, subSrc, lang, mode, render){
-    const cjkMain = mode === "tr", mainS = sents(mainSrc, cjkMain), subS = sents(subSrc, true), nm = mainS.length, n = nm + subS.length;
-    const mk = (a, b, first) => render(mainS.slice(Math.min(a, nm), Math.min(b, nm)).join(cjkMain ? "" : " "), subS.slice(Math.max(0, a - nm), Math.max(0, b - nm)).join(""), first);
+    const how = lang === "zh" ? "zh" : "ko", mainHow = mode === "tr" ? how : "en", gl = h => h === "zh" ? "" : " ";
+    const mainS = sents(mainSrc, mainHow), subS = sents(subSrc, how), nm = mainS.length, n = nm + subS.length;
+    const mk = (a, b, first) => render(mainS.slice(Math.min(a, nm), Math.min(b, nm)).join(gl(mainHow)), subS.slice(Math.max(0, a - nm), Math.max(0, b - nm)).join(gl(how)), first);
     return { n, mk };
   }
   function X(tu, mode, lang, u, en){ const t = tu && tu[u]; if (mode === "tr" && t) return { main: inline(t), sub: "" }; if (mode === "bi" && t) return { main: inline(en), sub: `<span class="tr" lang="${lang}">${inline(t)}</span>` }; return { main: inline(en), sub: "" }; }
@@ -889,7 +897,7 @@ const Book = (() => {
     const out = [];
     for (const s of B.secs){
       const st = X(tu, mode, lang, s.u, s.title);
-      out.push({ html: `<h2 class="sec" style="--sc:${secColor(s.key)}"><span class="lt">${esc(s.key)}</span><span><span class="kk">${esc(family(s.key))}</span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true });
+      out.push({ html: `<h2 class="sec" style="--sc:${secColor(s.key)}"><span class="lt">${esc(s.key)}</span><span><span class="kk">${esc(t.kind === "specialty" ? t.title : family(s.key))}</span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true });
       let n = 0;
       for (const b of s.blocks){
         n++; const a = `${t.id}:${s.key}:${n}`;
@@ -903,7 +911,7 @@ const Book = (() => {
           const sp = splitter(mode === "tr" && tt ? tt : b.text, mode === "bi" && tt ? tt : "", lang, mode, (m, sb, first) => `<p class="${short ? "c" : ""} main${first ? "" : " cont"}">${inline(m)}${sb ? `<span class="tr" lang="${lang}">${inline(sb)}</span>` : ""}</p>`);
           out.push({ html: `<p class="${short ? "c" : ""} main">${x.main}${x.sub}</p>`, split: sp, sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "ul" || b.t === "ol"){
-          if (s.key === "H"){ b.items.forEach((it, i) => { const src = mode === "tr" && tu && tu[b.u + i] ? tu[b.u + i] : it; const x = X(tu, mode, lang, b.u + i, it); const m = src.match(/^\*\*(.+?)\*\*\s*[:：]\s*(.*)$/); const body = m ? `<span class="term">${inline(m[1])}</span><span class="ex">${inline(m[2])}</span>` : `<span class="ex">${x.main}</span>`; out.push({ html: `<div class="voc main${i === 0 ? " first" : ""}${i === b.items.length - 1 ? " last" : ""}">${body}${x.sub}</div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); }); continue; }
+          if (s.key === "H" || b.items.every(it => /^\*\*.+?\*\*\s*[:：]/.test(it))){ b.items.forEach((it, i) => { const src = mode === "tr" && tu && tu[b.u + i] ? tu[b.u + i] : it; const x = X(tu, mode, lang, b.u + i, it); const m = src.match(/^\*\*(.+?)\*\*\s*[:：]\s*(.*)$/); const body = m ? `<span class="term">${inline(m[1])}</span><span class="ex">${inline(m[2])}</span>` : `<span class="ex">${x.main}</span>`; out.push({ html: `<div class="voc main${i === 0 ? " first" : ""}${i === b.items.length - 1 ? " last" : ""}">${body}${x.sub}</div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); }); continue; }
           b.items.forEach((it, i) => { const x = X(tu, mode, lang, b.u + i, it); out.push({ html: `<div class="li${i === b.items.length - 1 ? " last" : ""}"><span class="mk">${b.t === "ol" ? (i + 1) + "." : "–"}</span><span class="main">${x.main}${x.sub}</span></div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); });
         } else if (b.t === "table"){
           const hdrRow = b.rows.length > 1 && b.rows[0].every(c => c && !/\*\*/.test(c)) && b.rows[0].length === 2 && /treatment|item|fee|cost|治疗|치료/i.test(b.rows[0].join(" "));
@@ -940,7 +948,7 @@ const Book = (() => {
     { id: "after", title: "Aftercare and follow-up", zh: "术后护理与复诊", ko: "치료 후 관리와 재진", stages: [13, 14], who: ["Dentist", "Receptionist"], c: "#2F7A4F" },
     { id: "complaints", title: "When something goes wrong", zh: "出问题的时候", ko: "문제가 생겼을 때", stages: [15], who: ["Receptionist", "Dentist"], c: "#7A3B2E" }
   ];
-  const PARTS = { 1: { n: "One", title: "Around the clinic", zh: "诊所里的每一个地方", ko: "진료실 곳곳에서" }, 3: { n: "Three", title: "Case files", zh: "完整病例", ko: "전체 사례" } };
+  const PARTS = { 2: { n: "Two", title: "By specialty", zh: "按专科", ko: "전문 분야별" }, 1: { n: "One", title: "Around the clinic", zh: "诊所里的每一个地方", ko: "진료실 곳곳에서" }, 3: { n: "Three", title: "Case files", zh: "完整病例", ko: "전체 사례" } };
   const GROUP_UNIT = [[/phone|triage/, "phone"], [/during|anxiety|anxious|reassur|talking with children|child-friendly/, "procedure"], [/complaint|blame/, "complaints"], [/aftercare|home care|prevention|follow-up/, "after"], [/consent|option|risks and costs|^treatment|planning around|side effects/, "options"], [/asking about|symptom|danger|describing injur/, "history"]];
   const unitOfGroup = g => { const x = String(g).toLowerCase(); for (const [re, id] of GROUP_UNIT) if (re.test(x)) return id; return "findings"; };
   const PLACE = {
@@ -975,7 +983,7 @@ const Book = (() => {
     });
     return { blocks: out, scenes, kp: kp.length };
   }
-  function partHTML(k){ const P_ = PARTS[k]; const x = trName(P_); return `<div class="pt"><div class="pn">Part ${P_.n}</div><h1>${esc(x.main)}</h1>${x.sub ? `<div class="ps">${esc(x.sub)}</div>` : ""}<div class="dia">◆</div><p>${k === 1 ? "Nine places in the clinic, from the first phone call to the complaint at the desk. Each one gathers what is said there in every case, with the key phrases first." : "Each case told whole: the patient, the clinical background, other ways the visit can go, difficult moments and the follow-up. The main conversation of each case is in Part One, place by place."}</p></div>`; }
+  function partHTML(k){ const P_ = PARTS[k]; const x = trName(P_); return `<div class="pt"><div class="pn">Part ${P_.n}</div><h1>${esc(x.main)}</h1>${x.sub ? `<div class="ps">${esc(x.sub)}</div>` : ""}<div class="dia">◆</div><p>${k === 2 ? "Each specialty follows its own patients from the first enquiry to the end of treatment, with a wide range of situations, key phrases for every step and the conversations that are hard to get right." : k === 1 ? "Nine places in the clinic, from the first phone call to the complaint at the desk. Each one gathers what is said there in every case, with the key phrases first." : "Each case told whole: the patient, the clinical background, other ways the visit can go, difficult moments and the follow-up. The main conversation of each case is in Part One, place by place."}</p></div>`; }
   function unitOpenerHTML(um){
     const u = um.u, x = trName(u);
     const rows = um.scenes.map(sc => `<a data-goto="${sc.idx}"><span class="l">${avatar(castOf(sc.t, "Patient"), "hd")}</span><span>${esc(sc.t.title)}</span><span class="f">${pages[sc.idx] ? pages[sc.idx].folio : ""}</span></a>`).join("");
@@ -1045,9 +1053,11 @@ const Book = (() => {
     if (unitsG.length){
       bl.push({ html: `<div class="tpart">Part One · Around the clinic</div>`, keep: true });
       unitsG.forEach(um => bl.push({ html: `<div class="tc tu" data-goto="${um.start}"><span class="n" style="background:${um.u.c}">${pad(um.n)}</span><span class="t">${placeIcon(um.u.id)}${esc(um.u.title)}</span><span class="f">${pages[um.start] ? pages[um.start].folio : "00"}</span></div>` }));
-      bl.push({ html: `<div class="tpart">Part Three · Case files</div>`, keep: true });
     }
+    let lastSpec = null;
     metas.forEach((m, i) => {
+      if (unitsG.length || metas.some(x => x.spec)){ if (m.spec !== lastSpec) bl.push({ html: `<div class="tpart">${m.spec ? "Part Two · By specialty" : "Part Three · Case files"}</div>`, keep: true }); lastSpec = m.spec; }
+      if (m.spec){ const secs = build(m.t).secs.filter(sx => m.secStart[sx.key] != null); bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n" style="background:#9C3047">${esc(m.t.title.slice(0, 2).toUpperCase())}</span><span class="t">${avatar(castOf(m.t, "Orthodontist"), "hd")}${esc(m.t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true }); bl.push({ html: `<div class="tcs">${secs.map(sx => `<a data-goto="${m.secStart[sx.key]}">${esc(sx.title)} <b>${pages[m.secStart[sx.key]] ? pages[m.secStart[sx.key]].folio : "00"}</b></a>`).join(" · ")}</div>` }); return; }
       const t = m.t; const sec = k => m.secStart[k] != null ? `<a data-goto="${m.secStart[k]}">${label(k)} <b>${pages[m.secStart[k]] ? pages[m.secStart[k]].folio : "00"}</b></a>` : "";
       bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n">${pad(t.number)}</span><span class="t">${avatar(castOf(t, "Patient"), "hd")}${esc(t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true });
       bl.push({ html: `<div class="tcs">${["A","E","F","G","I"].map(sec).filter(Boolean).join(" · ")}</div>` });
@@ -1064,6 +1074,7 @@ const Book = (() => {
     return `<div class="fp"><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet in chapter ${t.number}</p></div>`;
   }
   function openerHTML(m){
+    const spec = m.t.kind === "specialty";
     const t = m.t, B = build(t), ed = edition(), trr = trFor(t, ed.lang), tu = trr && !trr.stale ? trr.units : null;
     const val = (u, en) => (ed.mode === "tr" && tu && tu[u]) ? inline(tu[u]) : inline(en);
     const gl = [];
@@ -1071,15 +1082,15 @@ const Book = (() => {
     if (tbl){ for (let ri = 0; ri < tbl.rows.length; ri++){ const k = plain(tbl.rows[ri][0]).toLowerCase(); if (/^(name|age|nationality)/.test(k) && tbl.rows[ri][1]){ gl.push(`<b>${val(tbl.cells[ri][0], plain(tbl.rows[ri][0]))}</b><span>${val(tbl.cells[ri][1], tbl.rows[ri][1].split(". ")[0])}</span>`); } } }
     const cSec = B.secs.find(s => s.key === "C"); const dx = cSec && cSec.blocks.find(b => b.t === "p" && /^\*\*(working )?diagnosis:?\*\*/i.test(b.text));
     if (dx){ const txt = (ed.mode === "tr" && tu && tu[dx.u]) ? tu[dx.u] : dx.text; const mm = txt.match(/^\*\*(.+?)\*\*\s*(.*)$/); if (!mm || mm[2].trim()) gl.push(`<b>${inline(mm ? mm[1].replace(/[:：]\s*$/, "") : "Diagnosis")}</b><span>${inline(mm ? mm[2] : txt)}</span>`); }
-    const inch = B.secs.map(s => m.secStart[s.key] != null ? `<a data-goto="${m.secStart[s.key]}"><span class="l">${esc(s.key)}</span><span>${esc(label(s.key))}</span><span class="f">${pages[m.secStart[s.key]] ? pages[m.secStart[s.key]].folio : ""}</span></a>` : "").join("");
+    const inch = B.secs.map(s => m.secStart[s.key] != null ? `<a data-goto="${m.secStart[s.key]}"><span class="l">${esc(s.key)}</span><span>${esc(spec ? s.title : label(s.key))}</span><span class="f">${pages[m.secStart[s.key]] ? pages[m.secStart[s.key]].folio : ""}</span></a>` : "").join("");
     const note = m.wanted && !m.translated ? `<div class="note">This chapter has no ${esc(LANGS[ed.lang].name)} translation yet, so it is printed in English.</div>` : "";
-    const dSec = B.secs.find(s => s.key === "D"); const first = dSec && dSec.blocks.find(b => b.t === "dlg" && b.role === "patient");
+    const dSec = spec ? null : B.secs.find(s => s.key === "D"); const first = spec ? B.secs.flatMap(s => s.blocks).find(b => b.t === "dlg" && b.role === "patient") : dSec && dSec.blocks.find(b => b.t === "dlg" && b.role === "patient");
     let scene = "";
     if (first){ const q = (ed.mode === "tr" && tu && tu[first.u + 1]) ? inline(tu[first.u + 1]) : inline(first.say); const sub = ed.mode === "bi" && tu && tu[first.u + 1] ? `<span class="tr">${inline(tu[first.u + 1])}</span>` : "";
-      scene = `<div class="scene">${avatar(castOf(t, "Dentist"))}<div class="bub"><b>${esc(first.who)}</b><span class="q">“${q}”${sub}</span></div>${avatar(castOf(t, first.who))}</div>`; }
-    return `<div class="op" style="--sc:${secColor("D")}"><div class="chap"><span class="cn">${pad(t.number)}</span><span class="ck">Chapter</span></div><h1>${esc(t.title)}</h1>${t.subtitle ? `<p class="dek">${esc(t.subtitle)}</p>` : ""}${scene}
+      scene = `<div class="scene">${avatar(castOf(t, spec ? "Orthodontist" : "Dentist"))}<div class="bub"><b>${esc(first.who)}</b><span class="q">“${q}”${sub}</span></div>${avatar(castOf(t, first.who))}</div>`; }
+    return `<div class="op" style="--sc:${secColor("D")}"><div class="chap"><span class="cn">${spec ? "II" : pad(t.number)}</span><span class="ck">${spec ? "Part Two · Specialty" : "Chapter"}</span></div><h1>${esc(t.title)}</h1>${t.subtitle ? `<p class="dek">${esc(t.subtitle)}</p>` : ""}${scene}
       ${gl.length ? `<div class="box"><div class="gh">Case at a glance</div><div class="gl">${gl.join("")}</div></div>` : ""}
-      <div class="box"><div class="gh">In this chapter</div><div class="inch">${inch}</div></div>${note}
+      <div class="box"><div class="gh">In this chapter</div><div class="inch${spec ? " one" : ""}">${inch}</div></div>${note}
       <button class="rehearse" data-practice="${esc(t.id)}">Rehearse in the Role-play studio →</button></div>`;
   }
 
@@ -1100,14 +1111,15 @@ const Book = (() => {
     return out;
   }
   function paginate(){
-    const ts = sorted();
+    const all = sorted(), ts = all.filter(t => t.kind !== "specialty"), specs = all.filter(t => t.kind === "specialty");
     const cbs = new Map(ts.map(t => [t.id, chapterBlocks(t)]));
     const units = UNITS.map((u, i) => { const ub = unitBlocks(u, ts, cbs); if (!ub.scenes) return null;
       let st = ""; const pg = flow(ub.blocks).map(arr => { const first = arr[0]; const top = first && first.head ? "" : first && first.stage && !first.lo ? first.stage : st; arr.forEach(b => { if (b.head) st = ""; if (b.stage) st = b.stage; });
         const tid = (arr.find(b => b.tid) || {}).tid || "";
         return { html: arr.map(b => b.html).join(""), anchors: arr.map(b => b.anchor).filter(Boolean), heads: arr.filter(b => b.head).map(b => b.anchor), sec: first ? first.sec : "", stage: first && first.sec === "K" ? "" : top, tid: first && first.sec === "K" ? "" : tid, rhR: first && first.sec === "K" ? "Key phrases" : (first ? first.secTitle : "") }; });
       return { u, n: i + 1, pages: pg, kp: ub.kp }; }).filter(Boolean);
-    chapters = ts.map(t => { const cb0 = cbs.get(t.id); const cb = Object.assign({}, cb0, { blocks: caseBlocks(t, cb0) }); let st = ""; const stages = []; const pg = flow(cb.blocks).map((arr, pi) => {
+    all.forEach(t => { if (!cbs.has(t.id)) cbs.set(t.id, chapterBlocks(t)); });
+    chapters = all.map(t => { const cb0 = cbs.get(t.id); const cb = t.kind === "specialty" ? cb0 : Object.assign({}, cb0, { blocks: caseBlocks(t, cb0) }); let st = ""; const stages = []; const pg = flow(cb.blocks).map((arr, pi) => {
       const first = arr[0]; const secs = arr.filter(b => b.head).map(b => b.sec);
       const top = first && first.head ? "" : first && first.stage && !first.lo ? first.stage : st;
       arr.forEach(b => { if (b.head) st = ""; if (b.stage){ st = b.stage; stages.push({ sec: b.sec, label: b.stage, pi }); } });
@@ -1128,15 +1140,17 @@ const Book = (() => {
           uu.pages.forEach(cp => { const idx = pages.length; cp.heads.forEach(h => { if (h === `u:${uu.u.id}:k`) um.kp = idx; else { const tid = h.split(":")[2]; const t = ts.find(x => x.id === tid); if (t) um.scenes.push({ t, idx }); } }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: `Part One · ${uu.u.title}`, rhR: cp.rhR, unit: uu.u.id, tid: cp.tid, sec: cp.sec, stage: cp.stage }); });
           um.end = pages.length; umetas.push(um);
         }
-        if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] });
-        pages.push({ kind: "part", html: partHTML(3), anchors: ["part:3"] });
       }
-      for (const c of chapters){
+      const specCh = chapters.filter(c => c.t.kind === "specialty"), caseCh = chapters.filter(c => c.t.kind !== "specialty");
+      let partOf = new Map();
+      if (specCh.length){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] }); pages.push({ kind: "part", html: partHTML(2), anchors: ["part:2"] }); }
+      for (const c of [...specCh, ...caseCh]){
+        if (c === caseCh[0] && (units.length || specCh.length)){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] }); pages.push({ kind: "part", html: partHTML(3), anchors: ["part:3"] }); }
         if (pages.length % 2 === 0) pages.push({ kind: "front", html: frontHTML(c.t), anchors: [], tid: c.t.id });
         const start = pages.length; pages.push({ kind: "opener", html: "", anchors: ["opener:" + c.t.id], tid: c.t.id });
         const secStart = {};
-        c.pages.forEach(cp => { const idx = pages.length; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR, tid: c.t.id, sec: cp.sec, stage: cp.stage }); });
-        metas.push({ t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: start + 1 + x.pi }, x)), translated: c.translated, wanted: c.wanted });
+        c.pages.forEach(cp => { const idx = pages.length; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: c.t.kind === "specialty" ? `Part Two · ${c.t.title}` : `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR, tid: c.t.id, sec: cp.sec, stage: cp.stage }); });
+        metas.push({ spec: c.t.kind === "specialty", t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: start + 1 + x.pi }, x)), translated: c.translated, wanted: c.wanted });
       }
       if (!chapters.length) pages.push({ kind: "note", html: `<p class="c"><em>The first chapter will appear here as soon as it is written. Ask Claude for a topic, or bring one in from another AI on the Import page.</em></p>`, anchors: ["empty"] });
       if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] });
@@ -1199,12 +1213,12 @@ const Book = (() => {
     let w = "";
     if (!opened) w = `<b>${esc(S.meta.title)}</b> <i>· cover</i>`;
     else if (um){ const c = f.find(p => p && p.kind === "content" && p.unit) || uh; const ct = c.tid ? sorted().find(x => x.id === c.tid) : null; w = `<b>Part I · ${um.n}</b> ${esc(um.u.title)}${c.sec === "K" ? ` <i>›</i> Key phrases` : ct ? ` <i>›</i> Ch ${ct.number} ${esc(ct.title)}` : ""}${c.stage ? ` <i>›</i> ${esc(c.stage.replace(/^Stage\s+(\d+)\s*[:.]\s*/i, "Stage $1 · "))}` : ""}`; }
-    else if (m){ const c = f.find(p => p && p.kind === "content") || here; w = `<b>Ch ${m.t.number}</b> ${esc(m.t.title)}${c.sec ? ` <i>›</i> ${esc(c.sec)} · ${esc(label(c.sec))}` : ""}${c.stage ? ` <i>›</i> ${esc(c.stage.replace(/^Stage\s+(\d+)\s*[:.]\s*/i, "Stage $1 · "))}` : ""}`; }
+    else if (m){ const c = f.find(p => p && p.kind === "content") || here; const sx = m.spec && c.sec ? build(m.t).secs.find(x => x.key === c.sec) : null; w = `<b>${m.spec ? "Part II" : "Ch " + m.t.number}</b> ${esc(m.t.title)}${c.sec ? ` <i>›</i> ${esc(c.sec)} · ${esc(sx ? sx.title : label(c.sec))}` : ""}${c.stage ? ` <i>›</i> ${esc(c.stage.replace(/^Stage\s+(\d+)\s*[:.]\s*/i, "Stage $1 · "))}` : ""}`; }
     else { const fp = f.find(p => p && FRONT[p.kind]); w = fp ? FRONT[fp.kind] : ""; }
     bar.querySelector("#bbWhere").innerHTML = w;
     let pct = "";
     if (um && opened){ const fr = Math.min(1, Math.max(0, (cur + (single ? 1 : 2) - um.start) / Math.max(1, um.end - um.start))); pct = ` · ${Math.round(fr * 100)}% of “${um.u.title}”`; P.prog = P.prog || {}; if (fr > (P.prog["u:" + um.u.id] || 0)) P.prog["u:" + um.u.id] = fr; }
-    if (m && opened){ const fr = Math.min(1, Math.max(0, (cur + (single ? 1 : 2) - m.start) / Math.max(1, m.end - m.start))); pct = ` · ${Math.round(fr * 100)}% of chapter ${m.t.number}`; P.prog = P.prog || {}; if (fr > (P.prog[m.t.id] || 0)){ P.prog[m.t.id] = fr; } }
+    if (m && opened){ const fr = Math.min(1, Math.max(0, (cur + (single ? 1 : 2) - m.start) / Math.max(1, m.end - m.start))); pct = ` · ${Math.round(fr * 100)}% of ${m.spec ? m.t.title : "chapter " + m.t.number}`; P.prog = P.prog || {}; if (fr > (P.prog[m.t.id] || 0)){ P.prog[m.t.id] = fr; } }
     bar.querySelector("#bbLabel").textContent = !opened ? "Open the book to start" : fol.length ? `${fol.length > 1 ? "pp." : "p."} ${fol.join("–")}${total ? " of " + total : ""}${pct}` : (cur === 0 ? "Endpaper" : "");
     const tk = bar.querySelector("#bbTicks"); if (tk && tk.dataset.n !== String(pages.length)){ tk.dataset.n = String(pages.length); tk.innerHTML = metasG.map(x => `<i style="left:${(100 * x.start / Math.max(1, pages.length - 1)).toFixed(2)}%" title="Chapter ${x.t.number}"></i>`).join(""); }
     if (drawerOpen) paintDrawer();
@@ -1313,16 +1327,17 @@ const Book = (() => {
       if (on){ const hc2 = f.find(p => p && p.kind === "content" && p.unit) || uh; h += `<div class="secs">${um.kp != null ? `<button data-dgo="${um.kp}" class="${hc2.sec === "K" ? "here" : ""}"><b>★</b><span>Key phrases</span><span class="f">${esc(pg(um.kp))}</span></button>` : ""}${um.scenes.map(sc => `<button data-dgo="${sc.idx}" class="${hc2.tid === sc.t.id && hc2.sec !== "K" ? "here" : ""}"><b>${sc.t.number}</b><span>${esc(sc.t.title)}</span><span class="f">${esc(pg(sc.idx))}</span></button>`).join("")}</div>`; }
       h += `</div>`;
     });
-    if (unitsG.length) h += `<div class="dpart">Part Three · Case files</div>`;
+    let lastSpec2 = null;
     metasG.forEach(m => {
+      if (m.spec !== lastSpec2){ h += `<div class="dpart">${m.spec ? "Part Two · By specialty" : "Part Three · Case files"}</div>`; lastSpec2 = m.spec; }
       const on = here && !uh && here.tid === m.t.id, fr = (P.prog && P.prog[m.t.id]) || 0;
-      h += `<div class="ch${on ? " on" : ""}"><button data-dgo="${m.start}"><span class="cn">${pad(m.t.number)}</span>${avatar(castOf(m.t, "Patient"), "hd")}<span class="cht">${esc(m.t.title)}</span><span class="pc">${fr >= 0.995 ? "✓" : Math.round(fr * 100) + "%"}</span><span></span><span></span><span class="bar"><i style="width:${(fr * 100).toFixed(0)}%"></i></span></button>`;
+      h += `<div class="ch${on ? " on" : ""}"><button data-dgo="${m.start}"><span class="cn">${m.spec ? "II" : pad(m.t.number)}</span>${avatar(castOf(m.t, m.spec ? "Orthodontist" : "Patient"), "hd")}<span class="cht">${esc(m.t.title)}</span><span class="pc">${fr >= 0.995 ? "✓" : Math.round(fr * 100) + "%"}</span><span></span><span></span><span class="bar"><i style="width:${(fr * 100).toFixed(0)}%"></i></span></button>`;
       if (on){
         h += `<div class="secs">`;
         build(m.t).secs.forEach(sx => {
           const i = m.secStart[sx.key]; if (i == null) return;
           const isHere = hc && hc.sec === sx.key;
-          h += `<button data-dgo="${i}" class="${isHere ? "here" : ""}" style="color:${secColor(sx.key)}"><b>${esc(sx.key)}</b><span style="color:var(--ink)">${esc(label(sx.key))}</span><span class="f">${esc(pg(i))}</span></button>`;
+          h += `<button data-dgo="${i}" class="${isHere ? "here" : ""}" style="color:${secColor(sx.key)}"><b>${esc(sx.key)}</b><span style="color:var(--ink)">${esc(m.spec ? sx.title : label(sx.key))}</span><span class="f">${esc(pg(i))}</span></button>`;
           if (isHere && sx.key !== "D"){ const sts = m.stages.filter(x => x.sec === sx.key); if (sts.length){ h += `<div class="stg">${sts.map(x => `<button data-dgo="${x.idx}" class="${hc.stage === x.label ? "here" : ""}"><span>${esc(x.label)}</span><span class="f">${esc(pg(x.idx))}</span></button>`).join("")}</div>`; } }
         });
         h += `</div>`;
@@ -1602,8 +1617,9 @@ function practiceBar(hasTr){
 function phrasesAll(){
   const groups = [];
   for (const t of sorted()){
-    const sec = build(t).secs.find(s => /collocation|expression|phrase/i.test(s.title)); if (!sec) continue;
     const tr = trFor(t, P.lang); const tu = tr && !tr.stale ? tr.units : null;
+    if (t.kind === "specialty"){ for (const sx of build(t).secs){ let on = false; for (const b of sx.blocks){ if (b.t === "h3" || b.t === "h4") on = /key phrases/i.test(b.text); else if (on && (b.t === "ul" || b.t === "ol")){ const g = { title: sx.title, topic: t, items: [] }; b.items.forEach((x, i) => g.items.push({ en: x, tr: tu && tu[b.u + i] })); groups.push(g); } } } continue; }
+    const sec = build(t).secs.find(s => /collocation|expression|phrase/i.test(s.title)); if (!sec) continue;
     let g = null;
     for (const b of sec.blocks){
       if (b.t === "h3" || b.t === "h4"){ g = { title: b.text, topic: t, items: [] }; groups.push(g); }
@@ -1619,7 +1635,7 @@ function viewPhrases(){
   const hi = s => re ? ("<span>" + s + "</span>").replace(/>([^<]+)</g, (m, txt) => ">" + txt.replace(re, "<mark>$1</mark>") + "<") : s;
   for (const g of groups){
     const items = q ? g.items.filter(x => (plain(x.en) + " " + (x.tr || "")).toLowerCase().includes(q)) : g.items; if (!items.length) continue; n += items.length;
-    body += `<section class="phr-group"><h3>${inline(g.title)} <span class="src">Chapter ${pad(g.topic.number)} · ${esc(g.topic.title)}</span></h3><div class="phr">${items.map(x => `<div>${hi(inline(x.en))}${x.tr ? `<span class="tr">${hi(inline(x.tr))}</span>` : ""}</div>`).join("")}</div></section>`;
+    body += `<section class="phr-group"><h3>${inline(g.title)} <span class="src">${g.topic.kind === "specialty" ? "Part Two" : "Chapter " + pad(g.topic.number)} · ${esc(g.topic.title)}</span></h3><div class="phr">${items.map(x => `<div>${hi(inline(x.en))}${x.tr ? `<span class="tr">${hi(inline(x.tr))}</span>` : ""}</div>`).join("")}</div></section>`;
   }
   return `<p class="eyebrow">Phrasebook</p><h1 style="font:600 clamp(28px,4vw,40px)/1.1 var(--book)">Useful collocations</h1><p class="lede">Every expression from section H of every chapter, in one searchable list.</p>
     <div class="langbar" style="margin-top:14px"><span class="eyebrow">Translations</span><div class="seg" role="group" aria-label="Translation language"><button data-lang="" aria-pressed="${!P.lang}">None</button>${Object.entries(LANGS).map(([k, Lg]) => `<button data-lang="${k}" aria-pressed="${P.lang === k}" style="font-family:var(--cjk)">${Lg.name}</button>`).join("")}</div></div>
