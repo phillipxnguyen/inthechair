@@ -347,19 +347,11 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .notes .nline p{margin:0 0 6px;font:15px/1.45 var(--read)}
 .notes .nline .ntr{font:14px/1.5 var(--cjk);color:var(--muted)}
 .notes .nline button{border:0;background:none;color:var(--accent);font:500 12px var(--display);cursor:pointer;padding:0}
-.notes .nmine{width:100%;min-height:88px;resize:vertical;font:14px/1.5 var(--read);padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.notes .nmine{display:block;width:100%;min-height:168px;resize:vertical;margin:4px 0 6px;font:15px/24px var(--read);padding:4px 12px 0 14px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background-color:#FBF9F3;background-image:repeating-linear-gradient(180deg,transparent 0 23px,rgba(13,102,108,.16) 23px 24px);background-attachment:local;background-position:0 4px}
 .notes .nmine:focus{outline:2px solid var(--accent);outline-offset:1px}
 .notes .nvoc{display:flex;flex-direction:column;border-top:1px solid var(--line)}
 .notes .nv{position:relative;padding-right:26px!important;display:grid;grid-template-columns:minmax(3.2em,auto) minmax(0,1fr);column-gap:10px;padding:7px 6px;border-bottom:1px solid var(--line);cursor:pointer}
 .notes .nv:hover{background:var(--paper)}
-.notes .nadd{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0 4px;padding:8px;border-radius:12px;background:var(--accent-soft)}
-.notes .nadd input{min-width:0;font:14px var(--display);padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
-.notes .nadd input[name=w]{font:600 16px var(--cjk);grid-column:1/-1}
-.notes .nadd input[name=m]{grid-column:1/2}
-.notes .nadd button{grid-column:2/3;grid-row:2;justify-self:end;width:36px;border:0;border-radius:8px;background:var(--accent);color:var(--paper);font:600 18px/1 var(--display);cursor:pointer}
-.notes .nadd input[name=r]{grid-column:1/2;grid-row:2;margin-right:42px}
-.notes .nadd input[name=m]{grid-column:1/-1;grid-row:3}
-.notes .nadd button{grid-row:2;align-self:stretch}
 .notes .nv.mine .vw{color:var(--accent)}
 .notes .vmine{font:500 10px var(--mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--paper);background:var(--accent);border-radius:4px;padding:0 4px;margin-left:6px}
 .notes .nv .vx{position:absolute;right:2px;top:6px;width:22px;height:22px;border:0;border-radius:6px;background:none;color:var(--muted);font:16px/1 var(--display);cursor:pointer;opacity:.45}
@@ -1456,10 +1448,6 @@ const Book = (() => {
   const vHidden = lang => { try { return new Set((JSON.parse(localStorage.getItem("chairside.vhide") || "{}"))[lang] || []); } catch(e){ return new Set(); } };
   function setHidden(lang, w, on){ let all = {}; try { all = JSON.parse(localStorage.getItem("chairside.vhide") || "{}"); } catch(e){} const set = new Set(all[lang] || []); if (on) set.add(w); else set.delete(w); all[lang] = [...set]; try { localStorage.setItem("chairside.vhide", JSON.stringify(all)); } catch(e){ toast("Couldn't save that in this browser."); } }
   let showHidden = false;
-  const myWords = () => { try { return JSON.parse(localStorage.getItem("chairside.mywords") || "{}"); } catch(e){ return {}; } };
-  function saveMyWord(lang, w, r, m, page){ const all = myWords(); all[lang] = all[lang] || {}; if (w) all[lang][w] = { r, m, page }; try { localStorage.setItem("chairside.mywords", JSON.stringify(all)); } catch(e){ toast("Couldn't save that in this browser."); } }
-  function dropMyWord(lang, w){ const all = myWords(); if (all[lang]) delete all[lang][w]; try { localStorage.setItem("chairside.mywords", JSON.stringify(all)); } catch(e){} }
-  const dictLookup = (lang, w) => { const V = window.CHAIRSIDE_VOCAB; if (!V || !w) return null; if (lang === "zh" && V.zh[w]) return { r: V.zh[w][0], m: V.zh[w][1] }; if (lang === "zh"){ const parts = vocabOf(w, "zh"); if (parts.length > 1 && parts.map(x => x.w).join("") === w.replace(/[^\u4e00-\u9fff]/g, "")) return { r: parts.map(x => x.r).join(" "), m: parts.map(x => x.w + " " + x.m.split(" / ")[0]).join("; ") }; } if (lang === "ko"){ const lem = V.ko_forms[w] || w; if (V.ko[lem]) return { r: V.ko[lem][0].trim(), m: V.ko[lem][1], w: lem }; } return null; };
   function vocabOf(text, lang){
     const V = window.CHAIRSIDE_VOCAB; if (!V || !V[lang]) return [];
     const out = [], seen = new Set();
@@ -1489,17 +1477,13 @@ const Book = (() => {
     const A = analyse(text); notesHits = [];
     const f = single ? [pages[cur]] : [pages[cur], pages[cur + 1]]; const fol = f.filter(x => x && x.folio).map(x => x.folio).join("–");
     let h = `<div class="nh"><b>Study notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-nx aria-label="Close">×</button></div>`;
+    h += `<!--sheet-->`;
     if (line){ const trEl = line.querySelector(".tr") || (line.closest(".dlg") && line.closest(".dlg").querySelector(".tr")); const who = line.closest(".dlg") ? line.closest(".dlg").querySelector(".who") : null;
       h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`; }
-    else h += `<p class="nhint">Click a line on the page to see just its words. Point at a word to see it on the page.</p>`;
     const vl = ed.lang === "zh" || ed.lang === "ko" ? vocabOf(trTextOf(line ? [line] : pageLines(), ed), ed.lang) : [];
     const hid = ed.lang ? vHidden(ed.lang) : new Set();
-    const mine0 = ed.lang ? (myWords()[ed.lang] || {}) : {}, pageText = ed.lang ? trTextOf(line ? [line] : pageLines(), ed) : "", nk0 = noteKey();
-    const minev = Object.entries(mine0).filter(([w, o]) => pageText.includes(w) || o.page === nk0).map(([w, o]) => ({ w, r: o.r || "", m: o.m || "", mine: true }));
-    const mineSet = new Set(minev.map(v => v.w));
-    const vl2 = [...minev, ...vl.filter(v => !mineSet.has(v.w))];
+    const vl2 = vl;
     const nHid = vl2.filter(v => !v.mine && hid.has(v.w)).length, shown = vl2.filter(v => v.mine || showHidden || !hid.has(v.w));
-    if (ed.lang === "zh" || ed.lang === "ko") h += `<form class="nadd" data-nadd><input name="w" placeholder="Add a word" aria-label="Word" autocomplete="off" lang="${esc(ed.lang)}"><input name="r" placeholder="${ed.lang === "zh" ? "pinyin" : "hanja / note"}" aria-label="Reading" autocomplete="off"><input name="m" placeholder="meaning" aria-label="Meaning" autocomplete="off"><button type="submit" aria-label="Add">+</button></form>`;
     if (vl2.length){
       h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${shown.length - (showHidden ? nHid : 0)}</i>${nHid ? `<button class="nshow" data-vshow>${showHidden ? "Hide known" : `+${nHid} known`}</button>` : ""}</h4><div class="nvoc" lang="${esc(ed.lang)}">` + shown.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); return `<div class="nv${!v.mine && hid.has(v.w) ? " known" : ""}${v.mine ? " mine" : ""}" data-hit="${notesHits.length - 1}">${v.mine ? `<button class="vx" data-vdel="${esc(v.w)}" title="Delete your word" aria-label="Delete">×</button>` : `<button class="vx" data-vx="${esc(v.w)}" title="${hid.has(v.w) ? "Put back in the list" : "I know this word: remove it from the list"}" aria-label="${hid.has(v.w) ? "Put back" : "Remove"}">${hid.has(v.w) ? "↺" : "×"}</button>`}<span class="vw">${esc(v.w)}</span><span class="vr">${ed.lang === "zh" && v.r ? pyHTML(v.r) : esc(String(v.r || "").trim())}${v.mine ? `<em class="vmine">mine</em>` : ""}</span><span class="vm" title="${esc(v.m)}">${esc(v.m)}</span></div>`; }).join("") + `</div>`;
     }
@@ -1508,7 +1492,7 @@ const Book = (() => {
     else h += `<p class="nnone">No key phrases on this ${line ? "line" : "page"}.</p>`;
     if (!ed.lang && A.words.length) h += `<p class="nnone">Choose English · 中文 or English · 한국어 below the book to see meanings.</p>`;
     const nk = noteKey(); const mine = nk ? (myNotes()[nk] || "") : "";
-    h = h.replace(`<h4>Key phrases`, `<h4>My notes</h4><textarea class="nmine" data-nk="${esc(nk)}" placeholder="Write anything about this page: words to remember, questions, how you would say it…" aria-label="My notes for this page">${esc(mine)}</textarea><h4>Words and phrases`);
+    h = h.replace(`<!--sheet-->`, `<textarea class="nmine" data-nk="${esc(nk)}" placeholder="My notes for this page. Type anything: words, meanings, questions. It saves as you type." aria-label="My notes for this page" spellcheck="false">${esc(mine)}</textarea>`);
     if (vl.length) h += `<p class="nfoot">${ed.lang === "zh" ? "Chinese words: CC-CEDICT (MDBG), CC BY-SA 4.0." : "Korean words: Kengdic, MPL 2.0."} Dental terms added for this book.</p>`;
     ne.innerHTML = h;
   }
@@ -1787,10 +1771,7 @@ const Book = (() => {
     ne0.addEventListener("click", e => { if (e.target.closest("[data-nx]")){ toggleNotes(false); return; }
       const vx = e.target.closest("[data-vx]"); if (vx){ const lang = edition().lang; const w = vx.dataset.vx; const known = vHidden(lang).has(w); setHidden(lang, w, !known); const sc = ne0.scrollTop; renderNotes(); ne0.scrollTop = sc; return; }
       if (e.target.closest("[data-vshow]")){ showHidden = !showHidden; renderNotes(); return; }
-      const vd = e.target.closest("[data-vdel]"); if (vd){ dropMyWord(edition().lang, vd.dataset.vdel); const sc = ne0.scrollTop; renderNotes(); ne0.scrollTop = sc; return; } if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
-    ne0.addEventListener("submit", e => { const f = e.target.closest("[data-nadd]"); if (!f) return; e.preventDefault(); const w = f.w.value.trim(); if (!w) { f.w.focus(); return; } saveMyWord(edition().lang, w, f.r.value.trim(), f.m.value.trim(), noteKey()); const sc = ne0.scrollTop; renderNotes(); ne0.scrollTop = sc; const nf = ne0.querySelector("[data-nadd] input[name=w]"); if (nf) nf.focus(); });
-    ne0.addEventListener("input", e => { const f = e.target.closest("[data-nadd]"); if (f && e.target.name === "w"){ const d = dictLookup(edition().lang, e.target.value.trim()); if (d){ if (!f.r.dataset.touched) f.r.value = d.r || ""; if (!f.m.dataset.touched) f.m.value = d.m || ""; } else { if (!f.r.dataset.touched) f.r.value = ""; if (!f.m.dataset.touched) f.m.value = ""; } } else if (f && e.target.name) e.target.dataset.touched = "1"; });
-    document.addEventListener("selectionchange", () => { if (!P.notesOpen || !isMounted()) return; const sel = getSelection(); const t = String(sel || "").trim(); if (!t || t.length > 16 || !sel.anchorNode || !bookEl.contains(sel.anchorNode)) return; const f = ne0.querySelector("[data-nadd]"); if (!f) return; f.w.value = t; delete f.r.dataset.touched; delete f.m.dataset.touched; f.w.dispatchEvent(new Event("input", { bubbles: true })); });
+      if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
     ne0.addEventListener("input", e => { const ta = e.target.closest(".nmine"); if (ta && ta.dataset.nk) saveNote(ta.dataset.nk, ta.value); });
     ne0.addEventListener("keydown", e => { if (e.target.closest(".nmine")) e.stopPropagation(); });
     ne0.addEventListener("mouseover", e => { const it = e.target.closest("[data-hit]"); if (it) markIn(notesHits[+it.dataset.hit]); });
@@ -2374,7 +2355,6 @@ render();
 })();
 })();
 </script>
-
 <script>
 if ("serviceWorker" in navigator && location.protocol === "https:") {
   addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
