@@ -933,3 +933,392 @@
 
 #### Nên nhớ
 - **더 커지거나 열이 나면 전화 주세요.** — dấu hiệu cần gọi lại.
+
+## Chương Chỉnh nha · G. Tái khám điều chỉnh
+
+### 하나야, 안녕. 지난번 이후로 어땠어?
+**Dịch:** Chào Hana. Từ lần trước đến giờ thế nào rồi con?
+- **N(이)야**: gọi tên thân mật · **지난번** (-番): lần trước · **이후로** (以後): kể từ sau
+- **어땠어?**: thế nào? (quá khứ, thân mật)
+
+### 좋았어요. 며칠 아프다가 괜찮아졌어요.
+**Dịch:** Ổn ạ. Đau mấy ngày rồi hết.
+- **-다가**: đang… thì (chuyển trạng thái) · **괜찮아지다**: trở nên ổn
+
+### 잘됐다. 떨어진 브라켓 있어? 찌르는 데는?
+**Dịch:** Tốt quá. Có mắc cài nào bung không? Chỗ nào đâm không?
+- **잘됐다**: tốt quá · **떨어진 브라켓**: mắc cài bị bung · **데**: chỗ
+
+#### Nên nhớ
+- **떨어진 브라켓 있어? 찌르는 데는?** — hai câu kiểm tra đầu mỗi buổi tái khám.
+
+### 한번 보자. …… 이가 잘 정렬되고 있어. 오늘은 더 굵은 와이어로 바꿀 거야. 며칠 동안 또 꽉 끼는 느낌이 들 거야.
+**Dịch:** Để cô xem. … Răng đang xếp đều tốt. Hôm nay cô đổi sang dây to hơn. Mấy ngày tới con sẽ lại thấy chật.
+- **-자**: hãy… (rủ) · **정렬되다**: được xếp đều · **굵다**: to, dày
+- **느낌이 들다**: có cảm giác
+
+### 또요?
+**Dịch:** Lại nữa ạ?
+
+### 미안하지만 그래. 굵은 와이어라야 더 정확하게 조절할 수 있거든. 좋은 소식은 벌써 절반 왔다는 거야.
+**Dịch:** Tiếc là vậy. Vì phải là dây to thì mới điều chỉnh chính xác hơn được. Tin tốt là con đã đi được một nửa rồi.
+- **-지만**: nhưng · **N(이)라야**: phải là N mới · **조절** (調節, điều tiết): điều chỉnh
+- **벌써**: đã · **절반** (折半, chiết bán): một nửa
+
+### 오늘부터 고무줄을 시작할 거야. 이 작은 고무줄을 위쪽 장치 고리에서 아래쪽 장치 고리로 걸어.
+**Dịch:** Từ hôm nay mình bắt đầu đeo thun. Con móc thun nhỏ này từ móc khí cụ hàm trên xuống móc khí cụ hàm dưới.
+- **고무줄**: thun liên hàm · **고리**: móc · **A에서 B로 걸다**: móc từ A sang B
+
+### 그게 뭘 하는 거예요?
+**Dịch:** Cái đó để làm gì ạ?
+
+### 위 이는 뒤로, 아래 이는 앞으로 당겨서 교합을 맞춰 줘. 브라켓은 이를 가지런하게 하고, 고무줄은 교합을 맞춰. 이 부분은 네가 도와주지 않으면 할 수가 없어.
+**Dịch:** Nó kéo răng trên ra sau, răng dưới ra trước để khớp cắn khít. Mắc cài làm răng đều, thun chỉnh khớp cắn. Phần này con không giúp thì cô không làm được.
+- **당기다**: kéo · **교합** (咬合, giảo hợp): khớp cắn · **맞추다**: làm khớp
+- **-지 않으면**: nếu không… · **-(으)ㄹ 수가 없다**: không thể nào…
+
+#### Nên nhớ
+- **이 부분은 네가 도와주지 않으면 할 수가 없어.** — giao trách nhiệm cho bệnh nhân trẻ.
+
+### 계속 끼고 있어야 해요?
+**Dịch:** Con phải đeo suốt ạ?
+
+### 먹을 때랑 양치할 때 빼고는 항상. 하루에 세 번 바꿔 줘. 탄력이 떨어지거든. 그리고 여분 한 봉지는 꼭 들고 다녀.
+**Dịch:** Luôn luôn, trừ lúc ăn và lúc đánh răng. Một ngày thay ba lần. Vì thun mất độ đàn hồi. Và nhất định mang theo một túi dự phòng.
+- **N 빼고는**: trừ N ra · **탄력** (彈力, đàn lực): độ đàn hồi · **떨어지다**: giảm
+- **여분** (餘分, dư phần): dự phòng · **봉지**: túi · **들고 다니다**: mang theo người
+
+### 하루 깜빡하면요?
+**Dịch:** Nếu con quên một ngày thì sao ạ?
+- **깜빡하다**: lỡ quên
+
+### 솔직히 하루 쉬면 며칠 동안의 진전이 없어질 수 있어. 이렇게 생각해 봐. 많이 낄수록 장치를 빨리 뗄 수 있어.
+**Dịch:** Nói thật, nghỉ một ngày có thể mất tiến triển của mấy ngày. Con thử nghĩ thế này: đeo càng nhiều thì càng sớm tháo niềng.
+- **진전** (進展, tiến triển) · **없어지다**: mất đi
+- **-(으)ㄹ수록**: càng… càng · **떼다**: tháo ra
+
+#### Nên nhớ
+- **많이 낄수록 장치를 빨리 뗄 수 있어.** — câu động viên dễ nhớ.
+
+### 제이크, 지난번이랑 교합이 별로 안 바뀌었네. 고무줄은 어떻게 하고 있어?
+**Dịch:** Jake, khớp cắn không thay đổi mấy so với lần trước nhỉ. Con đeo thun thế nào?
+- **N이랑**: so với N · **별로 + phủ định**: không… mấy · **어떻게 하고 있어?**: đang làm thế nào?
+
+### 가끔… 껴요.
+**Dịch:** Thỉnh thoảng… con có đeo.
+
+### 솔직하게 말해 줘서 고마워. 뭐가 어려운지 말해 줄래?
+**Dịch:** Cảm ơn con đã nói thật. Con nói cô nghe cái gì khó được không?
+- **솔직하다** (率直): thật thà · **-아/어 줄래?**: con… cho cô được không?
+
+#### Nên nhớ
+- **솔직하게 말해 줘서 고마워.** — khen sự trung thực trước, không trách.
+
+### 학교에서 끼면 귀찮아요. 애들이 알아채고, 자꾸 잃어버려요.
+**Dịch:** Đeo ở trường phiền lắm. Các bạn để ý, mà con cứ hay làm mất.
+- **귀찮다**: phiền · **애들**: bọn trẻ · **알아채다**: nhận ra
+
+### 그럴 수 있지. 그럼 집에 있을 때랑 밤에는 계속 끼고, 그걸로 충분한지 보면 어떨까? 하루 12시간만 껴도 안 끼는 것보다 훨씬 나아.
+**Dịch:** Cũng phải thôi. Vậy lúc ở nhà và ban đêm thì đeo liên tục, rồi xem như vậy có đủ không, được không? Một ngày chỉ đeo 12 tiếng thôi cũng tốt hơn nhiều so với không đeo.
+- **그럴 수 있지**: chuyện đó có thể hiểu được · **-(으)면 어떨까?**: nếu… thì thế nào? (đề xuất)
+- **-아/어도**: dù chỉ… cũng · **A보다 훨씬 낫다**: tốt hơn A nhiều
+
+#### Nên nhớ
+- **……보면 어떨까?** — cách đưa ra thỏa hiệp nhẹ nhàng.
+
+### 제가 가방에 여분을 넣어 둘게요.
+**Dịch:** Tôi sẽ để sẵn thun dự phòng trong cặp cháu.
+- **넣어 두다**: để sẵn vào
+
+### 그러면 큰 도움이 될 거예요. 두 분께 솔직히 말씀드릴게요. 교합이 나아지지 않으면 치료가 더 길어지거나 다른 장치가 필요할 수도 있어요. 6주 뒤에 다시 봐요.
+**Dịch:** Vậy sẽ giúp ích nhiều. Tôi nói thật với hai mẹ con: nếu khớp cắn không cải thiện, điều trị có thể kéo dài hơn hoặc cần khí cụ khác. Sáu tuần nữa mình gặp lại.
+- **두 분께**: với hai người (kính ngữ) · **나아지다**: tốt lên · **길어지다**: dài ra
+
+### 네. 해 볼게요.
+**Dịch:** Vâng. Con sẽ thử.
+
+### 이제 발치 공간이 작아졌으니 파워 체인을 걸 거야. 이렇게 고무링이 줄줄이 연결된 거야.
+**Dịch:** Giờ khoảng trống chỗ nhổ răng nhỏ lại rồi nên cô gắn thun chuỗi. Là những vòng thun nối liền thành hàng như thế này.
+- **발치** (拔齒, bạt xỉ): nhổ răng · **작아지다**: nhỏ đi · **파워 체인**: thun chuỗi
+- **줄줄이**: thành hàng · **연결되다** (連結, liên kết): được nối
+
+### 그건 뭘 해요?
+**Dịch:** Cái đó làm gì ạ?
+
+### 이를 서로 당겨서 틈을 닫아 줘. 특히 오늘 밤에 압박감이 좀 있을 거야. 앞으로 몇 번 오는 동안 틈이 닫힐 거야.
+**Dịch:** Nó kéo các răng lại gần nhau để đóng khe. Nhất là tối nay sẽ hơi có cảm giác ép. Trong mấy lần đến sắp tới khe sẽ đóng lại.
+- **서로**: lẫn nhau · **틈을 닫다**: đóng khe · **특히** (特-, đặc): đặc biệt là
+
+### 분홍색으로 할 수 있어요?
+**Dịch:** Con chọn màu hồng được không ạ?
+- **분홍색** (粉紅色, phấn hồng sắc): màu hồng
+
+### 분홍색 있어. 다 됐다.
+**Dịch:** Có màu hồng. Xong rồi.
+
+### 치료한 지 1년 정도 됐으니까 오늘은 뿌리를 확인하려고 엑스레이를 한 장 찍을게요.
+**Dịch:** Điều trị được khoảng một năm rồi nên hôm nay tôi chụp một phim X-quang để kiểm tra chân răng.
+- **V-(으)ㄴ 지 + thời gian + 되다**: đã… được (bao lâu) · **뿌리**: chân răng
+
+### 뭐가 잘못됐나요?
+**Dịch:** Có gì không ổn ạ?
+- **잘못되다**: có vấn đề, hỏng
+
+### 아니요, 정기 확인이에요. 치료 중에 가끔 치근이 조금 짧아지기도 하는데, 그러면 더 부드럽게 움직이도록 계획을 조정해요. 추측하는 것보다 확인하는 게 훨씬 낫죠.
+**Dịch:** Không, đây là kiểm tra định kỳ. Trong khi điều trị đôi khi chân răng ngắn đi một chút, nếu vậy tôi điều chỉnh kế hoạch để răng di chuyển nhẹ nhàng hơn. Kiểm tra thì tốt hơn đoán nhiều.
+- **정기** (定期, định kỳ) · **-기도 하다**: cũng có khi · **-도록**: để cho
+- **추측** (推測, suy trắc): đoán
+
+#### Nên nhớ
+- **정기 확인이에요.** — trấn an khi bệnh nhân lo vì bị chụp phim.
+
+### 네, 그렇게 말씀하시니 안심이 돼요.
+**Dịch:** Vâng, bác sĩ nói vậy tôi yên tâm.
+- **안심** (安心, an tâm): yên tâm
+
+## Chương Chỉnh nha · H. Khay niềng trong suốt
+
+### 오늘부터 투명 교정을 시작해요. 먼저 몇몇 치아에 치아색의 작은 돌기를 붙일 거예요. 어태치먼트라고 해요.
+**Dịch:** Từ hôm nay bắt đầu niềng trong suốt. Trước tiên tôi gắn mấy nút nhỏ màu răng lên vài răng. Gọi là attachment.
+- **몇몇**: một vài · **돌기** (突起, đột khởi): chỗ nhô, nút · **어태치먼트**: attachment
+
+### 돌기 얘기는 아무도 안 해 줬는데요.
+**Dịch:** Chưa ai nói với tôi chuyện nút nhô cả.
+- **아무도 + phủ định**: không ai · **-는데요**: … mà (bày tỏ bất ngờ)
+
+### 알아요, 다들 놀라세요. 손잡이 같은 역할을 해서, 장치가 치아를 잡고 돌리거나 움직일 수 있게 해 줘요. 치아색이라 대부분 사람은 못 알아봐요.
+**Dịch:** Tôi biết, ai cũng bất ngờ. Chúng đóng vai trò như tay cầm, giúp khay giữ răng để xoay hoặc di chuyển. Vì màu răng nên phần lớn mọi người không nhận ra.
+- **놀라다**: ngạc nhiên · **손잡이**: tay cầm · **역할** (役割, dịch cát): vai trò
+- **잡다**: nắm · **돌리다**: xoay · **-게 해 주다**: giúp cho… · **알아보다**: nhận ra
+
+#### Nên nhớ
+- **손잡이 같은 역할을 해요.** — so sánh dễ hiểu cho attachment.
+
+### 나중에 떼요?
+**Dịch:** Sau này có gỡ ra không?
+
+### 네, 끝날 때 갈아서 매끈하게 정리해 드려요. 아프지 않아요.
+**Dịch:** Có, lúc kết thúc tôi mài đi và làm nhẵn lại cho. Không đau đâu.
+- **갈다**: mài · **매끈하다**: nhẵn · **정리** (整理, chỉnh lý): làm gọn
+
+### 아래쪽 몇몇 치아 사이에 공간도 아주 조금 만들어야 해요. 인접면 삭제, IPR이라고 해요.
+**Dịch:** Tôi cũng cần tạo một chút khoảng trống giữa vài răng dưới. Gọi là mài mặt tiếp cận, IPR.
+- **인접면** (隣接面, lân tiếp diện): mặt tiếp giáp · **삭제** (削除, tước trừ): mài bớt
+
+### 이를 간다고요?
+**Dịch:** Mài răng á?
+- **-ㄴ다고요?**: … ấy hả? (hỏi lại vì ngạc nhiên)
+
+### 아주 조금이에요. 0.몇 밀리미터, 종이 한 장 두께 정도요. 법랑질 안에서 하는 거라 안전해요. 그래야 겹친 이를 앞으로 밀지 않고 가지런하게 할 공간이 생겨요.
+**Dịch:** Rất ít thôi. Vài phần mười milimét, khoảng độ dày một tờ giấy. Làm trong lớp men nên an toàn. Có như vậy mới có chỗ để xếp đều răng chồng nhau mà không phải đẩy chúng ra trước.
+- **두께**: độ dày · **법랑질** (琺瑯質, pháp lang chất): men răng
+- **-(이)라**: vì là · **그래야**: phải như vậy thì mới · **밀다**: đẩy
+
+#### Nên nhớ
+- **종이 한 장 두께 정도요.** — giúp bệnh nhân hình dung lượng mài rất ít.
+
+### 시리게 되진 않나요?
+**Dịch:** Có bị ê buốt không?
+- **시리다**: ê buốt · **-게 되다**: trở nên
+
+### 드물고, 생겨도 며칠 안에 없어져요. 마취도 필요 없어요.
+**Dịch:** Hiếm lắm, mà có thì vài ngày cũng hết. Cũng không cần gây tê.
+- **드물다**: hiếm · **생기다**: xuất hiện · **없어지다**: mất đi
+
+### 끼는 법을 보여 드릴게요. 앞쪽부터 끼우고, 손가락 끝으로 뒤쪽을 꾹 눌러 주세요. 이로 깨물어서 끼우지 마세요.
+**Dịch:** Tôi chỉ cách đeo. Lắp phía trước trước, rồi dùng đầu ngón tay ấn mạnh phía sau. Đừng dùng răng cắn để lắp vào.
+- **손가락 끝**: đầu ngón tay · **꾹**: (ấn) mạnh · **누르다**: ấn · **깨물다**: cắn
+
+### 뺄 때는요?
+**Dịch:** Còn lúc tháo thì sao?
+
+### 뒤쪽 안쪽에서 시작해서 살살 빼세요. 하루 22시간이에요. 먹을 때, 물 말고 다른 걸 마실 때, 양치할 때만 빼세요.
+**Dịch:** Bắt đầu từ phía trong ở phía sau, nhẹ nhàng tháo ra. Mỗi ngày 22 tiếng. Chỉ tháo khi ăn, khi uống thứ khác ngoài nước, và khi đánh răng.
+- **살살**: nhẹ nhàng · **N 말고**: ngoài N, không phải N
+
+### 커피도요?
+**Dịch:** Cả cà phê ạ?
+
+### 커피나 뜨겁거나 단 건 빼고 드세요. 뜨거운 음료는 플라스틱을 변형시킬 수 있고, 당분이 이에 갇혀요.
+**Dịch:** Cà phê hay đồ nóng, đồ ngọt thì tháo ra rồi uống. Đồ uống nóng có thể làm nhựa biến dạng, và đường bị giữ lại trên răng.
+- **빼고 드세요**: tháo ra rồi dùng · **변형** (變形, biến hình): biến dạng · **-시키다**: làm cho
+- **갇히다**: bị nhốt, bị giữ lại
+
+### 어떻게 닦아요?
+**Dịch:** Rửa thế nào ạ?
+
+### 찬물에 헹구고 부드러운 칫솔로 살살 닦으세요. 치약은 쓰지 마세요. 흠집이 나요. 지금 장치가 잘 맞으면 열흘마다 다음 장치로 바꾸세요.
+**Dịch:** Tráng bằng nước lạnh rồi chải nhẹ bằng bàn chải mềm. Đừng dùng kem đánh răng, sẽ bị xước. Nếu khay hiện tại vừa khít thì cứ mười ngày đổi sang khay tiếp theo.
+- **찬물**: nước lạnh · **치약** (齒藥, xỉ dược): kem đánh răng · **흠집이 나다**: bị xước
+- **열흘**: mười ngày
+
+#### Nên nhớ
+- **치약은 쓰지 마세요. 흠집이 나요.**
+
+### 이 스펀지 같은 건 뭐예요?
+**Dịch:** Cái giống miếng xốp này là gì vậy?
+
+### 츄이예요. 새 장치를 끼운 뒤에 몇 분 동안 물고 있으면 장치가 이에 딱 맞게 들어가요.
+**Dịch:** Là que cắn (chewie). Sau khi lắp khay mới, cắn nó vài phút thì khay sẽ vào khít với răng.
+- **물고 있다**: ngậm cắn · **딱 맞다**: vừa khít
+
+### 장치가 얼마나 잘 맞는지 볼게요. …… 이 치아 여기에 작은 틈이 보이네요.
+**Dịch:** Để tôi xem khay khít đến đâu. … Ở răng này có một khe nhỏ.
+- **얼마나 ……는지**: … đến mức nào
+
+### 안 좋은 건가요?
+**Dịch:** Như vậy là không tốt ạ?
+
+### 그 치아가 계획보다 늦다는 뜻이에요. 그쪽으로 츄이를 더 물고, 이 장치를 일주일 더 끼신 다음에 바꾸세요.
+**Dịch:** Nghĩa là răng đó đang chậm hơn kế hoạch. Cắn que cắn nhiều hơn ở bên đó, và đeo khay này thêm một tuần rồi hãy đổi.
+- **늦다**: chậm · **그쪽**: phía đó · **-(으)ㄴ 다음에**: sau khi
+
+### 네. 사실 요즘 회의 때문에 많이 뺐어요.
+**Dịch:** Vâng. Thật ra dạo này vì họp nên tôi tháo ra nhiều.
+- **사실** (事實, sự thật): thật ra · **요즘**: dạo này · **회의** (會議, hội nghị): cuộc họp
+
+### 그게 이유일 수 있어요. 하루에 한두 시간씩 덜 껴도 쌓이면 커요. 일주일 더 끼면 따라잡는지 봐요.
+**Dịch:** Đó có thể là lý do. Mỗi ngày đeo thiếu một hai tiếng thôi nhưng cộng dồn lại thì lớn. Đeo thêm một tuần xem có bắt kịp không.
+- **덜**: ít hơn · **쌓이다**: tích lại · **따라잡다**: đuổi kịp
+
+### 장치를 다 꼈는데 이 이가 아직 안 맞아요.
+**Dịch:** Tôi đã đeo hết khay rồi mà răng này vẫn chưa thẳng.
+
+### 아주 흔한 일이에요. 투명 교정은 대부분 마지막에 추가 교정이 필요해요. 새로 스캔해서 마무리할 장치를 몇 개 더 주문할게요.
+**Dịch:** Chuyện rất thường gặp. Niềng trong suốt phần lớn cần chỉnh thêm vào cuối. Tôi sẽ scan lại và đặt thêm vài khay để hoàn thiện.
+- **추가 교정** (追加矯正): chỉnh bổ sung (refinement) · **새로**: mới, lại
+- **마무리하다**: hoàn thiện · **주문** (注文, chú văn): đặt hàng
+
+### 비용이 더 드나요?
+**Dịch:** Có tốn thêm phí không?
+- **비용이 들다**: tốn chi phí
+
+### 아니요, 추가 교정은 비용에 포함돼 있어요. 보통 두세 달 더 걸려요.
+**Dịch:** Không, chỉnh bổ sung đã bao gồm trong chi phí. Thường mất thêm hai ba tháng.
+- **두세 달**: hai ba tháng
+
+## Chương Chỉnh nha · I. Trẻ em và chỉnh nha sớm
+
+### 영구치가 다 나올 때까지 기다렸다가 한 번에 다 하면 안 되나요?
+**Dịch:** Không thể đợi đến khi răng vĩnh viễn mọc hết rồi làm một lần luôn sao?
+- **-(으)ㄹ 때까지**: cho đến khi · **-았/었다가**: … rồi · **한 번에**: một lần
+- **-(으)면 안 되나요?**: … không được sao?
+
+### 대부분의 아이에게는 바로 그렇게 권해요. 릴리는 반대교합과 턱 밀림 때문에 예외예요. 그냥 두면 아래턱이 비대칭으로 자랄 수 있어요. 지금은 위턱 가운데에 성장 봉합이 있어서 살살 벌릴 수 있어요. 10대가 지나면 닫혀요.
+**Dịch:** Với phần lớn trẻ, tôi khuyên đúng như vậy. Lily là ngoại lệ vì bị cắn chéo và hàm bị đẩy lệch. Nếu để nguyên, hàm dưới có thể phát triển lệch. Hiện giờ giữa hàm trên có đường khớp tăng trưởng nên có thể nhẹ nhàng nong ra. Qua tuổi teen thì khớp đóng lại.
+- **바로**: chính là · **밀림**: sự bị đẩy · **예외** (例外, lệ ngoại): ngoại lệ
+- **그냥 두다**: để nguyên · **비대칭** (非對稱, phi đối xứng): không cân xứng
+- **성장 봉합** (成長縫合, thành trưởng phùng hợp): đường khớp tăng trưởng · **벌리다**: mở rộng
+
+#### Nên nhớ
+- **10대가 지나면 닫혀요.** — lý do sinh học cho điều trị sớm.
+
+### 그러니까 기다리면 더 어려워진다는 거죠?
+**Dịch:** Tức là đợi thì sẽ khó hơn, đúng không?
+- **그러니까**: tức là · **-ㄴ다는 거죠?**: ý là… phải không?
+
+### 네. 성인은 이런 반대교합을 고치려면 수술이 필요할 수도 있어요. 여덟 살에는 확장 장치로 몇 달이면 돼요.
+**Dịch:** Vâng. Người lớn muốn sửa kiểu cắn chéo này có thể phải phẫu thuật. Lúc tám tuổi thì dùng khí cụ nong vài tháng là xong.
+- **-(으)려면**: nếu muốn… · **수술** (手術, thủ thuật): phẫu thuật
+
+### 나중에 교정을 또 해야 하나요?
+**Dịch:** Sau này cháu có phải chỉnh nha nữa không?
+
+### 그럴 수도 있어요. 이번 단계는 반대교합을 고치는 거예요. 10대가 되면 이를 가지런하게 하는 2단계가 필요할 수도 있는데, 아마 더 간단할 거예요.
+**Dịch:** Có thể. Giai đoạn này là để sửa cắn chéo. Đến tuổi teen có thể cần giai đoạn 2 để xếp đều răng, nhưng có lẽ sẽ đơn giản hơn.
+- **단계** (段階, đoạn giai): giai đoạn · **아마**: có lẽ
+
+### 릴리, 이게 네 확장 장치야. 위쪽 이에 붙어 있어. 매일 저녁 엄마나 아빠가 이 열쇠로 작은 나사를 돌려 주실 거야.
+**Dịch:** Lily, đây là khí cụ nong của con. Nó gắn trên răng hàm trên. Mỗi tối mẹ hoặc bố sẽ dùng chìa này vặn con ốc nhỏ cho con.
+- **열쇠**: chìa khóa · **나사** (螺絲, loa ti): ốc vít · **돌리다**: vặn
+
+### 아파요?
+**Dịch:** Có đau không ạ?
+
+### 이가 좀 눌리는 느낌이 들고, 코 근처가 잠깐 찡할 수도 있어. 금방 사라져.
+**Dịch:** Răng sẽ có cảm giác hơi bị ép, gần mũi có thể hơi buốt một chút. Sẽ hết ngay thôi.
+- **눌리다**: bị ép · **근처** (近處, cận xứ): gần · **찡하다**: buốt, tê tê
+- **사라지다**: biến mất
+
+### 어떻게 돌려요?
+**Dịch:** Vặn thế nào ạ?
+
+### 앞쪽 구멍에 열쇠를 넣고, 다음 구멍이 보일 때까지 입 안쪽으로 밀어 주세요. 하루에 한 번이에요. 이 표에 그려 드릴게요. 매일 체크하시면 돼요.
+**Dịch:** Cắm chìa vào lỗ phía trước, rồi đẩy vào phía trong miệng cho đến khi thấy lỗ tiếp theo. Mỗi ngày một lần. Tôi vẽ lên bảng này cho chị. Mỗi ngày đánh dấu là được.
+- **구멍**: lỗ · **밀다**: đẩy · **표** (表, biểu): bảng · **그리다**: vẽ · **체크하다**: đánh dấu
+
+### 하루 빼먹으면요?
+**Dịch:** Nếu bỏ sót một ngày thì sao?
+- **빼먹다**: bỏ sót
+
+### 다음 날 그냥 이어서 하세요. 따라잡으려고 두 번 돌리지 마세요.
+**Dịch:** Hôm sau cứ làm tiếp bình thường. Đừng vặn hai lần để bù.
+- **이어서 하다**: làm tiếp · **따라잡다**: bù lại, đuổi kịp
+
+#### Nên nhớ
+- **따라잡으려고 두 번 돌리지 마세요.** — dặn quan trọng với ốc nong.
+
+### 그리고 릴리, 1~2주쯤 지나면 앞니 사이에 틈이 생길 수 있어. 좋은 신호야. 잘 되고 있다는 뜻이거든.
+**Dịch:** Còn nữa Lily, khoảng một hai tuần sau giữa hai răng cửa có thể có khe hở. Đó là dấu hiệu tốt. Nghĩa là khí cụ đang hoạt động tốt.
+- **신호** (信號, tín hiệu): dấu hiệu · **-다는 뜻이거든**: vì nghĩa là…
+
+### 아이가 밤에 아직도 손가락을 빨아서 앞니가 안 닿아요.
+**Dịch:** Ban đêm cháu vẫn mút ngón tay nên răng cửa không chạm nhau.
+- **손가락을 빨다**: mút ngón tay · **닿다**: chạm
+
+### 보이네요. 개방교합이라고 해요. 좋은 소식은 일곱 살이면 습관만 멈춰도 이가 저절로 닫히는 경우가 많다는 거예요.
+**Dịch:** Tôi thấy rồi. Cái này gọi là cắn hở. Tin tốt là ở tuổi lên bảy, chỉ cần dừng thói quen là răng thường tự khép lại.
+- **개방교합** (開放咬合, khai phóng giảo hợp): cắn hở · **습관** (習慣, tập quán): thói quen
+- **멈추다**: dừng · **저절로**: tự nhiên, tự nó
+
+### 안 해 본 게 없어요.
+**Dịch:** Chúng tôi đã thử mọi cách rồi.
+- **안 해 본 게 없다**: không có gì chưa thử (= thử hết rồi)
+
+### 벤이랑 직접 얘기해 볼게요. 벤, 엄지손가락이 이를 벌리고 있다는 거 알아?
+**Dịch:** Để tôi nói chuyện trực tiếp với Ben. Ben, con có biết ngón tay cái đang làm răng con hở ra không?
+- **직접** (直接, trực tiếp) · **엄지손가락**: ngón cái · **-다는 거**: việc rằng…
+
+### 네. 근데 잘 때 하는 거예요.
+**Dịch:** Con biết. Nhưng con làm lúc ngủ mà.
+- **근데**: nhưng mà (khẩu ngữ)
+
+### 자면서 멈추는 건 정말 어렵지. 어떤 아이들은 칭찬 스티커판을 좋아해. 밤에 부드러운 장갑을 끼는 아이도 있고. 그게 안 되면 엄지손가락이 입에 안 들어가게 알려 주는 작은 장치도 있어. 뭐부터 해 볼래?
+**Dịch:** Ngưng lúc đang ngủ thì khó thật. Có bạn thích bảng dán sticker khen thưởng. Có bạn đeo găng tay mềm vào ban đêm. Nếu không được thì còn một khí cụ nhỏ nhắc ngón cái đừng vào miệng. Con muốn thử cái nào trước?
+- **-(으)면서**: trong khi · **칭찬** (稱讚, xưng tán): khen · **스티커판**: bảng sticker
+- **장갑** (掌匣): găng tay · **알려 주다**: báo cho biết · **N부터**: N trước
+
+### 스티커판이요.
+**Dịch:** Bảng sticker ạ.
+
+### 저는 금속 브라켓을 했으면 좋겠어요. 투명 교정은 잊어버리기 너무 쉬워요.
+**Dịch:** Tôi muốn cháu đeo mắc cài kim loại. Niềng trong suốt dễ quên quá.
+- **-았/었으면 좋겠다**: mong là… · **잊어버리다**: quên mất
+
+### 근데 금속은 다 보이잖아요! 잘 낄게요, 약속해요.
+**Dịch:** Nhưng kim loại thì ai cũng thấy mà! Con sẽ đeo đầy đủ, con hứa.
+- **-잖아요**: … mà · **약속하다** (約束): hứa
+
+### 두 분 말씀 다 잘 들었어요. 제가 본 걸 말씀드릴게요. 10대도 투명 교정을 정말 잘하는 아이가 있고, 어려워하는 아이도 있어요. 투명 교정 장치에는 착용 표시가 있어요. 끼면 낄수록 흐려지는 작은 파란 점이라서, 잘 끼고 있는지 볼 수 있어요.
+**Dịch:** Tôi đã nghe kỹ ý của cả hai. Tôi kể những gì tôi đã thấy. Tuổi teen có bạn đeo khay trong suốt rất tốt, cũng có bạn thấy khó. Khay trong suốt có chấm chỉ thị đeo. Là chấm nhỏ màu xanh, càng đeo nhiều càng nhạt, nên có thể biết có đeo đều không.
+- **두 분 말씀 다 잘 들었어요**: ý của hai người tôi đều nghe rồi (trung lập)
+- **어려워하다**: thấy khó · **착용** (着用, trước dụng): đeo · **표시** (表示, biểu thị): dấu hiệu
+- **-(으)면 -(으)ㄹ수록**: càng… càng · **흐려지다**: mờ đi
+
+#### Nên nhớ
+- **두 분 말씀 다 잘 들었어요.** — hòa giải khi phụ huynh và con bất đồng.
+
+### 그러니까 안 끼면 아실 수 있다는 거죠?
+**Dịch:** Tức là nếu cháu không đeo thì bác sĩ biết được, phải không?
+
+### 네. 이렇게 하면 어떨까요. 투명 교정으로 시작하고, 두 번 연속 착용 표시가 부족하게 나오면 브라켓으로 바꾸기로 지금 약속하는 거예요. 두 분 다 괜찮으세요?
+**Dịch:** Vâng. Làm thế này thì sao: bắt đầu bằng khay trong suốt, và ngay bây giờ thỏa thuận rằng nếu hai lần liên tiếp chấm chỉ thị cho thấy đeo không đủ thì đổi sang mắc cài. Hai mẹ con đều đồng ý chứ?
+- **이렇게 하면 어떨까요**: làm thế này thì thế nào · **연속** (連續, liên tục): liên tiếp
+- **부족하게 나오다**: cho thấy thiếu · **-기로 약속하다**: hứa sẽ…
+
+#### Nên nhớ
+- **두 분 다 괜찮으세요?** — chốt thỏa thuận với cả hai bên.
+
+### 네. 공평하네요.
+**Dịch:** Vâng. Thế là công bằng.
+- **공평** (公平, công bình): công bằng
