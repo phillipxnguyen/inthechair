@@ -7249,3 +7249,332 @@
 
 #### Nên nhớ
 - **你可能不知不觉就吃过量了。** — cảnh báo trùng thành phần thuốc.
+
+## Chương 4 · Gãy răng cửa · Giai đoạn 1–7
+
+### 你好，不好意思，我刚从自行车上摔下来，把门牙摔断了。就是，断了一半。能有人给我看看吗？
+**Pinyin:** Nǐ hǎo, bù hǎoyìsi, wǒ gāng cóng zìxíngchē shàng shuāi xiàlai, bǎ ményá shuāi duàn le. Jiù shì, duàn le yí bàn. Néng yǒu rén gěi wǒ kànkan ma?
+**Dịch:** Chào chị, xin lỗi, tôi vừa ngã xe đạp, làm gãy răng cửa. Tức là gãy mất một nửa. Có ai khám cho tôi được không?
+- **刚** (gāng): vừa mới · **摔下来** (shuāi xiàlai): ngã xuống · **摔断** (shuāi duàn): ngã gãy
+- **断了一半**: gãy một nửa
+
+### 哎呀，真抱歉。可以，我们今天就给您看。先问一下，您身上别的地方有受伤吗？有没有撞到头，或者晕过去？
+**Pinyin:** Āiyā, zhēn bàoqiàn. Kěyǐ, wǒmen jīntiān jiù gěi nín kàn. Xiān wèn yíxià, nín shēnshang bié de dìfang yǒu shòushāng ma? Yǒu méiyǒu zhuàng dào tóu, huòzhě yūn guòqu?
+**Dịch:** Ôi, thật tiếc. Được, hôm nay chúng tôi khám cho chị luôn. Hỏi trước đã: trên người chị chỗ khác có bị thương không? Có đập đầu, hoặc ngất đi không?
+- **受伤** (shòushāng): bị thương · **撞到头**: đập đầu · **晕过去** (yūn guòqu): ngất đi
+
+#### Nên nhớ
+- **有没有撞到头，或者晕过去？** — hỏi chấn thương đầu trước khi lo răng.
+
+### 我戴着头盔。没晕过去。嘴唇在流点血，下巴擦破了。应该就这些。
+**Pinyin:** Wǒ dàizhe tóukuī. Méi yūn guòqu. Zuǐchún zài liú diǎn xiě, xiàba cā pò le. Yīnggāi jiù zhèxiē.
+**Dịch:** Tôi có đội mũ bảo hiểm. Không ngất. Môi đang chảy chút máu, cằm bị trầy. Chắc chỉ vậy thôi.
+- **头盔** (tóukuī): mũ bảo hiểm · **擦破** (cā pò): trầy xước
+
+### 好，那就好。有没有头痛、恶心、头晕或者看东西模糊？
+**Pinyin:** Hǎo, nà jiù hǎo. Yǒu méiyǒu tóutòng, ěxin, tóuyūn huòzhě kàn dōngxi móhu?
+**Dịch:** Được, vậy thì tốt. Có đau đầu, buồn nôn, chóng mặt hoặc nhìn mờ không?
+- **头晕** (tóuyūn): chóng mặt · **模糊** (móhu): mờ
+
+### 没有。就是在发抖。而且特别难过。
+**Pinyin:** Méiyǒu. Jiù shì zài fādǒu. Érqiě tèbié nánguò.
+**Dịch:** Không. Chỉ là đang run. Mà buồn lắm.
+- **发抖** (fādǒu): run
+
+### 完全可以理解。断下来的那块牙还在吗？
+**Pinyin:** Wánquán kěyǐ lǐjiě. Duàn xiàlai de nà kuài yá hái zài ma?
+**Dịch:** Hoàn toàn hiểu được. Mảnh răng gãy ra còn không?
+- **断下来的那块**: mảnh gãy ra
+
+### 我伴侣在路上找到了。用纸巾包着。
+**Pinyin:** Wǒ bànlǚ zài lù shàng zhǎo dào le. Yòng zhǐjīn bāozhe.
+**Dịch:** Bạn đời tôi tìm thấy trên đường. Đang gói trong khăn giấy.
+
+### 太好了，带过来。可以的话，把它放进一点牛奶里，或者去药店买点生理盐水泡着。别擦洗它，也别让它再继续干着。十点之前能到吗？
+**Pinyin:** Tài hǎo le, dài guòlai. Kěyǐ de huà, bǎ tā fàng jìn yìdiǎn niúnǎi lǐ, huòzhě qù yàodiàn mǎi diǎn shēnglǐ yánshuǐ pàozhe. Bié cāxǐ tā, yě bié ràng tā zài jìxù gānzhe. Shí diǎn zhīqián néng dào ma?
+**Dịch:** Tốt quá, mang đến nhé. Nếu được thì cho nó vào một ít sữa, hoặc ra hiệu thuốc mua nước muối sinh lý ngâm. Đừng chà rửa nó, cũng đừng để nó tiếp tục khô. Trước mười giờ chị đến được không?
+- **牛奶** (niúnǎi): sữa · **药店** (yàodiàn): hiệu thuốc · **生理盐水** (shēnglǐ yánshuǐ): nước muối sinh lý
+- **泡着** (pàozhe): ngâm · **擦洗** (cāxǐ): chà rửa · **干着**: để khô
+
+#### Nên nhớ
+- **把它放进一点牛奶里……别擦洗它，也别让它再继续干着。** — hướng dẫn bảo quản mảnh răng gãy.
+
+### 能。我们现在就打车。
+**Pinyin:** Néng. Wǒmen xiànzài jiù dǎchē.
+**Dịch:** Được. Chúng tôi bắt taxi ngay bây giờ.
+- **打车** (dǎchē): bắt taxi
+
+### 好的。如果路上开始头痛、恶心或者头晕，就直接去急诊，再给我们打电话。请问您叫什么名字？
+**Pinyin:** Hǎo de. Rúguǒ lù shàng kāishǐ tóutòng, ěxin huòzhě tóuyūn, jiù zhíjiē qù jízhěn, zài gěi wǒmen dǎ diànhuà. Qǐngwèn nín jiào shénme míngzi?
+**Dịch:** Vâng. Nếu trên đường bắt đầu đau đầu, buồn nôn hoặc chóng mặt thì đi thẳng cấp cứu, rồi gọi cho chúng tôi. Xin hỏi chị tên gì?
+
+### 谢谢，艾米莉。尽量放轻松，如果嘴唇还在流血，就用干净的布按住。十点见。
+**Pinyin:** Xièxie, Àimǐlì. Jǐnliàng fàng qīngsōng, rúguǒ zuǐchún hái zài liú xiě, jiù yòng gānjìng de bù àn zhù. Shí diǎn jiàn.
+**Dịch:** Cảm ơn Emily. Cố gắng thả lỏng, nếu môi vẫn chảy máu thì dùng vải sạch ấn giữ. Hẹn mười giờ.
+- **放轻松** (fàng qīngsōng): thả lỏng · **布** (bù): vải · **按住** (àn zhù): ấn giữ
+
+### 艾米莉？快过来坐。要喝杯水吗？
+**Pinyin:** Àimǐlì? Kuài guòlai zuò. Yào hē bēi shuǐ ma?
+**Dịch:** Emily? Mau lại đây ngồi. Uống cốc nước không?
+
+### 要，谢谢。不好意思，我现在一团糟。我十天后就要结婚了。
+**Pinyin:** Yào, xièxie. Bù hǎoyìsi, wǒ xiànzài yì tuán zāo. Wǒ shí tiān hòu jiù yào jiéhūn le.
+**Dịch:** Có, cảm ơn. Xin lỗi, giờ tôi rối tung cả lên. Mười ngày nữa tôi cưới rồi.
+- **一团糟** (yì tuán zāo): rối tung, tệ hại · **就要……了**: sắp… rồi
+
+### 哎，艾米莉。恭喜你，也真遗憾偏偏这个时候出事。帕特尔医生看过很多门牙的情况，你放心交给她吧。
+**Pinyin:** Āi, Àimǐlì. Gōngxǐ nǐ, yě zhēn yíhàn piānpiān zhège shíhou chūshì. Pàtè'ěr yīshēng kàn guo hěn duō ményá de qíngkuàng, nǐ fàngxīn jiāo gěi tā ba.
+**Dịch:** Ôi Emily. Chúc mừng em, cũng thật tiếc là lại xảy ra chuyện đúng lúc này. Bác sĩ Patel đã gặp nhiều ca răng cửa rồi, em cứ yên tâm giao cho bác sĩ.
+- **偏偏** (piānpiān): lại đúng lúc (không may) · **出事** (chūshì): xảy ra chuyện · **放心交给她**: yên tâm giao cho
+
+### 这是那块牙。本在出租车上把它泡进牛奶里了。
+**Pinyin:** Zhè shì nà kuài yá. Běn zài chūzūchē shàng bǎ tā pào jìn niúnǎi lǐ le.
+**Dịch:** Đây là mảnh răng. Ben ngâm nó vào sữa trên taxi rồi.
+
+### 太好了，我马上交给护士。就两张简单的表。一张是病史，这张是问事故经过的，给保险用。
+**Pinyin:** Tài hǎo le, wǒ mǎshàng jiāo gěi hùshi. Jiù liǎng zhāng jiǎndān de biǎo. Yì zhāng shì bìngshǐ, zhè zhāng shì wèn shìgù jīngguò de, gěi bǎoxiǎn yòng.
+**Dịch:** Tốt quá, tôi đưa ngay cho y tá. Chỉ có hai tờ đơn giản. Một tờ tiền sử bệnh, tờ này hỏi diễn biến tai nạn, dùng cho bảo hiểm.
+- **事故经过** (shìgù jīngguò): diễn biến tai nạn
+
+### 保险为什么要管事故是怎么发生的？
+**Pinyin:** Bǎoxiǎn wèishénme yào guǎn shìgù shì zěnme fāshēng de?
+**Dịch:** Sao bảo hiểm lại quan tâm tai nạn xảy ra thế nào?
+- **管** (guǎn): quản, quan tâm
+
+### 很多保险对意外伤害的报销比例更高，但前提是他们知道这是意外，而且在规定时间内报备。趁现在细节还记得清楚，最好马上填。
+**Pinyin:** Hěn duō bǎoxiǎn duì yìwài shānghài de bàoxiāo bǐlì gèng gāo, dàn qiántí shì tāmen zhīdào zhè shì yìwài, érqiě zài guīdìng shíjiān nèi bàobèi. Chèn xiànzài xìjié hái jìde qīngchu, zuìhǎo mǎshàng tián.
+**Dịch:** Nhiều bảo hiểm chi trả tỷ lệ cao hơn cho thương tích do tai nạn, nhưng điều kiện là họ biết đó là tai nạn và được khai báo trong thời hạn quy định. Nhân lúc chi tiết còn nhớ rõ, tốt nhất điền ngay.
+- **意外伤害** (yìwài shānghài): thương tích do tai nạn · **前提** (qiántí): điều kiện tiên quyết
+- **报备** (bàobèi): khai báo · **趁** (chèn): nhân lúc
+
+### 好吧。本，保险那部分你帮我填一下好吗？我手在抖。
+**Pinyin:** Hǎo ba. Běn, bǎoxiǎn nà bùfen nǐ bāng wǒ tián yíxià hǎo ma? Wǒ shǒu zài dǒu.
+**Dịch:** Được rồi. Ben, phần bảo hiểm anh điền giúp em được không? Tay em đang run.
+- **抖** (dǒu): run
+
+### 艾米莉，你好，我是帕特尔医生。艾莎跟我说了婚礼的事。我们好好照顾你。先问一下，除了牙齿，你现在感觉怎么样？
+**Pinyin:** Àimǐlì, nǐ hǎo, wǒ shì Pàtè'ěr yīshēng. Àishā gēn wǒ shuō le hūnlǐ de shì. Wǒmen hǎohǎo zhàogù nǐ. Xiān wèn yíxià, chúle yáchǐ, nǐ xiànzài gǎnjué zěnmeyàng?
+**Dịch:** Emily, chào em, tôi là bác sĩ Patel. Aisha đã kể tôi chuyện đám cưới. Chúng tôi sẽ chăm sóc em chu đáo. Hỏi trước, ngoài răng ra, giờ em cảm thấy thế nào?
+- **除了……** : ngoài… ra
+
+### 发抖。嘴唇刺痛。吸气的时候牙疼。
+**Pinyin:** Fādǒu. Zuǐchún cìtòng. Xīqì de shíhou yá téng.
+**Dịch:** Run. Môi đau nhói. Lúc hít vào thì răng đau.
+
+### 这都很正常。虽然你已经回答过一些了，我还是得先问几个安全方面的问题。你有没有失去意识，哪怕一秒钟？
+**Pinyin:** Zhè dōu hěn zhèngcháng. Suīrán nǐ yǐjīng huídá guo yìxiē le, wǒ háishi děi xiān wèn jǐ ge ānquán fāngmiàn de wèntí. Nǐ yǒu méiyǒu shīqù yìshí, nǎpà yì miǎozhōng?
+**Dịch:** Những điều này đều bình thường. Dù em đã trả lời một số rồi, tôi vẫn phải hỏi trước vài câu về an toàn. Em có mất ý thức không, dù chỉ một giây?
+- **虽然……还是……**: tuy… nhưng vẫn… · **哪怕一秒钟**: dù chỉ một giây
+
+### 没有。我什么都记得。电车轨道，然后就是地面。
+**Pinyin:** Méiyǒu. Wǒ shénme dōu jìde. Diànchē guǐdào, ránhòu jiù shì dìmiàn.
+**Dịch:** Không. Tôi nhớ hết. Đường ray tàu điện, rồi là mặt đất.
+- **电车轨道** (diànchē guǐdào): đường ray tàu điện · **地面** (dìmiàn): mặt đất
+
+### 之后有没有头痛、恶心、犯困、看东西有问题，或者记忆断片？
+**Pinyin:** Zhīhòu yǒu méiyǒu tóutòng, ěxin, fàn kùn, kàn dōngxi yǒu wèntí, huòzhě jìyì duànpiàn?
+**Dịch:** Sau đó có đau đầu, buồn nôn, buồn ngủ, nhìn có vấn đề, hoặc mất trí nhớ đoạn nào không?
+- **记忆断片** (jìyì duànpiàn): mất trí nhớ ngắt quãng
+
+### 好。脖子疼吗？
+**Pinyin:** Hǎo. Bózi téng ma?
+**Dịch:** Được. Cổ có đau không?
+
+### 有什么疾病，或者在吃什么药吗？
+**Pinyin:** Yǒu shénme jíbìng, huòzhě zài chī shénme yào ma?
+**Dịch:** Có bệnh gì, hoặc đang uống thuốc gì không?
+
+### 只有春天吃抗过敏药治花粉症。别的没有。
+**Pinyin:** Zhǐyǒu chūntiān chī kàng guòmǐn yào zhì huāfěnzhèng. Bié de méiyǒu.
+**Dịch:** Chỉ có mùa xuân uống thuốc chống dị ứng trị dị ứng phấn hoa. Ngoài ra không có.
+- **抗过敏药**: thuốc chống dị ứng · **花粉症** (huāfěnzhèng): dị ứng phấn hoa
+
+### 上一次打破伤风针是什么时候？
+**Pinyin:** Shàng yí cì dǎ pòshāngfēng zhēn shì shénme shíhou?
+**Dịch:** Lần cuối tiêm uốn ván là khi nào?
+- **破伤风针** (pòshāngfēng zhēn): mũi tiêm uốn ván
+
+#### Nên nhớ
+- **上一次打破伤风针是什么时候？** — hỏi khi có vết thương bẩn do tai nạn.
+
+### 天哪。离开澳大利亚之前？不对，更早。可能十一年前？
+**Pinyin:** Tiān na. Líkāi Àodàlìyà zhīqián? Bú duì, gèng zǎo. Kěnéng shíyī nián qián?
+**Dịch:** Trời ơi. Trước khi rời Úc? Không, còn sớm hơn. Có lẽ mười một năm trước?
+- **澳大利亚** (Àodàlìyà): Úc
+
+### 谢谢。这个我等会儿再说，因为你的擦伤碰到了路面。这几颗前牙以前有过什么问题吗？戴牙套、受伤、做过根管？
+**Pinyin:** Xièxie. Zhège wǒ děng huìr zài shuō, yīnwèi nǐ de cāshāng pèng dào le lùmiàn. Zhè jǐ kē qiányá yǐqián yǒu guo shénme wèntí ma? Dài yátào, shòushāng, zuò guo gēnguǎn?
+**Dịch:** Cảm ơn. Cái này lát nữa tôi nói, vì vết trầy của em chạm phải mặt đường. Mấy cái răng cửa này trước đây có vấn đề gì không? Niềng răng, chấn thương, điều trị tủy?
+- **擦伤** (cāshāng): vết trầy · **路面** (lùmiàn): mặt đường
+
+### 十四岁的时候戴过牙套。别的没有。
+**Pinyin:** Shísì suì de shíhou dài guo yátào. Bié de méiyǒu.
+**Dịch:** Năm 14 tuổi có niềng răng. Ngoài ra không có.
+
+### 跟我说说，你现在最担心的是什么。
+**Pinyin:** Gēn wǒ shuōshuo, nǐ xiànzài zuì dānxīn de shì shénme.
+**Dịch:** Nói tôi nghe, bây giờ điều em lo nhất là gì.
+
+### 说实话？婚礼前十天我看起来像个海盗。而且风一吹到就特别疼。
+**Pinyin:** Shuō shíhuà? Hūnlǐ qián shí tiān wǒ kàn qǐlai xiàng ge hǎidào. Érqiě fēng yì chuī dào jiù tèbié téng.
+**Dịch:** Nói thật à? Mười ngày trước đám cưới mà trông tôi như cướp biển. Còn nữa, gió thổi vào là đau kinh khủng.
+- **海盗** (hǎidào): cướp biển · **风一吹到就……**: gió vừa thổi vào là…
+
+### 这两点都完全可以理解。我们先解决疼的问题，然后好好聊聊婚礼。
+**Pinyin:** Zhè liǎng diǎn dōu wánquán kěyǐ lǐjiě. Wǒmen xiān jiějué téng de wèntí, ránhòu hǎohǎo liáoliao hūnlǐ.
+**Dịch:** Cả hai điểm này đều hoàn toàn dễ hiểu. Mình giải quyết chuyện đau trước, rồi nói kỹ về đám cưới.
+
+### 跟我讲讲当时是怎么回事。
+**Pinyin:** Gēn wǒ jiǎngjiang dāngshí shì zěnme huí shì.
+**Dịch:** Kể tôi nghe lúc đó chuyện thế nào.
+
+### 我骑车去学校。前轮卡进了电车轨道，我整个人就飞了出去。嘴撞到了车把上。
+**Pinyin:** Wǒ qí chē qù xuéxiào. Qiánlún qiǎ jìn le diànchē guǐdào, wǒ zhěnggè rén jiù fēi le chūqu. Zuǐ zhuàng dào le chēbǎ shàng.
+**Dịch:** Tôi đạp xe đến trường. Bánh trước kẹt vào đường ray tàu điện, cả người tôi bay ra ngoài. Miệng đập vào ghi đông.
+- **骑车** (qí chē): đạp xe · **前轮** (qiánlún): bánh trước · **整个人**: cả người · **车把** (chēbǎ): ghi đông
+
+### 也就是两个多小时前。之后有没有发现哪颗牙松了？
+**Pinyin:** Yě jiù shì liǎng ge duō xiǎoshí qián. Zhīhòu yǒu méiyǒu fāxiàn nǎ kē yá sōng le?
+**Dịch:** Tức là hơn hai tiếng trước. Sau đó có thấy răng nào lung lay không?
+- **两个多小时**: hơn hai tiếng
+
+### 断的那颗旁边那颗有点晃。用舌头碰会疼。
+**Pinyin:** Duàn de nà kē pángbiān nà kē yǒudiǎn huàng. Yòng shétou pèng huì téng.
+**Dịch:** Cái răng cạnh cái bị gãy hơi lắc. Lấy lưỡi chạm vào thì đau.
+- **晃** (huàng): lắc
+
+### 上下牙咬在一起的时候，感觉正常吗，还是有哪里先碰到？
+**Pinyin:** Shàng xià yá yǎo zài yìqǐ de shíhou, gǎnjué zhèngcháng ma, háishi yǒu nǎlǐ xiān pèng dào?
+**Dịch:** Khi cắn hai hàm lại, có thấy bình thường không, hay có chỗ nào chạm trước?
+- Kiểm tra khớp cắn sau chấn thương (răng bị trồi/lệch sẽ chạm sớm).
+
+### 那颗断了的牙呢？是一直疼，还是只有碰到冷的和风才疼？
+**Pinyin:** Nà kē duàn le de yá ne? Shì yìzhí téng, háishi zhǐyǒu pèng dào lěng de hé fēng cái téng?
+**Dịch:** Còn cái răng gãy? Đau liên tục, hay chỉ khi gặp lạnh và gió mới đau?
+
+### 主要是风和冷的。一吸气就像被电了一下。
+**Pinyin:** Zhǔyào shì fēng hé lěng de. Yì xīqì jiù xiàng bèi diàn le yíxià.
+**Dịch:** Chủ yếu là gió và đồ lạnh. Cứ hít vào là như bị điện giật một cái.
+- **被电了一下**: bị điện giật một cái
+
+### 牙齿本身有没有出血？
+**Pinyin:** Yáchǐ běnshēn yǒu méiyǒu chūxiě?
+**Dịch:** Bản thân cái răng có chảy máu không?
+
+### 好像有一点。当时到处都是血，我也说不清是哪里流的。
+**Pinyin:** Hǎoxiàng yǒu yìdiǎn. Dāngshí dàochù dōu shì xiě, wǒ yě shuō bu qīng shì nǎlǐ liú de.
+**Dịch:** Hình như có chút. Lúc đó máu khắp nơi, tôi cũng không nói rõ được chảy từ đâu.
+
+### 没关系。那块牙在上出租车之前一直包在纸巾里？
+**Pinyin:** Méi guānxi. Nà kuài yá zài shàng chūzūchē zhīqián yìzhí bāo zài zhǐjīn lǐ?
+**Dịch:** Không sao. Mảnh răng đó trước khi lên taxi vẫn gói trong khăn giấy suốt?
+
+### 对。大概一个半小时吧。然后放进了牛奶。
+**Pinyin:** Duì. Dàgài yí ge bàn xiǎoshí ba. Ránhòu fàng jìn le niúnǎi.
+**Dịch:** Đúng. Khoảng một tiếng rưỡi. Rồi cho vào sữa.
+
+### 我先看看你的脸，再看嘴里面。哪里特别疼就告诉我。
+**Pinyin:** Wǒ xiān kànkan nǐ de liǎn, zài kàn zuǐ lǐmiàn. Nǎlǐ tèbié téng jiù gàosu wǒ.
+**Dịch:** Tôi xem mặt em trước, rồi xem trong miệng. Chỗ nào rất đau thì báo tôi.
+
+### 你下巴有一块擦伤，上嘴唇肿了，里面有一个小伤口。我轻轻摸一下嘴唇，确认里面没有牙齿碎片。
+**Pinyin:** Nǐ xiàba yǒu yí kuài cāshāng, shàng zuǐchún zhǒng le, lǐmiàn yǒu yí ge xiǎo shāngkǒu. Wǒ qīngqīng mō yíxià zuǐchún, quèrèn lǐmiàn méiyǒu yáchǐ suìpiàn.
+**Dịch:** Cằm em có một vết trầy, môi trên sưng, bên trong có một vết thương nhỏ. Tôi sờ nhẹ môi để chắc bên trong không có mảnh răng vỡ.
+- **碎片** (suìpiàn): mảnh vụn
+
+#### Nên nhớ
+- **确认里面没有牙齿碎片。** — kiểm tra mảnh răng găm trong môi.
+
+### 可能有吗？
+**Pinyin:** Kěnéng yǒu ma?
+**Dịch:** Có thể có sao?
+
+### 有时候会有，所以我要检查。我没摸到什么，而且看起来你那块牙是完整的，所以我觉得没有。
+**Pinyin:** Yǒu shíhou huì yǒu, suǒyǐ wǒ yào jiǎnchá. Wǒ méi mō dào shénme, érqiě kàn qǐlai nǐ nà kuài yá shì wánzhěng de, suǒyǐ wǒ juéde méiyǒu.
+**Dịch:** Đôi khi có, nên tôi phải kiểm tra. Tôi không sờ thấy gì, hơn nữa mảnh răng của em trông còn nguyên vẹn, nên tôi nghĩ là không có.
+- **完整** (wánzhěng): nguyên vẹn
+
+### 好吧。想想就恶心。不过还好。
+**Pinyin:** Hǎo ba. Xiǎngxiang jiù ěxin. Búguò hái hǎo.
+**Dịch:** Được rồi. Nghĩ đến đã thấy ghê. Nhưng cũng may.
+
+### 现在看牙齿。你左上那颗门牙，牙冠缺了大约三分之一。正中间有一个很小的红点，那是露出来的神经。
+**Pinyin:** Xiànzài kàn yáchǐ. Nǐ zuǒ shàng nà kē ményá, yáguān quē le dàyuē sān fēn zhī yī. Zhèng zhōngjiān yǒu yí ge hěn xiǎo de hóng diǎn, nà shì lù chūlai de shénjīng.
+**Dịch:** Giờ xem răng. Răng cửa trên bên trái của em, thân răng mất khoảng một phần ba. Chính giữa có một chấm đỏ rất nhỏ, đó là tủy bị lộ ra.
+- **缺了** (quē le): thiếu mất · **正中间** (zhèng zhōngjiān): chính giữa · **露出来的神经**: tủy lộ (露髓)
+
+### 神经露出来了？
+**Pinyin:** Shénjīng lù chūlai le?
+**Dịch:** Tủy bị lộ ra rồi à?
+
+### 露了一点点，大概一毫米。所以风一吹才会这么疼。我待会儿马上把它盖住，你就会舒服多了。
+**Pinyin:** Lù le yìdiǎndiǎn, dàgài yì háomǐ. Suǒyǐ fēng yì chuī cái huì zhème téng. Wǒ dāi huìr mǎshàng bǎ tā gài zhù, nǐ jiù huì shūfu duō le.
+**Dịch:** Lộ một chút xíu, khoảng một milimét. Vì vậy gió thổi vào mới đau như thế. Lát nữa tôi che nó lại ngay, em sẽ dễ chịu hơn nhiều.
+- **盖住** (gài zhù): che lại
+
+### 旁边右边那颗没有断。我轻轻敲一下。有什么不一样吗？
+**Pinyin:** Pángbiān yòubian nà kē méiyǒu duàn. Wǒ qīngqīng qiāo yíxià. Yǒu shénme bù yíyàng ma?
+**Dịch:** Cái bên cạnh bên phải không gãy. Tôi gõ nhẹ một cái. Có gì khác không?
+
+### 哎哟。对，那颗疼。
+**Pinyin:** Āiyō. Duì, nà kē téng.
+**Dịch:** Ui da. Đúng, cái đó đau.
+
+### 它有一点松动，牙龈边有少量出血。不过没有被撞歪。咬一下。感觉是你平时的咬合吗？
+**Pinyin:** Tā yǒu yìdiǎn sōngdòng, yáyín biān yǒu shǎoliàng chūxiě. Búguò méiyǒu bèi zhuàng wāi. Yǎo yíxià. Gǎnjué shì nǐ píngshí de yǎohé ma?
+**Dịch:** Nó hơi lung lay, viền nướu chảy chút máu. Nhưng không bị va lệch. Cắn thử. Có thấy giống khớp cắn thường ngày không?
+- **少量** (shǎoliàng): một lượng nhỏ · **撞歪** (zhuàng wāi): va lệch
+- Thuật ngữ: **半脱位** (bán trật khớp, subluxation)
+
+### 好。现在给几颗牙做冷测。会很凉，可能有点酸。
+**Pinyin:** Hǎo. Xiànzài gěi jǐ kē yá zuò lěngcè. Huì hěn liáng, kěnéng yǒudiǎn suān.
+**Dịch:** Được. Giờ thử lạnh vài cái răng. Sẽ rất lạnh, có thể hơi ê.
+- **冷测** (lěngcè): thử lạnh
+
+### 断的那颗有感觉。另一颗嘛，只有一点点。
+**Pinyin:** Duàn de nà kē yǒu gǎnjué. Lìng yì kē ma, zhǐyǒu yìdiǎndiǎn.
+**Dịch:** Cái gãy có cảm giác. Cái kia thì chỉ có chút xíu.
+
+### 刚撞完牙这很常见。牙齿可能被"震晕"了，几周内反应都比较弱，之后会恢复。我想从不同角度拍几张X光，看看牙根。
+**Pinyin:** Gāng zhuàng wán yá zhè hěn chángjiàn. Yáchǐ kěnéng bèi "zhèn yūn" le, jǐ zhōu nèi fǎnyìng dōu bǐjiào ruò, zhīhòu huì huīfù. Wǒ xiǎng cóng bù tóng jiǎodù pāi jǐ zhāng X guāng, kànkan yágēn.
+**Dịch:** Vừa va đập răng thì chuyện này rất thường gặp. Răng có thể bị "choáng", vài tuần phản ứng khá yếu, sau đó sẽ hồi phục. Tôi muốn chụp vài phim X-quang từ các góc khác nhau để xem chân răng.
+- **震晕** (zhèn yūn): bị chấn động choáng · **弱** (ruò): yếu · **角度** (jiǎodù): góc
+
+#### Nên nhớ
+- **牙齿可能被"震晕"了，几周内反应都比较弱，之后会恢复。** — giải thích răng không đáp ứng thử tủy sau chấn thương.
+
+### 这是X光片。这是你两颗门牙的牙根。我在找牙根上有没有横着的裂纹，每个角度都没有。这是非常好的消息。
+**Pinyin:** Zhè shì X guāngpiàn. Zhè shì nǐ liǎng kē ményá de yágēn. Wǒ zài zhǎo yágēn shàng yǒu méiyǒu héngzhe de lièwén, měi ge jiǎodù dōu méiyǒu. Zhè shì fēicháng hǎo de xiāoxi.
+**Dịch:** Đây là phim X-quang. Đây là chân hai răng cửa của em. Tôi đang tìm xem chân răng có vết nứt ngang không, góc nào cũng không có. Đây là tin rất tốt.
+- **横着的裂纹**: vết nứt ngang → **根折** (gãy chân răng)
+
+### 所以牙根没事？
+**Pinyin:** Suǒyǐ yágēn méi shì?
+**Dịch:** Vậy chân răng không sao?
+
+### 看起来没事。周围的骨头也正常。所以损伤在牙冠，也就是你能看到的部分，还有右边那颗被震了一下。
+**Pinyin:** Kàn qǐlai méi shì. Zhōuwéi de gǔtou yě zhèngcháng. Suǒyǐ sǔnshāng zài yáguān, yě jiù shì nǐ néng kàn dào de bùfen, hái yǒu yòubian nà kē bèi zhèn le yíxià.
+**Dịch:** Trông không sao. Xương xung quanh cũng bình thường. Vậy tổn thương ở thân răng, tức là phần em nhìn thấy được, còn cái bên phải bị chấn động một chút.
+
+### 那本找到的那块呢？
+**Pinyin:** Nà Běn zhǎo dào de nà kuài ne?
+**Dịch:** Còn mảnh Ben tìm thấy thì sao?
+
+### 是一整块，很干净，而且对得严丝合缝。我们也许能把你自己的牙粘回去。
+**Pinyin:** Shì yì zhěng kuài, hěn gānjìng, érqiě duì de yánsī héfèng. Wǒmen yěxǔ néng bǎ nǐ zìjǐ de yá zhān huíqu.
+**Dịch:** Là một mảnh nguyên, rất sạch, hơn nữa khớp khít không kẽ hở. Chúng ta có lẽ có thể dán lại chính răng của em.
+- **严丝合缝** (yánsī héfèng): khít khao không kẽ hở · **粘回去** (zhān huíqu): dán trở lại
+- Thuật ngữ: **断冠再接** (gắn lại mảnh răng gãy)
+
+### 这都可以？真的吗？
+**Pinyin:** Zhè dōu kěyǐ? Zhēn de ma?
+**Dịch:** Cái này cũng được à? Thật không?
+
+### 很多时候可以。通常比我们做出来的任何东西都自然，因为那是你自己的釉质。它干放了一段时间，所以护士现在正在泡着给它补水。继续之前，你能说说目前听明白了什么吗？
+**Pinyin:** Hěn duō shíhou kěyǐ. Tōngcháng bǐ wǒmen zuò chūlai de rènhé dōngxi dōu zìrán, yīnwèi nà shì nǐ zìjǐ de yòuzhì. Tā gān fàng le yí duàn shíjiān, suǒyǐ hùshi xiànzài zhèngzài pàozhe gěi tā bǔshuǐ. Jìxù zhīqián, nǐ néng shuōshuo mùqián tīng míngbai le shénme ma?
+**Dịch:** Nhiều khi được. Thường còn tự nhiên hơn bất cứ thứ gì chúng tôi làm ra, vì đó là men răng của chính em. Nó đã để khô một thời gian, nên y tá đang ngâm để bù nước cho nó. Trước khi tiếp tục, em có thể nói đến giờ em hiểu được gì không?
+- **釉质** (yòuzhì): men răng · **干放** (gān fàng): để khô · **补水** (bǔshuǐ): bù nước
+
+### 牙根没事。左边那颗断了，神经露出来一点。右边那颗被撞了，有点松。我那块牙也许能粘回去。
+**Pinyin:** Yágēn méi shì. Zuǒbian nà kē duàn le, shénjīng lù chūlai yìdiǎn. Yòubian nà kē bèi zhuàng le, yǒudiǎn sōng. Wǒ nà kuài yá yěxǔ néng zhān huíqu.
+**Dịch:** Chân răng không sao. Cái bên trái gãy, tủy lộ ra một chút. Cái bên phải bị va, hơi lung lay. Mảnh răng của tôi có lẽ dán lại được.
