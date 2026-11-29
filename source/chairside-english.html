@@ -329,8 +329,13 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .notes .nmine{width:100%;min-height:88px;resize:vertical;font:14px/1.5 var(--read);padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
 .notes .nmine:focus{outline:2px solid var(--accent);outline-offset:1px}
 .notes .nvoc{display:flex;flex-direction:column;border-top:1px solid var(--line)}
-.notes .nv{display:grid;grid-template-columns:minmax(3.2em,auto) minmax(0,1fr);column-gap:10px;padding:7px 6px;border-bottom:1px solid var(--line);cursor:pointer}
+.notes .nv{position:relative;padding-right:26px!important;display:grid;grid-template-columns:minmax(3.2em,auto) minmax(0,1fr);column-gap:10px;padding:7px 6px;border-bottom:1px solid var(--line);cursor:pointer}
 .notes .nv:hover{background:var(--paper)}
+.notes .nv .vx{position:absolute;right:2px;top:6px;width:22px;height:22px;border:0;border-radius:6px;background:none;color:var(--muted);font:16px/1 var(--display);cursor:pointer;opacity:.45}
+.notes .nv:hover .vx{opacity:1}
+.notes .nv .vx:hover{background:var(--line);color:var(--ink)}
+.notes .nv.known{opacity:.5}
+.notes h4 .nshow{margin-left:auto;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;font:500 11px var(--display);letter-spacing:0;text-transform:none;padding:2px 8px;cursor:pointer}
 .notes .nv .vw{grid-row:1/span 2;font:600 18px/1.3 var(--cjk);color:var(--ink)}
 .notes .nv .vr{font:500 13px/1.3 var(--read);color:var(--muted)}
 .notes .nv .vm{font:13px/1.4 var(--display);color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -858,7 +863,7 @@ const Book = (() => {
           <button id="bbRate" class="lx rate" title="Reading speed">${(P.rate || 1)}×</button>
         </div>
         <select id="bbEd" aria-label="Edition">${EDITIONS().map(([k, n]) => `<option value="${k}"${P.ed === k ? " selected" : ""}>${esc(n)}</option>`).join("")}</select>
-        <div class="zoom"><button id="bbZout" class="ic" title="Zoom out (Ctrl −)" aria-label="Zoom out">−</button><button id="bbZfit" class="zpct" title="Fit the page to the window (Ctrl 0)">Fit</button><button id="bbZin" class="ic" title="Zoom in (Ctrl +)" aria-label="Zoom in">+</button></div>
+        <div class="zoom"><button id="bbZout" class="ic" title="Zoom out (Ctrl −)" aria-label="Zoom out">−</button><button id="bbZfit" class="zpct" title="Fit the page to the window (Ctrl 0)">100%</button><button id="bbZin" class="ic" title="Zoom in (Ctrl +)" aria-label="Zoom in">+</button></div>
         <button id="bbNotesBtn" class="ic" aria-pressed="false" title="Study notes: words and grammar (N)" aria-label="Study notes"><b style="font:700 14px var(--book)">Aa</b></button>
         <button id="bbMark" class="ic" aria-pressed="false" title="Bookmark this page (B)" aria-label="Bookmark">${ICON.mark}</button>
         <div class="more"><button id="bbMore" class="ic" aria-haspopup="true" aria-expanded="false" aria-label="More">${ICON.dots}</button>
@@ -1417,6 +1422,9 @@ const Book = (() => {
   const TONEC = [["āēīōūǖĀĒĪŌŪǕ", 1], ["áéíóúǘÁÉÍÓÚǗ", 2], ["ǎěǐǒǔǚǍĚǏǑǓǙ", 3], ["àèìòùǜÀÈÌÒÙǛ", 4]];
   const toneOf = syl => { for (const [set, t] of TONEC) for (const ch of syl) if (set.includes(ch)) return t; return 5; };
   const pyHTML = p => p.split(/\s+/).map(x => `<span class="t${toneOf(x)}">${esc(x)}</span>`).join(" ");
+  const vHidden = lang => { try { return new Set((JSON.parse(localStorage.getItem("chairside.vhide") || "{}"))[lang] || []); } catch(e){ return new Set(); } };
+  function setHidden(lang, w, on){ let all = {}; try { all = JSON.parse(localStorage.getItem("chairside.vhide") || "{}"); } catch(e){} const set = new Set(all[lang] || []); if (on) set.add(w); else set.delete(w); all[lang] = [...set]; try { localStorage.setItem("chairside.vhide", JSON.stringify(all)); } catch(e){ toast("Couldn't save that in this browser."); } }
+  let showHidden = false;
   function vocabOf(text, lang){
     const V = window.CHAIRSIDE_VOCAB; if (!V || !V[lang]) return [];
     const out = [], seen = new Set();
@@ -1450,8 +1458,9 @@ const Book = (() => {
       h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`; }
     else h += `<p class="nhint">Click a line on the page to see just its words. Point at a word to see it on the page.</p>`;
     const vl = ed.lang === "zh" || ed.lang === "ko" ? vocabOf(trTextOf(line ? [line] : pageLines(), ed), ed.lang) : [];
+    const hid = ed.lang ? vHidden(ed.lang) : new Set(), nHid = vl.filter(v => hid.has(v.w)).length, shown = vl.filter(v => showHidden || !hid.has(v.w));
     if (vl.length){
-      h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${vl.length}</i></h4><div class="nvoc" lang="${esc(ed.lang)}">` + vl.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); return `<div class="nv" data-hit="${notesHits.length - 1}"><span class="vw">${esc(v.w)}</span><span class="vr">${ed.lang === "zh" ? pyHTML(v.r) : esc(v.r.trim())}</span><span class="vm" title="${esc(v.m)}">${esc(v.m)}</span></div>`; }).join("") + `</div>`;
+      h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${shown.length - (showHidden ? nHid : 0)}</i>${nHid ? `<button class="nshow" data-vshow>${showHidden ? "Hide known" : `+${nHid} known`}</button>` : ""}</h4><div class="nvoc" lang="${esc(ed.lang)}">` + shown.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); return `<div class="nv${hid.has(v.w) ? " known" : ""}" data-hit="${notesHits.length - 1}"><button class="vx" data-vx="${esc(v.w)}" title="${hid.has(v.w) ? "Put back in the list" : "I know this word: remove it from the list"}" aria-label="${hid.has(v.w) ? "Put back" : "Remove"}">${hid.has(v.w) ? "↺" : "×"}</button><span class="vw">${esc(v.w)}</span><span class="vr">${ed.lang === "zh" ? pyHTML(v.r) : esc(v.r.trim())}</span><span class="vm" title="${esc(v.m)}">${esc(v.m)}</span></div>`; }).join("") + `</div>`;
     }
     h += `<h4>Key phrases <i>${A.words.length}</i></h4>`;
     if (A.words.length) h += A.words.map(w => { notesHits.push(w.re); return `<div class="nw" data-hit="${notesHits.length - 1}"><b>${esc(w.g.term)}</b>${w.g.mean ? `<span class="nm" lang="${esc(ed.lang)}">${esc(w.g.mean)}</span>` : ""}<i>${esc(w.g.ex)}</i></div>`; }).join("");
@@ -1471,10 +1480,12 @@ const Book = (() => {
   }
 
   /* ---- zoom, like a PDF viewer ---- */
-  function syncZoom(){ if (!bar) return; const z = bar.querySelector("#bbZfit"); if (z) z.textContent = Z > 0.99 && Z < 1.01 ? "Fit" : Math.round(K / (fitK || 1) * 100) + "%"; const o = bar.querySelector("#bbZout"), i = bar.querySelector("#bbZin"); if (o) o.disabled = Z <= 0.6; if (i) i.disabled = Z >= 3.5; }
+  const ZSTEPS = [0.5, 0.67, 0.75, 0.8, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2, 2.5, 3];
+  const zStep = d => { const i = ZSTEPS.findIndex(x => x >= Z - 0.001); let j; if (d > 0) j = ZSTEPS.findIndex(x => x > Z + 0.001); else { j = -1; for (let k = ZSTEPS.length - 1; k >= 0; k--) if (ZSTEPS[k] < Z - 0.001){ j = k; break; } } return j < 0 ? Z : ZSTEPS[j]; };
+  function syncZoom(){ if (!bar) return; const z = bar.querySelector("#bbZfit"); if (z){ z.textContent = Math.round(Z * 100) + "%"; z.title = Z === 1 ? "100% fits the page to the window" : "Back to 100% (fits the window)"; } const o = bar.querySelector("#bbZout"), i = bar.querySelector("#bbZin"); if (o) o.disabled = Z <= ZSTEPS[0]; if (i) i.disabled = Z >= ZSTEPS[ZSTEPS.length - 1]; }
   function zoomTo(z, cx, cy){
     if (!isMounted()) return;
-    z = Math.max(0.6, Math.min(3.5, z)); if (Math.abs(z - 1) < 0.04) z = 1;
+    z = Math.max(ZSTEPS[0], Math.min(ZSTEPS[ZSTEPS.length - 1], z)); if (Math.abs(z - 1) < 0.03) z = 1;
     if (Math.abs(z - Z) < 0.001) return;
     const r = desk.getBoundingClientRect(), px = cx != null ? cx - r.left : r.width / 2, py = cy != null ? cy - r.top : r.height / 2;
     const fx = (desk.scrollLeft + px) / Math.max(1, desk.scrollWidth), fy = (desk.scrollTop + py) / Math.max(1, desk.scrollHeight);
@@ -1712,8 +1723,8 @@ const Book = (() => {
       if (b.closest(".menu")) bar.querySelector("#bbMenu").hidden = true;
       if (b.id === "bbToc"){ toggleDrawer(); return; }
       if (b.id === "bbNotesBtn"){ toggleNotes(); return; }
-      if (b.id === "bbZin"){ zoomTo(Z * 1.25); return; }
-      if (b.id === "bbZout"){ zoomTo(Z / 1.25); return; }
+      if (b.id === "bbZin"){ zoomTo(zStep(1)); return; }
+      if (b.id === "bbZout"){ zoomTo(zStep(-1)); return; }
       if (b.id === "bbZfit"){ zoomTo(1); return; }
       switch (b.id){
         case "bbPrev": prev(); break;
@@ -1732,7 +1743,9 @@ const Book = (() => {
     });
     const ne0 = container.querySelector("#bbNotes");
     wireNotesDrag(ne0);
-    ne0.addEventListener("click", e => { if (e.target.closest("[data-nx]")){ toggleNotes(false); return; } if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
+    ne0.addEventListener("click", e => { if (e.target.closest("[data-nx]")){ toggleNotes(false); return; }
+      const vx = e.target.closest("[data-vx]"); if (vx){ const lang = edition().lang; const w = vx.dataset.vx; const known = vHidden(lang).has(w); setHidden(lang, w, !known); const sc = ne0.scrollTop; renderNotes(); ne0.scrollTop = sc; return; }
+      if (e.target.closest("[data-vshow]")){ showHidden = !showHidden; renderNotes(); return; } if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
     ne0.addEventListener("input", e => { const ta = e.target.closest(".nmine"); if (ta && ta.dataset.nk) saveNote(ta.dataset.nk, ta.value); });
     ne0.addEventListener("keydown", e => { if (e.target.closest(".nmine")) e.stopPropagation(); });
     ne0.addEventListener("mouseover", e => { const it = e.target.closest("[data-hit]"); if (it) markIn(notesHits[+it.dataset.hit]); });
@@ -1755,7 +1768,7 @@ const Book = (() => {
   }
   document.addEventListener("keydown", e => {
     if (S.view !== "book" || !isMounted() || e.target.closest("input,textarea,select")) return;
-    if ((e.ctrlKey || e.metaKey) && ["=", "+", "-", "0"].includes(e.key)){ e.preventDefault(); if (e.key === "0") zoomTo(1); else zoomTo(e.key === "-" ? Z / 1.25 : Z * 1.25); return; }
+    if ((e.ctrlKey || e.metaKey) && ["=", "+", "-", "0"].includes(e.key)){ e.preventDefault(); if (e.key === "0") zoomTo(1); else zoomTo(zStep(e.key === "-" ? -1 : 1)); return; }
     if (["ArrowRight","PageDown"].includes(e.key) || (e.key === " " && !e.target.closest("button"))){ e.preventDefault(); next(); }
     else if (["ArrowLeft","PageUp"].includes(e.key)){ e.preventDefault(); prev(); }
     else if (e.key === "Home" && opened){ e.preventDefault(); turnTo(findAnchor("toc"), true); }
