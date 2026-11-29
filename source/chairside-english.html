@@ -576,6 +576,26 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
   .toc-row .ctl{justify-content:flex-start}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}
+/* ---- toolbar and panel polish: one height, one radius, even insets ---- */
+.bb{gap:8px;padding:8px 10px}
+.bb button,.bb select{height:36px;min-height:36px;border-radius:10px}
+.bb select{appearance:none;-webkit-appearance:none;padding:0 34px 0 12px;border:1px solid var(--line);background:var(--card) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%237A8A8E' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat right 12px center/12px 12px;color:var(--ink);font:500 13px var(--display);line-height:34px;cursor:pointer}
+.bb .listen{padding:0;gap:4px;background:none}
+.bb #bbRead{height:36px;padding:0 16px 0 14px}
+.bb .zoom{height:36px;border-radius:10px}
+.bb .zoom button{height:34px;min-height:34px;border-radius:0}
+.bb .more .menu button{height:auto;min-height:34px}
+.notes{padding:0 12px 12px}
+.notes .nh{padding:16px 0 12px;margin:0 0 12px}
+.notes .nh button{width:28px;height:28px;padding:0;display:grid;place-items:center;border-radius:8px;font-size:20px}
+.notes .nh button:hover{background:var(--paper);color:var(--ink)}
+.notes .nv{padding:10px 44px 10px 10px!important;column-gap:12px;border-radius:0}
+.notes .nv .vx{top:10px;right:10px;width:24px;height:24px;padding:0;display:grid;place-items:center;font:18px/1 var(--display);border-radius:6px}
+.notes h4{align-items:center;min-height:28px;margin:16px 0 8px}
+.notes h4 .nshow{height:24px;display:inline-flex;align-items:center}
+.notes .ntools{gap:4px;margin:0 0 8px}
+.notes .ntools button{width:32px;height:32px;padding:0;display:grid;place-items:center}
+
 </style>
 
 <header class="bar"><div class="wrap">
