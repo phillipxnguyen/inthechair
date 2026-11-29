@@ -1529,7 +1529,7 @@ const Book = (() => {
     const vl2 = vl;
     const nHid = vl2.filter(v => !v.mine && hid.has(v.w)).length, shown = vl2.filter(v => v.mine || showHidden || !hid.has(v.w));
     if (vl2.length){
-      h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${shown.length - (showHidden ? nHid : 0)}</i>${nHid ? `<button class="nshow" data-vshow>${showHidden ? "Hide known" : `+${nHid} known`}</button>` : ""}</h4><div class="nvoc" lang="${esc(ed.lang)}">` + shown.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); return `<div class="nv${!v.mine && hid.has(v.w) ? " known" : ""}${v.mine ? " mine" : ""}" data-hit="${notesHits.length - 1}">${v.mine ? `<button class="vx" data-vdel="${esc(v.w)}" title="Delete your word" aria-label="Delete">×</button>` : `<button class="vx" data-vx="${esc(v.w)}" title="${hid.has(v.w) ? "Put back in the list" : "I know this word: remove it from the list"}" aria-label="${hid.has(v.w) ? "Put back" : "Remove"}">${hid.has(v.w) ? "↺" : "×"}</button>`}<span class="vw">${esc(v.w)}</span><span class="vr">${ed.lang === "zh" && v.r ? pyHTML(v.r) : esc(String(v.r || "").trim())}${v.mine ? `<em class="vmine">mine</em>` : ""}</span><span class="vm" title="${esc(v.m)}">${esc(v.m)}</span></div>`; }).join("") + `</div>`;
+      h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${shown.length - (showHidden ? nHid : 0)}</i>${nHid ? `<button class="nshow" data-vshow>${showHidden ? "Hide known" : `+${nHid} known`}</button>` : ""}</h4><div class="nvoc" lang="${esc(ed.lang)}">` + shown.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); return `<div class="nv${!v.mine && hid.has(v.w) ? " known" : ""}${v.mine ? " mine" : ""}" data-hit="${notesHits.length - 1}">${v.mine ? `<button class="vx" data-vdel="${esc(v.w)}" title="Delete your word" aria-label="Delete">×</button>` : `<button class="vx" data-vx="${esc(v.w)}" title="${hid.has(v.w) ? "Put back in the list (Delete)" : "I know this word: remove it (or point at it and press Delete)"}" aria-label="${hid.has(v.w) ? "Put back" : "Remove"}">${hid.has(v.w) ? "↺" : "×"}</button>`}<span class="vw">${esc(v.w)}</span><span class="vr">${ed.lang === "zh" && v.r ? pyHTML(v.r) : esc(String(v.r || "").trim())}${v.mine ? `<em class="vmine">mine</em>` : ""}</span><span class="vm" title="${esc(v.m)}">${esc(v.m)}</span></div>`; }).join("") + `</div>`;
     }
     h += `<h4>Key phrases <i>${A.words.length}</i></h4>`;
     if (A.words.length) h += A.words.map(w => { notesHits.push(w.re); return `<div class="nw" data-hit="${notesHits.length - 1}"><b>${esc(w.g.term)}</b>${w.g.mean ? `<span class="nm" lang="${esc(ed.lang)}">${esc(w.g.mean)}</span>` : ""}<i>${esc(w.g.ex)}</i></div>`; }).join("");
@@ -1827,6 +1827,16 @@ const Book = (() => {
     });
     ne0.addEventListener("mouseover", e => { const it = e.target.closest("[data-hit]"); if (it) markIn(notesHits[+it.dataset.hit]); });
     ne0.addEventListener("mouseleave", () => clearMarks());
+    let hoverNv = null;
+    ne0.addEventListener("mouseover", e => { hoverNv = e.target.closest(".nv"); });
+    ne0.addEventListener("mouseleave", () => { hoverNv = null; });
+    document.addEventListener("keydown", e => {
+      if ((e.key !== "Delete" && e.key !== "Backspace") || !hoverNv || !hoverNv.isConnected || ne0.hidden) return;
+      if (e.target.closest && e.target.closest("input,textarea,select,[contenteditable=true]")) return;
+      const x = hoverNv.querySelector("[data-vx]"); if (!x) return;
+      e.preventDefault(); const next = hoverNv.nextElementSibling; x.click();
+      requestAnimationFrame(() => { const rows = [...ne0.querySelectorAll(".nv")]; hoverNv = rows.find(r => r.matches(":hover")) || null; });
+    });
     container.querySelector("#bbDrawer").addEventListener("click", e => {
       const b = e.target.closest("button"); if (!b) return;
       if (b.dataset.dx){ toggleDrawer(false); return; }
