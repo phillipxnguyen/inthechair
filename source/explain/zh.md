@@ -4333,3 +4333,373 @@
 
 #### Nên nhớ
 - **我宁愿……也不想答应一个我做不到的事。** — không hứa điều ngoài thẩm quyền.
+
+## Chương 2 · Chảy máu nướu · Giai đoạn 1–6
+
+### 你好，我是汉娜·韦伯。我昨天在你们网站上提交了预约申请，但一直没人确认。
+**Pinyin:** Nǐ hǎo, wǒ shì Hànnà Wéibó. Wǒ zuótiān zài nǐmen wǎngzhàn shàng tíjiāo le yùyuē shēnqǐng, dàn yìzhí méi rén quèrèn.
+**Dịch:** Chào chị, tôi là Hannah Weber. Hôm qua tôi gửi yêu cầu đặt hẹn trên website của các chị, nhưng mãi chưa ai xác nhận.
+- **网站** (wǎngzhàn): website · **提交** (tíjiāo): gửi, nộp · **预约申请**: yêu cầu đặt hẹn
+- **一直没人……**: mãi không ai…
+
+### 真不好意思，韦伯女士。我找一下。找到了："洗牙，牙龈出血。"对吗？
+**Pinyin:** Zhēn bù hǎoyìsi, Wéibó nǚshì. Wǒ zhǎo yíxià. Zhǎo dào le: "Xǐ yá, yáyín chūxiě." Duì ma?
+**Dịch:** Thật xin lỗi chị Weber. Để tôi tìm. Thấy rồi: "Lấy cao răng, chảy máu nướu." Đúng không ạ?
+- **洗牙** (xǐ yá): lấy cao răng, cạo vôi · **牙龈出血** (yáyín chūxiě): chảy máu nướu
+
+### 对。我就想洗个普通的牙。刷牙的时候牙龈会出一点血。好久没看牙医了。
+**Pinyin:** Duì. Wǒ jiù xiǎng xǐ ge pǔtōng de yá. Shuāyá de shíhou yáyín huì chū yìdiǎn xiě. Hǎo jiǔ méi kàn yáyī le.
+**Dịch:** Đúng. Tôi chỉ muốn lấy cao răng bình thường. Lúc đánh răng nướu chảy chút máu. Lâu lắm rồi tôi chưa đi nha sĩ.
+- **普通** (pǔtōng): thông thường · **出血** (chū xiě): chảy máu · **好久没……了**: lâu lắm rồi không…
+
+### 好的。"好久"大概是多久？
+**Pinyin:** Hǎo de. "Hǎo jiǔ" dàgài shì duō jiǔ?
+**Dịch:** Vâng. "Lâu lắm" là khoảng bao lâu ạ?
+
+### 四年？可能还要久一点。工作实在太忙了。
+**Pinyin:** Sì nián? Kěnéng hái yào jiǔ yìdiǎn. Gōngzuò shízài tài máng le.
+**Dịch:** Bốn năm? Có thể còn lâu hơn chút. Công việc thật sự bận quá.
+- **实在** (shízài): thật sự
+
+### 这很常见，别担心。因为已经好几年了，您又提到出血，我建议先请帕特尔医生做个全面检查，而不是直接洗牙。她会仔细看看您的牙龈，需要的话拍个X光。洗牙可以当天做，也可以紧接着做，看她检查的结果。
+**Pinyin:** Zhè hěn chángjiàn, bié dānxīn. Yīnwèi yǐjīng hǎo jǐ nián le, nín yòu tí dào chūxiě, wǒ jiànyì xiān qǐng Pàtè'ěr yīshēng zuò ge quánmiàn jiǎnchá, ér bú shì zhíjiē xǐ yá. Tā huì zǐxì kànkan nín de yáyín, xūyào de huà pāi ge X guāng. Xǐ yá kěyǐ dàngtiān zuò, yě kěyǐ jǐn jiēzhe zuò, kàn tā jiǎnchá de jiéguǒ.
+**Dịch:** Chuyện này rất thường gặp, chị đừng lo. Vì đã mấy năm rồi, chị lại nhắc đến chảy máu, tôi đề nghị trước tiên mời bác sĩ Patel khám tổng quát, chứ không lấy cao răng ngay. Bác sĩ sẽ xem kỹ nướu của chị, cần thì chụp X-quang. Lấy cao răng có thể làm ngay hôm đó, hoặc làm ngay sau đó, tùy kết quả khám.
+- **好几年** (hǎo jǐ nián): mấy năm liền · **又** (yòu): lại còn · **全面检查** (quánmiàn jiǎnchá): khám tổng quát
+- **当天** (dàngtiān): ngay hôm đó · **紧接着** (jǐn jiēzhe): ngay sau đó · **看……**: tùy vào…
+
+### 这是不是变着法子让我多花钱？
+**Pinyin:** Zhè shì bu shì biànzhe fǎzi ràng wǒ duō huā qián?
+**Dịch:** Có phải đây là bày cách để tôi tốn thêm tiền không?
+- **变着法子** (biànzhe fǎzi): nghĩ đủ cách, bày trò
+
+### 我理解您为什么这么问。其实是为了用对的方式清洁。如果牙龈需要的不只是普通洗牙，先随便洗一次，可能等于花两次钱。您的保险检查是全额报销的，所以第一次来应该不用额外花钱。
+**Pinyin:** Wǒ lǐjiě nín wèishénme zhème wèn. Qíshí shì wèile yòng duì de fāngshì qīngjié. Rúguǒ yáyín xūyào de bù zhǐshì pǔtōng xǐ yá, xiān suíbiàn xǐ yí cì, kěnéng děngyú huā liǎng cì qián. Nín de bǎoxiǎn jiǎnchá shì quán'é bàoxiāo de, suǒyǐ dì yī cì lái yīnggāi bú yòng éwài huā qián.
+**Dịch:** Tôi hiểu vì sao chị hỏi vậy. Thật ra là để làm sạch đúng cách. Nếu nướu cần nhiều hơn lấy cao răng thông thường, mà làm qua loa một lần trước thì có thể bằng tốn tiền hai lần. Bảo hiểm của chị chi trả toàn bộ phần khám, nên lần đầu đến chắc không phải tốn thêm.
+- **用对的方式**: theo đúng cách · **随便** (suíbiàn): qua loa · **等于** (děngyú): tương đương
+- **全额报销** (quán'é bàoxiāo): chi trả toàn bộ · **额外** (éwài): thêm
+
+#### Nên nhớ
+- **先随便洗一次，可能等于花两次钱。** — giải thích vì sao khám trước khi lấy cao răng.
+
+### 行吧。不过我只能早上来，九点以前。
+**Pinyin:** Xíng ba. Búguò wǒ zhǐ néng zǎoshang lái, jiǔ diǎn yǐqián.
+**Dịch:** Được thôi. Nhưng tôi chỉ đến được buổi sáng, trước chín giờ.
+
+### 我们周二和周四七点半就开门。周四早上7点45分有空。
+**Pinyin:** Wǒmen zhōu'èr hé zhōusì qī diǎn bàn jiù kāimén. Zhōusì zǎoshang qī diǎn sìshíwǔ fēn yǒu kòng.
+**Dịch:** Thứ Ba và thứ Năm chúng tôi mở cửa từ 7 rưỡi. Sáng thứ Năm 7 giờ 45 còn trống.
+- **开门** (kāimén): mở cửa · **就** (jiù): đã (sớm)
+
+### 约好了。有个问题我每个人都会问：您有没有在吃抗凝血的药，比如阿司匹林或华法林？
+**Pinyin:** Yuē hǎo le. Yǒu ge wèntí wǒ měi ge rén dōu huì wèn: nín yǒu méiyǒu zài chī kàngníngxuè de yào, bǐrú āsīpǐlín huò huáfǎlín?
+**Dịch:** Đặt xong rồi. Có một câu tôi hỏi tất cả mọi người: chị có đang uống thuốc chống đông máu không, ví dụ aspirin hoặc warfarin?
+- **抗凝血** (kàngníngxuè): chống đông máu · **阿司匹林** (āsīpǐlín): aspirin · **华法林** (huáfǎlín): warfarin
+
+#### Nên nhớ
+- **有个问题我每个人都会问：……** — đặt câu hỏi nhạy cảm như thủ tục chung.
+
+### 没有。吃二甲双胍，还有一种降胆固醇的药。
+**Pinyin:** Méiyǒu. Chī èrjiǎshuāngguā, hái yǒu yì zhǒng jiàng dǎngùchún de yào.
+**Dịch:** Không. Tôi uống metformin, với một loại thuốc hạ cholesterol.
+- **二甲双胍** (èrjiǎshuāngguā): metformin · **降胆固醇** (jiàng dǎngùchún): hạ cholesterol
+
+### 谢谢。麻烦您带上用药清单，如果有最近的验血结果也带来。有糖尿病的话这个特别有用。
+**Pinyin:** Xièxie. Máfan nín dài shàng yòngyào qīngdān, rúguǒ yǒu zuìjìn de yànxuè jiéguǒ yě dài lái. Yǒu tángniàobìng de huà zhège tèbié yǒuyòng.
+**Dịch:** Cảm ơn. Phiền chị mang theo danh sách thuốc, nếu có kết quả xét nghiệm máu gần đây cũng mang theo. Có tiểu đường thì cái này đặc biệt hữu ích.
+- **用药清单** (yòngyào qīngdān): danh sách thuốc · **验血** (yànxuè): xét nghiệm máu
+
+### 我的糖尿病跟牙医有什么关系？
+**Pinyin:** Wǒ de tángniàobìng gēn yáyī yǒu shénme guānxi?
+**Dịch:** Bệnh tiểu đường của tôi thì liên quan gì đến nha sĩ?
+- **A 跟 B 有什么关系？**: A liên quan gì đến B?
+
+### 其实对牙龈影响挺大的。这个帕特尔医生能解释得比我清楚多了。
+**Pinyin:** Qíshí duì yáyín yǐngxiǎng tǐng dà de. Zhège Pàtè'ěr yīshēng néng jiěshì de bǐ wǒ qīngchu duō le.
+**Dịch:** Thật ra ảnh hưởng đến nướu khá lớn. Cái này bác sĩ Patel giải thích rõ hơn tôi nhiều.
+- **对……影响挺大**: ảnh hưởng đến… khá lớn · **V + 得比我 + tính từ + 多了**: … hơn tôi nhiều
+
+### 早上好！您就是韦伯女士吧。您可真准时。
+**Pinyin:** Zǎoshang hǎo! Nín jiù shì Wéibó nǚshì ba. Nín kě zhēn zhǔnshí.
+**Dịch:** Chào buổi sáng! Chị là chị Weber phải không. Chị đúng giờ thật đấy.
+- **准时** (zhǔnshí): đúng giờ · **可真** (kě zhēn): quả thật
+
+### 德国人嘛，天生的。
+**Pinyin:** Déguórén ma, tiānshēng de.
+**Dịch:** Người Đức mà, bẩm sinh rồi.
+- **嘛** (ma): mà (hiển nhiên) · **天生** (tiānshēng): bẩm sinh
+
+### 哈！这是您的表格。验血结果带来了吗？
+**Pinyin:** Hā! Zhè shì nín de biǎogé. Yànxuè jiéguǒ dài lái le ma?
+**Dịch:** Ha! Đây là mẫu đơn của chị. Chị có mang kết quả xét nghiệm máu không?
+
+### 我手机上有医生应用里的截图。糖化血红蛋白7.8。是这个吗？
+**Pinyin:** Wǒ shǒujī shàng yǒu yīshēng yìngyòng lǐ de jiétú. Tánghuà xuèhóng dànbái qī diǎn bā. Shì zhège ma?
+**Dịch:** Trong điện thoại tôi có ảnh chụp màn hình từ ứng dụng của bác sĩ. HbA1c 7,8. Có phải cái này không?
+- **应用** (yìngyòng): ứng dụng · **截图** (jiétú): ảnh chụp màn hình
+- **糖化血红蛋白** (tánghuà xuèhóng dànbái): HbA1c
+
+### 就是这个。我记下来。表格上还有一个关于吸烟的问题，请如实填写。内容是保密的，而且对怎么治疗您的牙龈影响很大。
+**Pinyin:** Jiù shì zhège. Wǒ jì xiàlai. Biǎogé shàng hái yǒu yí ge guānyú xīyān de wèntí, qǐng rúshí tiánxiě. Nèiróng shì bǎomì de, érqiě duì zěnme zhìliáo nín de yáyín yǐngxiǎng hěn dà.
+**Dịch:** Chính là cái này. Tôi ghi lại. Trên mẫu còn một câu hỏi về hút thuốc, xin điền trung thực. Nội dung được bảo mật, hơn nữa ảnh hưởng lớn đến cách điều trị nướu của chị.
+- **吸烟** (xīyān): hút thuốc · **如实** (rúshí): đúng sự thật · **填写** (tiánxiě): điền · **保密** (bǎomì): bảo mật
+
+#### Nên nhớ
+- **请如实填写。内容是保密的。** — khuyến khích bệnh nhân khai thật.
+
+### 大家都要问吸烟的事。
+**Pinyin:** Dàjiā dōu yào wèn xīyān de shì.
+**Dịch:** Ai cũng hỏi chuyện hút thuốc.
+
+### 是的。这不是在评判您，而是会影响医生看到的情况和她的建议。
+**Pinyin:** Shì de. Zhè bú shì zài píngpàn nín, ér shì huì yǐngxiǎng yīshēng kàn dào de qíngkuàng hé tā de jiànyì.
+**Dịch:** Đúng vậy. Đây không phải phán xét chị, mà vì nó ảnh hưởng đến những gì bác sĩ thấy và lời khuyên của bác sĩ.
+- **不是……而是……**: không phải… mà là…
+
+### 好吧。一天大概十支。我写上。
+**Pinyin:** Hǎo ba. Yì tiān dàgài shí zhī. Wǒ xiě shàng.
+**Dịch:** Thôi được. Mỗi ngày khoảng mười điếu. Tôi ghi vào.
+- **支** (zhī): lượng từ cho điếu thuốc
+
+### 谢谢。保险卡呢？您在里面看诊的时候，我帮您查一下牙周治疗的报销。
+**Pinyin:** Xièxie. Bǎoxiǎnkǎ ne? Nín zài lǐmiàn kànzhěn de shíhou, wǒ bāng nín chá yíxià yázhōu zhìliáo de bàoxiāo.
+**Dịch:** Cảm ơn. Còn thẻ bảo hiểm? Trong lúc chị vào khám, tôi kiểm tra giúp chị phần chi trả điều trị nha chu.
+- **看诊** (kànzhěn): khám bệnh · **牙周治疗** (yázhōu zhìliáo): điều trị nha chu
+
+### 就是牙龈的治疗。不同保险公司分类不一样，我宁愿现在查清楚，也不想以后让您吃惊。
+**Pinyin:** Jiù shì yáyín de zhìliáo. Bù tóng bǎoxiǎn gōngsī fēnlèi bù yíyàng, wǒ nìngyuàn xiànzài chá qīngchu, yě bù xiǎng yǐhòu ràng nín chījīng.
+**Dịch:** Tức là điều trị nướu. Mỗi công ty bảo hiểm phân loại khác nhau, tôi thà kiểm tra rõ bây giờ, còn hơn sau này làm chị bất ngờ.
+- **查清楚** (chá qīngchu): kiểm tra rõ · **吃惊** (chījīng): giật mình, bất ngờ
+
+### 早上好。希望能快一点。我九点半有个会。
+**Pinyin:** Zǎoshang hǎo. Xīwàng néng kuài yìdiǎn. Wǒ jiǔ diǎn bàn yǒu ge huì.
+**Dịch:** Chào buổi sáng. Mong là nhanh một chút. Chín rưỡi tôi có cuộc họp.
+
+### 明白。我会准时。如果今天做不完，我会告诉您哪些是必须的，哪些可以等。我们先从您的健康状况说起。您写了2型糖尿病，是多久前确诊的？
+**Pinyin:** Míngbai. Wǒ huì zhǔnshí. Rúguǒ jīntiān zuò bu wán, wǒ huì gàosu nín nǎxiē shì bìxū de, nǎxiē kěyǐ děng. Wǒmen xiān cóng nín de jiànkāng zhuàngkuàng shuō qǐ. Nín xiě le èr xíng tángniàobìng, shì duō jiǔ qián quèzhěn de?
+**Dịch:** Hiểu rồi. Tôi sẽ đúng giờ. Nếu hôm nay làm không xong, tôi sẽ cho chị biết việc nào bắt buộc, việc nào có thể đợi. Mình bắt đầu từ tình trạng sức khỏe của chị. Chị ghi tiểu đường type 2, được chẩn đoán bao lâu rồi?
+- **做不完**: làm không xong · **哪些……哪些……**: những gì… những gì…
+- **从……说起**: bắt đầu nói từ… · **健康状况** (jiànkāng zhuàngkuàng): tình trạng sức khỏe
+- **2型糖尿病**: tiểu đường type 2 · **确诊** (quèzhěn): chẩn đoán xác định
+
+### 最近一次糖化血红蛋白是7.8。是在上升、下降，还是差不多？
+**Pinyin:** Zuìjìn yí cì tánghuà xuèhóng dànbái shì qī diǎn bā. Shì zài shàngshēng, xiàjiàng, háishi chàbuduō?
+**Dịch:** Lần gần nhất HbA1c là 7,8. Đang tăng, giảm, hay giữ nguyên?
+- **上升** (shàngshēng): tăng · **下降** (xiàjiàng): giảm
+
+### 有点上升。医生希望我降到七以下。我在努力。
+**Pinyin:** Yǒudiǎn shàngshēng. Yīshēng xīwàng wǒ jiàng dào qī yǐxià. Wǒ zài nǔlì.
+**Dịch:** Hơi tăng. Bác sĩ muốn tôi giảm xuống dưới 7. Tôi đang cố gắng.
+- **降到……以下**: giảm xuống dưới… · **努力** (nǔlì): cố gắng
+
+### 谢谢，这对我很有帮助。还有别的问题吗？比如心脏，或者肾脏、血压方面？
+**Pinyin:** Xièxie, zhè duì wǒ hěn yǒu bāngzhù. Hái yǒu bié de wèntí ma? Bǐrú xīnzàng, huòzhě shènzàng, xuèyā fāngmiàn?
+**Dịch:** Cảm ơn, điều này rất có ích cho tôi. Còn vấn đề sức khỏe nào khác không? Ví dụ về tim, thận, huyết áp?
+- **心脏** (xīnzàng): tim · **肾脏** (shènzàng): thận · **……方面**: về mặt…
+
+### 胆固醇高。就这些。
+**Pinyin:** Dǎngùchún gāo. Jiù zhèxiē.
+**Dịch:** Cholesterol cao. Chỉ vậy thôi.
+
+### 您还写了一天十支烟。抽了多久了？
+**Pinyin:** Nín hái xiě le yì tiān shí zhī yān. Chōu le duō jiǔ le?
+**Dịch:** Chị còn ghi mỗi ngày mười điếu. Hút bao lâu rồi?
+- **抽烟** (chōu yān): hút thuốc · **V + 了 + 多久了**: đã… bao lâu rồi
+
+### 从二十二岁开始。所以……二十五年了。请别给我上课。
+**Pinyin:** Cóng èrshí'èr suì kāishǐ. Suǒyǐ…… èrshíwǔ nián le. Qǐng bié gěi wǒ shàngkè.
+**Dịch:** Từ năm 22 tuổi. Vậy là… 25 năm rồi. Xin đừng giảng bài cho tôi.
+- **上课** (shàngkè): lên lớp, giảng bài (ở đây: giáo huấn)
+
+### 不上课，我保证。我只在和牙龈有关的时候提到吸烟，之后怎么做由您决定。您平时在家怎么护理牙齿？
+**Pinyin:** Bú shàngkè, wǒ bǎozhèng. Wǒ zhǐ zài hé yáyín yǒuguān de shíhou tí dào xīyān, zhīhòu zěnme zuò yóu nín juédìng. Nín píngshí zài jiā zěnme hùlǐ yáchǐ?
+**Dịch:** Không giảng bài, tôi hứa. Tôi chỉ nhắc đến hút thuốc khi liên quan đến nướu, sau đó làm gì do chị quyết định. Bình thường ở nhà chị chăm sóc răng thế nào?
+- **和……有关** (yǒuguān): liên quan đến… · **由您决定**: do chị quyết định · **护理** (hùlǐ): chăm sóc
+
+#### Nên nhớ
+- **不上课，我保证。……之后怎么做由您决定。** — nói về hút thuốc mà không giáo huấn.
+
+### 一天刷两次。认真刷。用硬毛牙刷，这样才刷得干净。
+**Pinyin:** Yì tiān shuā liǎng cì. Rènzhēn shuā. Yòng yìngmáo yáshuā, zhèyàng cái shuā de gānjìng.
+**Dịch:** Mỗi ngày chải hai lần. Chải kỹ. Dùng bàn chải lông cứng, như vậy mới chải sạch.
+- **硬毛牙刷** (yìngmáo yáshuā): bàn chải lông cứng · **这样才……**: như vậy mới… · **刷得干净**: chải sạch được
+
+### 牙缝呢？牙线、牙缝刷、冲牙器之类的？
+**Pinyin:** Yáfèng ne? Yáxiàn, yáfèngshuā, chōngyáqì zhī lèi de?
+**Dịch:** Còn kẽ răng thì sao? Chỉ nha khoa, bàn chải kẽ, máy tăm nước, những thứ như vậy?
+- **之类的** (zhī lèi de): những thứ như vậy
+
+### 不用。牙线一用牙龈就出血，所以我就不用了。
+**Pinyin:** Bú yòng. Yáxiàn yí yòng yáyín jiù chūxiě, suǒyǐ wǒ jiù bú yòng le.
+**Dịch:** Không dùng. Cứ dùng chỉ là nướu chảy máu, nên tôi thôi không dùng.
+- **一……就……**: hễ… là…
+
+### 这是我最常听到的话之一。我们待会儿再说这个，因为出血其实在告诉我们一些事情。
+**Pinyin:** Zhè shì wǒ zuì cháng tīng dào de huà zhī yī. Wǒmen dāi huìr zài shuō zhège, yīnwèi chūxiě qíshí zài gàosu wǒmen yìxiē shìqing.
+**Dịch:** Đây là một trong những câu tôi nghe nhiều nhất. Lát nữa mình nói về chuyện này, vì chảy máu thật ra đang cho chúng ta biết vài điều.
+- **最常听到的……之一**: một trong những… nghe nhiều nhất
+
+#### Nên nhớ
+- **出血其实在告诉我们一些事情。** — chảy máu là dấu hiệu viêm, không phải lý do bỏ chỉ.
+
+### 那是什么让您四年后决定现在来预约？
+**Pinyin:** Nà shì shénme ràng nín sì nián hòu juédìng xiànzài lái yùyuē?
+**Dịch:** Vậy điều gì khiến chị sau bốn năm quyết định bây giờ đến đặt hẹn?
+
+### 说实话，三件事。每次刷牙牙龈都出血。我伴侣说我口气……不太好。还有下面前面这颗牙，感觉有点松。这个让我有点害怕。
+**Pinyin:** Shuō shíhuà, sān jiàn shì. Měi cì shuāyá yáyín dōu chūxiě. Wǒ bànlǚ shuō wǒ kǒuqì…… bú tài hǎo. Hái yǒu xiàmiàn qiánmiàn zhè kē yá, gǎnjué yǒudiǎn sōng. Zhège ràng wǒ yǒudiǎn hàipà.
+**Dịch:** Nói thật là ba chuyện. Lần nào đánh răng nướu cũng chảy máu. Bạn đời tôi nói hơi thở của tôi… không được tốt lắm. Còn cái răng cửa dưới này, cảm thấy hơi lung lay. Cái này làm tôi hơi sợ.
+- **伴侣** (bànlǚ): bạn đời · **口气** (kǒuqì): hơi thở (口臭: hôi miệng) · **松** (sōng): lung lay · **害怕** (hàipà): sợ
+
+### 谢谢您把三件事都告诉我。牙齿松动是一个很好的就诊理由。我们来看看是怎么回事。
+**Pinyin:** Xièxie nín bǎ sān jiàn shì dōu gàosu wǒ. Yáchǐ sōngdòng shì yí ge hěn hǎo de jiùzhěn lǐyóu. Wǒmen lái kànkan shì zěnme huí shì.
+**Dịch:** Cảm ơn chị đã cho tôi biết cả ba chuyện. Răng lung lay là một lý do rất chính đáng để đi khám. Mình xem là chuyện gì nhé.
+- **松动** (sōngdòng): lung lay · **就诊理由** (jiùzhěn lǐyóu): lý do đi khám
+
+### 您最早是什么时候发现出血的？
+**Pinyin:** Nín zuì zǎo shì shénme shíhou fāxiàn chūxiě de?
+**Dịch:** Sớm nhất là khi nào chị phát hiện chảy máu?
+
+### 不知道。一年？是慢慢来的。我就想，嗯，谁的牙龈不出点血呢。
+**Pinyin:** Bù zhīdào. Yì nián? Shì mànmàn lái de. Wǒ jiù xiǎng, ńg, shéi de yáyín bù chū diǎn xiě ne.
+**Dịch:** Không biết. Một năm? Nó đến từ từ. Tôi cứ nghĩ, ừ, nướu ai mà chẳng chảy chút máu.
+- **慢慢来的**: đến từ từ · **谁……不……呢**: ai mà chẳng… (câu hỏi tu từ)
+
+### 是只有刷牙时出血，还是会自己出血？比如早上枕头上有血？
+**Pinyin:** Shì zhǐyǒu shuāyá shí chūxiě, háishi huì zìjǐ chūxiě? Bǐrú zǎoshang zhěntou shàng yǒu xiě?
+**Dịch:** Chỉ chảy máu khi đánh răng, hay tự chảy máu? Ví dụ sáng ra có máu trên gối?
+- **自己出血**: tự chảy máu (自发性出血) · **枕头** (zhěntou): gối
+
+### 只有刷牙时。有时候咬苹果也会。
+**Pinyin:** Zhǐyǒu shuāyá shí. Yǒu shíhou yǎo píngguǒ yě huì.
+**Dịch:** Chỉ khi đánh răng. Đôi khi cắn táo cũng bị.
+
+### 身上有没有莫名其妙的瘀青？流鼻血？伤口很久都止不住血？
+**Pinyin:** Shēnshang yǒu méiyǒu mòmíng qímiào de yūqīng? Liú bíxiě? Shāngkǒu hěn jiǔ dōu zhǐ bu zhù xiě?
+**Dịch:** Trên người có vết bầm không rõ lý do không? Chảy máu cam? Vết thương rất lâu vẫn không cầm máu?
+- **莫名其妙** (mòmíng qímiào): không rõ lý do · **瘀青** (yūqīng): vết bầm · **流鼻血** (liú bíxiě): chảy máu cam
+- **伤口** (shāngkǒu): vết thương · **止不住血**: không cầm được máu
+
+#### Nên nhớ
+- Ba câu hỏi sàng lọc rối loạn đông máu: **瘀青？流鼻血？伤口止不住血？**
+
+### 好。牙龈疼吗？
+**Pinyin:** Hǎo. Yáyín téng ma?
+**Dịch:** Được. Nướu có đau không?
+
+### 不算疼。有时候觉得肿胀、发软。早上嘴里有怪味。
+**Pinyin:** Bú suàn téng. Yǒu shíhou juéde zhǒngzhàng, fā ruǎn. Zǎoshang zuǐ lǐ yǒu guàiwèi.
+**Dịch:** Không hẳn là đau. Đôi khi thấy sưng, mềm nhũn. Buổi sáng trong miệng có mùi vị lạ.
+- **发软** (fā ruǎn): mềm nhũn
+
+### 那颗松的牙，您第一次注意到是什么时候？
+**Pinyin:** Nà kē sōng de yá, nín dì yī cì zhùyì dào shì shénme shíhou?
+**Dịch:** Cái răng lung lay đó, lần đầu chị để ý là khi nào?
+
+### 大概两个月前。我用舌头推，它会动。一点点。
+**Pinyin:** Dàgài liǎng ge yuè qián. Wǒ yòng shétou tuī, tā huì dòng. Yìdiǎndiǎn.
+**Dịch:** Khoảng hai tháng trước. Tôi dùng lưỡi đẩy thì nó động. Một chút xíu.
+- **推** (tuī): đẩy · **动** (dòng): động, lắc
+
+### 之后有变化吗？更松了、好一点了，还是差不多？
+**Pinyin:** Zhīhòu yǒu biànhuà ma? Gèng sōng le, hǎo yìdiǎn le, háishi chàbuduō?
+**Dịch:** Sau đó có thay đổi không? Lỏng hơn, đỡ hơn, hay vẫn vậy?
+
+### 我觉得差不多。不过我现在老是去试它，所以也说不准。
+**Pinyin:** Wǒ juéde chàbuduō. Búguò wǒ xiànzài lǎoshì qù shì tā, suǒyǐ yě shuō bu zhǔn.
+**Dịch:** Tôi thấy vẫn vậy. Nhưng giờ tôi cứ hay đi thử nó, nên cũng không chắc.
+- **老是** (lǎoshì): cứ hay · **试** (shì): thử · **说不准**: không chắc
+
+### 这很正常，人都这样。有没有发现牙齿之间出现缝隙，或者牙齿位置变了？
+**Pinyin:** Zhè hěn zhèngcháng, rén dōu zhèyàng. Yǒu méiyǒu fāxiàn yáchǐ zhījiān chūxiàn fèngxì, huòzhě yáchǐ wèizhì biàn le?
+**Dịch:** Bình thường thôi, ai cũng vậy. Chị có thấy giữa các răng xuất hiện khe hở, hoặc vị trí răng thay đổi không?
+- **缝隙** (fèngxì): khe hở · **位置变了**: vị trí thay đổi
+
+### 您这么一说，还真有。下面有一条以前没有的小缝。照片里牙齿看起来也变长了。我还以为只是年纪的关系。
+**Pinyin:** Nín zhème yì shuō, hái zhēn yǒu. Xiàmiàn yǒu yì tiáo yǐqián méiyǒu de xiǎo fèng. Zhàopiàn lǐ yáchǐ kàn qǐlai yě biàn cháng le. Wǒ hái yǐwéi zhǐshì niánjì de guānxi.
+**Dịch:** Bác sĩ nói vậy thì đúng là có thật. Dưới có một khe nhỏ trước đây không có. Trong ảnh răng trông cũng dài ra. Tôi còn tưởng chỉ là do tuổi tác.
+- **您这么一说**: bác sĩ nói vậy thì… · **变长了**: dài ra (tụt nướu)
+- **还以为** (hái yǐwéi): còn tưởng · **年纪** (niánjì): tuổi tác
+
+### 靠近牙龈的地方，碰到冷的会敏感吗？
+**Pinyin:** Kàojìn yáyín de dìfang, pèng dào lěng de huì mǐngǎn ma?
+**Dịch:** Chỗ gần nướu, gặp lạnh có ê buốt không?
+- **靠近** (kàojìn): gần · **敏感** (mǐngǎn): ê buốt
+
+### 有一点，上面的牙，喝冰水的时候。
+**Pinyin:** Yǒu yìdiǎn, shàngmiàn de yá, hē bīngshuǐ de shíhou.
+**Dịch:** Có chút, răng trên, lúc uống nước đá.
+
+### 好。最后一个问题。您的家人，父母或兄弟姐妹，有没有人牙齿松动或者很早就掉牙？
+**Pinyin:** Hǎo. Zuìhòu yí ge wèntí. Nín de jiārén, fùmǔ huò xiōngdì jiěmèi, yǒu méiyǒu rén yáchǐ sōngdòng huòzhě hěn zǎo jiù diào yá?
+**Dịch:** Được. Câu hỏi cuối. Người nhà của chị, bố mẹ hay anh chị em, có ai bị lung lay răng hoặc rụng răng rất sớm không?
+- **兄弟姐妹** (xiōngdì jiěmèi): anh chị em · **掉牙** (diào yá): rụng răng
+
+### 我父亲五十五岁就戴假牙了。我一直以为是因为他从来不看牙医。
+**Pinyin:** Wǒ fùqīn wǔshíwǔ suì jiù dài jiǎyá le. Wǒ yìzhí yǐwéi shì yīnwèi tā cónglái bú kàn yáyī.
+**Dịch:** Bố tôi 55 tuổi đã đeo răng giả. Tôi vẫn luôn nghĩ là vì ông không bao giờ đi nha sĩ.
+- **就……了**: đã… (sớm) · **一直以为**: vẫn luôn nghĩ · **从来不** (cónglái bù): chưa bao giờ
+
+### 可能有这方面的原因。牙周病也可能有家族倾向。知道这个很有用。
+**Pinyin:** Kěnéng yǒu zhè fāngmiàn de yuányīn. Yázhōubìng yě kěnéng yǒu jiāzú qīngxiàng. Zhīdào zhège hěn yǒuyòng.
+**Dịch:** Có thể có lý do đó. Bệnh nha chu cũng có thể có xu hướng di truyền trong gia đình. Biết điều này rất hữu ích.
+- **牙周病** (yázhōubìng): bệnh nha chu · **家族倾向** (jiāzú qīngxiàng): xu hướng gia đình
+
+### 好，我想做一次完整的牙龈检查，叫牙周检查记录。我用一根细细的、头是钝的小尺子，轻轻测量每颗牙和牙龈之间的空隙，每颗牙测六个点。一般不疼，但有些地方可能会有点酸，也可能出血。可以吗？
+**Pinyin:** Hǎo, wǒ xiǎng zuò yí cì wánzhěng de yáyín jiǎnchá, jiào yázhōu jiǎnchá jìlù. Wǒ yòng yì gēn xìxì de, tóu shì dùn de xiǎo chǐzi, qīngqīng cèliáng měi kē yá hé yáyín zhījiān de kòngxì, měi kē yá cè liù ge diǎn. Yìbān bù téng, dàn yǒuxiē dìfang kěnéng huì yǒudiǎn suān, yě kěnéng chūxiě. Kěyǐ ma?
+**Dịch:** Được, tôi muốn làm một lần khám nướu đầy đủ, gọi là ghi biểu đồ nha chu. Tôi dùng một cây thước nhỏ mảnh, đầu tù, đo nhẹ khe giữa từng răng và nướu, mỗi răng đo sáu điểm. Thường không đau, nhưng vài chỗ có thể hơi ê, cũng có thể chảy máu. Được không?
+- **完整** (wánzhěng): đầy đủ · **牙周检查记录**: biểu đồ nha chu (periodontal charting)
+- **钝** (dùn): tù · **尺子** (chǐzi): thước (牙周探针: cây đo túi nha chu) · **空隙** (kòngxì): khe
+
+#### Nên nhớ
+- **一般不疼，但有些地方可能会有点酸，也可能出血。** — báo trước cảm giác khi đo túi.
+
+### 每颗牙六个点？那……要量很多啊。
+**Pinyin:** Měi kē yá liù ge diǎn? Nà…… yào liáng hěn duō a.
+**Dịch:** Mỗi răng sáu điểm? Vậy… phải đo nhiều lắm nhỉ.
+
+### 大概170个数据。十分钟左右，能给我们一个基线，以后好对比。我们的洁牙师汤姆会在我报数的时候记录下来。
+**Pinyin:** Dàgài yìbǎi qīshí ge shùjù. Shí fēnzhōng zuǒyòu, néng gěi wǒmen yí ge jīxiàn, yǐhòu hǎo duìbǐ. Wǒmen de jiéyáshī Tāngmǔ huì zài wǒ bào shù de shíhou jìlù xiàlai.
+**Dịch:** Khoảng 170 số liệu. Khoảng mười phút, cho chúng ta một mức nền để sau này dễ so sánh. Chuyên viên vệ sinh răng Tom sẽ ghi lại khi tôi đọc số.
+- **数据** (shùjù): số liệu · **基线** (jīxiàn): mức nền (baseline) · **对比** (duìbǐ): so sánh
+- **洁牙师** (jiéyáshī): chuyên viên vệ sinh răng miệng · **报数** (bào shù): đọc số
+
+### 右上。3、2、3。4、3、5。5、4、6……
+**Pinyin:** Yòu shàng. Sān, èr, sān. Sì, sān, wǔ. Wǔ, sì, liù……
+**Dịch:** Hàm trên bên phải. 3, 2, 3. 4, 3, 5. 5, 4, 6…
+- Đọc số đo túi nha chu theo từng vị trí (mm)
+
+### *（一分钟后）* 6是不是不好？
+**Pinyin:** (Yì fēnzhōng hòu) Liù shì bu shì bù hǎo?
+**Dịch:** (Một phút sau) Số 6 có phải là không tốt không?
+
+### 最后我会全部解释给您听，我保证。现在有哪里酸就告诉我。
+**Pinyin:** Zuìhòu wǒ huì quánbù jiěshì gěi nín tīng, wǒ bǎozhèng. Xiànzài yǒu nǎlǐ suān jiù gàosu wǒ.
+**Dịch:** Cuối cùng tôi sẽ giải thích hết cho chị nghe, tôi hứa. Giờ chỗ nào ê thì báo tôi.
+- **解释给您听**: giải thích cho chị nghe
+
+### 还好。后面有点不舒服。
+**Pinyin:** Hái hǎo. Hòumiàn yǒudiǎn bù shūfu.
+**Dịch:** Cũng ổn. Phía sau hơi khó chịu.
+
+### 现在下前牙。6、5、7……这颗有点动。我用两个器械再确认一下。对，两颗下前牙都有轻微松动。
+**Pinyin:** Xiànzài xià qiányá. Liù, wǔ, qī…… zhè kē yǒudiǎn dòng. Wǒ yòng liǎng ge qìxiè zài quèrèn yíxià. Duì, liǎng kē xià qiányá dōu yǒu qīngwēi sōngdòng.
+**Dịch:** Giờ đến răng cửa dưới. 6, 5, 7… cái này hơi lung lay. Tôi dùng hai dụng cụ xác nhận lại. Đúng, hai răng cửa dưới đều lung lay nhẹ.
+- **轻微松动** (qīngwēi sōngdòng): lung lay nhẹ
+
+### 对，您说得没错。我还在检查后面磨牙牙根之间的地方。这里牙龈下面牙石挺多的。快好了。现在我想给后牙和下前牙拍几张X光。牙齿周围的骨头只有在X光上才看得到。
+**Pinyin:** Duì, nín shuō de méi cuò. Wǒ hái zài jiǎnchá hòumiàn móyá yágēn zhījiān de dìfang. Zhèlǐ yáyín xiàmiàn yáshí tǐng duō de. Kuài hǎo le. Xiànzài wǒ xiǎng gěi hòuyá hé xià qiányá pāi jǐ zhāng X guāng. Yáchǐ zhōuwéi de gǔtou zhǐyǒu zài X guāng shàng cái kàn de dào.
+**Dịch:** Đúng, chị nói không sai. Tôi còn đang kiểm tra vùng giữa các chân răng hàm phía sau. Chỗ này dưới nướu có khá nhiều cao răng. Sắp xong rồi. Giờ tôi muốn chụp vài phim X-quang cho răng sau và răng cửa dưới. Xương quanh răng chỉ thấy được trên X-quang.
+- **牙根之间** : giữa các chân răng (根分叉: chẽ chân răng) · **牙石** (yáshí): cao răng, vôi răng
+- **快好了**: sắp xong · **只有……才……**: chỉ… mới…
+
+### 要拍几张？
+**Pinyin:** Yào pāi jǐ zhāng?
+**Dịch:** Phải chụp mấy tấm?
+
+### 今天四张小的。剂量很低，大概相当于几天的自然本底辐射。
+**Pinyin:** Jīntiān sì zhāng xiǎo de. Jìliàng hěn dī, dàgài xiāngdāng yú jǐ tiān de zìrán běndǐ fúshè.
+**Dịch:** Hôm nay bốn tấm nhỏ. Liều rất thấp, khoảng tương đương bức xạ nền tự nhiên trong vài ngày.
+- **相当于** (xiāngdāng yú): tương đương với · **自然本底辐射** (zìrán běndǐ fúshè): bức xạ nền tự nhiên
+
+#### Nên nhớ
+- **大概相当于几天的自然本底辐射。** — so sánh giúp bệnh nhân hiểu liều X-quang thấp.
