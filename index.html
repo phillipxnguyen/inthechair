@@ -324,6 +324,32 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .tc.tu .t .place{width:1.4em;height:1.4em;flex:none;margin-right:.2em}
 .drawer .dpart{font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:12px 8px 4px}
 .drawer .ch .place{width:28px;height:28px}
+.notes{position:absolute;right:16px;top:20px;bottom:8px;z-index:12;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px -18px var(--shadow);overflow:auto;padding:0 16px 16px;font:14px/1.45 var(--display);color:var(--ink)}
+.notes:not(.docked){position:fixed;left:12px;right:12px;top:auto;bottom:150px;max-height:55vh;z-index:44}
+.notes .nh{position:sticky;top:0;background:var(--card);display:flex;align-items:center;gap:8px;padding:14px 0 10px;border-bottom:1px solid var(--line);margin-bottom:10px;z-index:1}
+.notes .nh b{font:600 17px var(--book);flex:1}
+.notes .nh span{font:500 11px var(--mono);color:var(--muted)}
+.notes .nh button{border:0;background:none;color:var(--muted);font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
+.notes h4{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px;display:flex;gap:6px}
+.notes h4 i{font-style:normal;color:var(--accent)}
+.notes .nhint,.notes .nnone{font-size:13px;color:var(--muted);margin:0 0 6px}
+.notes .nline{background:var(--accent-soft);border-radius:12px;padding:10px 12px;margin-bottom:6px}
+.notes .nline .nwho{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.notes .nline p{margin:0 0 6px;font:15px/1.45 var(--read)}
+.notes .nline .ntr{font:14px/1.5 var(--cjk);color:var(--muted)}
+.notes .nline button{border:0;background:none;color:var(--accent);font:500 12px var(--display);cursor:pointer;padding:0}
+.notes .nw,.notes .ng{padding:8px 10px;border-radius:10px;cursor:pointer;border:1px solid transparent}
+.notes .nw:hover,.notes .ng:hover{border-color:var(--line);background:var(--paper)}
+.notes .nw b{display:block;font:600 14px var(--read);color:#3D4E9A}
+.notes .nw .nm{display:block;font:14px/1.4 var(--cjk);color:var(--ink)}
+.notes .nw i{display:block;font:italic 13px/1.4 var(--read);color:var(--muted)}
+.notes .ng b{display:block;font:600 14px var(--display)}
+.notes .ng b i{font:500 11px var(--mono);color:var(--muted);font-style:normal}
+.notes .ng code{display:inline-block;font:500 12px var(--mono);background:var(--accent-soft);border-radius:6px;padding:1px 6px;margin:3px 0}
+.notes .ng p{margin:2px 0;font-size:13px;color:var(--ink)}
+.notes .ng q{display:block;font:italic 13px/1.4 var(--read);color:var(--muted);quotes:"“" "”"}
+mark.nmk{background:rgba(61,78,154,.2);color:inherit;border-radius:2px;box-shadow:0 0 0 1px rgba(61,78,154,.25)}
+.bk .nfocus{background:rgba(13,102,108,.07);border-radius:4px;box-shadow:0 0 0 4px rgba(13,102,108,.07)}
 .tp .lineup .avt{width:3.4em;height:3.4em}
 .tp .lineup{border-bottom:1.5px solid var(--pg-ink);gap:0!important}
 .ab .cast{grid-template-columns:auto auto 1fr;align-items:center;gap:.35em .6em}
@@ -791,7 +817,7 @@ function langBadges(t){ return `<div class="lang-badges">${Object.entries(LANGS)
 const Book = (() => {
   let desk, bookEl, pL, pR, leaf, fF, fB, cover, cF, cB, ribbon, mPin, mSheetWrap, bar;
   let wasOpen = false;
-  let K = 1, metasG = [], unitsG = [], drawerOpen = false, pages = [], cur = 0, opened = false, busy = false, single = false, L = {}, pending = null, refreshT = null, flip = null, actx = null, chapters = [];
+  let K = 1, docked = false, notesSheet = false, notesLine = null, metasG = [], unitsG = [], drawerOpen = false, pages = [], cur = 0, opened = false, busy = false, single = false, L = {}, pending = null, refreshT = null, flip = null, actx = null, chapters = [];
   const ICON = {
     toc: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 4h10M3 8h10M3 12h7"/></svg>',
     prev: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3 5 8l5 5"/></svg>',
@@ -810,7 +836,7 @@ const Book = (() => {
   const edition = () => { const e = P.ed || "en"; if (e === "en") return { lang: "", mode: "en" }; const [m, l] = e.split("-"); return LANGS[l] ? { lang: l, mode: m === "tr" ? "tr" : "bi" } : { lang: "", mode: "en" }; };
 
   function mount(container){
-    container.innerHTML = `<div class="desk" id="desk"><div class="bwrap" id="bwrap"><div class="bscale" id="bscale"><div class="book closed" id="theBook" aria-label="Book">
+    container.innerHTML = `<div class="desk" id="desk"><aside class="notes" id="bbNotes" aria-label="Study notes" hidden></aside><div class="bwrap" id="bwrap"><div class="bscale" id="bscale"><div class="book closed" id="theBook" aria-label="Book">
         <div class="stack l"></div><div class="stack r"></div>
         <div class="page pl" id="pL"></div><div class="page pr" id="pR"></div>
         <div class="leaf" id="leaf" hidden><div class="face ff" id="fF"></div><div class="face fb" id="fB"></div></div>
@@ -831,6 +857,7 @@ const Book = (() => {
           <button id="bbRate" class="lx rate" title="Reading speed">${(P.rate || 1)}×</button>
         </div>
         <select id="bbEd" aria-label="Edition">${EDITIONS().map(([k, n]) => `<option value="${k}"${P.ed === k ? " selected" : ""}>${esc(n)}</option>`).join("")}</select>
+        <button id="bbNotesBtn" class="ic" aria-pressed="false" title="Study notes: words and grammar (N)" aria-label="Study notes"><b style="font:700 14px var(--book)">Aa</b></button>
         <button id="bbMark" class="ic" aria-pressed="false" title="Bookmark this page (B)" aria-label="Bookmark">${ICON.mark}</button>
         <div class="more"><button id="bbMore" class="ic" aria-haspopup="true" aria-expanded="false" aria-label="More">${ICON.dots}</button>
           <div class="menu" id="bbMenu" hidden>
@@ -861,10 +888,14 @@ const Book = (() => {
     const hdr = document.querySelector("header.bar").offsetHeight;
     const barH = (bar && bar.parentElement ? bar.parentElement.offsetHeight : 66) + 4, W = Math.max(280, desk.clientWidth - 40), H = Math.max(420, window.innerHeight - hdr - barH - 34);
     const pw = 480, ph = 686, fs = 15.5;
-    const kSpread = Math.min(H / ph, (W / 2) / pw, 1.7);
-    single = W < 700 || kSpread * pw < 300;
-    K = single ? Math.min(H / ph, W / pw, 1.7) : kSpread;
-    if (single && K * pw < Math.min(W, 320)) K = Math.min(W, 320) / pw;
+    docked = W >= 900; const NW = docked ? Math.min(380, Math.max(300, Math.round(W * 0.26))) : 0, showN = docked && P.notes !== false;
+    const Wb = W - (showN ? NW + 24 : 0);
+    const kSpread = Math.min(H / ph, (Wb / 2) / pw, 1.7);
+    single = Wb < 700 || kSpread * pw < 300;
+    K = single ? Math.min(H / ph, Wb / pw, 1.7) : kSpread;
+    if (single && K * pw < Math.min(Wb, 320)) K = Math.min(Wb, 320) / pw;
+    desk.style.paddingRight = showN ? (NW + 40) + "px" : "";
+    const ne = desk.querySelector("#bbNotes"); if (ne){ ne.classList.toggle("docked", docked); ne.style.width = docked ? NW + "px" : ""; ne.hidden = docked ? !showN : !notesSheet; }
     L = { pw, ph, fs, mt: 52, mb: 56, mo: 50, mi: 38, ms: 44 };
     const st = desk.style;
     st.setProperty("--pw", pw + "px"); st.setProperty("--ph", ph + "px"); st.setProperty("--fs", fs.toFixed(2) + "px");
@@ -1185,7 +1216,8 @@ const Book = (() => {
   function paintAll(){
     if (single){ paint(pR, cur, "r"); }
     else { paint(pL, cur, "l"); paint(pR, cur + 1, "r"); }
-    updateUI();
+    notesLine = null;
+    updateUI(); renderNotes();
   }
   function paintCover(){
     const m = S.meta; const last = P.last ? findAnchor(P.last) : -1; const langs = availableLangs();
@@ -1301,6 +1333,109 @@ const Book = (() => {
     b.innerHTML = reading ? ICON.pause + "<span>Pause</span>" : ICON.play + `<span>${resumeAt && resumeAt.isConnected ? "Resume" : "Listen"}</span>`;
     bar.classList.toggle("reading", reading);
     desk.classList.toggle("can-say", !!tts);
+  }
+
+  /* ---- study notes: words and grammar beside the page ---- */
+  const GRAMMAR = [
+    ["Polite requests", "Could / Would you + verb …?", "Asks someone to do something. Could and would sound softer and more polite than can.", /\b(?:could|would|can) you\b(?! like| mind)[^.?!]*\?/i],
+    ["Offers", "Would you like (to) …?", "Offers something or a choice politely: would you like + noun, or would you like to + verb.", /\bwould you like\b[^.?!]*\??/i],
+    ["Offers and suggestions", "Shall I / Shall we + verb?", "Offers to do something (Shall I …?) or suggests doing it together (Shall we …?).", /\bshall (?:I|we)\b[^.?!]*\??/i],
+    ["Offering to act", "Let me + verb", "Says you are about to do something for the other person: Let me check. Let me show you.", /\blet me \w+(?: \w+)?/i],
+    ["Polite permission", "Do you mind if I …? / Would you mind + -ing?", "Asks politely for permission or a favour. To agree, answer: No, not at all.", /\b(?:do|would) you mind\b[^.?!]*/i],
+    ["Softening bad news", "I'm afraid (that) …", "Introduces news the listener won't like, gently. It does not mean the speaker is scared.", /\bI['’]m afraid\b[^.?!]*/i],
+    ["Showing understanding", "I understand … / I'm sorry to hear … / That must be …", "Recognises the patient's feelings before giving information.", /\b(?:I (?:completely |totally |really )?understand|I['’]m (?:so |really )?sorry (?:to hear|about)|that must be|I can (?:see|hear) (?:why|that|you))\b[^.?!]*/i],
+    ["Preferences", "I'd rather + verb (than …)", "Says what you prefer. I'd rather = I would rather, followed by the base verb.", /\b(?:I|you|we)['’]d rather\b[^.?!]*/i],
+    ["Advice", "should / shouldn't + verb", "Gives advice or says what is the right thing to do.", /\b(?:should|shouldn['’]t)\s+(?!I\b|we\b)\w+/i],
+    ["Necessity", "need to / have to / must + verb", "Says something is necessary. Must is strong; need to and have to sound more neutral in speech.", /\b(?:need to|needs to|have to|has to|must)\s+\w+/i],
+    ["Possibility", "may / might / could + verb", "Says something is possible but not certain. Useful for risks, side effects and honest uncertainty.", /\b(?:may|might|could)\s+(?:be|feel|need|have|get|take|happen|notice|see|move|cause|come|go|break|make|start|stay|become|hurt|bleed|swell|look|sound|stain|recede|appear|show|try|want|work)\b[^.?!,]*/i],
+    ["Plans and predictions", "be going to + verb", "Talks about something already decided, or something we can see is about to happen.", /\b(?:am|is|are|I['’]m|it['’]s|you['’]re|we['’]re|they['’]re|he['’]s|she['’]s) going to\s+\w+/i],
+    ["Future: promises and what happens next", "will / 'll + verb", "Promises, decisions made on the spot, and what will happen next: I'll check. It'll feel tight.", /\b(?:I|we|you|it|they|he|she|that|this|there)['’]ll\s+\w+/i],
+    ["Present perfect", "have / has + past participle", "Links the past to now: an experience, or something that happened before and still matters.", /\b(?:have|has|I['’]ve|you['’]ve|we['’]ve|they['’]ve|haven['’]t|hasn['’]t)\s+(?:(?:ever|never|already|just|always|recently)\s+)?(?:\w+ed|been|had|done|seen|taken|given|gone|made|lost|found|broken|eaten|worn|known|come|told|felt|heard|kept|left|put|said|thought|got|chosen|fallen|written|bitten)\b/i],
+    ["Present perfect continuous", "have / has been + -ing", "Something that started in the past and is still going on, often with for or since.", /\b(?:have|has|I['’]ve|you['’]ve|we['’]ve|it['’]s|he['’]s|she['’]s) been \w+ing\b[^.?!,]*/i],
+    ["Real conditions", "If + present, will / imperative", "A real possibility and its result: If it gets worse, call us.", /\bif\b(?![^.?!]*\bwould\b)[^.?!,]*,\s*[^.?!]*/i],
+    ["Imagined conditions", "If + past, would + verb", "An imagined situation and its result: If it were my tooth, I would …", /\bif\b[^.?!]*\b(?:were|had|did|was|could)\b[^.?!]*\bwould\b[^.?!]*/i],
+    ["Passive", "be + past participle", "Focuses on what happens, not who does it: The tooth is numbed. It's included in the fee.", /\b(?:is|are|was|were|be|been|being|it['’]s|they['’]re)\s+(?:\w+ly\s+)?(?:\w+ed|done|seen|taken|given|made|lost|found|broken|worn|known|told|kept|left|paid|sent|shown|written|chosen)\b(?!\s+(?:to\s+\w+ing|about|of|with|you|me|him|her|us|them)\b)/i],
+    ["Instructions", "Base verb … / Please … / Don't …", "Gives clear instructions. Add please, or a reason, to sound kinder.", /(?:^|[.!?]\s+|["“(]\s*)(?:Please\s+)?(?:Don['’]t|Do not|Take|Rinse|Avoid|Bite|Open|Close|Keep|Try|Use|Call|Come|Put|Brush|Hold|Wear|Change|Push|Press|Breathe|Raise|Sit|Lean|Relax|Tell|Bring|Look|Stay|Eat|Drink|Clean|Start|Wait|Let['’]s|Remember|Make sure|Stick|Slice|Cut|Dry|Roll|Carry)\b[^.?!]*/],
+    ["Question tags", "…, isn't it? / …, don't you?", "Checks that the listener agrees, or invites them to answer.", /,\s*(?:isn['’]t|aren['’]t|don['’]t|doesn['’]t|won['’]t|can['’]t|didn['’]t|wasn['’]t|haven['’]t|right)\b[^.?!]*\?/i],
+    ["Comparing", "more / less … than, -er than", "Compares two things: cheaper than, more stable than, less likely to.", /\b(?:more|less|better|worse|\w{3,}er)\s+(?:\w+\s+){0,2}than\b[^.?!,]*/i],
+    ["too / enough", "too + adjective, adjective + enough", "Too means more than is good; enough means as much as is needed.", /\btoo\s+(?!much\b|many\b)\w+|\b(?!not\b)\w+\s+enough\b/i],
+    ["Softening words", "a bit / a little / slightly / quite", "Makes a statement gentler, especially about pain, risk or bad news.", /\b(?:a (?:little )?bit|a little|slightly|quite|fairly)\s+\w+/i],
+    ["Checking and promising", "make sure (that) …", "Says you will check something, or asks someone to check it.", /\bmake sure\b[^.?!]*/i],
+    ["Time clauses", "until / before / after / as soon as + present", "Talks about future time with a present verb: until the numbness wears off.", /\b(?:until|till|before|after|as soon as|once)\s+(?:the |your |it |you |they |we |he |she )\w+[^.?!,]*/i],
+    ["Past habits", "used to + verb", "Something that was true or repeated in the past but isn't now.", /\bused to\s+\w+/i],
+    ["Purpose", "so (that) … / to + verb", "Explains why: so that the glue sets; so the aligners can grip the teeth.", /\bso (?:that )?(?:the|it|you|we|they|your|he|she)\b[^.?!]*/i],
+    ["Verbs + -ing", "avoid / keep / stop / try / mind + -ing", "Some verbs are followed by -ing, not to: avoid chewing, keep wearing.", /\b(?:avoid|keep|stop|try|mind|finish|recommend|consider)\s+\w+ing\b/i]
+  ];
+  let gloss = null, glossKey = "";
+  const meaningOf = s0 => { if (!s0) return ""; const m = String(s0).match(/^\*\*(.+?)\*\*/); if (!m) return ""; const g = m[1].match(/[（(]([^（）()]+)[）)]\s*$/); return g ? g[1].trim() : ""; };
+  function buildGloss(){
+    const ed = edition(), key = ed.lang + "|" + S.topics.length; if (gloss && glossKey === key) return gloss;
+    const seen = new Map();
+    sorted().forEach(t => {
+      const B = build(t), trr = ed.lang ? trFor(t, ed.lang) : null, tu = trr && !trr.stale ? trr.units : null;
+      B.secs.forEach(sx => sx.blocks.forEach(b => {
+        if (b.t !== "ul" || !b.items.every(it => /^\*\*.+?\*\*\s*[:：]/.test(it))) return;
+        b.items.forEach((it, i) => {
+          const m = it.match(/^\*\*(.+?)\*\*\s*[:：]\s*(.*)$/); if (!m) return;
+          const term = m[1].trim(), k = term.toLowerCase(); if (seen.has(k)) return;
+          const aliases = term.replace(/\(([^)]*)\)/g, "/$1").split(/\s*\/\s*|\s+vs\.\s+/).map(a => a.replace(/[()]/g, "").trim()).filter(a => a.length >= 4 && /[a-z]/i.test(a));
+          const res = aliases.map(a => { const w = a.split(/\s+/).map(x => /^(someone|somebody|something|one['’]s|your|you)$/i.test(x) ? "\\w+(?:['’]s)?" : x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?:s|es|d|ed|ing)?"); return new RegExp("\\b" + w.join("[\\s-]+") + "\\b", "i"); });
+          seen.set(k, { term, ex: m[2].replace(/^["“]|["”]$/g, ""), mean: tu ? meaningOf(tu[b.u + i]) : "", res, src: t.title });
+        });
+      }));
+    });
+    gloss = [...seen.values()]; glossKey = key; return gloss;
+  }
+  const englishOf = el => { const c = el.cloneNode(true); c.querySelectorAll(".tr,.trw,.hint,.lt,.stg,.mk,.kk,.avt,.who").forEach(x => x.remove()); return spoken(c.textContent); };
+  function analyse(text){
+    const words = [], seenW = new Set();
+    buildGloss().forEach(g => { if (words.length >= 14) return; const re = g.res.find(r => r.test(text)); if (re && !seenW.has(g.term)){ seenW.add(g.term); words.push({ g, re, hit: (text.match(re) || [""])[0] }); } });
+    const gram = [];
+    GRAMMAR.forEach(([name, form, use, re]) => { const m = text.match(re); if (m){ const all = text.match(new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g")) || [m[0]]; gram.push({ name, form, use, re, ex: m[0].replace(/^[.!?"“(\s]+/, "").trim(), n: all.length }); } });
+    return { words, gram };
+  }
+  function pageLines(){ const sheets = single ? [pR] : [pL, pR]; const out = []; sheets.forEach(sh => sh.querySelectorAll(".pin .dlg .say, .pin p.main, .pin .voc, .pin .li .main, .pin .row2").forEach(el => out.push(el))); return out; }
+  function clearMarks(){ desk.querySelectorAll("mark.nmk").forEach(m => { const tn = document.createTextNode(m.textContent); m.replaceWith(tn); tn.parentNode && tn.parentNode.normalize(); }); }
+  function markIn(re){
+    clearMarks(); if (!re) return;
+    const g = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
+    (notesLine && notesLine.isConnected ? [notesLine] : pageLines()).forEach(el => {
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest(".tr,.trw,.hint,.who") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+      const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(n => { const tx = n.nodeValue; g.lastIndex = 0; let m, last = 0, frag = null;
+        while ((m = g.exec(tx)) && m[0]){ frag = frag || document.createDocumentFragment(); frag.append(tx.slice(last, m.index)); const mk = document.createElement("mark"); mk.className = "nmk"; mk.textContent = m[0]; frag.append(mk); last = m.index + m[0].length; }
+        if (frag){ frag.append(tx.slice(last)); n.replaceWith(frag); } });
+    });
+  }
+  let notesHits = [];
+  function renderNotes(){
+    const ne = desk && desk.querySelector("#bbNotes"); if (!ne || ne.hidden) return;
+    const b = bar && bar.querySelector("#bbNotesBtn"); if (b) b.setAttribute("aria-pressed", String(!ne.hidden));
+    const ed = edition();
+    if (!opened){ ne.innerHTML = `<div class="nh"><b>Study notes</b><button data-nx aria-label="Close">×</button></div><p class="nhint">Open the book. Words, phrases and grammar on each page appear here.</p>`; return; }
+    const line = notesLine && notesLine.isConnected ? notesLine : null;
+    const text = line ? englishOf(line) : pageLines().map(englishOf).join(" ");
+    const A = analyse(text); notesHits = [];
+    const f = single ? [pages[cur]] : [pages[cur], pages[cur + 1]]; const fol = f.filter(x => x && x.folio).map(x => x.folio).join("–");
+    let h = `<div class="nh"><b>Study notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-nx aria-label="Close">×</button></div>`;
+    if (line){ const trEl = line.querySelector(".tr") || (line.closest(".dlg") && line.closest(".dlg").querySelector(".tr")); const who = line.closest(".dlg") ? line.closest(".dlg").querySelector(".who") : null;
+      h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`; }
+    else h += `<p class="nhint">Click a line on the page to analyse it. Point at an item to see it on the page.</p>`;
+    h += `<h4>Words and phrases <i>${A.words.length}</i></h4>`;
+    if (A.words.length) h += A.words.map(w => { notesHits.push(w.re); return `<div class="nw" data-hit="${notesHits.length - 1}"><b>${esc(w.g.term)}</b>${w.g.mean ? `<span class="nm" lang="${esc(ed.lang)}">${esc(w.g.mean)}</span>` : ""}<i>${esc(w.g.ex)}</i></div>`; }).join("");
+    else h += `<p class="nnone">No key phrases on this ${line ? "line" : "page"}.</p>`;
+    if (!ed.lang && A.words.length) h += `<p class="nnone">Choose English · 中文 or English · 한국어 below the book to see meanings.</p>`;
+    h += `<h4>Grammar <i>${A.gram.length}</i></h4>`;
+    if (A.gram.length) h += A.gram.map(g => { notesHits.push(g.re); return `<div class="ng" data-hit="${notesHits.length - 1}"><b>${esc(g.name)}${g.n > 1 ? ` <i>×${g.n}</i>` : ""}</b><code>${esc(g.form)}</code><p>${esc(g.use)}</p><q>${esc(g.ex.length > 120 ? g.ex.slice(0, 117) + "…" : g.ex)}</q></div>`; }).join("");
+    else h += `<p class="nnone">No grammar patterns found here.</p>`;
+    ne.innerHTML = h;
+  }
+  function focusLine(el){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = el; el.classList.add("nfocus"); if (!docked && !notesSheet){ notesSheet = true; layout(); } renderNotes(); }
+  function toggleNotes(){
+    if (docked){ P.notes = P.notes === false; saveP(); layout(); if (opened) paintAll(); }
+    else { notesSheet = !notesSheet; layout(); }
+    renderNotes();
+    const b = bar && bar.querySelector("#bbNotesBtn"), ne = desk.querySelector("#bbNotes"); if (b) b.setAttribute("aria-pressed", String(!ne.hidden));
   }
 
   /* ---- contents and progress drawer ---- */
@@ -1488,7 +1623,8 @@ const Book = (() => {
       const blank = dl && P.wb && dl.classList.contains(P.wb) && !dl.classList.contains("rv");
       if (dl && !blank && t.closest(".who,.avt") && opened){ if (dl.classList.contains("speaking")) stopSpeaking(); else readSpread(dl.classList.contains("cont") ? dl : dl, true); return; }
       if (blank){ dl.classList.add("rv"); S.reveal.add(dl.dataset.k); return; }
-      if (String(getSelection() || "").trim() || d.onText) return;
+      if (String(getSelection() || "").trim()) return;
+      if (d.onText){ const ln = t.closest(".dlg, p.main, .voc, .li, .row2, h3.sub"); if (ln){ focusLine(ln); } return; }
       if (!opened){ open(); return; }
       const w = L.pw;
       if (single){ if (d.relX > w * 0.62) next(); else if (d.relX < w * 0.28) prev(); }
@@ -1506,6 +1642,7 @@ const Book = (() => {
       if (b.id !== "bbMore" && !b.closest(".menu")){ const m = bar.querySelector("#bbMenu"); if (m) m.hidden = true; }
       if (b.closest(".menu")) bar.querySelector("#bbMenu").hidden = true;
       if (b.id === "bbToc"){ toggleDrawer(); return; }
+      if (b.id === "bbNotesBtn"){ toggleNotes(); return; }
       switch (b.id){
         case "bbPrev": prev(); break;
         case "bbNext": next(); break;
@@ -1521,6 +1658,10 @@ const Book = (() => {
         case "bbMark": { if (!opened) return; const a = anchorOf(cur); if (P.bm && spreadContains(cur, P.bm)){ P.bm = ""; toast("Bookmark removed"); } else { P.bm = a; toast("Bookmarked"); } saveP(); updateUI(); break; }
       }
     });
+    const ne0 = container.querySelector("#bbNotes");
+    ne0.addEventListener("click", e => { if (e.target.closest("[data-nx]")){ if (docked){ P.notes = false; saveP(); layout(); if (opened) paintAll(); } else { notesSheet = false; layout(); } bar.querySelector("#bbNotesBtn").setAttribute("aria-pressed", "false"); return; } if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
+    ne0.addEventListener("mouseover", e => { const it = e.target.closest("[data-hit]"); if (it) markIn(notesHits[+it.dataset.hit]); });
+    ne0.addEventListener("mouseleave", () => clearMarks());
     container.querySelector("#bbDrawer").addEventListener("click", e => {
       const b = e.target.closest("button"); if (!b) return;
       if (b.dataset.dx){ toggleDrawer(false); return; }
@@ -1545,6 +1686,8 @@ const Book = (() => {
     else if ((e.key === "l" || e.key === "L") && !e.metaKey && !e.ctrlKey){ e.preventDefault(); toggleRead(); }
     else if ((e.key === "c" || e.key === "C") && !e.metaKey && !e.ctrlKey){ e.preventDefault(); toggleDrawer(); }
     else if ((e.key === "b" || e.key === "B") && !e.metaKey && !e.ctrlKey){ e.preventDefault(); bar.querySelector("#bbMark").click(); }
+    else if ((e.key === "n" || e.key === "N") && !e.metaKey && !e.ctrlKey){ e.preventDefault(); toggleNotes(); }
+    else if (e.key === "Escape" && notesLine){ notesLine = null; renderNotes(); }
     else if (e.key === "Escape" && drawerOpen){ toggleDrawer(false); }
   });
   let rz = null; window.addEventListener("resize", () => { if (!isMounted()) return; clearTimeout(rz); rz = setTimeout(() => { if (busy) return refresh(true); const was = single; layout(); if (was !== single){ if (single && cur < 1 && opened) cur = 1; cur = spreadOf(cur); } if (opened) paintAll(); else { paintCover(); if (!single) bookEl.style.transform = `translateX(${-L.pw / 2}px)`; } }, 160); });
