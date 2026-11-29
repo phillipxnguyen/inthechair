@@ -3923,3 +3923,413 @@
 ### 没问题。给我两分钟安排一下。
 **Pinyin:** Méi wèntí. Gěi wǒ liǎng fēnzhōng ānpái yíxià.
 **Dịch:** Không vấn đề gì. Cho tôi hai phút sắp xếp.
+
+### 去年另一个牙医看过这颗牙，说没问题。现在您说要做根管？听着像是在推销。
+**Pinyin:** Qùnián lìng yí ge yáyī kàn guo zhè kē yá, shuō méi wèntí. Xiànzài nín shuō yào zuò gēnguǎn? Tīngzhe xiàng shì zài tuīxiāo.
+**Dịch:** Năm ngoái một nha sĩ khác đã xem cái răng này, nói không sao. Giờ bác sĩ nói phải điều trị tủy? Nghe như đang chào hàng.
+- **另一个** (lìng yí ge): một… khác · **推销** (tuīxiāo): chào hàng, bán dịch vụ
+
+### 我能理解您为什么会这么觉得，换了我也会怀疑。一年时间牙齿可以变化很大，而且您说的症状三周前才开始，所以去年它很可能真的没问题。
+**Pinyin:** Wǒ néng lǐjiě nín wèishénme huì zhème juéde, huàn le wǒ yě huì huáiyí. Yì nián shíjiān yáchǐ kěyǐ biànhuà hěn dà, érqiě nín shuō de zhèngzhuàng sān zhōu qián cái kāishǐ, suǒyǐ qùnián tā hěn kěnéng zhēn de méi wèntí.
+**Dịch:** Tôi hiểu vì sao anh cảm thấy vậy, đổi lại là tôi cũng sẽ nghi ngờ. Một năm răng có thể thay đổi nhiều, hơn nữa triệu chứng anh nói mới bắt đầu ba tuần trước, nên năm ngoái rất có thể nó thật sự không sao.
+- **换了我** (huàn le wǒ): nếu là tôi · **怀疑** (huáiyí): nghi ngờ · **才** (cái): mới
+
+#### Nên nhớ
+- **换了我也会怀疑。** — công nhận sự hoài nghi, không phản bác bác sĩ trước.
+
+### 或者你们俩有一个说错了。
+**Pinyin:** Huòzhě nǐmen liǎ yǒu yí ge shuō cuò le.
+**Dịch:** Hoặc một trong hai người nói sai.
+
+### 有可能。没看过那位医生的X光片，我不会去评价他。我能做的是让您清楚地看到我今天看到了什么。这是您补牙下面的阴影。还有冷测试：这颗牙疼了四十秒，健康的那颗只有两秒。
+**Pinyin:** Yǒu kěnéng. Méi kàn guo nà wèi yīshēng de X guāngpiàn, wǒ bú huì qù píngjià tā. Wǒ néng zuò de shì ràng nín qīngchu de kàn dào wǒ jīntiān kàn dào le shénme. Zhè shì nín bǔyá xiàmiàn de yīnyǐng. Hái yǒu lěng cèshì: zhè kē yá téng le sìshí miǎo, jiànkāng de nà kē zhǐyǒu liǎng miǎo.
+**Dịch:** Có thể. Chưa xem phim của vị bác sĩ đó, tôi sẽ không đánh giá họ. Điều tôi làm được là cho anh thấy rõ hôm nay tôi thấy gì. Đây là bóng mờ dưới miếng trám. Còn thử lạnh: răng này đau 40 giây, răng khỏe chỉ 2 giây.
+- **评价** (píngjià): đánh giá · **让您清楚地看到**: cho anh thấy rõ
+
+#### Nên nhớ
+- **没看过那位医生的X光片，我不会去评价他。** — không chê đồng nghiệp, đưa bằng chứng.
+
+### 如果您想听听别的医生的意见，我真心觉得很合理。我会把X光片和我的记录复印给您，您可以拿去给任何牙医看。我只是希望您别拖太久，特别是如果还会疼醒的话。
+**Pinyin:** Rúguǒ nín xiǎng tīngting bié de yīshēng de yìjiàn, wǒ zhēnxīn juéde hěn hélǐ. Wǒ huì bǎ X guāngpiàn hé wǒ de jìlù fùyìn gěi nín, nín kěyǐ ná qù gěi rènhé yáyī kàn. Wǒ zhǐshì xīwàng nín bié tuō tài jiǔ, tèbié shì rúguǒ hái huì téng xǐng de huà.
+**Dịch:** Nếu anh muốn nghe ý kiến bác sĩ khác, tôi thật lòng thấy rất hợp lý. Tôi sẽ sao phim và ghi chép của tôi cho anh, anh có thể mang cho bất kỳ nha sĩ nào xem. Tôi chỉ mong anh đừng để quá lâu, nhất là nếu vẫn còn đau tỉnh giấc.
+- **意见** (yìjiàn): ý kiến (第二意见: ý kiến thứ hai) · **真心** (zhēnxīn): thật lòng
+- **复印** (fùyìn): sao chụp · **拖** (tuō): trì hoãn
+
+### 您真的会把X光片给我？
+**Pinyin:** Nín zhēn de huì bǎ X guāngpiàn gěi wǒ?
+**Dịch:** Bác sĩ thật sự sẽ đưa phim cho tôi?
+
+### 当然。那本来就是您的X光片。
+**Pinyin:** Dāngrán. Nà běnlái jiù shì nín de X guāngpiàn.
+**Dịch:** Tất nhiên. Đó vốn là phim của anh mà.
+- **本来就是** (běnlái jiù shì): vốn dĩ là
+
+### ……好吧。这样我反而更信任您了。就做吧。
+**Pinyin:** …… Hǎo ba. Zhèyàng wǒ fǎn'ér gèng xìnrèn nín le. Jiù zuò ba.
+**Dịch:** … Được thôi. Như vậy tôi lại càng tin bác sĩ hơn. Làm đi.
+- **反而** (fǎn'ér): ngược lại · **信任** (xìnrèn): tin tưởng
+
+### 我知道我需要治疗。可我真的、真的做不到。光坐在这儿我的心就跳得特别快。
+**Pinyin:** Wǒ zhīdào wǒ xūyào zhìliáo. Kě wǒ zhēn de, zhēn de zuò bu dào. Guāng zuò zài zhèr wǒ de xīn jiù tiào de tèbié kuài.
+**Dịch:** Tôi biết tôi cần điều trị. Nhưng tôi thật sự, thật sự không làm nổi. Chỉ ngồi đây thôi tim tôi đã đập rất nhanh.
+- **做不到**: không làm được · **光……就……**: chỉ… thôi đã… · **心跳** (xīn tiào): tim đập
+
+### 谢谢您这么坦诚。我们把节奏放慢。现在什么都不会做。我能问问您最担心的是什么吗？是疼、声音、打针，还是别的？
+**Pinyin:** Xièxie nín zhème tǎnchéng. Wǒmen bǎ jiézòu fàng màn. Xiànzài shénme dōu bú huì zuò. Wǒ néng wènwen nín zuì dānxīn de shì shénme ma? Shì téng, shēngyīn, dǎ zhēn, háishi bié de?
+**Dịch:** Cảm ơn anh đã thẳng thắn như vậy. Mình chậm nhịp lại. Bây giờ sẽ không làm gì cả. Tôi hỏi điều anh lo nhất là gì được không? Là đau, tiếng ồn, chích, hay điều khác?
+- **坦诚** (tǎnchéng): thẳng thắn · **节奏** (jiézòu): nhịp độ · **放慢** (fàng màn): chậm lại
+
+#### Nên nhớ
+- **现在什么都不会做。** — câu trấn an đầu tiên với bệnh nhân rất sợ.
+- **您最担心的是什么？** — tìm đúng nỗi sợ để xử lý.
+
+### 打针。还有嘴里塞着东西喘不过气。
+**Pinyin:** Dǎ zhēn. Hái yǒu zuǐ lǐ sāizhe dōngxi chuǎn bu guò qì.
+**Dịch:** Chích thuốc. Còn có trong miệng nhét đồ thì thở không nổi.
+- **塞着** (sāizhe): bị nhét
+
+### 这两样我们都有办法。打针的话，我会先涂表面麻药，再非常慢地推。大多数人说更像是压力，不太像疼。呼吸的话，橡皮障其实能挡住水不流进喉咙，您还是可以从旁边用嘴呼吸。
+**Pinyin:** Zhè liǎng yàng wǒmen dōu yǒu bànfǎ. Dǎ zhēn de huà, wǒ huì xiān tú biǎomiàn máyào, zài fēicháng màn de tuī. Dàduōshù rén shuō gèng xiàng shì yālì, bú tài xiàng téng. Hūxī de huà, xiàngpízhàng qíshí néng dǎng zhù shuǐ bù liú jìn hóulóng, nín háishi kěyǐ cóng pángbiān yòng zuǐ hūxī.
+**Dịch:** Cả hai thứ này chúng tôi đều có cách. Về chích, tôi bôi tê bề mặt trước, rồi bơm rất chậm. Đa số người nói giống bị ép hơn là đau. Về thở, đê cao su thật ra chặn được nước không chảy vào họng, anh vẫn có thể thở bằng miệng từ bên cạnh.
+- **……的话**: về… thì · **推** (tuī): bơm (thuốc) · **挡住** (dǎng zhù): chặn lại
+
+### 能让我睡着吗？
+**Pinyin:** Néng ràng wǒ shuìzháo ma?
+**Dịch:** Có thể cho tôi ngủ không?
+
+### 我们这里不做全身麻醉。可以选口服镇静，就是吃一片让人很放松的药；或者我把您转到做静脉镇静的诊所。吃镇静药的话，需要有人送您来、接您回去，而且要另约时间。
+**Pinyin:** Wǒmen zhèlǐ bú zuò quánshēn mázuì. Kěyǐ xuǎn kǒufú zhènjìng, jiù shì chī yí piàn ràng rén hěn fàngsōng de yào; huòzhě wǒ bǎ nín zhuǎn dào zuò jìngmài zhènjìng de zhěnsuǒ. Chī zhènjìngyào de huà, xūyào yǒu rén sòng nín lái, jiē nín huíqu, érqiě yào lìng yuē shíjiān.
+**Dịch:** Ở đây chúng tôi không gây mê toàn thân. Có thể chọn an thần đường uống, tức là uống một viên thuốc giúp rất thư giãn; hoặc tôi chuyển anh đến phòng khám làm an thần tĩnh mạch. Nếu uống thuốc an thần thì cần có người đưa anh đến, đón anh về, và phải hẹn một buổi khác.
+- **全身麻醉** (quánshēn mázuì): gây mê toàn thân · **口服镇静** (kǒufú zhènjìng): an thần đường uống
+- **放松** (fàngsōng): thư giãn · **静脉镇静** (jìngmài zhènjìng): an thần tĩnh mạch
+- **送……来、接……回去**: đưa đến, đón về · **另约** (lìng yuē): hẹn riêng
+
+### 所以今天不行。
+**Pinyin:** Suǒyǐ jīntiān bù xíng.
+**Dịch:** Vậy là hôm nay không được.
+
+### 今天做不了镇静，对。今天我能做的是一件小事：只在牙里放一个临时药物来缓解疼痛，打麻药时会非常慢，您随时想停就停。完整的治疗另约一天在镇静下做。
+**Pinyin:** Jīntiān zuò bu liǎo zhènjìng, duì. Jīntiān wǒ néng zuò de shì yí jiàn xiǎo shì: zhǐ zài yá lǐ fàng yí ge línshí yàowù lái huǎnjiě téngtòng, dǎ máyào shí huì fēicháng màn, nín suíshí xiǎng tíng jiù tíng. Wánzhěng de zhìliáo lìng yuē yì tiān zài zhènjìng xià zuò.
+**Dịch:** Hôm nay không an thần được, đúng vậy. Hôm nay tôi có thể làm một việc nhỏ: chỉ đặt thuốc tạm trong răng để giảm đau, chích tê sẽ rất chậm, anh muốn dừng lúc nào thì dừng. Điều trị đầy đủ hẹn một ngày khác làm dưới an thần.
+- **做不了**: không làm được · **缓解** (huǎnjiě): làm dịu · **随时** (suíshí): bất cứ lúc nào
+- **在镇静下做**: làm dưới an thần
+
+### ……我能试试那个小的吗？
+**Pinyin:** …… Wǒ néng shìshi nàge xiǎo de ma?
+**Dịch:** … Tôi thử cái việc nhỏ đó được không?
+
+### 当然可以。做到一半想改主意，我们就停。一切由您做主。
+**Pinyin:** Dāngrán kěyǐ. Zuò dào yí bàn xiǎng gǎi zhǔyi, wǒmen jiù tíng. Yíqiè yóu nín zuòzhǔ.
+**Dịch:** Tất nhiên được. Làm giữa chừng muốn đổi ý thì mình dừng. Mọi thứ do anh làm chủ.
+- **做到一半**: làm được một nửa · **由您做主** (zuòzhǔ): do anh quyết
+
+#### Nên nhớ
+- **一切由您做主。** — trao quyền kiểm soát cho bệnh nhân lo âu.
+
+### *（举手）* 还是疼。刺痛。
+**Pinyin:** (Jǔ shǒu) Háishi téng. Cìtòng.
+**Dịch:** (Giơ tay) Vẫn đau. Đau nhói.
+
+### 好，停下。我已经打了两针，还有一针打在神经里。我再试一种方法，从牙齿旁边的骨头里面麻醉。
+**Pinyin:** Hǎo, tíng xià. Wǒ yǐjīng dǎ le liǎng zhēn, hái yǒu yì zhēn dǎ zài shénjīng lǐ. Wǒ zài shì yì zhǒng fāngfǎ, cóng yáchǐ pángbiān de gǔtou lǐmiàn mázuì.
+**Dịch:** Được, dừng lại. Tôi đã chích hai mũi, thêm một mũi vào tủy. Tôi thử thêm một cách, gây tê từ trong xương bên cạnh răng.
+- **骨头** (gǔtou): xương · Thuật ngữ: **骨内麻醉** (gây tê trong xương, intraosseous)
+
+### *（再次举手）* 还是疼。对不起。
+**Pinyin:** (Zàicì jǔ shǒu) Háishi téng. Duìbuqǐ.
+**Dịch:** (Lại giơ tay) Vẫn đau. Xin lỗi.
+
+### 千万别道歉，这不是您的错。有些炎症很重的牙就是很难麻。我不想硬着头皮做下去，让您真的很疼。我的建议是：我在牙里放一种强效抗炎药物，然后封起来。这样通常几天之内神经就能安静下来，下次麻药一般效果好很多。
+**Pinyin:** Qiānwàn bié dàoqiàn, zhè bú shì nín de cuò. Yǒuxiē yánzhèng hěn zhòng de yá jiù shì hěn nán má. Wǒ bù xiǎng yìngzhe tóupí zuò xiàqu, ràng nín zhēn de hěn téng. Wǒ de jiànyì shì: wǒ zài yá lǐ fàng yì zhǒng qiángxiào kàngyán yàowù, ránhòu fēng qǐlai. Zhèyàng tōngcháng jǐ tiān zhī nèi shénjīng jiù néng ānjìng xiàlai, xià cì máyào yìbān xiàoguǒ hǎo hěn duō.
+**Dịch:** Tuyệt đối đừng xin lỗi, đây không phải lỗi của anh. Có những răng viêm nặng rất khó tê. Tôi không muốn cố làm tiếp để anh thật sự đau. Đề nghị của tôi là: đặt một loại thuốc chống viêm mạnh trong răng rồi bịt lại. Như vậy thường trong vài ngày tủy sẽ dịu xuống, lần sau thuốc tê thường hiệu quả hơn nhiều.
+- **千万别** (qiānwàn bié): tuyệt đối đừng · **不是您的错**: không phải lỗi của anh · **难麻** (nán má): khó tê
+- **硬着头皮** (yìngzhe tóupí): cố đấm ăn xôi, gắng gượng · **强效抗炎** (qiángxiào kàngyán): chống viêm mạnh
+
+#### Nên nhớ
+- **千万别道歉，这不是您的错。** — khi tê không đủ, không để bệnh nhân tự trách.
+- **我不想硬着头皮做下去，让您真的很疼。** — biết dừng đúng lúc.
+
+### 那我今天不是白来了？
+**Pinyin:** Nà wǒ jīntiān bú shì bái lái le?
+**Dịch:** Vậy chẳng phải hôm nay tôi đến uổng công sao?
+- **白来** (bái lái): đến uổng công · **不是……了？**: chẳng phải… sao?
+
+### 不算白来。光是这个药物，通常就能明显减轻疼痛。不过我理解您的失望，您是抱着今天把问题解决的想法来的。
+**Pinyin:** Bú suàn bái lái. Guāng shì zhège yàowù, tōngcháng jiù néng míngxiǎn jiǎnqīng téngtòng. Búguò wǒ lǐjiě nín de shīwàng, nín shì bàozhe jīntiān bǎ wèntí jiějué de xiǎngfǎ lái de.
+**Dịch:** Không phải uổng công. Chỉ riêng thuốc này thường đã giảm đau rõ rệt. Nhưng tôi hiểu sự thất vọng của anh, anh đến với suy nghĩ hôm nay giải quyết xong vấn đề.
+- **失望** (shīwàng): thất vọng · **抱着……的想法**: mang theo suy nghĩ…
+
+### 今天要付钱吗？
+**Pinyin:** Jīntiān yào fù qián ma?
+**Dịch:** Hôm nay phải trả tiền không?
+
+### 您只需要付今天做了的部分：急诊检查、X光和放药，不是整个根管治疗的费用。艾莎会给您看具体金额。我把您约在星期四一早，那时我精神最好，也不赶时间。
+**Pinyin:** Nín zhǐ xūyào fù jīntiān zuò le de bùfen: jízhěn jiǎnchá, X guāng hé fàng yào, bú shì zhěnggè gēnguǎn zhìliáo de fèiyòng. Àishā huì gěi nín kàn jùtǐ jīn'é. Wǒ bǎ nín yuē zài xīngqīsì yì zǎo, nà shí wǒ jīngshen zuì hǎo, yě bù gǎn shíjiān.
+**Dịch:** Anh chỉ cần trả phần đã làm hôm nay: khám cấp cứu, X-quang và đặt thuốc, không phải chi phí cả ca điều trị tủy. Aisha sẽ cho anh xem số tiền cụ thể. Tôi hẹn anh sáng sớm thứ Năm, lúc đó tôi tỉnh táo nhất, cũng không vội.
+- **整个** (zhěnggè): toàn bộ · **一早** (yì zǎo): sáng sớm · **精神** (jīngshen): tinh thần, tỉnh táo · **赶时间**: vội
+
+### 卢卡斯，我先停一下，把您扶起来。我需要给您看样东西，可以吗？
+**Pinyin:** Lúkǎsī, wǒ xiān tíng yíxià, bǎ nín fú qǐlai. Wǒ xūyào gěi nín kàn yàng dōngxi, kěyǐ ma?
+**Dịch:** Lucas, tôi dừng một chút, đỡ anh ngồi dậy. Tôi cần cho anh xem một thứ, được không?
+- **扶起来** (fú qǐlai): đỡ dậy — báo tin xấu khi bệnh nhân ngồi thẳng
+
+### 糟了。怎么了？
+**Pinyin:** Zāo le. Zěnme le?
+**Dịch:** Chết rồi. Sao vậy?
+- **糟了** (zāo le): hỏng rồi, chết rồi
+
+### 旧补牙拿掉以后，我看到了一条裂纹。看屏幕，这条深色的线。它从牙齿顶部一直往牙根方向延伸，比我希望的要深。
+**Pinyin:** Jiù bǔyá ná diào yǐhòu, wǒ kàn dào le yì tiáo lièwén. Kàn píngmù, zhè tiáo shēnsè de xiàn. Tā cóng yáchǐ dǐngbù yìzhí wǎng yágēn fāngxiàng yánshēn, bǐ wǒ xīwàng de yào shēn.
+**Dịch:** Sau khi lấy miếng trám cũ ra, tôi thấy một vết nứt. Nhìn màn hình, đường màu tối này. Nó kéo dài từ đỉnh răng về phía chân răng, sâu hơn tôi mong.
+- **顶部** (dǐngbù): đỉnh · **往……方向**: về hướng… · **比我希望的要深**: sâu hơn tôi mong
+
+### 您说过可能有裂纹。所以……就是这个？
+**Pinyin:** Nín shuō guo kěnéng yǒu lièwén. Suǒyǐ…… jiù shì zhège?
+**Dịch:** Bác sĩ đã nói có thể có nứt. Vậy… chính là cái này?
+
+### 是的。很抱歉，我知道这不是您想听到的。裂得这么深，通常意味着这颗牙没办法可靠地保住。就算我把根管做完，以后裂开的可能性也很大。
+**Pinyin:** Shì de. Hěn bàoqiàn, wǒ zhīdào zhè bú shì nín xiǎng tīng dào de. Liè de zhème shēn, tōngcháng yìwèizhe zhè kē yá méi bànfǎ kěkào de bǎo zhù. Jiùsuàn wǒ bǎ gēnguǎn zuò wán, yǐhòu liè kāi de kěnéngxìng yě hěn dà.
+**Dịch:** Đúng vậy. Rất tiếc, tôi biết đây không phải điều anh muốn nghe. Nứt sâu như vậy thường có nghĩa là không thể giữ răng này một cách chắc chắn. Kể cả tôi làm xong điều trị tủy, sau này khả năng nứt tách cũng rất lớn.
+- **意味着** (yìwèizhe): có nghĩa là · **可靠地** (kěkào de): một cách chắc chắn · **就算……也……**: kể cả… cũng…
+
+#### Nên nhớ
+- **很抱歉，我知道这不是您想听到的。** — câu mở đầu khi báo tin xấu.
+
+### 那今天做的这些，全白费了？
+**Pinyin:** Nà jīntiān zuò de zhèxiē, quán báifèi le?
+**Dịch:** Vậy những gì làm hôm nay đều uổng phí hết à?
+- **白费** (báifèi): uổng phí
+
+### 我理解您为什么会这么觉得。不过今天发现裂纹，意味着您不用把钱花在一个很可能会失败的根管和牙冠上。我知道这现在安慰不了您多少。
+**Pinyin:** Wǒ lǐjiě nín wèishénme huì zhème juéde. Búguò jīntiān fāxiàn lièwén, yìwèizhe nín bú yòng bǎ qián huā zài yí ge hěn kěnéng huì shībài de gēnguǎn hé yáguān shàng. Wǒ zhīdào zhè xiànzài ānwèi bu liǎo nín duōshao.
+**Dịch:** Tôi hiểu vì sao anh thấy vậy. Nhưng phát hiện vết nứt hôm nay nghĩa là anh không phải tốn tiền vào điều trị tủy và mão răng rất có thể sẽ thất bại. Tôi biết điều này bây giờ không an ủi anh được bao nhiêu.
+- **把钱花在……上**: tiêu tiền vào… · **安慰** (ānwèi): an ủi · **……不了多少**: không… được bao nhiêu
+
+### 那现在怎么办？
+**Pinyin:** Nà xiànzài zěnme bàn?
+**Dịch:** Vậy giờ làm sao?
+
+### 有几个选择。我可以先放一个临时药物，让您舒服一点，有几天时间考虑；或者今天就把牙拔掉。两个选择都合理，不用现在马上决定。
+**Pinyin:** Yǒu jǐ ge xuǎnzé. Wǒ kěyǐ xiān fàng yí ge línshí yàowù, ràng nín shūfu yìdiǎn, yǒu jǐ tiān shíjiān kǎolǜ; huòzhě jīntiān jiù bǎ yá bá diào. Liǎng ge xuǎnzé dōu hélǐ, bú yòng xiànzài mǎshàng juédìng.
+**Dịch:** Có vài lựa chọn. Tôi có thể đặt thuốc tạm trước cho anh dễ chịu hơn, có vài ngày cân nhắc; hoặc hôm nay nhổ luôn. Cả hai lựa chọn đều hợp lý, không cần quyết định ngay.
+
+### 能让别人再看看吗？专科医生？
+**Pinyin:** Néng ràng biérén zài kànkan ma? Zhuānkē yīshēng?
+**Dịch:** Có thể để người khác xem lại không? Bác sĩ chuyên khoa?
+
+### 可以，我可以把您转给根管专科医生再看一下，他们的放大设备更好。如果他们看到我没看到的东西，我会很高兴。
+**Pinyin:** Kěyǐ, wǒ kěyǐ bǎ nín zhuǎn gěi gēnguǎn zhuānkē yīshēng zài kàn yíxià, tāmen de fàngdà shèbèi gèng hǎo. Rúguǒ tāmen kàn dào wǒ méi kàn dào de dōngxi, wǒ huì hěn gāoxìng.
+**Dịch:** Được, tôi có thể chuyển anh đến bác sĩ chuyên khoa nội nha xem lại, thiết bị phóng đại của họ tốt hơn. Nếu họ thấy điều tôi chưa thấy, tôi sẽ rất vui.
+- **根管专科医生**: bác sĩ chuyên khoa nội nha · **放大设备** (fàngdà shèbèi): thiết bị phóng đại
+
+### 好。先放药，再看专科。
+**Pinyin:** Hǎo. Xiān fàng yào, zài kàn zhuānkē.
+**Dịch:** Được. Đặt thuốc trước, rồi đi khám chuyên khoa.
+
+### 这个选择很明智。我今天就把照片和X光片发给他们。
+**Pinyin:** Zhège xuǎnzé hěn míngzhì. Wǒ jīntiān jiù bǎ zhàopiàn hé X guāngpiàn fā gěi tāmen.
+**Dịch:** Lựa chọn này rất sáng suốt. Hôm nay tôi gửi ảnh và phim X-quang cho họ luôn.
+- **明智** (míngzhì): sáng suốt · **发给** (fā gěi): gửi cho
+
+### 对了医生，做完以后今晚能喝红酒吗？今天是我的结婚纪念日。
+**Pinyin:** Duì le yīshēng, zuò wán yǐhòu jīn wǎn néng hē hóngjiǔ ma? Jīntiān shì wǒ de jiéhūn jìniànrì.
+**Dịch:** À bác sĩ, làm xong tối nay tôi uống rượu vang được không? Hôm nay là kỷ niệm ngày cưới của tôi.
+- **红酒** (hóngjiǔ): rượu vang đỏ · **结婚纪念日** (jiéhūn jìniànrì): kỷ niệm ngày cưới
+
+### 恭喜！麻药过了以后喝一杯红酒没问题。如果在吃止痛药，看一下说明书上关于酒精的提示，尤其是对乙酰氨基酚。适量就好。
+**Pinyin:** Gōngxǐ! Máyào guò le yǐhòu hē yì bēi hóngjiǔ méi wèntí. Rúguǒ zài chī zhǐtòngyào, kàn yíxià shuōmíngshū shàng guānyú jiǔjīng de tíshì, yóuqí shì duìyǐxiān'ānjīfēn. Shìliàng jiù hǎo.
+**Dịch:** Chúc mừng! Hết tê rồi uống một ly vang không sao. Nếu đang uống thuốc giảm đau thì xem lưu ý về rượu trên tờ hướng dẫn, nhất là paracetamol. Uống vừa phải là được.
+- **关于** (guānyú): về · **酒精** (jiǔjīng): cồn, rượu · **提示** (tíshì): lưu ý · **适量** (shìliàng): vừa phải
+
+### 那接吻呢？哈哈，不好意思。
+**Pinyin:** Nà jiēwěn ne? Hāhā, bù hǎoyìsi.
+**Dịch:** Thế còn hôn thì sao? Haha, xin lỗi.
+- **接吻** (jiēwěn): hôn
+
+### 哈，完全没问题。接吻很安全。等嘴唇恢复知觉就行。
+**Pinyin:** Hā, wánquán méi wèntí. Jiēwěn hěn ānquán. Děng zuǐchún huīfù zhījué jiù xíng.
+**Dịch:** Ha, hoàn toàn không sao. Hôn rất an toàn. Đợi môi hết tê là được.
+- **恢复知觉** (huīfù zhījué): hồi phục cảm giác
+
+### 下周能坐飞机吗？我们要去里斯本。
+**Pinyin:** Xià zhōu néng zuò fēijī ma? Wǒmen yào qù Lǐsīběn.
+**Dịch:** Tuần sau đi máy bay được không? Chúng tôi sẽ đi Lisbon.
+
+### 根管治疗后，等牙齿稳定下来，坐飞机一般没问题。出发前如果还疼，给我打电话。我宁愿在您上飞机前检查一下，也不想让您在一万米高空难受。
+**Pinyin:** Gēnguǎn zhìliáo hòu, děng yáchǐ wěndìng xiàlai, zuò fēijī yìbān méi wèntí. Chūfā qián rúguǒ hái téng, gěi wǒ dǎ diànhuà. Wǒ nìngyuàn zài nín shàng fēijī qián jiǎnchá yíxià, yě bù xiǎng ràng nín zài yí wàn mǐ gāokōng nánshòu.
+**Dịch:** Sau điều trị tủy, đợi răng ổn định thì đi máy bay thường không sao. Trước khi đi nếu còn đau thì gọi cho tôi. Tôi thà kiểm tra trước khi anh lên máy bay, còn hơn để anh khổ sở ở độ cao mười nghìn mét.
+- **稳定下来** (wěndìng xiàlai): ổn định lại · **出发** (chūfā): xuất phát · **高空** (gāokōng): trên cao
+
+### 您知道吗，我表哥做完根管，牙变灰了。我的会变灰吗？
+**Pinyin:** Nín zhīdào ma, wǒ biǎogē zuò wán gēnguǎn, yá biàn huī le. Wǒ de huì biàn huī ma?
+**Dịch:** Bác sĩ biết không, anh họ tôi điều trị tủy xong thì răng bị xám. Răng tôi có bị xám không?
+- **表哥** (biǎogē): anh họ · **变灰** (biàn huī): xám đi
+
+### 做完根管后牙齿有时确实会变暗一点，多数是前牙。您这颗会盖上牙冠，反正没人看得见。
+**Pinyin:** Zuò wán gēnguǎn hòu yáchǐ yǒu shí quèshí huì biàn àn yìdiǎn, duōshù shì qiányá. Nín zhè kē huì gài shàng yáguān, fǎnzhèng méi rén kàn de jiàn.
+**Dịch:** Điều trị tủy xong răng đôi khi đúng là sẫm màu đi một chút, phần lớn là răng trước. Răng này của anh sẽ được bọc mão, đằng nào cũng không ai thấy.
+- **变暗** (biàn àn): sẫm đi · **盖上** (gài shàng): phủ lên · **反正** (fǎnzhèng): đằng nào cũng
+
+### 太好了。好，我不问了。我太太说我话太多。
+**Pinyin:** Tài hǎo le. Hǎo, wǒ bú wèn le. Wǒ tàitai shuō wǒ huà tài duō.
+**Dịch:** Tốt quá. Thôi, tôi không hỏi nữa. Vợ tôi bảo tôi nói nhiều quá.
+- **话太多**: nói nhiều quá
+
+### 一点也不多。有问题就问，总比回去瞎担心好。
+**Pinyin:** Yìdiǎn yě bù duō. Yǒu wèntí jiù wèn, zǒng bǐ huíqu xiā dānxīn hǎo.
+**Dịch:** Không nhiều chút nào. Có thắc mắc thì hỏi, bao giờ cũng tốt hơn là về nhà lo lắng vu vơ.
+- **总比……好**: bao giờ cũng tốt hơn… · **瞎担心** (xiā dānxīn): lo vu vơ
+
+#### Nên nhớ
+- **有问题就问，总比回去瞎担心好。** — khuyến khích bệnh nhân hỏi.
+
+## Chương 1 · Đau răng · G. Tình huống giao tiếp khó
+
+### 我已经等了四十分钟了！我约的是两点。我的时间也很宝贵。
+**Pinyin:** Wǒ yǐjīng děng le sìshí fēnzhōng le! Wǒ yuē de shì liǎng diǎn. Wǒ de shíjiān yě hěn bǎoguì.
+**Dịch:** Tôi đã đợi 40 phút rồi! Tôi hẹn lúc hai giờ. Thời gian của tôi cũng quý giá lắm.
+- **V + 了 + thời gian + 了**: đã… được (đến nay) · **宝贵** (bǎoguì): quý báu
+
+### 您说得完全对，真的很抱歉。前面一位患者有急症，花的时间比预计的长。这不代表让您等是对的，但我想让您知道原因。
+**Pinyin:** Nín shuō de wánquán duì, zhēn de hěn bàoqiàn. Qiánmiàn yí wèi huànzhě yǒu jízhèng, huā de shíjiān bǐ yùjì de cháng. Zhè bú dàibiǎo ràng nín děng shì duì de, dàn wǒ xiǎng ràng nín zhīdào yuányīn.
+**Dịch:** Anh nói hoàn toàn đúng, thật sự xin lỗi. Bệnh nhân trước có ca cấp cứu, tốn thời gian hơn dự kiến. Điều đó không có nghĩa để anh đợi là đúng, nhưng tôi muốn anh biết lý do.
+- **花的时间** : thời gian bỏ ra · **预计** (yùjì): dự kiến · **不代表** (bú dàibiǎo): không có nghĩa là
+
+#### Nên nhớ
+- **这不代表让您等是对的，但我想让您知道原因。** — xin lỗi mà không biện hộ.
+
+### 你们可以先告诉我啊。总该有人跟我说一声。
+**Pinyin:** Nǐmen kěyǐ xiān gàosu wǒ a. Zǒng gāi yǒu rén gēn wǒ shuō yì shēng.
+**Dịch:** Các anh chị có thể báo tôi trước mà. Lẽ ra phải có ai đó nói với tôi một tiếng.
+- **总该** (zǒng gāi): lẽ ra phải · **说一声** (shuō yì shēng): báo một tiếng
+
+### 是的，我们应该说的。您说得对。您是想现在开始，还是改个时间？如果您想改天，我保证让您明天第一个看。
+**Pinyin:** Shì de, wǒmen yīnggāi shuō de. Nín shuō de duì. Nín shì xiǎng xiànzài kāishǐ, háishi gǎi ge shíjiān? Rúguǒ nín xiǎng gǎitiān, wǒ bǎozhèng ràng nín míngtiān dì yī ge kàn.
+**Dịch:** Đúng vậy, lẽ ra chúng tôi phải nói. Anh nói đúng. Anh muốn bắt đầu bây giờ hay đổi giờ? Nếu muốn hôm khác, tôi bảo đảm cho anh được khám đầu tiên ngày mai.
+- **改个时间**: đổi giờ · **改天** (gǎitiān): hôm khác · **第一个看**: được khám đầu tiên
+
+### 不用，现在就开始。不过下次得有人告诉我。
+**Pinyin:** Bú yòng, xiànzài jiù kāishǐ. Búguò xià cì děi yǒu rén gàosu wǒ.
+**Dịch:** Không cần, bắt đầu luôn bây giờ. Nhưng lần sau phải có người báo tôi.
+
+### 一定。我会跟前台说的。
+**Pinyin:** Yídìng. Wǒ huì gēn qiántái shuō de.
+**Dịch:** Nhất định. Tôi sẽ nói với lễ tân.
+- **前台** (qiántái): quầy lễ tân
+
+### 我想用手机把您说的话录下来，可以吗？
+**Pinyin:** Wǒ xiǎng yòng shǒujī bǎ nín shuō de huà lù xiàlai, kěyǐ ma?
+**Dịch:** Tôi muốn dùng điện thoại ghi âm lời bác sĩ nói, được không?
+- **录下来** (lù xiàlai): ghi âm lại
+
+### 录我们的谈话没问题，很多人觉得回去再听一遍挺有用的。只是请不要拍到其他患者或背景里的工作人员。我也会给您一份打印的小结，这样两样都有。
+**Pinyin:** Lù wǒmen de tánhuà méi wèntí, hěn duō rén juéde huíqu zài tīng yí biàn tǐng yǒuyòng de. Zhǐshì qǐng bú yào pāi dào qítā huànzhě huò bèijǐng lǐ de gōngzuò rényuán. Wǒ yě huì gěi nín yí fèn dǎyìn de xiǎojié, zhèyàng liǎng yàng dōu yǒu.
+**Dịch:** Ghi âm cuộc nói chuyện của chúng ta không sao, nhiều người thấy về nhà nghe lại rất hữu ích. Chỉ xin đừng quay phải bệnh nhân khác hoặc nhân viên ở phía sau. Tôi cũng sẽ đưa anh một bản tóm tắt in sẵn, như vậy có cả hai.
+- **谈话** (tánhuà): cuộc nói chuyện · **拍到** (pāi dào): quay/chụp phải · **背景** (bèijǐng): phía sau
+- **工作人员** (gōngzuò rényuán): nhân viên · **小结** (xiǎojié): bản tóm tắt
+
+### 我在网上看到，根管治疗会导致癌症和其他疾病。是真的吗？
+**Pinyin:** Wǒ zài wǎngshàng kàn dào, gēnguǎn zhìliáo huì dǎozhì áizhèng hé qítā jíbìng. Shì zhēn de ma?
+**Dịch:** Tôi đọc trên mạng là điều trị tủy gây ung thư và các bệnh khác. Có thật không?
+- **导致** (dǎozhì): dẫn đến · **癌症** (áizhèng): ung thư · **疾病** (jíbìng): bệnh tật
+
+### 我能理解这会让人担心。这个说法已经流传了大约一百年，源自一项后来无法被重复验证的老研究，现代的大规模研究也没有发现这种联系。如果您想自己看看，我很乐意发给您一些可靠的资料。
+**Pinyin:** Wǒ néng lǐjiě zhè huì ràng rén dānxīn. Zhège shuōfǎ yǐjīng liúchuán le dàyuē yìbǎi nián, yuánzì yí xiàng hòulái wúfǎ bèi chóngfù yànzhèng de lǎo yánjiū, xiàndài de dà guīmó yánjiū yě méiyǒu fāxiàn zhè zhǒng liánxì. Rúguǒ nín xiǎng zìjǐ kànkan, wǒ hěn lèyì fā gěi nín yìxiē kěkào de zīliào.
+**Dịch:** Tôi hiểu điều này khiến người ta lo. Thuyết này đã lan truyền khoảng một trăm năm, bắt nguồn từ một nghiên cứu cũ mà sau này không thể lặp lại để kiểm chứng, các nghiên cứu quy mô lớn hiện đại cũng không thấy mối liên hệ này. Nếu anh muốn tự xem, tôi rất sẵn lòng gửi anh một số tài liệu đáng tin.
+- **流传** (liúchuán): lan truyền · **源自** (yuánzì): bắt nguồn từ · **项** (xiàng): lượng từ cho nghiên cứu
+- **无法被重复验证** (wúfǎ bèi chóngfù yànzhèng): không thể kiểm chứng lặp lại
+- **大规模** (dà guīmó): quy mô lớn · **联系** (liánxì): mối liên hệ · **资料** (zīliào): tài liệu
+
+### 那为什么网上到处都是？
+**Pinyin:** Nà wèishénme wǎngshàng dàochù dōu shì?
+**Dịch:** Vậy sao trên mạng đầy rẫy?
+- **到处都是** (dàochù dōu shì): đâu đâu cũng có
+
+### 可惜，吓人的故事总是比枯燥的研究传得快。您的担心很正常，您来问我，而不是干脆不治疗，这样做很好。
+**Pinyin:** Kěxī, xiàrén de gùshi zǒngshì bǐ kūzào de yánjiū chuán de kuài. Nín de dānxīn hěn zhèngcháng, nín lái wèn wǒ, ér bú shì gāncuì bú zhìliáo, zhèyàng zuò hěn hǎo.
+**Dịch:** Tiếc là chuyện đáng sợ bao giờ cũng lan nhanh hơn nghiên cứu khô khan. Nỗi lo của anh rất bình thường, anh đến hỏi tôi chứ không bỏ luôn điều trị, như vậy là rất tốt.
+- **可惜** (kěxī): đáng tiếc · **枯燥** (kūzào): khô khan · **传得快**: lan nhanh · **干脆** (gāncuì): dứt khoát, luôn
+
+#### Nên nhớ
+- **您来问我，而不是干脆不治疗，这样做很好。** — khen bệnh nhân đã hỏi thay vì tin mạng.
+
+### 说实话，如果是您的牙，您会怎么做？
+**Pinyin:** Shuō shíhuà, rúguǒ shì nín de yá, nín huì zěnme zuò?
+**Dịch:** Nói thật đi, nếu là răng của bác sĩ thì bác sĩ sẽ làm gì?
+
+### 说实话，像您这样没有深裂纹、牙周也健康的牙，我会保留。但我不是您，我没有您的预算和处境。如果手头真的很紧，而且您以后也不打算做种植牙，拔掉也是合理的选择。不管选哪个，都不代表您是个"不好的"患者。
+**Pinyin:** Shuō shíhuà, xiàng nín zhèyàng méiyǒu shēn lièwén, yázhōu yě jiànkāng de yá, wǒ huì bǎoliú. Dàn wǒ bú shì nín, wǒ méiyǒu nín de yùsuàn hé chǔjìng. Rúguǒ shǒutóu zhēn de hěn jǐn, érqiě nín yǐhòu yě bù dǎsuàn zuò zhòngzhíyá, bá diào yě shì hélǐ de xuǎnzé. Bùguǎn xuǎn nǎge, dōu bú dàibiǎo nín shì ge "bù hǎo de" huànzhě.
+**Dịch:** Nói thật, răng như của anh không có nứt sâu, nha chu khỏe, tôi sẽ giữ. Nhưng tôi không phải anh, tôi không có ngân sách và hoàn cảnh của anh. Nếu thật sự eo hẹp tiền bạc, và sau này anh cũng không định làm implant, thì nhổ cũng là lựa chọn hợp lý. Dù chọn cái nào cũng không có nghĩa anh là bệnh nhân "không tốt".
+- **处境** (chǔjìng): hoàn cảnh · **手头紧** (shǒutóu jǐn): kẹt tiền · **打算** (dǎsuàn): định
+
+#### Nên nhớ
+- **但我不是您，我没有您的预算和处境。** — trả lời câu "nếu là bác sĩ" một cách trung thực mà tôn trọng.
+
+### 补这颗牙的那个人肯定没好好做。我应该告他。
+**Pinyin:** Bǔ zhè kē yá de nàge rén kěndìng méi hǎohǎo zuò. Wǒ yīnggāi gào tā.
+**Dịch:** Người trám cái răng này chắc chắn làm ẩu. Tôi nên kiện anh ta.
+- **肯定** (kěndìng): chắc chắn · **好好做**: làm cẩn thận · **告** (gào): kiện
+
+### 我理解您的不满。但补牙不是永久的，二十年对一个补牙来说已经算很长寿了。二十年前做的治疗，在不了解当时情况的前提下，我实在没办法评判。
+**Pinyin:** Wǒ lǐjiě nín de bùmǎn. Dàn bǔyá bú shì yǒngjiǔ de, èrshí nián duì yí ge bǔyá lái shuō yǐjīng suàn hěn chángshòu le. Èrshí nián qián zuò de zhìliáo, zài bù liǎojiě dāngshí qíngkuàng de qiántí xià, wǒ shízài méi bànfǎ píngpàn.
+**Dịch:** Tôi hiểu sự bất mãn của anh. Nhưng miếng trám không vĩnh viễn, hai mươi năm với một miếng trám đã là rất bền rồi. Điều trị làm từ hai mươi năm trước, khi không biết tình hình lúc đó, tôi thật sự không thể đánh giá.
+- **长寿** (chángshòu): sống lâu, bền · **在……的前提下**: trong điều kiện… · **实在** (shízài): thật sự
+
+### 那是我的错？
+**Pinyin:** Nà shì wǒ de cuò?
+**Dịch:** Vậy là lỗi của tôi à?
+
+### 不，谁的错都不是。补牙会磨损，细菌会找到缝隙钻进去，牙齿和材料都会老化，就是这样。重要的是我们现在怎么做。
+**Pinyin:** Bù, shéi de cuò dōu bú shì. Bǔyá huì mósǔn, xìjūn huì zhǎo dào fèngxì zuān jìnqu, yáchǐ hé cáiliào dōu huì lǎohuà, jiù shì zhèyàng. Zhòngyào de shì wǒmen xiànzài zěnme zuò.
+**Dịch:** Không, chẳng phải lỗi của ai cả. Miếng trám sẽ mòn, vi khuẩn sẽ tìm khe hở chui vào, răng và vật liệu đều lão hóa, chỉ vậy thôi. Quan trọng là bây giờ chúng ta làm gì.
+- **谁的错都不是**: không phải lỗi của ai · **磨损** (mósǔn): mòn · **老化** (lǎohuà): lão hóa
+- **重要的是……**: quan trọng là…
+
+#### Nên nhớ
+- **谁的错都不是。重要的是我们现在怎么做。** — hướng câu chuyện về giải pháp.
+
+### *（不停转头）* 等等，等等，那是什么声音？
+**Pinyin:** (Bù tíng zhuǎn tóu) Děngděng, děngděng, nà shì shénme shēngyīn?
+**Dịch:** (Liên tục quay đầu) Khoan, khoan, tiếng gì vậy?
+- **不停** (bù tíng): không ngừng · **转头** (zhuǎn tóu): quay đầu
+
+### 那是吸唾器，只是在吸水。这一步需要您头保持不动，因为器械很锋利，我不想滑到。我们约好，有事就举手，别转头，好吗？
+**Pinyin:** Nà shì xītuòqì, zhǐshì zài xī shuǐ. Zhè yí bù xūyào nín tóu bǎochí bú dòng, yīnwèi qìxiè hěn fēnglì, wǒ bù xiǎng huá dào. Wǒmen yuē hǎo, yǒu shì jiù jǔ shǒu, bié zhuǎn tóu, hǎo ma?
+**Dịch:** Đó là ống hút nước bọt, chỉ đang hút nước thôi. Bước này cần anh giữ đầu yên, vì dụng cụ rất sắc, tôi không muốn bị trượt. Mình hẹn nhau nhé: có gì thì giơ tay, đừng quay đầu, được không?
+- **吸唾器** (xītuòqì): ống hút nước bọt · **锋利** (fēnglì): sắc bén · **滑** (huá): trượt · **约好**: hẹn trước
+
+### 好。不好意思。我就是容易一惊一乍的。
+**Pinyin:** Hǎo. Bù hǎoyìsi. Wǒ jiù shì róngyì yì jīng yí zhà de.
+**Dịch:** Vâng. Xin lỗi. Tôi vốn hay giật mình.
+- **一惊一乍** (yì jīng yí zhà): hay giật mình, hốt hoảng
+
+### 完全可以理解。每次有新的声音之前，我都先跟您说，好吗？
+**Pinyin:** Wánquán kěyǐ lǐjiě. Měi cì yǒu xīn de shēngyīn zhīqián, wǒ dōu xiān gēn nín shuō, hǎo ma?
+**Dịch:** Hoàn toàn hiểu được. Mỗi lần trước khi có âm thanh mới, tôi đều báo trước, được không?
+
+### 我受够牙医了。干脆全拔了，给我装假牙。
+**Pinyin:** Wǒ shòu gòu yáyī le. Gāncuì quán bá le, gěi wǒ zhuāng jiǎyá.
+**Dịch:** Tôi chịu đủ nha sĩ rồi. Nhổ hết luôn, lắp răng giả cho tôi.
+- **受够了** (shòu gòu le): chịu đủ rồi · **装假牙** (zhuāng jiǎyá): lắp răng giả
+
+### 听起来您这一路在牙齿上吃了不少苦，我很遗憾。我能说句实话吗？假牙没有大家想象的那么省事。戴着可能不舒服，吃东西时会动，而且时间长了颌骨会萎缩。您的大部分牙其实都很健康。我们先把这颗疼的牙处理好，等您不疼了再聊长远的打算。
+**Pinyin:** Tīng qǐlai nín zhè yí lù zài yáchǐ shàng chī le bù shǎo kǔ, wǒ hěn yíhàn. Wǒ néng shuō jù shíhuà ma? Jiǎyá méiyǒu dàjiā xiǎngxiàng de nàme shěngshì. Dàizhe kěnéng bù shūfu, chī dōngxi shí huì dòng, érqiě shíjiān cháng le hégǔ huì wěisuō. Nín de dà bùfen yá qíshí dōu hěn jiànkāng. Wǒmen xiān bǎ zhè kē téng de yá chǔlǐ hǎo, děng nín bù téng le zài liáo chángyuǎn de dǎsuàn.
+**Dịch:** Nghe có vẻ anh đã khổ nhiều vì răng, tôi rất tiếc. Tôi nói thật một câu được không? Răng giả không tiện như mọi người tưởng. Đeo có thể khó chịu, ăn thì bị lỏng, và lâu ngày xương hàm sẽ tiêu. Phần lớn răng của anh thật ra đều khỏe. Mình xử lý cái răng đau này trước, đợi anh hết đau rồi bàn kế hoạch lâu dài.
+- **一路** (yí lù): suốt chặng đường · **吃苦** (chī kǔ): chịu khổ · **遗憾** (yíhàn): tiếc
+- **省事** (shěngshì): tiện · **萎缩** (wěisuō): teo, tiêu · **长远的打算**: kế hoạch lâu dài
+
+#### Nên nhớ
+- **我们先把这颗疼的牙处理好，等您不疼了再聊长远的打算。** — không quyết định lớn khi bệnh nhân đang đau.
+
+### 能给我打个折吗？比如付现金？
+**Pinyin:** Néng gěi wǒ dǎ ge zhé ma? Bǐrú fù xiànjīn?
+**Dịch:** Giảm giá cho tôi được không? Ví dụ trả tiền mặt?
+- **打折** (dǎzhé): giảm giá · **比如** (bǐrú): ví dụ · **现金** (xiànjīn): tiền mặt
+
+### 收费不是我定的，不过艾莎或者我们的经理可以跟您介绍分期付款和其他可选的方式。我宁愿您直接跟他们谈，也不想答应一个我做不到的事。
+**Pinyin:** Shōufèi bú shì wǒ dìng de, búguò Àishā huòzhě wǒmen de jīnglǐ kěyǐ gēn nín jièshào fēnqī fùkuǎn hé qítā kě xuǎn de fāngshì. Wǒ nìngyuàn nín zhíjiē gēn tāmen tán, yě bù xiǎng dāying yí ge wǒ zuò bu dào de shì.
+**Dịch:** Giá không phải do tôi định, nhưng Aisha hoặc quản lý có thể giới thiệu với anh trả góp và các cách khác có thể chọn. Tôi thà anh nói chuyện trực tiếp với họ, còn hơn hứa một việc tôi không làm được.
+- **定** (dìng): định ra · **分期付款** (fēnqī fùkuǎn): trả góp · **答应** (dāying): hứa, đồng ý
+
+#### Nên nhớ
+- **我宁愿……也不想答应一个我做不到的事。** — không hứa điều ngoài thẩm quyền.
