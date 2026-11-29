@@ -900,3 +900,305 @@
 - **还在牙龈下面长的那些**: những cái còn đang mọc dưới nướu · **长** (zhǎng): mọc
 - **这样** (zhèyàng): như vậy thì · **确认** (quèrèn): xác nhận
 - **恒牙** (héngyá): răng vĩnh viễn · **乳牙** (rǔyá): răng sữa · **方向** (fāngxiàng): hướng
+
+## Chương Chỉnh nha · D. Trình bày kế hoạch điều trị
+
+### 谢谢您再来一趟。我已经仔细看过您的资料了，我一步一步给您讲。这是屏幕上您的牙齿。
+**Pinyin:** Xièxie nín zài lái yí tàng. Wǒ yǐjīng zǐxì kàn guo nín de zīliào le, wǒ yí bù yí bù gěi nín jiǎng. Zhè shì píngmù shàng nín de yáchǐ.
+**Dịch:** Cảm ơn anh/chị đã quay lại. Tôi đã xem kỹ hồ sơ của anh/chị rồi, tôi sẽ giải thích từng bước. Đây là răng của anh/chị trên màn hình.
+- **再来一趟** (zài lái yí tàng): đến thêm một chuyến · **趟**: lượng từ cho chuyến đi
+- **已经……过……了**: đã… rồi · **仔细** (zǐxì): kỹ
+- **一步一步** (yí bù yí bù): từng bước một
+
+#### Nên nhớ
+- **我一步一步给您讲。** — mở đầu buổi tư vấn kế hoạch (walk you through).
+
+### 三维的看起来更糟了。
+**Pinyin:** Sānwéi de kàn qǐlai gèng zāo le.
+**Dịch:** Bản 3D trông còn tệ hơn.
+- **看起来** (kàn qǐlai): trông có vẻ · **更糟** (gèng zāo): tệ hơn
+
+### 大家都这么说。主要有三点。第一，下牙拥挤，大约四毫米。第二，上门牙往前突，覆盖五毫米。第三，中线对不齐：上牙的中线比下牙偏右两毫米。
+**Pinyin:** Dàjiā dōu zhème shuō. Zhǔyào yǒu sān diǎn. Dì yī, xiàyá yōngjǐ, dàyuē sì háomǐ. Dì èr, shàng ményá wǎng qián tū, fùgài wǔ háomǐ. Dì sān, zhōngxiàn duì bu qí: shàngyá de zhōngxiàn bǐ xiàyá piān yòu liǎng háomǐ.
+**Dịch:** Ai cũng nói vậy. Chủ yếu có ba điểm. Thứ nhất, răng dưới chen chúc khoảng 4 mm. Thứ hai, răng cửa trên nhô ra trước, độ cắn chìa 5 mm. Thứ ba, đường giữa không khớp: đường giữa răng trên lệch phải 2 mm so với răng dưới.
+
+#### 1. 大家都这么说 — ai cũng nói vậy
+- Câu đáp nhẹ nhàng, làm bệnh nhân bớt lo.
+
+#### 2. 第一……第二……第三…… — thứ nhất… thứ hai… thứ ba…
+- Liệt kê chẩn đoán rõ ràng, dễ theo dõi.
+
+#### 3. 中线对不齐 — đường giữa không thẳng hàng
+- **中线** (zhōngxiàn): đường giữa · **对不齐** (duì bu qí): không khớp, không thẳng (bổ ngữ khả năng phủ định)
+- **A 比 B 偏右 + số**: A lệch phải hơn B…
+
+#### Collocations
+| Tiếng Trung | Nghĩa |
+|---|---|
+| 下牙拥挤 | răng dưới chen chúc |
+| 上门牙前突 | răng cửa trên nhô |
+| 覆盖五毫米 | overjet 5 mm |
+| 中线偏右 | đường giữa lệch phải |
+
+### 颌骨没问题吧？您之前提到X光片。
+**Pinyin:** Hégǔ méi wèntí ba? Nín zhīqián tí dào X guāngpiàn.
+**Dịch:** Xương hàm không có vấn đề gì chứ? Trước đó bác sĩ có nhắc đến phim X-quang.
+- **……吧？**: … chứ? (hỏi mong được xác nhận) · **之前** (zhīqián): trước đây · **提到** (tí dào): nhắc đến
+
+### 没问题，您的颌骨大小正常，位置也很好。这是好消息，说明我们只靠移动牙齿就能全部矫正，不需要做正颌手术。
+**Pinyin:** Méi wèntí, nín de hégǔ dàxiǎo zhèngcháng, wèizhì yě hěn hǎo. Zhè shì hǎo xiāoxi, shuōmíng wǒmen zhǐ kào yídòng yáchǐ jiù néng quánbù jiǎozhèng, bù xūyào zuò zhènghé shǒushù.
+**Dịch:** Không có vấn đề, xương hàm kích thước bình thường, vị trí cũng tốt. Đây là tin tốt, có nghĩa là chỉ cần di chuyển răng là chỉnh được hết, không cần phẫu thuật chỉnh hàm.
+- **位置** (wèizhì): vị trí · **好消息** (hǎo xiāoxi): tin tốt
+- **说明** (shuōmíng): cho thấy, có nghĩa là
+- **只靠……就能……** (zhǐ kào): chỉ dựa vào… là có thể…
+- **移动** (yídòng): di chuyển · **正颌手术** (zhènghé shǒushù): phẫu thuật chỉnh hình xương hàm
+
+### 那是戴托槽，还是戴隐形的？
+**Pinyin:** Nà shì dài tuōcáo, háishi dài yǐnxíng de?
+**Dịch:** Vậy là đeo mắc cài hay đeo loại trong suốt?
+- **托槽** (tuōcáo): mắc cài · **隐形的** (yǐnxíng de): loại vô hình (= 隐形牙套, khay trong suốt)
+- **是……还是……**: … hay …
+
+### 您的情况两种都可以，效果都不错。我给您比较一下。固定托槽粘在牙齿上，一直在起作用，您什么都不用记。但别人看得见，有些食物要避开，清洁也要更仔细。
+**Pinyin:** Nín de qíngkuàng liǎng zhǒng dōu kěyǐ, xiàoguǒ dōu búcuò. Wǒ gěi nín bǐjiào yíxià. Gùdìng tuōcáo zhān zài yáchǐ shàng, yìzhí zài qǐ zuòyòng, nín shénme dōu bú yòng jì. Dàn biérén kàn de jiàn, yǒuxiē shíwù yào bìkāi, qīngjié yě yào gèng zǐxì.
+**Dịch:** Trường hợp của anh/chị cả hai loại đều được, hiệu quả đều tốt. Tôi so sánh cho anh/chị. Mắc cài cố định gắn trên răng, lúc nào cũng có tác dụng, anh/chị không cần nhớ gì cả. Nhưng người khác nhìn thấy, một số đồ ăn phải tránh, vệ sinh cũng phải kỹ hơn.
+
+#### 1. 两种都可以 — cả hai loại đều được
+- **效果** (xiàoguǒ): hiệu quả · **不错** (búcuò): khá tốt
+- **比较一下** (bǐjiào): so sánh
+
+#### 2. 一直在起作用 — luôn luôn có tác dụng
+- **粘** (zhān): dán, gắn · **一直** (yìzhí): liên tục · **起作用** (qǐ zuòyòng): phát huy tác dụng
+- **什么都不用记**: không cần nhớ gì cả (什么都 + phủ định = hoàn toàn không)
+
+#### 3. 有些食物要避开 — vài món phải tránh
+- **看得见** (kàn de jiàn): nhìn thấy được · **避开** (bìkāi): tránh
+
+### 隐形牙套几乎看不出来，吃饭和刷牙的时候可以摘下来。关键是，每天至少要戴二十二个小时才有效。放在抽屉里，牙是不会动的。
+**Pinyin:** Yǐnxíng yátào jīhū kàn bu chūlái, chīfàn hé shuāyá de shíhou kěyǐ zhāi xiàlai. Guānjiàn shì, měitiān zhìshǎo yào dài èrshí'èr ge xiǎoshí cái yǒuxiào. Fàng zài chōuti lǐ, yá shì bú huì dòng de.
+**Dịch:** Khay trong suốt gần như không nhìn ra, lúc ăn và đánh răng có thể tháo ra. Điểm mấu chốt là mỗi ngày phải đeo ít nhất 22 tiếng mới có hiệu quả. Để trong ngăn kéo thì răng sẽ không di chuyển đâu.
+- **几乎** (jīhū): gần như · **看不出来**: không nhìn ra
+- **关键是** (guānjiàn shì): điểm mấu chốt là (= the catch is)
+- **至少……才……** (zhìshǎo… cái): ít nhất… thì mới… · **有效** (yǒuxiào): có hiệu quả
+- **抽屉** (chōuti): ngăn kéo · **是不会……的**: chắc chắn sẽ không…
+
+#### Nên nhớ
+- **放在抽屉里，牙是不会动的。** — câu nói vui nhưng nhấn mạnh sự hợp tác.
+
+### 我是老师，一整天都在讲话。隐形牙套会影响说话吗？
+**Pinyin:** Wǒ shì lǎoshī, yì zhěng tiān dōu zài jiǎnghuà. Yǐnxíng yátào huì yǐngxiǎng shuōhuà ma?
+**Dịch:** Tôi là giáo viên, cả ngày đều nói. Khay trong suốt có ảnh hưởng đến việc nói không?
+- **一整天** (yì zhěng tiān): cả ngày · **在 + V**: đang… · **影响** (yǐngxiǎng): ảnh hưởng
+
+### 刚开始几天可能会有一点点大舌头，等舌头适应了就好。大多数人一周以内说话就正常了。
+**Pinyin:** Gāng kāishǐ jǐ tiān kěnéng huì yǒu yìdiǎndiǎn dà shétou, děng shétou shìyìng le jiù hǎo. Dàduōshù rén yì zhōu yǐnèi shuōhuà jiù zhèngcháng le.
+**Dịch:** Mấy ngày đầu có thể hơi nói ngọng một chút, đợi lưỡi quen là ổn. Đa số người trong vòng một tuần nói chuyện đã bình thường.
+- **刚开始** (gāng kāishǐ): lúc mới bắt đầu
+- **大舌头** (dà shétou): nói ngọng, nói đớt (nghĩa đen: lưỡi to)
+- **等……就好**: đợi… là ổn · **一周以内** (yǐnèi): trong vòng một tuần
+
+### 您这种情况两者差不多，隐形牙套贵大约五百美元。
+**Pinyin:** Nín zhè zhǒng qíngkuàng liǎng zhě chàbuduō, yǐnxíng yátào guì dàyuē wǔbǎi měiyuán.
+**Dịch:** Trường hợp như anh/chị thì hai loại gần như nhau, khay trong suốt đắt hơn khoảng 500 đô.
+- **两者** (liǎng zhě): cả hai · **差不多** (chàbuduō): xấp xỉ
+- **贵 + số tiền**: đắt hơn… · **美元** (měiyuán): đô la Mỹ
+
+### 我选隐形的吧，我很能坚持日常习惯。
+**Pinyin:** Wǒ xuǎn yǐnxíng de ba, wǒ hěn néng jiānchí rìcháng xíguàn.
+**Dịch:** Tôi chọn loại trong suốt nhé, tôi rất giữ được thói quen hằng ngày.
+- **……吧**: … nhé (quyết định nhẹ nhàng)
+- **很能 + V**: rất có khả năng… · **坚持** (jiānchí): kiên trì, duy trì · **日常习惯** (rìcháng xíguàn): thói quen hằng ngày
+
+### 她的牙医说你们可能要拔四颗健康的牙。听着太可怕了。
+**Pinyin:** Tā de yáyī shuō nǐmen kěnéng yào bá sì kē jiànkāng de yá. Tīngzhe tài kěpà le.
+**Dịch:** Nha sĩ của cháu nói các anh chị có thể phải nhổ bốn cái răng khỏe. Nghe đáng sợ quá.
+- **拔牙** (bá yá): nhổ răng · **颗** (kē): lượng từ cho răng
+- **听着** (tīngzhe): nghe thì… · **太……了**: quá…
+
+### 我理解，听起来确实很吓人。我解释一下为什么建议拔牙。花子的下牙还需要大约九毫米的空间，上牙需要八毫米。这已经很多了。
+**Pinyin:** Wǒ lǐjiě, tīng qǐlai quèshí hěn xiàrén. Wǒ jiěshì yíxià wèishénme jiànyì bá yá. Huāzǐ de xiàyá hái xūyào dàyuē jiǔ háomǐ de kōngjiān, shàngyá xūyào bā háomǐ. Zhè yǐjīng hěn duō le.
+**Dịch:** Tôi hiểu, nghe đúng là rất đáng sợ. Tôi giải thích vì sao đề nghị nhổ răng. Răng dưới của Hanako còn cần khoảng 9 mm chỗ, răng trên cần 8 mm. Như vậy là rất nhiều rồi.
+- **我理解** (lǐjiě): tôi hiểu — công nhận cảm xúc trước khi giải thích
+- **确实** (quèshí): quả thật · **建议** (jiànyì): đề nghị
+- **解释一下为什么……**: giải thích vì sao…
+- **已经……了**: đã… rồi
+
+#### Nên nhớ
+- **我理解，听起来确实很吓人。** — đồng cảm trước, giải thích sau.
+
+### 不能把颌骨弄大一点吗？
+**Pinyin:** Bù néng bǎ hégǔ nòng dà yìdiǎn ma?
+**Dịch:** Không thể làm xương hàm to ra một chút sao?
+- **把 + tân ngữ + 弄 + kết quả** (nòng): làm cho… — 弄大一点 → làm to hơn chút
+
+### 十六岁的时候，颌骨基本已经长完了，没办法扩很多。如果不留出空间就把所有牙排齐，牙齿会被往前推，嘴唇会突出来，而且结果也不容易保持。
+**Pinyin:** Shíliù suì de shíhou, hégǔ jīběn yǐjīng zhǎng wán le, méi bànfǎ kuò hěn duō. Rúguǒ bù liú chū kōngjiān jiù bǎ suǒyǒu yá pái qí, yáchǐ huì bèi wǎng qián tuī, zuǐchún huì tū chūlai, érqiě jiéguǒ yě bù róngyì bǎochí.
+**Dịch:** Ở tuổi 16, xương hàm về cơ bản đã phát triển xong, không thể nong được nhiều. Nếu không tạo chỗ mà xếp đều tất cả răng, răng sẽ bị đẩy ra trước, môi sẽ nhô ra, và kết quả cũng khó duy trì.
+
+#### 1. 基本已经长完了 — về cơ bản đã mọc/phát triển xong
+- **基本** (jīběn): về cơ bản · **长完** (zhǎng wán): lớn xong
+- **没办法** (méi bànfǎ): không có cách nào
+
+#### 2. 不留出空间就…… — không tạo chỗ mà…
+- **留出空间** (liú chū kōngjiān): chừa ra khoảng trống · **排齐** (pái qí): xếp đều
+
+#### 3. 会被往前推 — sẽ bị đẩy ra trước
+- **被 + V** (bị động) · **推** (tuī): đẩy · **突出来**: nhô ra
+- **保持** (bǎochí): duy trì · **结果** (jiéguǒ): kết quả
+
+### 我会有牙缝吗？
+**Pinyin:** Wǒ huì yǒu yáfèng ma?
+**Dịch:** Con có bị hở kẽ răng không?
+- **牙缝** (yáfèng): kẽ răng, khe hở giữa răng
+
+### 只是暂时的。我们用这些空间把其他牙齿排齐，到最后所有缝都会关上，没人看得出来。
+**Pinyin:** Zhǐshì zànshí de. Wǒmen yòng zhèxiē kōngjiān bǎ qítā yáchǐ pái qí, dào zuìhòu suǒyǒu fèng dōu huì guān shàng, méi rén kàn de chūlái.
+**Dịch:** Chỉ là tạm thời thôi. Chúng tôi dùng những khoảng trống này để xếp đều các răng khác, cuối cùng mọi khe hở đều sẽ đóng lại, không ai nhìn ra được.
+- **暂时** (zànshí): tạm thời · **其他** (qítā): khác
+- **到最后** (dào zuìhòu): đến cuối cùng · **关上** (guān shàng): đóng lại (đóng khe = 关闭间隙)
+- **没人看得出来**: không ai nhìn ra được
+
+### 还有别的办法吗？
+**Pinyin:** Hái yǒu bié de bànfǎ ma?
+**Dịch:** Còn cách nào khác không?
+- **办法** (bànfǎ): cách, biện pháp
+
+### 有。我们可以试试不拔牙，在牙齿之间做一些片切。但我觉得效果没那么稳定，嘴唇也会更突一些。两个方案我都会写给你们。决定权在你们，可以慢慢考虑。
+**Pinyin:** Yǒu. Wǒmen kěyǐ shìshi bù bá yá, zài yáchǐ zhījiān zuò yìxiē piànqiē. Dàn wǒ juéde xiàoguǒ méi nàme wěndìng, zuǐchún yě huì gèng tū yìxiē. Liǎng ge fāng'àn wǒ dōu huì xiě gěi nǐmen. Juédìngquán zài nǐmen, kěyǐ mànmàn kǎolǜ.
+**Dịch:** Có. Chúng tôi có thể thử không nhổ, mài kẽ (IPR) giữa các răng. Nhưng tôi thấy hiệu quả không ổn định bằng, môi cũng sẽ nhô hơn một chút. Cả hai phương án tôi đều viết ra cho anh chị. Quyền quyết định là của anh chị, cứ từ từ suy nghĩ.
+
+#### 1. 做片切 — mài kẽ răng
+- **片切** (piànqiē): mài kẽ (IPR, interproximal reduction) · **之间** (zhījiān): giữa
+
+#### 2. 没那么稳定 — không ổn định bằng
+- **没那么 + tính từ**: không… bằng/đến thế · **稳定** (wěndìng): ổn định
+
+#### 3. 决定权在你们 — quyền quyết định thuộc về anh chị
+- **决定权** (juédìngquán): quyền quyết định · **考虑** (kǎolǜ): cân nhắc · **慢慢**: từ từ
+
+#### Nên nhớ
+- **决定权在你们，可以慢慢考虑。** — tôn trọng quyền tự quyết, không gây áp lực.
+
+### 我估计二十个月。这是参考，不是保证。每个人牙齿移动的速度不同，按时复诊、认真戴橡皮筋，差别很大。
+**Pinyin:** Wǒ gūjì èrshí ge yuè. Zhè shì cānkǎo, bú shì bǎozhèng. Měi ge rén yáchǐ yídòng de sùdù bù tóng, ànshí fùzhěn, rènzhēn dài xiàngpíjīn, chābié hěn dà.
+**Dịch:** Tôi ước tính 20 tháng. Đây là để tham khảo, không phải cam kết. Tốc độ di chuyển răng của mỗi người khác nhau; tái khám đúng hẹn, đeo thun nghiêm túc thì khác biệt rất lớn.
+- **估计** (gūjì): ước tính · **参考** (cānkǎo): tham khảo · **保证** (bǎozhèng): bảo đảm
+- **速度** (sùdù): tốc độ · **按时** (ànshí): đúng giờ · **复诊** (fùzhěn): tái khám
+- **认真** (rènzhēn): nghiêm túc · **橡皮筋** (xiàngpíjīn): thun (chun) chỉnh nha
+- **差别很大**: khác biệt rất lớn
+
+#### Nên nhớ
+- **这是参考，不是保证。** — a guide, not a promise.
+
+### 多久来一次？
+**Pinyin:** Duō jiǔ lái yí cì?
+**Dịch:** Bao lâu đến một lần?
+- **多久 + V + 一次**: bao lâu… một lần
+
+### 固定托槽每六到八周来一次，每次大约二十分钟。
+**Pinyin:** Gùdìng tuōcáo měi liù dào bā zhōu lái yí cì, měi cì dàyuē èrshí fēnzhōng.
+**Dịch:** Mắc cài cố định thì 6–8 tuần đến một lần, mỗi lần khoảng 20 phút.
+- **每 + thời gian + V + 一次**: cứ… lại… một lần · **每次** (měi cì): mỗi lần
+
+### 我来跟您讲一下费用。您这个方案总共五千八百美元，包括所有复诊、第一副保持器，还有一年的保持器复查。
+**Pinyin:** Wǒ lái gēn nín jiǎng yíxià fèiyòng. Nín zhège fāng'àn zǒnggòng wǔqiān bābǎi měiyuán, bāokuò suǒyǒu fùzhěn, dì yī fù bǎochíqì, hái yǒu yì nián de bǎochíqì fùchá.
+**Dịch:** Để tôi nói về chi phí. Phương án của anh/chị tổng cộng 5.800 đô, bao gồm tất cả lần tái khám, bộ hàm duy trì đầu tiên và một năm kiểm tra hàm duy trì.
+- **我来 + V**: để tôi… · **费用** (fèiyòng): chi phí · **总共** (zǒnggòng): tổng cộng
+- **副** (fù): lượng từ cho bộ (hàm duy trì, kính) · **保持器** (bǎochíqì): hàm duy trì
+- **复查** (fùchá): kiểm tra lại
+
+#### Collocations
+| Tiếng Trung | Nghĩa |
+|---|---|
+| 总共……美元 | tổng cộng… đô |
+| 包括所有复诊 | bao gồm mọi lần tái khám |
+| 一副保持器 | một bộ hàm duy trì |
+
+### 还有什么额外的费用吗？
+**Pinyin:** Hái yǒu shénme éwài de fèiyòng ma?
+**Dịch:** Còn chi phí phát sinh nào không?
+- **额外** (éwài): thêm, ngoài ra, phát sinh
+
+### 只有在使用不当导致丢失或损坏的时候才有。保持器丢了，重做是一百五十美元。正常磨损的修理都包含在内。
+**Pinyin:** Zhǐyǒu zài shǐyòng bùdàng dǎozhì diūshī huò sǔnhuài de shíhou cái yǒu. Bǎochíqì diū le, chóng zuò shì yìbǎi wǔshí měiyuán. Zhèngcháng mósǔn de xiūlǐ dōu bāohán zài nèi.
+**Dịch:** Chỉ khi dùng không đúng cách dẫn đến mất hoặc hỏng thì mới có. Mất hàm duy trì thì làm lại 150 đô. Sửa chữa do hao mòn bình thường đều đã bao gồm.
+- **只有……才……** (zhǐyǒu… cái): chỉ khi… mới…
+- **使用不当** (shǐyòng bùdàng): dùng không đúng cách · **导致** (dǎozhì): dẫn đến
+- **丢失** (diūshī): mất · **损坏** (sǔnhuài): hư hỏng · **重做** (chóng zuò): làm lại
+- **磨损** (mósǔn): hao mòn · **修理** (xiūlǐ): sửa chữa · **包含在内** (bāohán zài nèi): đã bao gồm
+
+### 可以按月付吗？
+**Pinyin:** Kěyǐ àn yuè fù ma?
+**Dịch:** Có thể trả theo tháng không?
+- **按月** (àn yuè): theo tháng · **付** (fù): trả (tiền)
+
+### 可以。首付八百美元，之后分二十个月，每月二百五十美元，免息。
+**Pinyin:** Kěyǐ. Shǒufù bābǎi měiyuán, zhīhòu fēn èrshí ge yuè, měi yuè èrbǎi wǔshí měiyuán, miǎnxī.
+**Dịch:** Được. Trả trước 800 đô, sau đó chia 20 tháng, mỗi tháng 250 đô, không lãi.
+- **首付** (shǒufù): trả trước lần đầu · **分 + số tháng**: chia ra… tháng (分期 = trả góp)
+- **免息** (miǎnxī): miễn lãi
+
+### 您决定之前，我需要把风险讲一下。大多数矫正都很顺利，但您应该知道可能会发生什么。
+**Pinyin:** Nín juédìng zhīqián, wǒ xūyào bǎ fēngxiǎn jiǎng yíxià. Dàduōshù jiǎozhèng dōu hěn shùnlì, dàn nín yīnggāi zhīdào kěnéng huì fāshēng shénme.
+**Dịch:** Trước khi anh/chị quyết định, tôi cần nói về rủi ro. Đa số ca chỉnh nha đều suôn sẻ, nhưng anh/chị nên biết những gì có thể xảy ra.
+- **把风险讲一下**: nói qua về rủi ro · **顺利** (shùnlì): suôn sẻ
+- **应该** (yīnggāi): nên · **发生** (fāshēng): xảy ra
+
+### 最常见的问题是牙齿上出现白斑，叫脱矿。托槽周围积了牙菌斑就容易出现。好好刷牙就能预防。第二，牙根可能会稍微变短，叫牙根吸收。一般很轻微，不影响牙齿，但治疗中我们会拍X光片检查。第三，有些地方的牙龈可能会稍微退缩。
+**Pinyin:** Zuì chángjiàn de wèntí shì yáchǐ shàng chūxiàn báibān, jiào tuōkuàng. Tuōcáo zhōuwéi jī le yájūnbān jiù róngyì chūxiàn. Hǎohǎo shuāyá jiù néng yùfáng. Dì èr, yágēn kěnéng huì shāowēi biàn duǎn, jiào yágēn xīshōu. Yìbān hěn qīngwēi, bù yǐngxiǎng yáchǐ, dàn zhìliáo zhōng wǒmen huì pāi X guāngpiàn jiǎnchá. Dì sān, yǒuxiē dìfang de yáyín kěnéng huì shāowēi tuìsuō.
+**Dịch:** Vấn đề hay gặp nhất là trên răng xuất hiện đốm trắng, gọi là mất khoáng. Mảng bám tích quanh mắc cài thì dễ bị. Đánh răng kỹ là phòng được. Thứ hai, chân răng có thể ngắn đi một chút, gọi là tiêu chân răng. Thường rất nhẹ, không ảnh hưởng đến răng, nhưng trong quá trình điều trị chúng tôi sẽ chụp phim kiểm tra. Thứ ba, nướu ở vài chỗ có thể tụt nhẹ.
+
+#### 1. 出现白斑，叫脱矿 — xuất hiện đốm trắng, gọi là mất khoáng
+- **常见** (chángjiàn): thường gặp · **出现** (chūxiàn): xuất hiện
+- **白斑** (báibān): đốm trắng · **脱矿** (tuōkuàng): mất khoáng (decalcification)
+
+#### 2. 积了牙菌斑 — tích mảng bám
+- **周围** (zhōuwéi): xung quanh · **积** (jī): tích tụ · **牙菌斑** (yájūnbān): mảng bám
+- **预防** (yùfáng): phòng ngừa
+
+#### 3. 牙根吸收 — tiêu chân răng
+- **稍微** (shāowēi): hơi, một chút · **变短** (biàn duǎn): ngắn đi
+- **轻微** (qīngwēi): nhẹ · **治疗中**: trong quá trình điều trị
+
+#### 4. 牙龈退缩 — tụt nướu
+- **退缩** (tuìsuō): rút lại, tụt
+
+#### Collocations
+| Tiếng Trung | Nghĩa |
+|---|---|
+| 出现白斑 | xuất hiện đốm trắng |
+| 积牙菌斑 | tích mảng bám |
+| 牙根吸收 | tiêu chân răng |
+| 牙龈退缩 | tụt nướu |
+
+### 矫正结束以后呢？
+**Pinyin:** Jiǎozhèng jiéshù yǐhòu ne?
+**Dịch:** Còn sau khi chỉnh nha xong thì sao?
+- **结束** (jiéshù): kết thúc · **……呢？**: còn… thì sao?
+
+### 牙齿天生会想回到原来的位置。这是长期来说最大的风险，所以保持器要戴一辈子，至少晚上要戴。
+**Pinyin:** Yáchǐ tiānshēng huì xiǎng huí dào yuánlái de wèizhì. Zhè shì chángqī lái shuō zuì dà de fēngxiǎn, suǒyǐ bǎochíqì yào dài yíbèizi, zhìshǎo wǎnshang yào dài.
+**Dịch:** Răng vốn có xu hướng quay về vị trí cũ. Về lâu dài đây là rủi ro lớn nhất, nên hàm duy trì phải đeo cả đời, ít nhất là đeo buổi tối.
+- **天生** (tiānshēng): bẩm sinh, vốn dĩ · **回到** (huí dào): trở về · **原来** (yuánlái): ban đầu
+- **长期来说** (chángqī lái shuō): xét về lâu dài · **一辈子** (yíbèizi): cả đời
+- Thuật ngữ: **复发** (fùfā): tái phát (răng chạy lại)
+
+#### Nên nhớ
+- **保持器要戴一辈子，至少晚上要戴。** — retainers for life.
+
+### 是的。这一点我一向一开始就说清楚。如果不戴，牙齿很可能会有一些移动。
+**Pinyin:** Shì de. Zhè yì diǎn wǒ yíxiàng yì kāishǐ jiù shuō qīngchu. Rúguǒ bú dài, yáchǐ hěn kěnéng huì yǒu yìxiē yídòng.
+**Dịch:** Đúng vậy. Điểm này tôi luôn nói rõ ngay từ đầu. Nếu không đeo, răng rất có thể sẽ di chuyển ít nhiều.
+- **一向** (yíxiàng): xưa nay, luôn luôn · **一开始就** (yì kāishǐ jiù): ngay từ đầu
+- **很可能** (hěn kěnéng): rất có thể
+
+### 这是知情同意书，上面列了我们刚才谈的所有内容。您带回家看看，准备好了再签。有任何不清楚的地方，给我打电话。
+**Pinyin:** Zhè shì zhīqíng tóngyìshū, shàngmiàn liè le wǒmen gāngcái tán de suǒyǒu nèiróng. Nín dài huí jiā kànkan, zhǔnbèi hǎo le zài qiān. Yǒu rènhé bù qīngchu de dìfang, gěi wǒ dǎ diànhuà.
+**Dịch:** Đây là bản đồng ý điều trị, trên đó liệt kê tất cả nội dung chúng ta vừa nói. Anh/chị mang về nhà xem, sẵn sàng rồi hãy ký. Có chỗ nào chưa rõ thì gọi điện cho tôi.
+- **知情同意书** (zhīqíng tóngyìshū): giấy đồng ý sau khi được giải thích (informed consent)
+- **列** (liè): liệt kê · **刚才** (gāngcái): vừa nãy · **谈** (tán): bàn, nói chuyện
+- **带回家** (dài huí jiā): mang về nhà · **准备好了再签**: chuẩn bị xong rồi hãy ký (再 = rồi mới)
+- **任何** (rènhé): bất kỳ · **打电话** (dǎ diànhuà): gọi điện
+
+#### Nên nhớ
+- **您带回家看看，准备好了再签。** — không ép ký ngay tại chỗ.
