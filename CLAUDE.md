@@ -10,4 +10,5 @@ The master copy of the chapters lives in the user's In the Chair library artifac
 - **Rebuild, don't hand-edit `data.js`.** Export the library, then run `python3 source/make_web.py <export-dir> .`.
 - **Specialty chapters** (Part Two) are topics with `kind: "specialty"` in the library. Their sections are scenes, each ending with a `### Key phrases` list in the form `- **term**: "example"`. Case chapters (no `kind`) keep the fifteen-stage structure that Part One is built from.
 - **Rebuild `vocab.js` when translations change:** `python3 source/make_vocab.py data.js <cedict.tsv> <kengdic.tsv> vocab.js` (CC-CEDICT from the `cc-cedict` npm package, flattened to `simplified<TAB>pinyin<TAB>english`; Kengdic from github.com/garfieldnate/kengdic). Add missing dental terms, names and Korean verb forms to `source/vocab_extra.tsv`.
+- **Sentence explanations** are written by hand in `source/explain/<lang>.md` (Vietnamese, one `### <sentence>` per line of the translation; skip very easy lines and very simple words), then built with `python3 source/make_explain.py .`.
 - Keep `README.md` (chapter list and features) in step with every user-visible change.

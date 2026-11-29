@@ -16,6 +16,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script src="data.js"></script>
 <script src="vocab.js"></script>
+<script src="explain.js"></script>
 <script src="claude-local.js"></script>
 </head>
 <body>
@@ -632,6 +633,17 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .notes .nmine:empty{-webkit-mask-image:none;mask-image:none;min-height:72px}
 .notes .nmine.big{position:fixed;left:50%;top:9vh;transform:translateX(-50%);width:min(760px,92vw);height:72vh;max-height:none;overflow:auto;z-index:70;margin:0;padding:16px 22px;font-size:17px;line-height:28px;background-size:100% 28px;background-image:repeating-linear-gradient(180deg,transparent 0 27px,rgba(13,102,108,.16) 27px 28px);background-position:0 16px;-webkit-mask-image:none;mask-image:none;box-shadow:0 30px 80px -20px rgba(0,0,0,.45);border:1px solid var(--line);border-radius:14px}
 .notes .nbig-back{position:fixed;inset:0;background:rgba(20,30,34,.28);z-index:69}
+.notes .nexp{font:14px/1.55 var(--display);color:var(--ink)}
+.notes .nexp p{margin:0 0 6px}
+.notes .nexp h5{font:600 14px/1.35 var(--cjk);margin:14px 0 4px;padding-top:10px;border-top:1px dashed var(--line);color:var(--accent)}
+.notes .nexp h5:first-child{border-top:0;padding-top:0}
+.notes .nexp ul{margin:0 0 6px;padding-left:18px}
+.notes .nexp li{margin:2px 0}
+.notes .nexp strong{font-family:var(--cjk);font-weight:600}
+.notes .nexp table{width:100%;border-collapse:collapse;margin:4px 0 8px;font-size:13px}
+.notes .nexp th,.notes .nexp td{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+.notes .nexp th{background:var(--accent-soft);font-weight:600}
+.notes .nexhint{background:var(--accent-soft);border-radius:8px;padding:6px 10px;color:var(--ink)}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1496,6 +1508,22 @@ const Book = (() => {
   const vHidden = lang => { try { return new Set((JSON.parse(localStorage.getItem("chairside.vhide") || "{}"))[lang] || []); } catch(e){ return new Set(); } };
   function setHidden(lang, w, on){ let all = {}; try { all = JSON.parse(localStorage.getItem("chairside.vhide") || "{}"); } catch(e){} const set = new Set(all[lang] || []); if (on) set.add(w); else set.delete(w); all[lang] = [...set]; try { localStorage.setItem("chairside.vhide", JSON.stringify(all)); } catch(e){ toast("Couldn't save that in this browser."); } }
   let showHidden = false;
+  const exKey = t => String(t || "").replace(/[\s*“”"「」]/g, "");
+  function explainFor(lang, text){ const E = window.CHAIRSIDE_EXPLAIN; if (!E || !E[lang]) return ""; return E[lang][exKey(text)] || ""; }
+  function mdHTML(md){
+    const out = []; let list = false, table = null;
+    const flush = () => { if (list){ out.push("</ul>"); list = false; } if (table){ out.push(`<table>${table.map((r, i) => `<tr>${r.map(c => i ? `<td>${inline(c)}</td>` : `<th>${inline(c)}</th>`).join("")}</tr>`).join("")}</table>`); table = null; } };
+    md.split("\n").forEach(l => {
+      const t = l.trim();
+      if (!t){ flush(); return; }
+      if (/^\|/.test(t)){ if (list){ out.push("</ul>"); list = false; } const cells = t.replace(/^\||\|$/g, "").split("|").map(c => c.trim()); if (cells.every(c => /^:?-+:?$/.test(c))) return; (table = table || []).push(cells); return; }
+      if (table) flush();
+      if (/^####\s+/.test(t)){ flush(); out.push(`<h5>${inline(t.replace(/^####\s+/, ""))}</h5>`); return; }
+      if (/^[-*]\s+/.test(t)){ if (!list){ out.push("<ul>"); list = true; } out.push(`<li>${inline(t.replace(/^[-*]\s+/, ""))}</li>`); return; }
+      flush(); out.push(`<p>${inline(t)}</p>`);
+    });
+    flush(); return out.join("");
+  }
   const vEdits = () => { try { return JSON.parse(localStorage.getItem("chairside.vedit") || "{}"); } catch(e){ return {}; } };
   let vEditT = null;
   function saveVEdit(lang, w, field, val){ const all = vEdits(); all[lang] = all[lang] || {}; const o = all[lang][w] = all[lang][w] || {}; o[field] = val; clearTimeout(vEditT); vEditT = setTimeout(() => { try { localStorage.setItem("chairside.vedit", JSON.stringify(all)); } catch(e){ toast("Couldn't save that in this browser."); } }, 250); try { localStorage.setItem("chairside.vedit", JSON.stringify(all)); } catch(e){} }
@@ -1552,8 +1580,11 @@ const Book = (() => {
     const f = single ? [pages[cur]] : [pages[cur], pages[cur + 1]]; const fol = f.filter(x => x && x.folio).map(x => x.folio).join("–");
     let h = `<div class="nh"><b>Study notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-ndock title="${dockSide ? "Float the panel (or drag it)" : "Dock beside the book"}" aria-label="${dockSide ? "Float" : "Dock"}">${dockSide ? "⧉" : "⇥"}</button><button data-nx aria-label="Close">×</button></div>`;
     h += `<!--sheet-->`;
+    if (!line && ed.lang){ const n = pageLines().filter(el => explainFor(ed.lang, trTextOf([el], ed))).length; if (n) h += `<p class="nhint nexhint">${n} line${n > 1 ? "s" : ""} on this page ${n > 1 ? "have" : "has"} a full explanation. Click a line to read it.</p>`; }
     if (line){ const trEl = line.querySelector(".tr") || (line.closest(".dlg") && line.closest(".dlg").querySelector(".tr")); const who = line.closest(".dlg") ? line.closest(".dlg").querySelector(".who") : null;
-      h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`; }
+      h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`;
+      const exText = ed.lang ? trTextOf([line], ed) : ""; const ex = ed.lang ? explainFor(ed.lang, exText) : "";
+      if (ex) h += `<h4>Explanation</h4><div class="nexp" lang="${esc(ed.lang)}">${mdHTML(ex)}</div>`; }
     const vl = ed.lang === "zh" || ed.lang === "ko" ? vocabOf(trTextOf(line ? [line] : pageLines(), ed), ed.lang) : [];
     const hid = ed.lang ? vHidden(ed.lang) : new Set();
     const vl2 = vl;

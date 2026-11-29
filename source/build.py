@@ -38,7 +38,7 @@ head = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
         '<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}'
         'body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>\n'
-        '<script src="data.js"></script>\n<script src="vocab.js"></script>\n<script src="claude-local.js"></script>\n</head>\n<body>\n')
+        '<script src="data.js"></script>\n<script src="vocab.js"></script>\n<script src="explain.js"></script>\n<script src="claude-local.js"></script>\n</head>\n<body>\n')
 with open(os.path.join(out, "app", "index.html"), "w", encoding="utf-8") as f:
     f.write(head + page + "\n</body>\n</html>\n")
 
