@@ -617,6 +617,12 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .notes h4{align-items:center;min-height:28px;margin:16px 0 8px}
 .notes h4 .nshow{height:24px;display:inline-flex;align-items:center}
 
+/* ---- the line being read, or chosen for notes: one block, name and all ---- */
+.bk .dlg.speaking,.bk .dlg.nfocus{background:rgba(201,166,92,.2);border-radius:.5em;box-shadow:0 0 0 .4em rgba(201,166,92,.2)}
+.bk .dlg.nfocus:not(.speaking){background:rgba(13,102,108,.07);box-shadow:0 0 0 .4em rgba(13,102,108,.07)}
+.bk .dlg.speaking .main,.bk .dlg.nfocus .main{background:none}
+.bk .dlg.speaking>.avt{box-shadow:inset 0 0 0 1px var(--pg-rule)}
+
 </style>
 
 <header class="bar"><div class="wrap">
