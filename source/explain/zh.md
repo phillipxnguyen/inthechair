@@ -709,3 +709,194 @@
 **Pinyin:** Dàyuē sìshí fēnzhōng. Jiǎng fāng'àn de nà cì yìbān zài yī dào liǎng zhōu yǐhòu.
 **Dịch:** Khoảng 40 phút. Buổi trình bày kế hoạch thường sau đó 1–2 tuần.
 - **讲方案的那次**: lần trình bày phương án (的 bổ nghĩa cho 那次) · **一到两周以后**: 1–2 tuần sau
+
+## Chương Chỉnh nha · C. Ngày lấy hồ sơ
+
+### 您好，我是苏菲，今天由我给您采集资料。先给您的脸和牙齿拍几张照片。请坐直，看着墙上的那个点。
+**Pinyin:** Nín hǎo, wǒ shì Sūfēi, jīntiān yóu wǒ gěi nín cǎijí zīliào. Xiān gěi nín de liǎn hé yáchǐ pāi jǐ zhāng zhàopiàn. Qǐng zuò zhí, kànzhe qiáng shàng de nàge diǎn.
+**Dịch:** Chào anh/chị, tôi là Sophie, hôm nay tôi sẽ lấy hồ sơ cho anh/chị. Trước tiên chụp vài tấm ảnh mặt và răng. Mời ngồi thẳng, nhìn vào điểm trên tường kia.
+- **由 + người + V** (yóu): do ai làm — 今天由我给您采集资料 → hôm nay do tôi lấy hồ sơ cho anh/chị
+- **给 + người + V**: làm cho ai · **坐直** (zuò zhí): ngồi thẳng (V + kết quả)
+- **看着……** : nhìn vào… (着 = trạng thái kéo dài)
+
+#### Nên nhớ
+- **今天由我给您……** — cách giới thiệu vai trò của mình khi bắt đầu.
+
+### 像拍证件照一样？
+**Pinyin:** Xiàng pāi zhèngjiànzhào yíyàng?
+**Dịch:** Giống chụp ảnh thẻ à?
+- **证件照** (zhèngjiànzhào): ảnh thẻ · **像……一样**: giống như…
+
+### 没错。这张不要笑……现在大大方方笑一个……很好。现在我放这几个塑料开口器，把嘴唇撑开，好拍牙齿。
+**Pinyin:** Méi cuò. Zhè zhāng bú yào xiào…… xiànzài dàdà fāngfāng xiào yí ge…… hěn hǎo. Xiànzài wǒ fàng zhè jǐ ge sùliào kāikǒuqì, bǎ zuǐchún chēng kāi, hǎo pāi yáchǐ.
+**Dịch:** Đúng rồi. Tấm này đừng cười… giờ cười thật tự nhiên một cái… rất tốt. Giờ tôi đặt mấy cái banh môi bằng nhựa này để kéo môi ra, cho dễ chụp răng.
+- **没错** (méi cuò): đúng rồi
+- **大大方方** (dàdà fāngfāng): thoải mái, tự nhiên (lặp tính từ AABB) · **笑一个**: cười một cái
+- **塑料** (sùliào): nhựa · **开口器** (kāikǒuqì): banh môi / banh miệng
+- **把嘴唇撑开** (chēng kāi): kéo căng môi ra
+- **好 + V**: để dễ… — 好拍牙齿 → để dễ chụp răng
+
+### 看着有点吓人。
+**Pinyin:** Kànzhe yǒudiǎn xiàrén.
+**Dịch:** Nhìn hơi đáng sợ.
+- **看着** (kànzhe): nhìn thì… · **吓人** (xiàrén): đáng sợ · **有点 + tính từ**: hơi… (thường ý không hay)
+
+### 看着比戴上可怕。嘴唇可能会有点被撑开的感觉。如果不舒服就告诉我，我马上拿出来。
+**Pinyin:** Kànzhe bǐ dài shàng kěpà. Zuǐchún kěnéng huì yǒudiǎn bèi chēng kāi de gǎnjué. Rúguǒ bù shūfu jiù gàosu wǒ, wǒ mǎshàng ná chūlai.
+**Dịch:** Nhìn thì đáng sợ hơn đeo vào. Môi có thể hơi có cảm giác bị kéo căng. Nếu khó chịu thì báo tôi, tôi lấy ra ngay.
+- **A 比 B + tính từ**: 看着比戴上可怕 → nhìn thì đáng sợ hơn lúc đeo
+- **……的感觉** (gǎnjué): cảm giác…
+- **如果……就……**: nếu… thì… · **马上** (mǎshàng): ngay lập tức · **拿出来**: lấy ra
+
+#### Nên nhớ
+- **如果不舒服就告诉我，我马上拿出来。** — câu trấn an dùng cho mọi thủ thuật.
+
+### 用后牙咬住……现在我用一个小镜子拍牙齿的咬合面。请张大……照片拍完了。
+**Pinyin:** Yòng hòuyá yǎo zhù…… xiànzài wǒ yòng yí ge xiǎo jìngzi pāi yáchǐ de yǎohémiàn. Qǐng zhāng dà…… zhàopiàn pāi wán le.
+**Dịch:** Cắn chặt bằng răng sau… giờ tôi dùng một cái gương nhỏ chụp mặt nhai của răng. Mời há to… chụp xong rồi.
+- **咬合面** (yǎohémiàn): mặt nhai · **张大** (zhāng dà): há to
+- **V + 完了**: làm xong — 拍完了 → chụp xong rồi
+
+### 接下来是三维扫描。这个小扫描头会拍几千张照片，在屏幕上生成您牙齿的模型。不用咬那种黏糊糊的印模材料。
+**Pinyin:** Jiē xiàlái shì sānwéi sǎomiáo. Zhège xiǎo sǎomiáotóu huì pāi jǐ qiān zhāng zhàopiàn, zài píngmù shàng shēngchéng nín yáchǐ de móxíng. Bú yòng yǎo nà zhǒng niánhūhū de yìnmó cáiliào.
+**Dịch:** Tiếp theo là scan 3D. Đầu scan nhỏ này sẽ chụp vài nghìn tấm ảnh, tạo ra mô hình răng của anh/chị trên màn hình. Không cần cắn loại chất lấy dấu dính dính kia.
+- **接下来** (jiē xiàlái): tiếp theo
+- **扫描头** (sǎomiáotóu): đầu scan · **屏幕** (píngmù): màn hình · **生成** (shēngchéng): tạo ra
+- **黏糊糊** (niánhūhū): dính nhớp (tính từ + láy ABB) · **印模材料** (yìnmó cáiliào): vật liệu lấy dấu
+- **不用 + V**: không cần…
+
+#### Collocations
+| Tiếng Trung | Nghĩa |
+|---|---|
+| 口内扫描 | scan trong miệng |
+| 取印模 | lấy dấu |
+| 生成模型 | tạo mô hình |
+
+### 我有点担心，我特别容易恶心。
+**Pinyin:** Wǒ yǒudiǎn dānxīn, wǒ tèbié róngyì ěxin.
+**Dịch:** Tôi hơi lo, tôi rất dễ buồn nôn.
+- **担心** (dānxīn): lo lắng · **特别** (tèbié): đặc biệt, rất
+- **容易恶心** (róngyì ěxin): dễ buồn nôn → thuật ngữ **咽反射敏感** (yàn fǎnshè mǐngǎn): phản xạ nôn nhạy
+
+### 谢谢您告诉我。扫描头很小，我先从前牙开始，让您慢慢适应。用鼻子慢慢呼吸。需要休息就举手，我会停下来。
+**Pinyin:** Xièxie nín gàosu wǒ. Sǎomiáotóu hěn xiǎo, wǒ xiān cóng qiányá kāishǐ, ràng nín mànmàn shìyìng. Yòng bízi mànmàn hūxī. Xūyào xiūxi jiù jǔ shǒu, wǒ huì tíng xiàlai.
+**Dịch:** Cảm ơn anh/chị đã nói với tôi. Đầu scan rất nhỏ, tôi bắt đầu từ răng trước để anh/chị quen dần. Thở chậm bằng mũi. Cần nghỉ thì giơ tay, tôi sẽ dừng lại.
+
+#### 1. 从……开始 — bắt đầu từ…
+- 从前牙开始 → bắt đầu từ răng trước
+
+#### 2. 让您慢慢适应 — để anh/chị quen dần
+- **适应** (shìyìng): thích nghi, quen
+
+#### 3. 用鼻子慢慢呼吸 — thở chậm bằng mũi
+- **鼻子** (bízi): mũi · **呼吸** (hūxī): thở
+
+#### 4. 需要休息就举手 — cần nghỉ thì giơ tay
+- **举手** (jǔ shǒu): giơ tay · **停下来** (tíng xiàlai): dừng lại
+
+#### Nên nhớ
+- **需要休息就举手，我会停下来。** — tín hiệu dừng, câu chuẩn trước mọi thao tác trong miệng.
+
+### 不用道歉，这很正常。我们歇一下。我扫后牙的时候，您动动脚趾试试。听起来有点傻，但能分散身体的注意力。
+**Pinyin:** Bú yòng dàoqiàn, zhè hěn zhèngcháng. Wǒmen xiē yíxià. Wǒ sǎo hòuyá de shíhou, nín dòngdong jiǎozhǐ shìshi. Tīng qǐlai yǒudiǎn shǎ, dàn néng fēnsàn shēntǐ de zhùyìlì.
+**Dịch:** Không cần xin lỗi, chuyện này rất bình thường. Mình nghỉ một chút. Lúc tôi scan răng sau, anh/chị thử cử động ngón chân xem. Nghe hơi ngớ ngẩn nhưng giúp cơ thể phân tán sự chú ý.
+- **道歉** (dàoqiàn): xin lỗi · **正常** (zhèngcháng): bình thường · **歇一下** (xiē yíxià): nghỉ chút
+- **动动脚趾** (dòngdong jiǎozhǐ): cử động ngón chân · **V + 试试**: thử làm xem
+- **听起来** (tīng qǐlai): nghe có vẻ · **傻** (shǎ): ngốc
+- **分散注意力** (fēnsàn zhùyìlì): phân tán sự chú ý
+
+#### Nên nhớ
+- **不用道歉，这很正常。** — đáp khi bệnh nhân ngại vì nôn khan, ho, chảy nước mắt…
+
+### 很好，下面扫完了。您看，屏幕上就是您牙齿的三维模型。
+**Pinyin:** Hěn hǎo, xiàmiàn sǎo wán le. Nín kàn, píngmù shàng jiù shì nín yáchǐ de sānwéi móxíng.
+**Dịch:** Tốt lắm, hàm dưới scan xong rồi. Anh/chị xem, trên màn hình chính là mô hình 3D răng của anh/chị.
+- **下面** (xiàmiàn): phía dưới (ở đây = hàm dưới) · **扫完了**: scan xong
+- **就是**: chính là
+
+### 现在金医生需要拍两张X光片。一张能看到所有牙齿和颌骨，另一张是头部侧面，能看出上下颌之间的关系。
+**Pinyin:** Xiànzài Jīn yīshēng xūyào pāi liǎng zhāng X guāngpiàn. Yì zhāng néng kàn dào suǒyǒu yáchǐ hé hégǔ, lìng yì zhāng shì tóubù cèmiàn, néng kàn chū shàngxiàhé zhījiān de guānxì.
+**Dịch:** Bây giờ bác sĩ Kim cần chụp hai phim X-quang. Một phim thấy được tất cả răng và xương hàm, phim kia là nhìn nghiêng đầu, cho thấy tương quan giữa hàm trên và hàm dưới.
+- **一张……，另一张……** (lìng yì zhāng): một tấm…, tấm còn lại…
+- **头部侧面** (tóubù cèmiàn): mặt bên của đầu → **头颅侧位片** (tóulú cèwèipiàn): phim sọ nghiêng (cephalometric)
+- **全景片** (quánjǐngpiàn): phim toàn cảnh (panoramic)
+- **看出** (kàn chū): nhìn ra · **A 和 B 之间的关系**: quan hệ giữa A và B · **上下颌**: hàm trên và hàm dưới
+
+### 拍X光安全吗？
+**Pinyin:** Pāi X guāng ānquán ma?
+**Dịch:** Chụp X-quang có an toàn không?
+- **安全** (ānquán): an toàn
+
+### 这两张的剂量很低，金医生只会要求对制定方案有帮助的X光片。我们也会用能拍清楚的最低档。请问，您有没有怀孕的可能？
+**Pinyin:** Zhè liǎng zhāng de jìliàng hěn dī, Jīn yīshēng zhǐ huì yāoqiú duì zhìdìng fāng'àn yǒu bāngzhù de X guāngpiàn. Wǒmen yě huì yòng néng pāi qīngchu de zuì dī dàng. Qǐngwèn, nín yǒu méiyǒu huáiyùn de kěnéng?
+**Dịch:** Liều của hai phim này rất thấp, bác sĩ Kim chỉ yêu cầu những phim có ích cho việc lập kế hoạch. Chúng tôi cũng dùng mức thấp nhất mà vẫn chụp rõ. Cho hỏi, anh/chị có khả năng đang mang thai không?
+
+#### 1. 剂量很低 — liều rất thấp
+- **剂量** (jìliàng): liều (lượng)
+
+#### 2. 对……有帮助 — có ích cho…
+- **要求** (yāoqiú): yêu cầu · 对制定方案有帮助的X光片 → phim có ích cho việc lập kế hoạch
+
+#### 3. 能拍清楚的最低档 — mức thấp nhất mà vẫn chụp rõ
+- **档** (dàng): mức, nấc · **清楚** (qīngchu): rõ
+
+#### 4. 有没有怀孕的可能 — có khả năng mang thai không
+- **怀孕** (huáiyùn): mang thai · **……的可能**: khả năng…
+
+#### Nên nhớ
+- **请问，您有没有怀孕的可能？** — câu hỏi bắt buộc trước chụp X-quang, nói nhẹ nhàng.
+
+### 谢谢，育龄的患者我们都会问。麻烦您把耳环和项链摘下来，金属会在片子上显影。
+**Pinyin:** Xièxie, yùlíng de huànzhě wǒmen dōu huì wèn. Máfan nín bǎ ěrhuán hé xiàngliàn zhāi xiàlai, jīnshǔ huì zài piànzi shàng xiǎnyǐng.
+**Dịch:** Cảm ơn, với bệnh nhân trong độ tuổi sinh sản chúng tôi đều hỏi. Phiền anh/chị tháo bông tai và dây chuyền ra, kim loại sẽ hiện trên phim.
+- **育龄** (yùlíng): độ tuổi sinh đẻ · **……我们都会问**: … chúng tôi đều hỏi (giải thích để bệnh nhân không thấy bị soi)
+- **麻烦您 + V** (máfan nín): phiền anh/chị…
+- **耳环** (ěrhuán): bông tai · **项链** (xiàngliàn): dây chuyền · **摘下来** (zhāi xiàlai): tháo ra
+- **金属** (jīnshǔ): kim loại · **显影** (xiǎnyǐng): hiện lên (trên phim)
+
+### 发夹也要摘吗？
+**Pinyin:** Fàjiā yě yào zhāi ma?
+**Dịch:** Kẹp tóc cũng phải tháo à?
+- **发夹** (fàjiā): kẹp tóc
+
+### 如果是金属的，麻烦摘一下。现在往前站一步，轻轻咬住这根小棒。机器绕着您转的时候请保持不动，大约十五秒。
+**Pinyin:** Rúguǒ shì jīnshǔ de, máfan zhāi yíxià. Xiànzài wǎng qián zhàn yí bù, qīngqīng yǎo zhù zhè gēn xiǎo bàng. Jīqì ràozhe nín zhuàn de shíhou qǐng bǎochí bú dòng, dàyuē shíwǔ miǎo.
+**Dịch:** Nếu là kim loại thì phiền tháo ra. Giờ bước lên trước một bước, cắn nhẹ vào que nhỏ này. Lúc máy quay quanh anh/chị xin giữ yên, khoảng 15 giây.
+- **往前站一步**: bước lên trước một bước · **轻轻** (qīngqīng): nhẹ nhàng
+- **根** (gēn): lượng từ cho vật dài · **小棒** (xiǎo bàng): que nhỏ (que cắn)
+- **绕着……转** (ràozhe… zhuàn): quay quanh…
+- **保持不动** (bǎochí bú dòng): giữ yên, không cử động · **秒** (miǎo): giây
+
+### 莉莉你好。今天我们要给你的牙齿拍照片。想先看看相机吗？
+**Pinyin:** Lìli nǐ hǎo. Jīntiān wǒmen yào gěi nǐ de yáchǐ pāi zhàopiàn. Xiǎng xiān kànkan xiàngjī ma?
+**Dịch:** Chào Lily. Hôm nay mình sẽ chụp ảnh răng của con. Con muốn xem máy ảnh trước không?
+- **相机** (xiàngjī): máy ảnh · Cho trẻ xem dụng cụ trước (tell–show–do).
+
+### 一点也不疼。就是个相机。这个是魔法棒，能给你的牙齿拍立体照片，你可以在电视上看。
+**Pinyin:** Yìdiǎn yě bù téng. Jiù shì ge xiàngjī. Zhège shì mófǎbàng, néng gěi nǐ de yáchǐ pāi lìtǐ zhàopiàn, nǐ kěyǐ zài diànshì shàng kàn.
+**Dịch:** Không đau chút nào. Chỉ là cái máy ảnh thôi. Đây là cây đũa thần, chụp được ảnh nổi răng của con, con có thể xem trên TV.
+- **就是个……**: chỉ là cái… thôi · **魔法棒** (mófǎbàng): đũa thần
+- **立体照片** (lìtǐ zhàopiàn): ảnh 3D/nổi · **电视** (diànshì): TV
+- Mẹo nói với trẻ: gọi dụng cụ bằng tên vui (魔法棒 thay cho 扫描头).
+
+### 我能在电视上看到我的牙齿吗？
+**Pinyin:** Wǒ néng zài diànshì shàng kàn dào wǒ de yáchǐ ma?
+**Dịch:** Con được xem răng của con trên TV ạ?
+- **在 + nơi + V**: làm ở đâu · **看到**: thấy
+
+### 能！你还可以告诉我，屏幕上的牙齿想要什么颜色。
+**Pinyin:** Néng! Nǐ hái kěyǐ gàosu wǒ, píngmù shàng de yáchǐ xiǎng yào shénme yánsè.
+**Dịch:** Được chứ! Con còn có thể nói cô biết răng trên màn hình con muốn màu gì.
+- **颜色** (yánsè): màu sắc · **还可以**: còn có thể
+
+### 她也要拍X光吗？
+**Pinyin:** Tā yě yào pāi X guāng ma?
+**Dịch:** Cháu cũng phải chụp X-quang à?
+
+### 金医生要拍一张能看到所有牙齿的片子，包括还在牙龈下面长的那些。这样她能确认恒牙都在，而且方向是对的。
+**Pinyin:** Jīn yīshēng yào pāi yì zhāng néng kàn dào suǒyǒu yáchǐ de piànzi, bāokuò hái zài yáyín xiàmiàn zhǎng de nàxiē. Zhèyàng tā néng quèrèn héngyá dōu zài, érqiě fāngxiàng shì duì de.
+**Dịch:** Bác sĩ Kim cần chụp một phim thấy được tất cả các răng, kể cả những răng còn đang mọc dưới nướu. Như vậy bác sĩ có thể xác nhận răng vĩnh viễn có đủ, và hướng mọc đúng.
+- **片子** (piànzi): phim (khẩu ngữ) · **包括** (bāokuò): bao gồm, kể cả
+- **还在牙龈下面长的那些**: những cái còn đang mọc dưới nướu · **长** (zhǎng): mọc
+- **这样** (zhèyàng): như vậy thì · **确认** (quèrèn): xác nhận
+- **恒牙** (héngyá): răng vĩnh viễn · **乳牙** (rǔyá): răng sữa · **方向** (fāngxiàng): hướng
