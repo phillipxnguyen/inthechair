@@ -6270,3 +6270,475 @@
 ### 完全正确。神经的部分我待会儿再慢慢讲，因为那很重要。
 **Pinyin:** Wánquán zhèngquè. Shénjīng de bùfen wǒ dāi huìr zài mànmàn jiǎng, yīnwèi nà hěn zhòngyào.
 **Dịch:** Hoàn toàn đúng. Phần thần kinh lát nữa tôi sẽ giảng từ từ, vì cái đó rất quan trọng.
+
+## Chương 3 · Răng khôn · Giai đoạn 8–15
+
+### 这种牙龈感染叫冠周炎。"冠周"就是牙冠周围，"炎"就是发炎。也就是一颗只长出来一部分的牙齿周围的感染。
+**Pinyin:** Zhè zhǒng yáyín gǎnrǎn jiào guānzhōuyán. "Guānzhōu" jiù shì yáguān zhōuwéi, "yán" jiù shì fāyán. Yě jiù shì yì kē zhǐ zhǎng chūlai yí bùfen de yáchǐ zhōuwéi de gǎnrǎn.
+**Dịch:** Loại nhiễm trùng nướu này gọi là viêm quanh thân răng. "Quanh thân" là quanh thân răng, "viêm" là viêm. Tức là nhiễm trùng quanh một răng chỉ mọc ra một phần.
+- **冠周炎** (guānzhōuyán): viêm quanh thân răng (pericoronitis) — tách từng chữ: 冠 (thân răng) + 周 (quanh) + 炎 (viêm)
+
+#### Nên nhớ
+- Cách giải thích thuật ngữ bằng cách tách nghĩa từng chữ Hán — rất hiệu quả với bệnh nhân.
+
+### 冠……周……炎。
+**Pinyin:** Guān…… zhōu…… yán.
+**Dịch:** Viêm… quanh… thân răng.
+
+### 非常标准。这是你第三次发作，也是目前最严重的一次。通常它只局限在牙龈。但你有低烧、淋巴结肿大，而且张口困难，说明它开始影响周围的区域了。
+**Pinyin:** Fēicháng biāozhǔn. Zhè shì nǐ dì sān cì fāzuò, yě shì mùqián zuì yánzhòng de yí cì. Tōngcháng tā zhǐ júxiàn zài yáyín. Dàn nǐ yǒu dīshāo, línbājié zhǒngdà, érqiě zhāngkǒu kùnnan, shuōmíng tā kāishǐ yǐngxiǎng zhōuwéi de qūyù le.
+**Dịch:** Rất chuẩn. Đây là lần bùng phát thứ ba của em, cũng là lần nặng nhất đến giờ. Thường nó chỉ khu trú ở nướu. Nhưng em có sốt nhẹ, hạch sưng, lại há miệng khó, cho thấy nó bắt đầu ảnh hưởng vùng xung quanh.
+- **标准** (biāozhǔn): chuẩn · **局限** (júxiàn): khu trú · **肿大** (zhǒngdà): sưng to · **张口困难**: há miệng khó
+
+### 危险吗？
+**Pinyin:** Wēixiǎn ma?
+**Dịch:** Có nguy hiểm không?
+
+### 目前不危险。没有扩散到脖子或舌头下面，呼吸和吞咽都正常。这些是我最仔细观察的地方。这种感染极少数情况下会扩散、变得严重，所以我会给你非常明确的警示信号。
+**Pinyin:** Mùqián bù wēixiǎn. Méiyǒu kuòsàn dào bózi huò shétou xiàmiàn, hūxī hé tūnyàn dōu zhèngcháng. Zhèxiē shì wǒ zuì zǐxì guānchá de dìfang. Zhè zhǒng gǎnrǎn jí shǎoshù qíngkuàng xià huì kuòsàn, biàn de yánzhòng, suǒyǐ wǒ huì gěi nǐ fēicháng míngquè de jǐngshì xìnhào.
+**Dịch:** Hiện tại không nguy hiểm. Chưa lan xuống cổ hay dưới lưỡi, thở và nuốt đều bình thường. Đó là những chỗ tôi quan sát kỹ nhất. Loại nhiễm trùng này trong rất ít trường hợp sẽ lan rộng, trở nên nghiêm trọng, nên tôi sẽ cho em các dấu hiệu cảnh báo rất rõ ràng.
+- **观察** (guānchá): quan sát · **警示信号** (jǐngshì xìnhào): dấu hiệu cảnh báo
+
+### 会不会是我的喉咙？比如扁桃体？我喉咙疼。
+**Pinyin:** Huì bu huì shì wǒ de hóulóng? Bǐrú biǎntáotǐ? Wǒ hóulóng téng.
+**Dịch:** Có phải là họng tôi không? Ví dụ amidan? Tôi đau họng.
+- **扁桃体** (biǎntáotǐ): amidan
+
+### 好问题，我确实考虑过。你的喉咙看起来正常，而且只有右边疼，是从牙后面那里传过来的。这个地方肿的时候，喉咙和耳朵感觉到疼是非常常见的。我也检查了前面那颗蛀了的牙会不会是源头，但肿胀是以牙龈瓣为中心的，不是那颗牙。
+**Pinyin:** Hǎo wèntí, wǒ quèshí kǎolǜ guo. Nǐ de hóulóng kàn qǐlai zhèngcháng, érqiě zhǐyǒu yòubian téng, shì cóng yá hòumiàn nàlǐ chuán guòlai de. Zhège dìfang zhǒng de shíhou, hóulóng hé ěrduo gǎnjué dào téng shì fēicháng chángjiàn de. Wǒ yě jiǎnchá le qiánmiàn nà kē zhù le de yá huì bu huì shì yuántóu, dàn zhǒngzhàng shì yǐ yáyínbàn wéi zhōngxīn de, bú shì nà kē yá.
+**Dịch:** Câu hỏi hay, tôi đúng là đã cân nhắc. Họng em trông bình thường, chỉ đau bên phải, lan từ chỗ sau răng sang. Khi chỗ này sưng, thấy đau họng và tai là rất thường gặp. Tôi cũng đã kiểm tra xem cái răng sâu phía trước có phải nguồn gốc không, nhưng chỗ sưng lấy vạt nướu làm trung tâm, không phải cái răng đó.
+- **传过来** (chuán guòlai): truyền sang · **源头** (yuántóu): nguồn gốc · **以……为中心**: lấy… làm trung tâm
+
+### 治疗分两部分：今天先让感染平息，以后再长远地处理这颗智齿。
+**Pinyin:** Zhìliáo fēn liǎng bùfen: jīntiān xiān ràng gǎnrǎn píngxī, yǐhòu zài chángyuǎn de chǔlǐ zhè kē zhìchǐ.
+**Dịch:** Điều trị chia hai phần: hôm nay làm cho nhiễm trùng lắng xuống trước, sau này mới xử lý lâu dài cái răng khôn này.
+- **平息** (píngxī): lắng xuống · **长远地** (chángyuǎn de): một cách lâu dài
+
+### 今天能拔吗？
+**Pinyin:** Jīntiān néng bá ma?
+**Dịch:** Hôm nay nhổ được không?
+
+### 今天不行。这种牙在感染这么重、你嘴又张不开的时候拔，更难、更疼，风险也更大。最好先让它平息下来。
+**Pinyin:** Jīntiān bù xíng. Zhè zhǒng yá zài gǎnrǎn zhème zhòng, nǐ zuǐ yòu zhāng bu kāi de shíhou bá, gèng nán, gèng téng, fēngxiǎn yě gèng dà. Zuìhǎo xiān ràng tā píngxī xiàlai.
+**Dịch:** Hôm nay không được. Răng kiểu này mà nhổ lúc nhiễm trùng nặng thế này, miệng em lại há không ra, thì khó hơn, đau hơn, rủi ro cũng lớn hơn. Tốt nhất để nó dịu xuống trước.
+
+### 好。那今天呢？
+**Pinyin:** Hǎo. Nà jīntiān ne?
+**Dịch:** Được. Vậy hôm nay làm gì?
+
+### 今天我会用盐水轻轻冲洗牙龈瓣下面，把卡住的食物和细菌冲出来。我会先打麻药。我还会把你上面智齿的尖磨平一点，让它不再咬到肿的牙龈。
+**Pinyin:** Jīntiān wǒ huì yòng yánshuǐ qīngqīng chōngxǐ yáyínbàn xiàmiàn, bǎ qiǎ zhù de shíwù hé xìjūn chōng chūlai. Wǒ huì xiān dǎ máyào. Wǒ hái huì bǎ nǐ shàngmiàn zhìchǐ de jiān mó píng yìdiǎn, ràng tā bú zài yǎo dào zhǒng de yáyín.
+**Dịch:** Hôm nay tôi sẽ dùng nước muối nhẹ nhàng bơm rửa dưới vạt nướu, đẩy thức ăn và vi khuẩn kẹt ra ngoài. Tôi sẽ chích tê trước. Tôi còn mài phẳng chút ít đầu nhọn răng khôn hàm trên, để nó không cắn vào nướu sưng nữa.
+- **盐水** (yánshuǐ): nước muối · **冲出来**: bơm rửa ra · **尖** (jiān): đầu nhọn, núm · **磨平** (mó píng): mài phẳng
+
+### 磨平……您要切上面的牙？
+**Pinyin:** Mó píng…… nín yào qiē shàngmiàn de yá?
+**Dịch:** Mài phẳng… bác sĩ định cắt răng trên à?
+- **切** (qiē): cắt
+
+### 只是把尖端磨掉一点点，就像把粗糙的边磨光。不用补，你也感觉不到。另外，因为你有低烧和淋巴结肿大，这次我会开抗生素。如果只是牙龈的问题，我是不会开的。
+**Pinyin:** Zhǐshì bǎ jiānduān mó diào yìdiǎndiǎn, jiù xiàng bǎ cūcāo de biān mó guāng. Bú yòng bǔ, nǐ yě gǎnjué bu dào. Lìngwài, yīnwèi nǐ yǒu dīshāo hé línbājié zhǒngdà, zhè cì wǒ huì kāi kàngshēngsù. Rúguǒ zhǐshì yáyín de wèntí, wǒ shì bú huì kāi de.
+**Dịch:** Chỉ mài đi một chút xíu ở đầu nhọn, giống như mài nhẵn cạnh thô. Không cần trám, em cũng không cảm thấy. Ngoài ra, vì em sốt nhẹ và hạch sưng, lần này tôi sẽ kê kháng sinh. Nếu chỉ là vấn đề ở nướu, tôi sẽ không kê.
+- **尖端** (jiānduān): đầu nhọn · **粗糙** (cūcāo): thô ráp · **磨光** (mó guāng): mài nhẵn
+
+#### Nên nhớ
+- **因为你有低烧和淋巴结肿大，这次我会开抗生素。** — nói rõ chỉ định kháng sinh dựa trên dấu hiệu toàn thân.
+
+### 然后呢？
+**Pinyin:** Ránhòu ne?
+**Dịch:** Rồi sao nữa?
+
+### 等感染消下去，一般两到三周，我建议把右下的智齿拔掉。
+**Pinyin:** Děng gǎnrǎn xiāo xiàqu, yìbān liǎng dào sān zhōu, wǒ jiànyì bǎ yòu xià de zhìchǐ bá diào.
+**Dịch:** Đợi nhiễm trùng hết, thường hai đến ba tuần, tôi khuyên nhổ răng khôn dưới phải.
+
+### 一定要吗？有些人会保留智齿。
+**Pinyin:** Yídìng yào ma? Yǒuxiē rén huì bǎoliú zhìchǐ.
+**Dịch:** Có nhất thiết không? Có người giữ lại răng khôn mà.
+
+### 很多人确实会保留，我也不会仅仅因为有智齿就拔。但你的情况有两个明确的理由。这是第三次感染，而且一次比一次重。另外它正在让前面那颗好牙蛀坏。如果不管，那颗牙以后可能要做根管，甚至保不住。
+**Pinyin:** Hěn duō rén quèshí huì bǎoliú, wǒ yě bú huì jǐnjǐn yīnwèi yǒu zhìchǐ jiù bá. Dàn nǐ de qíngkuàng yǒu liǎng ge míngquè de lǐyóu. Zhè shì dì sān cì gǎnrǎn, érqiě yí cì bǐ yí cì zhòng. Lìngwài tā zhèngzài ràng qiánmiàn nà kē hǎo yá zhù huài. Rúguǒ bù guǎn, nà kē yá yǐhòu kěnéng yào zuò gēnguǎn, shènzhì bǎo bu zhù.
+**Dịch:** Nhiều người đúng là giữ lại, tôi cũng không nhổ chỉ vì có răng khôn. Nhưng trường hợp của em có hai lý do rõ ràng. Đây là lần nhiễm trùng thứ ba, và lần sau nặng hơn lần trước. Ngoài ra nó đang làm cái răng tốt phía trước bị sâu. Nếu để mặc, cái răng đó sau này có thể phải điều trị tủy, thậm chí không giữ được.
+- **仅仅因为……就……**: chỉ vì… mà… · **一次比一次重**: lần sau nặng hơn lần trước
+
+#### Nên nhớ
+- **我也不会仅仅因为有智齿就拔。但你的情况有两个明确的理由。** — nêu chỉ định nhổ răng khôn rõ ràng.
+
+### 好。那另一边呢？
+**Pinyin:** Hǎo. Nà lìng yì biān ne?
+**Dịch:** Được. Còn bên kia thì sao?
+
+### 左下那颗也是斜的，但现在周围牙龈健康，牙根也离神经很远。拔不拔可以自己选。有些人选择两颗一起拔，只需要恢复一次。也有人更愿意先观察。我都可以。
+**Pinyin:** Zuǒ xià nà kē yě shì xié de, dàn xiànzài zhōuwéi yáyín jiànkāng, yágēn yě lí shénjīng hěn yuǎn. Bá bu bá kěyǐ zìjǐ xuǎn. Yǒuxiē rén xuǎnzé liǎng kē yìqǐ bá, zhǐ xūyào huīfù yí cì. Yě yǒu rén gèng yuànyì xiān guānchá. Wǒ dōu kěyǐ.
+**Dịch:** Cái dưới trái cũng nghiêng, nhưng hiện nướu xung quanh khỏe, chân răng cũng cách xa thần kinh. Nhổ hay không em tự chọn. Có người chọn nhổ hai cái cùng lúc, chỉ cần hồi phục một lần. Cũng có người thích theo dõi trước. Cách nào tôi cũng được.
+- **斜** (xié): nghiêng · **拔不拔**: nhổ hay không · **我都可以**: cách nào tôi cũng được
+
+### 您刚才说神经。
+**Pinyin:** Nín gāngcái shuō shénjīng.
+**Dịch:** Bác sĩ vừa nói về thần kinh.
+
+### 对。因为X光上右边的牙根和神经重叠，我想在拔之前先做一个3D扫描，能准确看到它们离得有多近。如果非常近，还有一个选择叫冠切术。就是我把牙齿上面那部分，也就是引起感染的部分去掉，把牙根留在原地，这样不会碰到神经。
+**Pinyin:** Duì. Yīnwèi X guāng shàng yòubian de yágēn hé shénjīng chóngdié, wǒ xiǎng zài bá zhīqián xiān zuò yí ge sān D sǎomiáo, néng zhǔnquè kàn dào tāmen lí de yǒu duō jìn. Rúguǒ fēicháng jìn, hái yǒu yí ge xuǎnzé jiào guānqiēshù. Jiù shì wǒ bǎ yáchǐ shàngmiàn nà bùfen, yě jiù shì yǐnqǐ gǎnrǎn de bùfen qù diào, bǎ yágēn liú zài yuándì, zhèyàng bú huì pèng dào shénjīng.
+**Dịch:** Đúng. Vì trên phim chân răng bên phải chồng lên thần kinh, tôi muốn trước khi nhổ chụp CT 3D để thấy chính xác chúng gần nhau đến mức nào. Nếu rất gần, còn một lựa chọn gọi là cắt thân răng. Tức là tôi lấy phần trên của răng, phần gây nhiễm trùng, để chân răng lại tại chỗ, như vậy không chạm vào thần kinh.
+- **离得有多近**: gần đến mức nào · **冠切术** (guānqiēshù): cắt thân răng (coronectomy)
+- **留在原地** (liú zài yuándì): để lại tại chỗ
+
+### 牙根留在里面？安全吗？
+**Pinyin:** Yágēn liú zài lǐmiàn? Ānquán ma?
+**Dịch:** Để chân răng ở trong? An toàn không?
+
+### 一般是安全的，骨头会长过去把它们盖住。有时候牙根会在几年里慢慢往上移，极少数情况下以后需要取出来，那时候它们已经离神经远了。神经很近的时候，这是一个很成熟的方案。
+**Pinyin:** Yìbān shì ānquán de, gǔtou huì zhǎng guòqu bǎ tāmen gài zhù. Yǒu shíhou yágēn huì zài jǐ nián lǐ mànmàn wǎng shàng yí, jí shǎoshù qíngkuàng xià yǐhòu xūyào qǔ chūlai, nà shíhou tāmen yǐjīng lí shénjīng yuǎn le. Shénjīng hěn jìn de shíhou, zhè shì yí ge hěn chéngshú de fāng'àn.
+**Dịch:** Thường là an toàn, xương sẽ mọc phủ lên chúng. Đôi khi chân răng trong vài năm sẽ từ từ di lên, rất ít trường hợp sau này phải lấy ra, lúc đó chúng đã cách xa thần kinh. Khi thần kinh rất gần, đây là một phương án rất hoàn thiện.
+- **长过去盖住**: mọc phủ lên · **往上移** (wǎng shàng yí): di chuyển lên · **成熟** (chéngshú): hoàn thiện
+
+### 拔牙有什么风险？
+**Pinyin:** Bá yá yǒu shénme fēngxiǎn?
+**Dịch:** Nhổ răng có rủi ro gì?
+
+### 常见的有：疼和肿几天，有时脸上会有瘀青，下巴发紧一周左右。还有可能出现干槽症，就是血块掉了，大概从第三天开始牙窝会很疼。能治，但很难受。
+**Pinyin:** Chángjiàn de yǒu: téng hé zhǒng jǐ tiān, yǒu shí liǎn shàng huì yǒu yūqīng, xiàba fā jǐn yì zhōu zuǒyòu. Hái yǒu kěnéng chūxiàn gāncáozhèng, jiù shì xuèkuài diào le, dàgài cóng dì sān tiān kāishǐ yáwō huì hěn téng. Néng zhì, dàn hěn nánshòu.
+**Dịch:** Thường gặp có: đau và sưng vài ngày, đôi khi mặt bị bầm, hàm căng cứng khoảng một tuần. Còn có thể bị viêm ổ răng khô, tức là cục máu đông rơi ra, khoảng từ ngày thứ ba ổ răng sẽ rất đau. Chữa được, nhưng rất khó chịu.
+- **发紧** (fā jǐn): căng cứng
+
+### 那神经呢？
+**Pinyin:** Nà shénjīng ne?
+**Dịch:** Còn thần kinh thì sao?
+
+### 这是你真正需要了解的。手术后有小概率出现下嘴唇、下巴或者舌头侧面麻木或刺麻。大多数是暂时的，几周或几个月会好转。永久性麻木很少见，在大多数研究中不到百分之一，但牙根离神经越近，风险越高。这正是我想先做扫描的原因，这样我能给你一个针对你这颗牙的数字，而不是一个笼统的数字。
+**Pinyin:** Zhè shì nǐ zhēnzhèng xūyào liǎojiě de. Shǒushù hòu yǒu xiǎo gàilǜ chūxiàn xià zuǐchún, xiàba huòzhě shétou cèmiàn mámù huò cìmá. Dàduōshù shì zànshí de, jǐ zhōu huò jǐ ge yuè huì hǎozhuǎn. Yǒngjiǔxìng mámù hěn shǎojiàn, zài dàduōshù yánjiū zhōng bú dào bǎi fēn zhī yī, dàn yágēn lí shénjīng yuè jìn, fēngxiǎn yuè gāo. Zhè zhèng shì wǒ xiǎng xiān zuò sǎomiáo de yuányīn, zhèyàng wǒ néng gěi nǐ yí ge zhēnduì nǐ zhè kē yá de shùzì, ér bú shì yí ge lǒngtǒng de shùzì.
+**Dịch:** Đây là điều em thật sự cần hiểu. Sau phẫu thuật có xác suất nhỏ bị tê hoặc châm chích ở môi dưới, cằm hoặc cạnh lưỡi. Phần lớn là tạm thời, vài tuần hoặc vài tháng sẽ đỡ. Tê vĩnh viễn rất hiếm, trong đa số nghiên cứu dưới 1%, nhưng chân răng càng gần thần kinh, rủi ro càng cao. Đó chính là lý do tôi muốn chụp CT trước, để có thể cho em một con số riêng cho cái răng này, chứ không phải con số chung chung.
+- **小概率** (xiǎo gàilǜ): xác suất nhỏ · **侧面** (cèmiàn): mặt bên · **刺麻** (cìmá): châm chích
+- **永久性** (yǒngjiǔxìng): vĩnh viễn · **少见** (shǎojiàn): hiếm · **针对** (zhēnduì): nhắm vào · **笼统** (lǒngtǒng): chung chung
+
+#### Nên nhớ
+- **给你一个针对你这颗牙的数字，而不是一个笼统的数字。** — tư vấn rủi ro cá nhân hóa.
+
+### 百分之一……好。
+**Pinyin:** Bǎi fēn zhī yī…… hǎo.
+**Dịch:** Một phần trăm… được.
+
+### 我知道这听起来有点吓人。我问你一个问题。用你自己的话说，"永久性麻木"对你来说意味着什么？
+**Pinyin:** Wǒ zhīdào zhè tīng qǐlai yǒudiǎn xiàrén. Wǒ wèn nǐ yí ge wèntí. Yòng nǐ zìjǐ de huà shuō, "yǒngjiǔxìng mámù" duì nǐ lái shuō yìwèizhe shénme?
+**Dịch:** Tôi biết nghe có hơi đáng sợ. Tôi hỏi em một câu. Bằng lời của em, "tê vĩnh viễn" đối với em có nghĩa là gì?
+- **对你来说意味着什么**: đối với em có nghĩa là gì
+
+### 我的嘴唇……没有感觉。永远。
+**Pinyin:** Wǒ de zuǐchún…… méiyǒu gǎnjué. Yǒngyuǎn.
+**Dịch:** Môi tôi… không có cảm giác. Mãi mãi.
+
+### 对，或者一部分没感觉，或者有刺麻感。它不会改变嘴唇怎么动，也不会改变你的样子，改变的是感觉。有些人几乎注意不到，有些人会觉得挺烦的。我不会把它说得比实际小。
+**Pinyin:** Duì, huòzhě yí bùfen méi gǎnjué, huòzhě yǒu cìmá gǎn. Tā bú huì gǎibiàn zuǐchún zěnme dòng, yě bú huì gǎibiàn nǐ de yàngzi, gǎibiàn de shì gǎnjué. Yǒuxiē rén jīhū zhùyì bu dào, yǒuxiē rén huì juéde tǐng fán de. Wǒ bú huì bǎ tā shuō de bǐ shíjì xiǎo.
+**Dịch:** Đúng, hoặc một phần không có cảm giác, hoặc có cảm giác châm chích. Nó không làm thay đổi cách môi cử động, cũng không thay đổi vẻ ngoài của em, cái thay đổi là cảm giác. Có người gần như không để ý, có người thấy khá phiền. Tôi sẽ không nói giảm nó so với thực tế.
+- **把它说得比实际小**: nói nó nhỏ hơn thực tế
+
+#### Nên nhớ
+- **我不会把它说得比实际小。** — trung thực khi tư vấn rủi ro thần kinh.
+
+### 谢谢您跟我说实话。
+**Pinyin:** Xièxie nín gēn wǒ shuō shíhuà.
+**Dịch:** Cảm ơn bác sĩ đã nói thật với tôi.
+
+### 其他少见的风险还有：损伤前面那颗牙、拔牙后感染，以及极少数情况下的下颌骨折。冠切术的神经风险更低，但牙根以后有小概率感染或需要取出。
+**Pinyin:** Qítā shǎojiàn de fēngxiǎn hái yǒu: sǔnshāng qiánmiàn nà kē yá, bá yá hòu gǎnrǎn, yǐjí jí shǎoshù qíngkuàng xià de xiàhé gǔzhé. Guānqiēshù de shénjīng fēngxiǎn gèng dī, dàn yágēn yǐhòu yǒu xiǎo gàilǜ gǎnrǎn huò xūyào qǔ chū.
+**Dịch:** Các rủi ro hiếm khác còn có: tổn thương cái răng phía trước, nhiễm trùng sau nhổ, và rất hiếm là gãy xương hàm dưới. Cắt thân răng rủi ro thần kinh thấp hơn, nhưng chân răng sau này có xác suất nhỏ bị nhiễm trùng hoặc cần lấy ra.
+- **下颌骨折** (xiàhé gǔzhé): gãy xương hàm dưới
+
+### 费用呢？
+**Pinyin:** Fèiyòng ne?
+**Dịch:** Còn chi phí?
+
+### 今天的就诊大约150美元，加上X光90。你的保险报销急诊的80%。3D扫描大约250。拔牙在480到650之间，看难度，你的保险扣除免赔额后报销50%。具体金额艾莎会确认。如果你想睡着做，也就是"镇静"，要再加400，你的保险不报。
+**Pinyin:** Jīntiān de jiùzhěn dàyuē yìbǎi wǔshí měiyuán, jiā shàng X guāng jiǔshí. Nǐ de bǎoxiǎn bàoxiāo jízhěn de bǎi fēn zhī bāshí. Sān D sǎomiáo dàyuē èrbǎi wǔshí. Bá yá zài sìbǎi bāshí dào liùbǎi wǔshí zhījiān, kàn nándù, nǐ de bǎoxiǎn kòuchú miǎnpéi'é hòu bàoxiāo bǎi fēn zhī wǔshí. Jùtǐ jīn'é Àishā huì quèrèn. Rúguǒ nǐ xiǎng shuìzháo zuò, yě jiù shì "zhènjìng", yào zài jiā sìbǎi, nǐ de bǎoxiǎn bú bào.
+**Dịch:** Khám hôm nay khoảng 150 đô, cộng X-quang 90. Bảo hiểm của em chi trả 80% phần cấp cứu. CT 3D khoảng 250. Nhổ răng từ 480 đến 650, tùy độ khó, bảo hiểm trả 50% sau khi trừ mức khấu trừ. Số tiền cụ thể Aisha sẽ xác nhận. Nếu em muốn ngủ trong lúc làm, tức là "an thần", thì cộng thêm 400, bảo hiểm không trả.
+- **就诊** (jiùzhěn): khám bệnh · **难度** (nándù): độ khó · **扣除** (kòuchú): khấu trừ · **免赔额** (miǎnpéi'é): mức khấu trừ (deductible)
+
+### 那……左边也拔的话，就是双倍？
+**Pinyin:** Nà…… zuǒbian yě bá de huà, jiù shì shuāngbèi?
+**Dịch:** Vậy… nếu nhổ cả bên trái thì gấp đôi?
+- **双倍** (shuāngbèi): gấp đôi
+
+### 手术费接近双倍，但扫描和镇静只收一次。左边那颗比较简单，所以大概在低的那一档。
+**Pinyin:** Shǒushùfèi jiējìn shuāngbèi, dàn sǎomiáo hé zhènjìng zhǐ shōu yí cì. Zuǒbian nà kē bǐjiào jiǎndān, suǒyǐ dàgài zài dī de nà yí dàng.
+**Dịch:** Phí phẫu thuật gần gấp đôi, nhưng CT và an thần chỉ tính một lần. Cái bên trái khá đơn giản, nên chắc ở mức giá thấp.
+- **接近** (jiējìn): gần · **档** (dàng): mức
+
+### 如果不拔呢？每次就清洗一下？
+**Pinyin:** Rúguǒ bù bá ne? Měi cì jiù qīngxǐ yíxià?
+**Dịch:** Nếu không nhổ thì sao? Mỗi lần chỉ rửa một chút?
+
+### 这也是一个选择，如果你这样选，我会尊重。但它很可能会反复发作，前面那颗牙的蛀坏也会越来越重。这是我最不推荐的选择。
+**Pinyin:** Zhè yě shì yí ge xuǎnzé, rúguǒ nǐ zhèyàng xuǎn, wǒ huì zūnzhòng. Dàn tā hěn kěnéng huì fǎnfù fāzuò, qiánmiàn nà kē yá de zhùhuài yě huì yuè lái yuè zhòng. Zhè shì wǒ zuì bù tuījiàn de xuǎnzé.
+**Dịch:** Đó cũng là một lựa chọn, nếu em chọn vậy tôi sẽ tôn trọng. Nhưng nó rất có thể tái phát, chỗ sâu ở răng phía trước cũng ngày càng nặng. Đây là lựa chọn tôi ít khuyên nhất.
+- **越来越** (yuè lái yuè): ngày càng · **最不推荐**: ít khuyên nhất
+
+### 今天我需要你同意三件事：冲洗牙龈下面、磨平上面的牙，以及开抗生素。拔牙是另一个决定，今天不用决定。
+**Pinyin:** Jīntiān wǒ xūyào nǐ tóngyì sān jiàn shì: chōngxǐ yáyín xiàmiàn, mó píng shàngmiàn de yá, yǐjí kāi kàngshēngsù. Bá yá shì lìng yí ge juédìng, jīntiān bú yòng juédìng.
+**Dịch:** Hôm nay tôi cần em đồng ý ba việc: bơm rửa dưới nướu, mài phẳng răng trên, và kê kháng sinh. Nhổ răng là một quyết định khác, hôm nay không cần quyết.
+
+### 志浩，我注意到你经常说"是"。这很有礼貌，但我想确认这是真的"是"，不只是客气的"是"。我们今天到底要做什么？
+**Pinyin:** Zhìhào, wǒ zhùyì dào nǐ jīngcháng shuō "shì". Zhè hěn yǒu lǐmào, dàn wǒ xiǎng quèrèn zhè shì zhēn de "shì", bù zhǐshì kèqi de "shì". Wǒmen jīntiān dàodǐ yào zuò shénme?
+**Dịch:** Jiho, tôi để ý em hay nói "vâng". Như vậy rất lễ phép, nhưng tôi muốn chắc đó là "vâng" thật, không chỉ là "vâng" khách sáo. Rốt cuộc hôm nay chúng ta sẽ làm gì?
+- **有礼貌** (yǒu lǐmào): lễ phép · **客气** (kèqi): khách sáo
+
+#### Nên nhớ
+- **我想确认这是真的"是"，不只是客气的"是"。** — kiểm tra đồng ý thật sự với bệnh nhân có văn hóa hay nói "vâng".
+
+### *（笑）* 不好意思，韩国人的习惯。今天：打麻药，冲洗牙龈下面，把上面的牙磨平一点，还有抗生素。今天不拔牙。
+**Pinyin:** (Xiào) Bù hǎoyìsi, Hánguórén de xíguàn. Jīntiān: dǎ máyào, chōngxǐ yáyín xiàmiàn, bǎ shàngmiàn de yá mó píng yìdiǎn, hái yǒu kàngshēngsù. Jīntiān bù bá yá.
+**Dịch:** (Cười) Xin lỗi, thói quen của người Hàn. Hôm nay: chích tê, bơm rửa dưới nướu, mài phẳng chút răng trên, và kháng sinh. Hôm nay không nhổ răng.
+
+### 完全正确。有没有不太确定的地方？
+**Pinyin:** Wánquán zhèngquè. Yǒu méiyǒu bú tài quèdìng de dìfang?
+**Dịch:** Hoàn toàn đúng. Có chỗ nào chưa chắc lắm không?
+
+### 抗生素。我要考试。会让人犯困吗？
+**Pinyin:** Kàngshēngsù. Wǒ yào kǎoshì. Huì ràng rén fàn kùn ma?
+**Dịch:** Kháng sinh. Tôi phải thi. Có gây buồn ngủ không?
+- **犯困** (fàn kùn): buồn ngủ
+
+### 一般不会。我开的这种可能会让胃有点不舒服，所以饭后吃。一定要把疗程吃完。
+**Pinyin:** Yìbān bú huì. Wǒ kāi de zhè zhǒng kěnéng huì ràng wèi yǒudiǎn bù shūfu, suǒyǐ fàn hòu chī. Yídìng yào bǎ liáochéng chī wán.
+**Dịch:** Thường không. Loại tôi kê có thể làm dạ dày hơi khó chịu, nên uống sau ăn. Nhất định phải uống hết liệu trình.
+- **胃** (wèi): dạ dày · **疗程** (liáochéng): liệu trình
+
+#### Nên nhớ
+- **一定要把疗程吃完。** — dặn uống đủ liệu trình kháng sinh.
+
+### 好。现在是真的"是"了。
+**Pinyin:** Hǎo. Xiànzài shì zhēn de "shì" le.
+**Dịch:** Được. Giờ là "vâng" thật rồi.
+
+### *（笑）* 谢谢。这是韩文版的同意书。请看一下，同意的话在这里签字。
+**Pinyin:** (Xiào) Xièxie. Zhè shì Hánwén bǎn de tóngyìshū. Qǐng kàn yíxià, tóngyì de huà zài zhèlǐ qiānzì.
+**Dịch:** (Cười) Cảm ơn. Đây là bản đồng ý tiếng Hàn. Em đọc qua, đồng ý thì ký ở đây.
+
+### 我先涂一点表面麻药，然后在牙龈瓣附近打一小针。因为你嘴张不大，我会慢慢来。
+**Pinyin:** Wǒ xiān tú yìdiǎn biǎomiàn máyào, ránhòu zài yáyínbàn fùjìn dǎ yì xiǎo zhēn. Yīnwèi nǐ zuǐ zhāng bu dà, wǒ huì mànmàn lái.
+**Dịch:** Tôi bôi chút tê bề mặt trước, rồi chích một mũi nhỏ gần vạt nướu. Vì miệng em há không to, tôi sẽ làm từ từ.
+- **慢慢来**: làm từ từ
+
+### 现在有点刺痛……很好。这里再补一点。你做得很好。
+**Pinyin:** Xiànzài yǒudiǎn cìtòng…… hěn hǎo. Zhèlǐ zài bǔ yìdiǎn. Nǐ zuò de hěn hǎo.
+**Dịch:** Giờ hơi nhói… tốt lắm. Chỗ này thêm một chút. Em làm rất tốt.
+
+### 开始麻了。
+**Pinyin:** Kāishǐ má le.
+**Dịch:** Bắt đầu tê rồi.
+
+### 很好。现在我用这个注射器冲洗牙龈瓣下面。没有针头，只有一个钝的小头。你会感觉到水，可能还有怪味。
+**Pinyin:** Hěn hǎo. Xiànzài wǒ yòng zhège zhùshèqì chōngxǐ yáyínbàn xiàmiàn. Méiyǒu zhēntóu, zhǐyǒu yí ge dùn de xiǎo tóu. Nǐ huì gǎnjué dào shuǐ, kěnéng hái yǒu guàiwèi.
+**Dịch:** Tốt lắm. Giờ tôi dùng ống tiêm này bơm rửa dưới vạt nướu. Không có kim, chỉ có một đầu nhỏ tù. Em sẽ thấy nước, có thể còn có mùi lạ.
+- **注射器** (zhùshèqì): ống tiêm · **针头** (zhēntóu): kim
+
+### 嗯……对，怪味。
+**Pinyin:** Ńg…… duì, guàiwèi.
+**Dịch:** Ừm… đúng, có mùi lạ.
+
+### 那是卡在里面的细菌和脓液出来了。出来总比留在里面好。我会一直冲到水变清为止。护士会把它们都吸掉。
+**Pinyin:** Nà shì qiǎ zài lǐmiàn de xìjūn hé nóngyè chūlai le. Chūlai zǒng bǐ liú zài lǐmiàn hǎo. Wǒ huì yìzhí chōng dào shuǐ biàn qīng wéizhǐ. Hùshi huì bǎ tāmen dōu xī diào.
+**Dịch:** Đó là vi khuẩn và mủ kẹt bên trong đang ra ngoài. Ra ngoài bao giờ cũng tốt hơn ở lại trong. Tôi sẽ bơm rửa cho đến khi nước trong. Y tá sẽ hút hết đi.
+- **脓液** (nóngyè): dịch mủ · **一直……到……为止**: cứ… cho đến khi… · **护士** (hùshi): y tá
+
+### 这里面还有一小块食物。我轻轻掀起牙龈瓣把它取出来。是压力，不是疼吧？
+**Pinyin:** Zhè lǐmiàn hái yǒu yì xiǎo kuài shíwù. Wǒ qīngqīng xiān qǐ yáyínbàn bǎ tā qǔ chūlai. Shì yālì, bú shì téng ba?
+**Dịch:** Trong này còn một mẩu thức ăn nhỏ. Tôi nhẹ nhàng nâng vạt nướu lên để lấy nó ra. Là cảm giác ép, không phải đau chứ?
+- **掀起** (xiān qǐ): lật lên, nâng lên
+
+### 好。快好了。现在处理上面的牙。你会听到一阵短短的嗡嗡声，我在把牙尖磨平。几秒钟就好。
+**Pinyin:** Hǎo. Kuài hǎo le. Xiànzài chǔlǐ shàngmiàn de yá. Nǐ huì tīng dào yí zhèn duǎnduǎn de wēngwēng shēng, wǒ zài bǎ yájiān mó píng. Jǐ miǎozhōng jiù hǎo.
+**Dịch:** Được. Sắp xong rồi. Giờ xử lý răng trên. Em sẽ nghe một tràng tiếng vo vo ngắn, tôi đang mài phẳng núm răng. Vài giây là xong.
+- **嗡嗡声** (wēngwēng shēng): tiếng vo vo · **牙尖** (yájiān): núm răng
+
+### 好了。轻轻咬一下。上面的牙还会碰到肿的牙龈吗？
+**Pinyin:** Hǎo le. Qīngqīng yǎo yíxià. Shàngmiàn de yá hái huì pèng dào zhǒng de yáyín ma?
+**Dịch:** Xong rồi. Cắn nhẹ thử. Răng trên còn chạm vào nướu sưng không?
+
+### 少了。少多了。
+**Pinyin:** Shǎo le. Shǎo duō le.
+**Dịch:** Ít hơn rồi. Ít hơn nhiều.
+
+### 这会帮助它消肿。
+**Pinyin:** Zhè huì bāngzhù tā xiāozhǒng.
+**Dịch:** Điều này sẽ giúp nó giảm sưng.
+- **消肿** (xiāozhǒng): giảm sưng
+
+### 接下来几天这样做。用温盐水漱口，半茶匙盐加一杯温水，一天四到五次，特别是吃完东西以后。在右边含大约一分钟。
+**Pinyin:** Jiē xiàlái jǐ tiān zhèyàng zuò. Yòng wēn yánshuǐ shùkǒu, bàn cháchí yán jiā yì bēi wēnshuǐ, yì tiān sì dào wǔ cì, tèbié shì chī wán dōngxi yǐhòu. Zài yòubian hán dàyuē yì fēnzhōng.
+**Dịch:** Mấy ngày tới làm như sau. Súc miệng bằng nước muối ấm, nửa thìa cà phê muối pha một cốc nước ấm, mỗi ngày bốn đến năm lần, nhất là sau khi ăn. Ngậm bên phải khoảng một phút.
+- **半茶匙** (bàn cháchí): nửa thìa cà phê · **含** (hán): ngậm
+
+#### Nên nhớ
+- **半茶匙盐加一杯温水** — công thức nước muối súc miệng.
+
+### 不用漱口水？
+**Pinyin:** Bú yòng shùkǒushuǐ?
+**Dịch:** Không dùng nước súc miệng à?
+
+### 现在盐水更好，也不会烧。继续刷牙，包括后面那里，用小的软毛牙刷轻轻刷。牙齿干净，好得更快。
+**Pinyin:** Xiànzài yánshuǐ gèng hǎo, yě bú huì shāo. Jìxù shuāyá, bāokuò hòumiàn nàlǐ, yòng xiǎo de ruǎnmáo yáshuā qīngqīng shuā. Yáchǐ gānjìng, hǎo de gèng kuài.
+**Dịch:** Bây giờ nước muối tốt hơn, cũng không rát. Tiếp tục đánh răng, kể cả chỗ phía sau, dùng bàn chải nhỏ lông mềm chải nhẹ. Răng sạch thì khỏi nhanh hơn.
+
+### 止痛的话，按说明书饭后吃布洛芬，不够的话再加对乙酰氨基酚。如果吃了布洛芬哮喘加重，就停掉，只吃对乙酰氨基酚。
+**Pinyin:** Zhǐtòng de huà, àn shuōmíngshū fàn hòu chī bùluòfēn, bú gòu de huà zài jiā duìyǐxiān'ānjīfēn. Rúguǒ chī le bùluòfēn xiàochuǎn jiāzhòng, jiù tíng diào, zhǐ chī duìyǐxiān'ānjīfēn.
+**Dịch:** Về giảm đau, uống ibuprofen sau ăn theo hướng dẫn, không đủ thì thêm paracetamol. Nếu uống ibuprofen mà hen nặng thêm thì ngưng, chỉ uống paracetamol.
+- **停掉** (tíng diào): ngưng hẳn
+
+### 抗生素：一天三次，每次一片，饭后吃，吃五天。这是处方。尽量好好吃饭、多喝水，别只喝能量饮料。也尽量睡觉。我知道考试季很难。
+**Pinyin:** Kàngshēngsù: yì tiān sān cì, měi cì yí piàn, fàn hòu chī, chī wǔ tiān. Zhè shì chǔfāng. Jǐnliàng hǎohǎo chīfàn, duō hē shuǐ, bié zhǐ hē néngliàng yǐnliào. Yě jǐnliàng shuìjiào. Wǒ zhīdào kǎoshì jì hěn nán.
+**Dịch:** Kháng sinh: mỗi ngày ba lần, mỗi lần một viên, uống sau ăn, uống năm ngày. Đây là đơn thuốc. Cố gắng ăn uống đàng hoàng, uống nhiều nước, đừng chỉ uống nước tăng lực. Cũng cố gắng ngủ. Tôi biết mùa thi rất khó.
+- **一天三次，每次一片**: ngày ba lần, mỗi lần một viên · **考试季** (kǎoshì jì): mùa thi
+
+### *（笑）* 我尽量。
+**Pinyin:** (Xiào) Wǒ jǐnliàng.
+**Dịch:** (Cười) Tôi sẽ cố.
+
+### 现在说警示信号，这是最重要的部分。如果肿胀扩散到脖子或舌头下面，如果吞咽或呼吸困难，如果嘴完全张不开，或者发高烧，不管白天晚上，立刻去急诊。你能重复一遍吗？
+**Pinyin:** Xiànzài shuō jǐngshì xìnhào, zhè shì zuì zhòngyào de bùfen. Rúguǒ zhǒngzhàng kuòsàn dào bózi huò shétou xiàmiàn, rúguǒ tūnyàn huò hūxī kùnnan, rúguǒ zuǐ wánquán zhāng bu kāi, huòzhě fā gāoshāo, bùguǎn báitiān wǎnshang, lìkè qù jízhěn. Nǐ néng chóngfù yí biàn ma?
+**Dịch:** Giờ nói về dấu hiệu cảnh báo, đây là phần quan trọng nhất. Nếu sưng lan xuống cổ hoặc dưới lưỡi, nếu khó nuốt hoặc khó thở, nếu miệng hoàn toàn không há được, hoặc sốt cao, bất kể ngày hay đêm, đi cấp cứu ngay. Em nhắc lại một lần được không?
+- **发高烧** (fā gāoshāo): sốt cao · **不管白天晚上**: bất kể ngày đêm · **立刻** (lìkè): lập tức · **重复一遍**: nhắc lại một lần
+
+#### Nên nhớ
+- **你能重复一遍吗？** — cho bệnh nhân nhắc lại dấu hiệu nguy hiểm.
+
+### 脖子肿，舌头下面肿，不能吞咽或呼吸，嘴张不开，发高烧。去急诊。
+**Pinyin:** Bózi zhǒng, shétou xiàmiàn zhǒng, bù néng tūnyàn huò hūxī, zuǐ zhāng bu kāi, fā gāoshāo. Qù jízhěn.
+**Dịch:** Cổ sưng, dưới lưỡi sưng, không nuốt hay thở được, miệng há không ra, sốt cao. Đi cấp cứu.
+
+### 完美。我想两天后再见你，看看有没有好转。艾莎会帮你约大约两周后做3D扫描。
+**Pinyin:** Wánměi. Wǒ xiǎng liǎng tiān hòu zài jiàn nǐ, kànkan yǒu méiyǒu hǎozhuǎn. Àishā huì bāng nǐ yuē dàyuē liǎng zhōu hòu zuò sān D sǎomiáo.
+**Dịch:** Hoàn hảo. Tôi muốn hai ngày sau gặp lại em, xem có đỡ không. Aisha sẽ hẹn em khoảng hai tuần sau chụp CT 3D.
+
+### 志浩，感觉怎么样？
+**Pinyin:** Zhìhào, gǎnjué zěnmeyàng?
+**Dịch:** Jiho, cảm thấy thế nào?
+
+### 好多了。疼痛大概三分。嘴也能张大一点了。
+**Pinyin:** Hǎo duō le. Téngtòng dàgài sān fēn. Zuǐ yě néng zhāng dà yìdiǎn le.
+**Dịch:** Đỡ nhiều rồi. Đau khoảng 3 điểm. Miệng cũng há to hơn được chút.
+
+### 看得出来。我们量一下。38毫米，进步很大。体温正常，下巴下面的淋巴结也没那么疼了。怪味呢？
+**Pinyin:** Kàn de chūlái. Wǒmen liáng yíxià. Sānshíbā háomǐ, jìnbù hěn dà. Tǐwēn zhèngcháng, xiàba xiàmiàn de línbājié yě méi nàme téng le. Guàiwèi ne?
+**Dịch:** Nhìn là thấy. Mình đo nhé. 38 mm, tiến bộ nhiều. Nhiệt độ bình thường, hạch dưới cằm cũng không đau như trước. Còn mùi lạ?
+- **进步** (jìnbù): tiến bộ
+
+### 没了。我还睡了七个小时。
+**Pinyin:** Méi le. Wǒ hái shuì le qī ge xiǎoshí.
+**Dịch:** Hết rồi. Tôi còn ngủ được bảy tiếng.
+
+### 那可能跟抗生素一样管用。
+**Pinyin:** Nà kěnéng gēn kàngshēngsù yíyàng guǎnyòng.
+**Dịch:** Cái đó có khi hiệu quả ngang kháng sinh đấy.
+- **管用** (guǎnyòng): hiệu quả
+
+### 这是3D扫描。黄色的是神经。这些是牙根。你看，神经正好从两个牙根之间穿过，它们碰在一起。
+**Pinyin:** Zhè shì sān D sǎomiáo. Huángsè de shì shénjīng. Zhèxiē shì yágēn. Nǐ kàn, shénjīng zhènghǎo cóng liǎng ge yágēn zhījiān chuān guò, tāmen pèng zài yìqǐ.
+**Dịch:** Đây là phim CT 3D. Màu vàng là dây thần kinh. Đây là các chân răng. Em xem, dây thần kinh chạy xuyên qua ngay giữa hai chân răng, chúng chạm vào nhau.
+- **穿过** (chuān guò): xuyên qua
+
+### 所以离得非常近。
+**Pinyin:** Suǒyǐ lí de fēicháng jìn.
+**Dịch:** Vậy là rất gần.
+
+### 非常近。如果完整拔除，像这样的情况，神经受损的风险比平均高。在这里，永久性改变可能是百分之几，而不是不到百分之一。如果做冠切术，风险会低很多。对这颗牙，我推荐冠切术。
+**Pinyin:** Fēicháng jìn. Rúguǒ wánzhěng báchú, xiàng zhèyàng de qíngkuàng, shénjīng shòusǔn de fēngxiǎn bǐ píngjūn gāo. Zài zhèlǐ, yǒngjiǔxìng gǎibiàn kěnéng shì bǎi fēn zhī jǐ, ér bú shì bú dào bǎi fēn zhī yī. Rúguǒ zuò guānqiēshù, fēngxiǎn huì dī hěn duō. Duì zhè kē yá, wǒ tuījiàn guānqiēshù.
+**Dịch:** Rất gần. Nếu nhổ trọn vẹn, trường hợp như thế này rủi ro tổn thương thần kinh cao hơn trung bình. Ở đây, thay đổi vĩnh viễn có thể là vài phần trăm, chứ không phải dưới 1%. Nếu cắt thân răng, rủi ro thấp hơn nhiều. Với răng này, tôi khuyên cắt thân răng.
+- **拔除** (báchú): nhổ bỏ · **受损** (shòusǔn): bị tổn thương · **平均** (píngjūn): trung bình · **百分之几**: vài phần trăm
+
+### 那以后可能还得把牙根取出来？
+**Pinyin:** Nà yǐhòu kěnéng hái děi bǎ yágēn qǔ chūlai?
+**Dịch:** Vậy sau này có thể vẫn phải lấy chân răng ra?
+
+### 偶尔会。在大多数研究里，只有一小部分需要第二次手术。如果真的需要，那时候牙根通常已经离开神经了，所以更安全。我还想把你转给陈医生，她是口腔外科医生，做过很多冠切术。常规拔牙我可以做，但这一颗我更希望交给专科医生。
+**Pinyin:** Ǒu'ěr huì. Zài dàduōshù yánjiū lǐ, zhǐyǒu yì xiǎo bùfen xūyào dì èr cì shǒushù. Rúguǒ zhēn de xūyào, nà shíhou yágēn tōngcháng yǐjīng líkāi shénjīng le, suǒyǐ gèng ānquán. Wǒ hái xiǎng bǎ nǐ zhuǎn gěi Chén yīshēng, tā shì kǒuqiāng wàikē yīshēng, zuò guo hěn duō guānqiēshù. Chángguī bá yá wǒ kěyǐ zuò, dàn zhè yì kē wǒ gèng xīwàng jiāo gěi zhuānkē yīshēng.
+**Dịch:** Đôi khi có. Trong đa số nghiên cứu, chỉ một phần nhỏ cần phẫu thuật lần hai. Nếu thật sự cần, lúc đó chân răng thường đã rời xa thần kinh, nên an toàn hơn. Tôi còn muốn chuyển em đến bác sĩ Trần, bà là bác sĩ phẫu thuật miệng, đã làm nhiều ca cắt thân răng. Nhổ răng thông thường tôi làm được, nhưng cái này tôi muốn giao cho bác sĩ chuyên khoa hơn.
+- **口腔外科** (kǒuqiāng wàikē): phẫu thuật miệng · **常规** (chángguī): thông thường · **交给** (jiāo gěi): giao cho
+
+#### Nên nhớ
+- **常规拔牙我可以做，但这一颗我更希望交给专科医生。** — biết giới hạn và chuyển tuyến đúng lúc.
+
+### 那左边呢？
+**Pinyin:** Nà zuǒbian ne?
+**Dịch:** Còn bên trái?
+
+### 左边正常拔就行，牙根离神经很远。如果你愿意，陈医生可以同一天两颗一起做。
+**Pinyin:** Zuǒbian zhèngcháng bá jiù xíng, yágēn lí shénjīng hěn yuǎn. Rúguǒ nǐ yuànyì, Chén yīshēng kěyǐ tóng yì tiān liǎng kē yìqǐ zuò.
+**Dịch:** Bên trái nhổ bình thường là được, chân răng cách xa thần kinh. Nếu em muốn, bác sĩ Trần có thể làm cả hai cái trong cùng một ngày.
+
+### 考完试以后？
+**Pinyin:** Kǎo wán shì yǐhòu?
+**Dịch:** Sau khi thi xong?
+
+### 当然是考完试以后。你会肿好几天。谁都不应该在考试那周做这个。
+**Pinyin:** Dāngrán shì kǎo wán shì yǐhòu. Nǐ huì zhǒng hǎo jǐ tiān. Shéi dōu bù yīnggāi zài kǎoshì nà zhōu zuò zhège.
+**Dịch:** Tất nhiên là sau khi thi xong. Em sẽ sưng mấy ngày liền. Không ai nên làm việc này vào tuần thi.
+
+### 你好，我是朴志浩。我星期一在陈医生那里做了手术。我非常不满意。我的脸肿得很厉害，有一大片瘀青，今天比昨天还疼。没人告诉我会这样。我星期五有一个视频面试。
+**Pinyin:** Nǐ hǎo, wǒ shì Piáo Zhìhào. Wǒ xīngqīyī zài Chén yīshēng nàlǐ zuò le shǒushù. Wǒ fēicháng bù mǎnyì. Wǒ de liǎn zhǒng de hěn lìhai, yǒu yí dà piàn yūqīng, jīntiān bǐ zuótiān hái téng. Méi rén gàosu wǒ huì zhèyàng. Wǒ xīngqīwǔ yǒu yí ge shìpín miànshì.
+**Dịch:** Chào chị, tôi là Park Jiho. Thứ Hai tôi phẫu thuật ở chỗ bác sĩ Trần. Tôi rất không hài lòng. Mặt tôi sưng rất nặng, có một mảng bầm lớn, hôm nay còn đau hơn hôm qua. Không ai nói với tôi sẽ như vậy. Thứ Sáu tôi có buổi phỏng vấn qua video.
+- **一大片** (yí dà piàn): một mảng lớn · **视频面试** (shìpín miànshì): phỏng vấn video
+
+### 真的很抱歉，志浩。听起来太难受了，而且马上还有面试。我帮您转给帕特尔医生。陈医生正在做手术，不过帕特尔医生了解您的情况。
+**Pinyin:** Zhēn de hěn bàoqiàn, Zhìhào. Tīng qǐlai tài nánshòu le, érqiě mǎshàng hái yǒu miànshì. Wǒ bāng nín zhuǎn gěi Pàtè'ěr yīshēng. Chén yīshēng zhèngzài zuò shǒushù, búguò Pàtè'ěr yīshēng liǎojiě nín de qíngkuàng.
+**Dịch:** Thật sự rất xin lỗi, Jiho. Nghe khổ sở quá, mà sắp tới còn có phỏng vấn. Tôi chuyển máy cho bác sĩ Patel. Bác sĩ Trần đang phẫu thuật, nhưng bác sĩ Patel nắm tình hình của anh.
+- **转给** (zhuǎn gěi): chuyển máy cho
+
+### 志浩，你好。艾莎说你很疼，而且对肿胀不满意。很抱歉。我们一起看看是怎么回事。先问一下，哪一边更严重？
+**Pinyin:** Zhìhào, nǐ hǎo. Àishā shuō nǐ hěn téng, érqiě duì zhǒngzhàng bù mǎnyì. Hěn bàoqiàn. Wǒmen yìqǐ kànkan shì zěnme huí shì. Xiān wèn yíxià, nǎ yì biān gèng yánzhòng?
+**Dịch:** Jiho, chào em. Aisha nói em rất đau, và không hài lòng về chỗ sưng. Rất tiếc. Mình cùng xem chuyện gì nhé. Hỏi trước, bên nào nặng hơn?
+
+### 左边。普通拔的那边，不是冠切术那边。
+**Pinyin:** Zuǒbian. Pǔtōng bá de nà biān, bú shì guānqiēshù nà biān.
+**Dịch:** Bên trái. Bên nhổ bình thường, không phải bên cắt thân răng.
+
+### 疼痛好了两天，然后今天又开始加重了？
+**Pinyin:** Téngtòng hǎo le liǎng tiān, ránhòu jīntiān yòu kāishǐ jiāzhòng le?
+**Dịch:** Đau đã đỡ được hai ngày, rồi hôm nay lại bắt đầu nặng thêm?
+- **又开始加重**: lại bắt đầu nặng thêm — dấu hiệu điển hình viêm ổ răng khô
+
+### 对。昨天还行。今天很疼，疼到耳朵。还有怪味。
+**Pinyin:** Duì. Zuótiān hái xíng. Jīntiān hěn téng, téng dào ěrduo. Hái yǒu guàiwèi.
+**Dịch:** Đúng. Hôm qua còn được. Hôm nay rất đau, đau lan lên tai. Còn có mùi lạ.
+
+### 这种情况听起来像是左边出现了干槽症。这是已知的并发症，我们也讨论过，但我理解真的发生的时候感觉完全不一样。好消息是它非常好治。你今天能过来吗？我可以清理一下牙窝，放一种舒缓的药物。大多数人几个小时内就会感觉好很多。
+**Pinyin:** Zhè zhǒng qíngkuàng tīng qǐlai xiàng shì zuǒbian chūxiàn le gāncáozhèng. Zhè shì yǐzhī de bìngfāzhèng, wǒmen yě tǎolùn guo, dàn wǒ lǐjiě zhēn de fāshēng de shíhou gǎnjué wánquán bù yíyàng. Hǎo xiāoxi shì tā fēicháng hǎo zhì. Nǐ jīntiān néng guòlai ma? Wǒ kěyǐ qīnglǐ yíxià yáwō, fàng yì zhǒng shūhuǎn de yàowù. Dàduōshù rén jǐ ge xiǎoshí nèi jiù huì gǎnjué hǎo hěn duō.
+**Dịch:** Tình huống này nghe giống viêm ổ răng khô ở bên trái. Đây là biến chứng đã biết, chúng ta cũng đã thảo luận, nhưng tôi hiểu khi thật sự xảy ra thì cảm giác hoàn toàn khác. Tin tốt là nó rất dễ chữa. Hôm nay em qua được không? Tôi có thể làm sạch ổ răng, đặt một loại thuốc làm dịu. Đa số người trong vài tiếng là thấy đỡ nhiều.
+- **已知的** (yǐzhī de): đã biết · **并发症** (bìngfāzhèng): biến chứng · **好治** (hǎo zhì): dễ chữa · **舒缓** (shūhuǎn): làm dịu
+
+#### Nên nhớ
+- **但我理解真的发生的时候感觉完全不一样。** — đồng cảm dù biến chứng đã được báo trước.
+
+### 好。可是肿和瘀青呢？您说"几天"。现在肿得很大。陈医生的记录上写的是"轻度肿胀"。
+**Pinyin:** Hǎo. Kěshì zhǒng hé yūqīng ne? Nín shuō "jǐ tiān". Xiànzài zhǒng de hěn dà. Chén yīshēng de jìlù shàng xiě de shì "qīngdù zhǒngzhàng".
+**Dịch:** Được. Nhưng còn sưng và bầm thì sao? Bác sĩ nói "vài ngày". Giờ sưng rất to. Ghi chép của bác sĩ Trần ghi là "sưng nhẹ".
+- **轻度** (qīngdù): mức độ nhẹ
+
+### 你说得对，拔两颗牙之后，特别是还做了冠切术，肿胀可能比大家预期的大，第三到第五天出现瘀青也很常见。听起来我们事先没让你充分了解可能会是什么样子。这个反馈很公平，我会转告陈医生。
+**Pinyin:** Nǐ shuō de duì, bá liǎng kē yá zhīhòu, tèbié shì hái zuò le guānqiēshù, zhǒngzhàng kěnéng bǐ dàjiā yùqī de dà, dì sān dào dì wǔ tiān chūxiàn yūqīng yě hěn chángjiàn. Tīng qǐlai wǒmen shìxiān méi ràng nǐ chōngfèn liǎojiě kěnéng huì shì shénme yàngzi. Zhège fǎnkuì hěn gōngpíng, wǒ huì zhuǎngào Chén yīshēng.
+**Dịch:** Em nói đúng, sau khi nhổ hai răng, nhất là còn cắt thân răng, sưng có thể to hơn mọi người dự đoán, từ ngày thứ ba đến thứ năm xuất hiện bầm cũng rất thường gặp. Nghe có vẻ chúng tôi đã không giúp em hiểu đầy đủ trước là có thể sẽ thế nào. Phản hồi này rất công bằng, tôi sẽ chuyển lời cho bác sĩ Trần.
+- **事先** (shìxiān): trước · **充分** (chōngfèn): đầy đủ · **反馈** (fǎnkuì): phản hồi · **转告** (zhuǎngào): chuyển lời
+
+#### Nên nhớ
+- **这个反馈很公平，我会转告陈医生。** — nhận phản hồi, không bào chữa cho đồng nghiệp.
+
+### 我星期五面试。还有两天。
+**Pinyin:** Wǒ xīngqīwǔ miànshì. Hái yǒu liǎng tiān.
+**Dịch:** Thứ Sáu tôi phỏng vấn. Còn hai ngày.
+
+### 到星期五肿胀应该会明显消一些，但我不能保证会完全消掉，瘀青可能还看得出来，会变成黄色。视频通话的话，好的光线、离镜头稍微远一点，效果比你想象的好。如果你需要，我可以写一份简短的医疗证明，万一你想请他们改时间。
+**Pinyin:** Dào xīngqīwǔ zhǒngzhàng yīnggāi huì míngxiǎn xiāo yìxiē, dàn wǒ bù néng bǎozhèng huì wánquán xiāo diào, yūqīng kěnéng hái kàn de chūlái, huì biàn chéng huángsè. Shìpín tōnghuà de huà, hǎo de guāngxiàn, lí jìngtóu shāowēi yuǎn yìdiǎn, xiàoguǒ bǐ nǐ xiǎngxiàng de hǎo. Rúguǒ nǐ xūyào, wǒ kěyǐ xiě yí fèn jiǎnduǎn de yīliáo zhèngmíng, wànyī nǐ xiǎng qǐng tāmen gǎi shíjiān.
+**Dịch:** Đến thứ Sáu sưng chắc sẽ giảm rõ, nhưng tôi không bảo đảm sẽ hết hẳn, vết bầm có thể vẫn thấy, sẽ chuyển sang màu vàng. Gọi video thì ánh sáng tốt, ngồi xa camera một chút, hiệu quả tốt hơn em tưởng. Nếu cần, tôi có thể viết một giấy xác nhận y tế ngắn, phòng khi em muốn xin họ đổi lịch.
+- **消掉** (xiāo diào): tan hết · **视频通话** (shìpín tōnghuà): gọi video · **光线** (guāngxiàn): ánh sáng
+- **镜头** (jìngtóu): ống kính · **医疗证明** (yīliáo zhèngmíng): giấy xác nhận y tế · **改时间**: đổi giờ
+
+### 好，麻烦了。有证明会有帮助。
+**Pinyin:** Hǎo, máfan le. Yǒu zhèngmíng huì yǒu bāngzhù.
+**Dịch:** Vâng, phiền bác sĩ. Có giấy xác nhận sẽ giúp ích.
+
+### 你来的时候我就准备好。三点能到吗？
+**Pinyin:** Nǐ lái de shíhou wǒ jiù zhǔnbèi hǎo. Sān diǎn néng dào ma?
+**Dịch:** Em đến là tôi chuẩn bị sẵn. Ba giờ em đến được không?
+
+### 能。谢谢。我已经感觉好一点了。
+**Pinyin:** Néng. Xièxie. Wǒ yǐjīng gǎnjué hǎo yìdiǎn le.
+**Dịch:** Được. Cảm ơn. Tôi đã thấy khá hơn chút rồi.
