@@ -1950,3 +1950,274 @@
 ### 아내가 제가 밤에 이를 간대요. 요즘 일 스트레스가 엄청 심해서요.
 **Dịch:** Vợ tôi bảo đêm tôi nghiến răng. Dạo này căng thẳng công việc ghê lắm.
 - **-ㄴ대요**: (ai đó) bảo là… (tường thuật rút gọn)
+
+## Chương 1 · Đau răng · Giai đoạn 6–11
+
+### 자, 한번 볼게요. 이제 의자를 눕힐게요. 먼저 입 바깥쪽으로 턱이랑 목을 만져 볼게요.
+**Dịch:** Nào, để tôi xem. Giờ tôi ngả ghế xuống. Trước tiên tôi sờ bên ngoài miệng, ở hàm và cổ.
+- **눕히다**: làm nằm xuống · **바깥쪽**: phía ngoài · **목**: cổ · **만지다**: sờ
+
+### 턱 밑 여기 누르면 아프세요? 여기는요?
+**Dịch:** Ấn chỗ này dưới hàm có đau không? Còn chỗ này?
+- **밑**: dưới · **누르다**: ấn
+
+### 좋아요, 다 정상이에요. 입 크게 벌려 주세요. 좋아요. 아픈 이만 보는 게 아니라 전체 치아를 다 볼 거예요. 주변에 놓치는 게 없도록요.
+**Dịch:** Tốt, đều bình thường. Mời há to miệng. Tốt. Tôi không chỉ xem cái răng đau mà xem toàn bộ răng, để không bỏ sót gì xung quanh.
+- **정상** (正常): bình thường · **A가 아니라 B**: không phải A mà B · **전체** (全體): toàn bộ
+- **놓치다**: bỏ sót · **-도록**: để cho
+
+### 이제 이 거울 손잡이로 몇 개 치아를 살살 두드려 볼게요. 느낌이 다른 게 있으면 말씀해 주세요. 이건요?
+**Dịch:** Giờ tôi dùng cán gương gõ nhẹ vài răng. Cái nào cảm giác khác thì báo tôi. Cái này?
+- **손잡이**: cán · **살살**: nhẹ nhàng · **두드리다**: gõ → **타진** (打診, đả chẩn): gõ răng
+
+### 아! 네, 그거예요.
+**Dịch:** Á! Vâng, chính nó.
+
+### 죄송해요, 그 이는 이제 안 두드릴게요. 다음은 냉 검사예요. 아주 차가운 솜을 이에 1–2초 대 볼 거예요. 반대쪽 건강한 이부터 할게요. '정상'이 어떤 느낌인지 아시게요.
+**Dịch:** Xin lỗi, cái đó tôi không gõ nữa. Tiếp theo là thử lạnh. Tôi đặt bông rất lạnh lên răng 1–2 giây. Bắt đầu từ răng khỏe bên đối diện, để anh biết cảm giác "bình thường" thế nào.
+- **냉 검사** (冷檢査, lãnh kiểm tra): thử lạnh · **솜**: bông · **대다**: áp vào · **반대쪽** (反對): phía đối diện
+- **-게요**: để… (mục đích, khẩu ngữ)
+
+### 오, 차가워요. 좀 시려요. 괜찮아요.
+**Dịch:** Ồ, lạnh quá. Hơi ê. Không sao.
+- **시리다**: ê buốt
+
+### 이제 사라졌어요?
+**Dịch:** Giờ hết chưa?
+
+### 그게 정상 반응이에요. 이제 아픈 이요. 느낌이 오면 손을 들고, 완전히 사라질 때까지 들고 계세요.
+**Dịch:** Đó là phản ứng bình thường. Giờ đến răng đau. Có cảm giác thì giơ tay, và giữ tay cho đến khi hết hẳn.
+- **느낌이 오다**: có cảm giác · **-(으)ㄹ 때까지**: cho đến khi · **들고 계세요**: giữ (tay) giơ lên
+
+### 40초 정도 됐네요. 감사해요, 힘드셨죠. 검사 하나만 더 할게요. 이 작은 플라스틱 팁을 이의 여러 부분으로 물어 보세요. 금이 갔는지 확인하는 거예요.
+**Dịch:** Khoảng 40 giây. Cảm ơn anh, chắc khó chịu lắm. Tôi làm thêm một phép thử nữa. Anh cắn đầu nhựa nhỏ này ở nhiều chỗ trên răng. Để kiểm tra có vết nứt không.
+- **힘드셨죠**: chắc vất vả lắm nhỉ · **여러 부분**: nhiều phần · **금이 가다**: bị nứt
+
+### 거기… 좀 뻐근해요. 근데 다 똑같아요. 찌릿하진 않아요.
+**Dịch:** Chỗ đó… hơi ê. Nhưng chỗ nào cũng như nhau. Không nhói.
+- **똑같다**: y như nhau · **찌릿하다**: nhói, buốt như điện
+
+### 네. 금이 갔다기보다는 이에 염증이 있는 쪽에 가까워요. 다만 오래된 충전물을 빼 보기 전까지는 금을 완전히 배제할 수는 없어요. 이제 잇몸을 재 볼게요. 살짝 콕콕 찌르는 느낌이 있을 거예요. 다 정상이에요, 좋아요. 마지막으로 작은 X선을 하나 찍을게요. 방사선량은 아주 적어요. 이 홀더를 물어 주세요.
+**Dịch:** Vâng. Giống răng bị viêm hơn là bị nứt. Có điều trước khi tháo miếng trám cũ, tôi chưa thể loại trừ hoàn toàn vết nứt. Giờ tôi đo nướu. Sẽ hơi có cảm giác chọc nhẹ. Đều bình thường, tốt lắm. Cuối cùng chụp một phim X-quang nhỏ. Liều rất ít. Mời cắn giữ cái kẹp này.
+- **A라기보다는 B**: không hẳn A mà là B · **염증** (炎症, viêm chứng): viêm · **충전물** (充塡物, sung điền vật): vật liệu trám
+- **배제** (排除, bài trừ): loại trừ · **콕콕 찌르다**: chọc chọc · **홀더**: kẹp giữ phim
+
+#### Nên nhớ
+- **오래된 충전물을 빼 보기 전까지는 금을 완전히 배제할 수는 없어요.** — trung thực về điều chưa chắc.
+
+### 화면으로 보여 드릴게요. 이 하얗게 빛나는 게 예전에 때운 거예요. 그 아래, 뒤쪽 가장자리에 좀 어두운 그림자 보이시죠? 그게 충치예요. 때운 것 밑으로 파고들었어요.
+**Dịch:** Tôi cho anh xem trên màn hình. Cái trắng sáng này là miếng trám cũ. Bên dưới, ở mép phía sau, anh thấy bóng hơi tối không? Đó là sâu răng. Nó đã ăn sâu xuống dưới miếng trám.
+- **빛나다**: sáng · **가장자리**: mép · **그림자**: bóng · **충치** (蟲齒, trùng xỉ): sâu răng
+- **파고들다**: đào sâu vào
+
+### 밑으로요? 때운 게 막아 주지 못한 거예요?
+**Dịch:** Xuống dưới à? Miếng trám không chặn được sao?
+- **막다**: chặn
+
+### 때운 것도 평생 가지는 않아요. 20년쯤 되면 가장자리에 틈이 조금 생기고, 거기로 세균이 들어가요. 이제 치아 가운데로 내려가는 이 어두운 통로 보이세요?
+**Dịch:** Miếng trám cũng không bền cả đời. Khoảng 20 năm thì mép sẽ hở một chút, vi khuẩn chui vào đó. Giờ anh có thấy đường dẫn tối chạy xuống giữa răng này không?
+- **평생 가다**: bền cả đời · **틈**: khe hở · **세균** (細菌, tế khuẩn): vi khuẩn · **통로** (通路, thông lộ)
+
+### 그게 신경이에요?
+**Dịch:** Đó là dây thần kinh à?
+
+### 신경이랑 혈관이 지나가는 공간이에요. 치수라고 해요. 충치가 거기에 아주 가까워요. 어쩌면 이미 닿았을 수도 있어요. 그리고 여기 뿌리 끝을 보시면, 뿌리 주변의 이 어두운 선이 정상보다 조금 넓어요. 뿌리 주변 조직도 자극을 받고 있다는 뜻이에요. 농양은 안 보여요. 그건 좋은 소식이에요.
+**Dịch:** Đó là khoang mà thần kinh và mạch máu đi qua. Gọi là tủy răng. Chỗ sâu rất gần nó. Có thể đã chạm vào rồi. Và nhìn chóp chân răng ở đây, đường tối quanh chân răng rộng hơn bình thường một chút. Nghĩa là mô quanh chân răng cũng đang bị kích thích. Không thấy áp-xe. Đó là tin tốt.
+- **신경** (神經, thần kinh) · **혈관** (血管, huyết quản) · **치수** (齒髓, xỉ tủy): tủy răng
+- **어쩌면**: có lẽ · **뿌리 끝**: chóp chân răng · **조직** (組織, tổ chức): mô · **자극** (刺戟, thích kích)
+- **농양** (膿瘍, nùng dương): áp-xe
+
+### 그럼… 심각한 거예요?
+**Dịch:** Vậy… có nghiêm trọng không?
+
+### 치료가 꼭 필요한 문제이긴 하지만, 충분히 치료할 수 있어요. 더 설명드리기 전에, 지금까지 이해하신 걸 직접 말씀해 주실 수 있을까요? 제가 잘 설명했는지 확인하고 싶어서요.
+**Dịch:** Đây đúng là vấn đề cần điều trị, nhưng hoàn toàn chữa được. Trước khi giải thích thêm, anh có thể tự nói lại những gì đã hiểu đến giờ không? Tôi muốn chắc là mình đã giải thích rõ.
+- **-이긴 하지만**: đúng là… nhưng · **충분히** (充分): hoàn toàn đủ
+
+#### Nên nhớ
+- **지금까지 이해하신 걸 직접 말씀해 주실 수 있을까요?** — teach-back.
+
+### 오래 때운 것 밑에 충치가 생겼고, 신경 가까이까지 가서, 지금 신경이… 화가 난 거죠?
+**Dịch:** Dưới miếng trám cũ bị sâu, sâu đến gần thần kinh, giờ thần kinh… đang nổi giận phải không?
+- **화가 나다**: nổi giận
+
+### "화가 났다", 정말 딱 맞는 표현이에요.
+**Dịch:** "Nổi giận" — cách nói thật sự rất đúng.
+- **딱 맞다**: vừa khớp · **표현** (表現, biểu hiện): cách diễn đạt
+
+### 다 종합해 보면요. 찬 것에 통증이 오래가고, 밤에 아파서 깨고, 저절로 아프고, 이제는 씹을 때도 아프시잖아요. 이건 모두 신경 염증이 스스로 회복될 수 있는 단계를 넘었다는 뜻이에요. 의학 용어로는 '비가역적 치수염'이라고 해요.
+**Dịch:** Gộp tất cả lại mà xem. Lạnh thì đau kéo dài, đêm đau tỉnh giấc, tự đau, giờ nhai cũng đau. Tất cả đều có nghĩa là viêm tủy đã vượt quá giai đoạn có thể tự hồi phục. Thuật ngữ y khoa gọi là "viêm tủy không hồi phục".
+- **종합** (綜合, tổng hợp) · **스스로**: tự mình · **회복** (回復, hồi phục) · **단계** (段階)
+- **비가역적 치수염** (非可逆的齒髓炎, phi khả nghịch đích xỉ tủy viêm): viêm tủy không hồi phục
+
+### 비가역적이요. 무섭게 들리네요.
+**Dịch:** Không hồi phục. Nghe đáng sợ quá.
+
+### 들리는 것보다는 덜 무서워요. 충치만 없애고 다시 때우는 걸로는 진정시킬 수 없다는 뜻일 뿐이에요.
+**Dịch:** Không đáng sợ như nghe đâu. Chỉ có nghĩa là chỉ lấy sâu rồi trám lại thì không làm nó dịu được.
+- **덜**: kém hơn · **없애다**: loại bỏ · **진정시키다** (鎭靜): làm dịu · **-(으)ㄹ 뿐이다**: chỉ là…
+
+### 근데 어떻게 확신하세요? 기다리면 저절로 가라앉을 수도 있잖아요.
+**Dịch:** Nhưng sao bác sĩ chắc được? Đợi thì có khi tự dịu đi mà.
+- **확신** (確信): chắc chắn · **가라앉다**: lắng xuống
+
+### 좋은 질문이에요. 신경을 직접 들여다보는 검사는 없어서 100% 확신할 수는 없어요. 하지만 이런 증상이 다 같이 있으면 저절로 나아질 가능성은 낮아요. 통증이 잠잠해질 때도 있긴 한데, 대개는 신경이 죽어 가고 있어서 그래요. 그러면 그다음에 감염이 생길 수 있어요.
+**Dịch:** Câu hỏi hay. Không có phép kiểm tra nào nhìn thẳng vào tủy nên không thể chắc 100%. Nhưng khi có cùng lúc các triệu chứng này, khả năng tự đỡ thấp. Đôi khi cơn đau có lắng xuống, nhưng thường là vì tủy đang chết dần. Khi đó tiếp theo có thể nhiễm trùng.
+- **들여다보다**: nhìn vào · **증상** (症狀, chứng trạng): triệu chứng · **잠잠해지다**: yên đi
+- **대개** (大槪): thường · **죽어 가다**: chết dần · **감염** (感染, cảm nhiễm): nhiễm trùng
+
+#### Nên nhớ
+- **통증이 잠잠해질 때도 있긴 한데, 대개는 신경이 죽어 가고 있어서 그래요.**
+
+### 그렇군요…
+**Dịch:** Ra vậy…
+
+### 다른 가능성도 생각해 봤어요. 하나는 잇몸 감염인데, 잇몸 수치는 정상이었어요. 또 하나는 위쪽 이에서 오는 통증인데, 위쪽 이는 정상 반응이었고요. 아직 완전히 배제할 수 없는 건 금이에요. 오래된 충전물을 빼고 나면 확대해서 확인해 볼게요. 깊은 금이 보이면 상황이 달라지니까, 바로 말씀드릴게요.
+**Dịch:** Tôi cũng đã nghĩ đến các khả năng khác. Một là nhiễm trùng nướu, nhưng chỉ số nướu bình thường. Hai là đau đến từ răng trên, nhưng răng trên phản ứng bình thường. Điều chưa loại trừ hoàn toàn được là vết nứt. Sau khi tháo miếng trám cũ, tôi sẽ phóng đại để kiểm tra. Nếu thấy vết nứt sâu thì tình hình sẽ khác, tôi sẽ báo anh ngay.
+- **가능성** (可能性) · **수치** (數値, số trị): chỉ số · **확대** (擴大, khuếch đại): phóng to
+- **상황** (狀況): tình hình
+
+### 어떻게 달라져요?
+**Dịch:** Khác thế nào?
+
+### 금이 뿌리 깊숙이까지 가 있으면 이를 살리지 못할 때도 있어요. 이 이는 그럴 것 같지 않지만, 나중에 놀라시는 것보다 지금 들으시는 게 낫다고 생각해요.
+**Dịch:** Nếu vết nứt kéo sâu xuống chân răng thì có khi không giữ được răng. Răng này tôi nghĩ không đến mức đó, nhưng tôi nghĩ anh nghe bây giờ thì tốt hơn là sau này bị bất ngờ.
+- **깊숙이**: sâu bên trong · **살리다**: cứu, giữ lại · **A는 것보다 B는 게 낫다**: B tốt hơn A
+
+### 방법은 크게 세 가지예요. 첫 번째는 신경 치료로 이를 살리는 거예요. 마취하고, 충치랑 염증 생긴 신경을 제거한 다음, 뿌리 안의 가는 관들을 깨끗하게 하고 막는 거예요. 어금니는 씹는 힘을 많이 받고, 이 이는 이미 크게 때운 상태라서, 그다음에 크라운을 씌우시는 걸 강력히 권해 드려요.
+**Dịch:** Về cơ bản có ba cách. Thứ nhất là giữ răng bằng điều trị tủy. Gây tê, lấy phần sâu và tủy viêm, rồi làm sạch và bịt kín các ống nhỏ trong chân răng. Răng hàm chịu lực nhai lớn, mà răng này đã trám to, nên sau đó tôi rất khuyên bọc mão.
+- **크게**: về cơ bản · **신경 치료** (神經治療): điều trị tủy · **마취** (痲醉, ma túy): gây tê
+- **제거** (除去, trừ khứ): lấy đi · **가는 관** (管): ống nhỏ · **크라운을 씌우다**: bọc mão
+- **강력히** (強力): mạnh mẽ · **권하다** (勸): khuyên
+
+#### Collocations
+| Tiếng Hàn | Nghĩa |
+|---|---|
+| 신경 치료를 하다 | điều trị tủy |
+| 크라운을 씌우다 | bọc mão |
+| 이를 빼다 | nhổ răng |
+| 마취하다 | gây tê |
+
+### 신경 치료요… 다들 세상에서 제일 아프다고 하던데요.
+**Dịch:** Điều trị tủy… ai cũng nói là đau nhất trên đời.
+- **-다고 하던데요**: nghe người ta nói là…
+
+### 그 평판은 대부분 몇십 년 전 이야기예요. 마취가 잘 되면 대부분 오래 걸리는 충치 치료 정도라고들 하세요. 솔직히 지금 아프신 게 치료보다 더 아픈 경우가 많아요. 다만 지금처럼 염증이 심한 이는 마취가 잘 안 될 때가 있어요. 시작 전에 꼼꼼히 확인하고, 필요하면 추가로 마취할게요.
+**Dịch:** Tiếng đó phần lớn là chuyện mấy chục năm trước. Gây tê tốt thì đa số người nói giống như trám răng lâu hơn chút. Nói thật, cơn đau bây giờ thường còn đau hơn điều trị. Có điều răng viêm nặng như bây giờ đôi khi khó tê. Trước khi bắt đầu tôi kiểm tra kỹ, cần thì gây tê thêm.
+- **평판** (評判, bình phán): tiếng tăm · **몇십 년**: mấy chục năm · **-라고들 하다**: mọi người nói là…
+- **꼼꼼히**: kỹ lưỡng · **추가로** (追加): thêm
+
+#### Nên nhớ
+- **솔직히 지금 아프신 게 치료보다 더 아픈 경우가 많아요.**
+
+### 네. 두 번째는요?
+**Dịch:** Vâng. Cách thứ hai?
+
+### 이를 빼는 거예요. 오늘 하면 더 빠르고 비용도 적어요. 하지만 빈자리가 생겨요. 시간이 지나면 옆의 이들이 그쪽으로 기울고, 위쪽 이도 내려와요. 나중에 빈자리를 채우려면 보통 임플란트나 브리지를 하는데, 둘 다 이를 살리는 것보다 비싸요.
+**Dịch:** Nhổ răng. Làm hôm nay thì nhanh hơn, chi phí ít hơn. Nhưng sẽ có chỗ trống. Theo thời gian, các răng bên cạnh nghiêng về đó, răng trên cũng trồi xuống. Sau này muốn lấp chỗ trống thường phải làm implant hoặc cầu răng, cả hai đều đắt hơn giữ răng.
+- **빈자리**: chỗ trống · **기울다**: nghiêng · **내려오다**: trồi xuống · **채우다**: lấp đầy
+- **임플란트**: implant · **브리지**: cầu răng
+
+### 세 번째는요?
+**Dịch:** Còn cách thứ ba?
+
+### 일단 아무것도 안 하는 거예요. 선택은 환자분이 하시는 거라 말씀은 드려야 해요. 하지만 권하지는 않아요. 통증이 계속되거나, 신경이 죽으면서 농양이 생길 가능성이 커요. 그러면 붓고, 드물게는 더 심각하게 퍼지는 감염이 될 수도 있어요.
+**Dịch:** Tạm thời không làm gì cả. Quyền lựa chọn là của anh nên tôi phải nói ra. Nhưng tôi không khuyên. Khả năng cao là đau tiếp tục, hoặc tủy chết đi và hình thành áp-xe. Khi đó sẽ sưng, hiếm khi thành nhiễm trùng lan rộng nghiêm trọng hơn.
+- **일단** (一旦): tạm thời · **-(이)라**: vì là · **드물게**: hiếm khi · **퍼지다**: lan rộng
+
+#### Nên nhớ
+- **선택은 환자분이 하시는 거라 말씀은 드려야 해요. 하지만 권하지는 않아요.**
+
+### 항생제는요? 저희 나라에서는 이 아프면 의사가 꼭 항생제를 줘요.
+**Dịch:** Còn kháng sinh? Ở nước tôi đau răng là bác sĩ nhất định cho kháng sinh.
+- **항생제** (抗生劑, kháng sinh tễ): kháng sinh
+
+### 왜 그렇게 물으시는지 이해해요. 그런데 이런 통증, 그러니까 신경에 염증은 있지만 감염이 퍼진 건 아닌 경우에는 항생제가 도움이 안 돼요. 연구 결과도 꽤 분명해요. 부작용만 생기고, 페니실린 알레르기도 있으시니 위험만 더해지고 효과는 없어요. 나중에 붓거나 열이 나면 그때는 얘기가 달라져요.
+**Dịch:** Tôi hiểu vì sao anh hỏi vậy. Nhưng với kiểu đau này, tức là tủy viêm nhưng nhiễm trùng chưa lan ra, kháng sinh không có tác dụng. Kết quả nghiên cứu khá rõ ràng. Chỉ gây tác dụng phụ, anh lại dị ứng penicillin nên chỉ thêm rủi ro mà không hiệu quả. Sau này nếu sưng hoặc sốt thì lúc đó lại khác.
+- **그러니까**: tức là · **연구 결과** (硏究結果): kết quả nghiên cứu · **분명하다** (分明): rõ ràng
+- **부작용** (副作用, phó tác dụng) · **더해지다**: tăng thêm · **얘기가 달라지다**: chuyện lại khác
+
+### 이거 다 하면 얼마예요? 대충이요.
+**Dịch:** Làm hết mấy cái này bao nhiêu tiền? Đại khái thôi.
+- **대충**: đại khái
+
+### 아이샤가 자세한 견적서를 뽑아 드릴 텐데, 대략 말씀드리면 여기서 어금니 신경 치료가 950달러 정도, 크라운이 1,150달러 정도예요. 발치는 250달러쯤이고요. 나중에 임플란트를 하신다면 전부 해서 3,200에서 3,800달러 정도 생각하셔야 해요. 보험사에서 일부 보장된다고 확인해 줬고, 정확한 금액은 아이샤가 알려 드릴 거예요.
+**Dịch:** Aisha sẽ in báo giá chi tiết cho anh, nhưng đại khái: ở đây điều trị tủy răng hàm khoảng 950 đô, mão khoảng 1.150 đô. Nhổ khoảng 250 đô. Nếu sau này làm implant thì tính cả khoảng 3.200 đến 3.800 đô. Bảo hiểm đã xác nhận chi trả một phần, số tiền chính xác Aisha sẽ báo anh.
+- **견적서** (見積書): bản báo giá · **뽑다**: in ra · **-(으)ㄹ 텐데**: chắc sẽ… (nhưng) · **대략** (大略): đại khái
+- **발치** (拔齒): nhổ răng · **금액** (金額, kim ngạch): số tiền
+
+### 와. 이 하나에 돈이 꽤 드네요.
+**Dịch:** Ôi. Một cái răng mà tốn tiền khá nhiều nhỉ.
+- **돈이 들다**: tốn tiền
+
+### 적은 돈이 아닌 건 맞아요. 아닌 척하지 않을게요. 다만 도움이 될 만한 게 있어요. 오늘 다 할 필요는 없어요. 오늘은 신경 치료 첫 단계만 해서 통증을 잡고, 크라운은 몇 주 뒤에 하셔도 돼요. 예산에 도움이 된다면 내년 보험 한도로 넘기셔도 되고요.
+**Dịch:** Đúng là không phải ít tiền. Tôi sẽ không giả vờ là không. Nhưng có điều có thể giúp anh: không cần làm hết hôm nay. Hôm nay chỉ làm bước đầu điều trị tủy để cắt cơn đau, mão vài tuần sau làm cũng được. Nếu giúp cho ngân sách, anh có thể dời sang hạn mức bảo hiểm năm sau.
+- **-(으)ㄴ 척하다**: giả vờ · **-(으)ㄹ 만한**: đáng để… · **통증을 잡다**: cắt cơn đau
+- **예산** (豫算, dự toán): ngân sách · **한도** (限度, hạn độ): hạn mức · **넘기다**: chuyển sang
+
+#### Nên nhớ
+- **적은 돈이 아닌 건 맞아요. 아닌 척하지 않을게요.** — thừa nhận chi phí, rồi đưa giải pháp chia giai đoạn.
+
+### 신경 치료는 무조건 성공해요?
+**Dịch:** Điều trị tủy có chắc chắn thành công không?
+- **무조건** (無條件, vô điều kiện): chắc chắn, bất kể
+
+### 무조건은 아니에요. 이런 어금니는 성공률이 대체로 높고, 치료한 이는 대부분 오래 써요. 특히 크라운을 씌우면요. 하지만 위험도 있어요. 치료 후에 며칠 아플 수 있어요. 가끔 더 아프거나 붓는 급성 악화가 올 수 있고요. 관이 너무 가늘거나 휘어 있을 때, 혹은 아주 작은 기구가 안에서 부러지면 전문의에게 의뢰해야 할 수도 있어요. 그리고 몇 달이나 몇 년 뒤에 재치료가 필요할 때도 있어요. 아까 말씀드린 금 가능성도 있고요.
+**Dịch:** Không phải chắc chắn. Răng hàm như thế này tỷ lệ thành công nhìn chung cao, răng đã điều trị phần lớn dùng được lâu. Nhất là khi bọc mão. Nhưng cũng có rủi ro. Sau điều trị có thể đau vài ngày. Đôi khi có đợt cấp, đau hơn hoặc sưng. Khi ống tủy quá nhỏ hoặc cong, hoặc một dụng cụ rất nhỏ gãy bên trong, có thể phải chuyển cho bác sĩ chuyên khoa. Và vài tháng hoặc vài năm sau đôi khi cần điều trị lại. Còn khả năng nứt tôi đã nói lúc nãy.
+- **성공률** (成功率): tỷ lệ thành công · **대체로** (大體): nhìn chung · **급성 악화** (急性惡化, cấp tính ác hóa): đợt cấp
+- **휘다**: cong · **기구** (器具, khí cụ): dụng cụ · **부러지다**: gãy
+- **전문의** (專門醫): bác sĩ chuyên khoa · **의뢰** (依賴): chuyển · **재치료** (再治療): điều trị lại
+
+### 그럼 빼면요? 뭐가 잘못될 수 있어요?
+**Dịch:** Thế còn nhổ thì sao? Có thể có gì không ổn?
+- **잘못되다**: có sự cố
+
+### 통증, 약간의 출혈, 그리고 가끔 '드라이 소켓'이 생겨요. 이 뺀 자리의 피딱지가 빠져서 며칠 동안 많이 아픈 거예요. 아래쪽 이는 신경이 뿌리 가까이 있으면 감각 저하가 오래갈 작은 위험도 있어요. 이 이는 흔하지 않지만 가능성은 있어요.
+**Dịch:** Đau, chảy máu chút ít, và đôi khi bị "ổ răng khô". Là khi cục máu đông ở chỗ nhổ bị rơi ra nên đau nhiều trong vài ngày. Răng hàm dưới nếu thần kinh gần chân răng thì còn có rủi ro nhỏ bị giảm cảm giác kéo dài. Răng này không hay gặp nhưng có khả năng.
+- **출혈** (出血, xuất huyết) · **드라이 소켓**: ổ răng khô · **피딱지**: cục máu đông, vảy máu
+- **감각 저하** (感覺低下, cảm giác đê hạ): giảm cảm giác
+
+### 음. 알겠어요. 잠깐 생각 좀 해 볼게요.
+**Dịch:** Ừm. Tôi hiểu rồi. Để tôi suy nghĩ một chút.
+
+### 천천히 생각하세요. 서두르실 필요 없어요.
+**Dịch:** Cứ từ từ suy nghĩ. Không cần vội.
+- **서두르다**: vội vàng
+
+### 네. 이를 살리고 싶어요. 신경 치료 할게요.
+**Dịch:** Vâng. Tôi muốn giữ răng. Tôi làm điều trị tủy.
+
+### 좋아요. 서명하시기 전에 다 이해하셨는지 확인하고 싶어요. 오늘 무엇을 하는지 직접 말씀해 주시겠어요?
+**Dịch:** Được. Trước khi ký tôi muốn xác nhận anh đã hiểu hết. Anh có thể tự nói hôm nay sẽ làm gì không?
+
+### 마취하고, 오래 때운 거랑 충치 빼고, 신경 청소하고, 임시로 때우고. 다음에 마무리. 크라운은 나중에.
+**Dịch:** Gây tê, lấy miếng trám cũ và chỗ sâu, làm sạch tủy, trám tạm. Lần sau làm xong. Mão thì sau.
+- **청소** (淸掃, thanh tảo): làm sạch · **임시로** (臨時): tạm thời · **마무리**: hoàn tất
+
+### 정확해요. 주요 위험은요?
+**Dịch:** Chính xác. Còn rủi ro chính?
+- **주요** (主要, chủ yếu)
+
+### 치료 후에 아플 수 있고. 급성 악화가 올 수도 있고. 금이 있을 수도 있고. 전문의한테 가야 할 수도 있고요.
+**Dịch:** Sau điều trị có thể đau. Có thể có đợt cấp. Có thể có vết nứt. Có thể phải đi bác sĩ chuyên khoa.
+
+### 완벽해요. 다른 질문 있으세요? 언제든, 시작한 뒤에라도 마음을 바꾸셔도 돼요. 다만 이미 이를 열었다면, 가시기 전에 안전하게 막아 드려야 해요.
+**Dịch:** Hoàn hảo. Còn câu hỏi nào khác không? Bất cứ lúc nào, kể cả sau khi đã bắt đầu, anh cũng có thể đổi ý. Có điều nếu đã mở răng rồi thì trước khi về tôi phải bịt kín an toàn cho anh.
+- **완벽** (完璧): hoàn hảo · **-(으)ㄴ 뒤에라도**: kể cả sau khi · **마음을 바꾸다**: đổi ý
+
+#### Nên nhớ
+- **언제든, 시작한 뒤에라도 마음을 바꾸셔도 돼요.** — quyền rút lại đồng ý.
+
+### 마취가 안 되면요?
+**Dịch:** Nếu gây tê không ăn thì sao?
+
+### 그럼 멈추고 마취를 더 해요. 방법이 여러 가지 있어요. 의자 손잡이 꽉 잡고 참으면서 하시게 하진 않을 거예요.
+**Dịch:** Thì mình dừng và gây tê thêm. Có nhiều cách. Tôi sẽ không để anh phải bám chặt tay ghế mà chịu đựng.
+- **꽉 잡다**: nắm chặt · **참다**: chịu đựng · **-게 하다**: để cho, bắt…
+
+### 네. 어디에 서명하면 돼요?
+**Dịch:** Vâng. Ký ở đâu ạ?
+
+### 여기, 그리고 여기요. 혈압은 132에 84예요. 치료하는 데 전혀 문제없어요.
+**Dịch:** Ở đây, và ở đây. Huyết áp 132 trên 84. Điều trị hoàn toàn không có vấn đề.
+- **-는 데**: cho việc…
