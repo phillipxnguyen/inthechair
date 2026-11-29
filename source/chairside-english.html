@@ -345,7 +345,12 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .notes .nv .vw{grid-row:1/span 2;font:600 18px/1.3 var(--cjk);color:var(--ink)}
 .notes .nv .vr{font:500 13px/1.3 var(--read);color:var(--muted)}
 .notes .nv .vm{font:13px/1.4 var(--display);color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.notes .nv:hover .vm{-webkit-line-clamp:unset;display:block}
+.notes .nv:hover .vm,.notes .nv.open .vm,.notes .nv .vm:focus{-webkit-line-clamp:unset;display:block}
+.notes .nv [contenteditable]{outline:none;border-radius:4px;cursor:text}
+.notes .nv [contenteditable]:focus{background:var(--card);box-shadow:0 0 0 1px var(--accent)}
+.notes .nv .vn{grid-column:2;display:none;font:13px/1.45 var(--read);color:var(--ink);white-space:pre-wrap;margin-top:4px;padding:4px 6px;border-left:2px solid var(--accent);background:var(--accent-soft);border-radius:0 6px 6px 0}
+.notes .nv.open .vn{display:block}
+.notes .nv .vn:empty::before{content:attr(data-ph);color:var(--muted)}
 .notes .nv .t1{color:#C62828}.notes .nv .t2{color:#B7791F}.notes .nv .t3{color:#2E7D32}.notes .nv .t4{color:#1565C0}.notes .nv .t5{color:var(--muted)}
 .notes .nfoot{font-size:11px;color:var(--muted);margin-top:12px}
 .notes .nw,.notes .ng{padding:8px 10px;border-radius:10px;cursor:pointer;border:1px solid transparent}
@@ -1248,6 +1253,7 @@ const Book = (() => {
     el.querySelectorAll(".dlg[data-k]").forEach(d => { if (S.reveal.has(d.dataset.k)) d.classList.add("rv"); });
   }
   function paintAll(){
+    openWord = "";
     if (single){ paint(pR, cur, "r"); }
     else { paint(pL, cur, "l"); paint(pR, cur + 1, "r"); }
     notesLine = null;
@@ -1449,6 +1455,10 @@ const Book = (() => {
   const vHidden = lang => { try { return new Set((JSON.parse(localStorage.getItem("chairside.vhide") || "{}"))[lang] || []); } catch(e){ return new Set(); } };
   function setHidden(lang, w, on){ let all = {}; try { all = JSON.parse(localStorage.getItem("chairside.vhide") || "{}"); } catch(e){} const set = new Set(all[lang] || []); if (on) set.add(w); else set.delete(w); all[lang] = [...set]; try { localStorage.setItem("chairside.vhide", JSON.stringify(all)); } catch(e){ toast("Couldn't save that in this browser."); } }
   let showHidden = false;
+  const vEdits = () => { try { return JSON.parse(localStorage.getItem("chairside.vedit") || "{}"); } catch(e){ return {}; } };
+  let vEditT = null;
+  function saveVEdit(lang, w, field, val){ const all = vEdits(); all[lang] = all[lang] || {}; const o = all[lang][w] = all[lang][w] || {}; o[field] = val; clearTimeout(vEditT); vEditT = setTimeout(() => { try { localStorage.setItem("chairside.vedit", JSON.stringify(all)); } catch(e){ toast("Couldn't save that in this browser."); } }, 250); try { localStorage.setItem("chairside.vedit", JSON.stringify(all)); } catch(e){} }
+  let openWord = "";
   function vocabOf(text, lang){
     const V = window.CHAIRSIDE_VOCAB; if (!V || !V[lang]) return [];
     const out = [], seen = new Set();
@@ -1508,7 +1518,8 @@ const Book = (() => {
     const vl2 = vl;
     const nHid = vl2.filter(v => !v.mine && hid.has(v.w)).length, shown = vl2.filter(v => v.mine || showHidden || !hid.has(v.w));
     if (vl2.length){
-      h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${shown.length - (showHidden ? nHid : 0)}</i>${nHid ? `<button class="nshow" data-vshow>${showHidden ? "Hide known" : `+${nHid} known`}</button>` : ""}</h4><div class="nvoc" lang="${esc(ed.lang)}">` + shown.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); return `<div class="nv${!v.mine && hid.has(v.w) ? " known" : ""}${v.mine ? " mine" : ""}" data-hit="${notesHits.length - 1}">${v.mine ? `<button class="vx" data-vdel="${esc(v.w)}" title="Delete your word" aria-label="Delete">×</button>` : `<button class="vx" data-vx="${esc(v.w)}" title="${hid.has(v.w) ? "Put back in the list (Delete)" : "I know this word: remove it (or point at it and press Delete)"}" aria-label="${hid.has(v.w) ? "Put back" : "Remove"}">${hid.has(v.w) ? "↺" : "×"}</button>`}<span class="vw">${esc(v.w)}</span><span class="vr">${ed.lang === "zh" && v.r ? pyHTML(v.r) : esc(String(v.r || "").trim())}${v.mine ? `<em class="vmine">mine</em>` : ""}</span><span class="vm" title="${esc(v.m)}">${esc(v.m)}</span></div>`; }).join("") + `</div>`;
+      h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${shown.length - (showHidden ? nHid : 0)}</i>${nHid ? `<button class="nshow" data-vshow>${showHidden ? "Hide known" : `+${nHid} known`}</button>` : ""}</h4><div class="nvoc" lang="${esc(ed.lang)}">` + shown.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); const E = (vEdits()[ed.lang] || {})[v.w] || {}; const rr = E.r != null ? E.r : String(v.r || "").trim(), mm = E.m != null ? E.m : v.m, nn = E.n || ""; const isOpen = openWord === v.w || nn;
+      return `<div class="nv${hid.has(v.w) ? " known" : ""}${isOpen ? " open" : ""}" data-hit="${notesHits.length - 1}" data-w="${esc(v.w)}"><button class="vx" data-vx="${esc(v.w)}" title="${hid.has(v.w) ? "Put back in the list (Delete)" : "I know this word: remove it (or point at it and press Delete)"}" aria-label="${hid.has(v.w) ? "Put back" : "Remove"}">${hid.has(v.w) ? "↺" : "×"}</button><span class="vw">${esc(v.w)}</span><span class="vr" contenteditable="plaintext-only" data-ve="r" spellcheck="false">${ed.lang === "zh" && rr && E.r == null ? pyHTML(rr) : esc(rr)}</span><span class="vm" contenteditable="plaintext-only" data-ve="m" spellcheck="false">${esc(mm)}</span><span class="vn" contenteditable="plaintext-only" data-ve="n" data-ph="Add your note…" spellcheck="false">${esc(nn)}</span></div>`; }).join("") + `</div>`;
     }
     h += `<h4>Key phrases <i>${A.words.length}</i></h4>`;
     if (A.words.length) h += A.words.map(w => { notesHits.push(w.re); return `<div class="nw" data-hit="${notesHits.length - 1}"><b>${esc(w.g.term)}</b>${w.g.mean ? `<span class="nm" lang="${esc(ed.lang)}">${esc(w.g.mean)}</span>` : ""}<i>${esc(w.g.ex)}</i></div>`; }).join("");
@@ -1795,10 +1806,13 @@ const Book = (() => {
     ne0.addEventListener("click", e => { if (e.target.closest("[data-nx]")){ toggleNotes(false); return; }
       const vx = e.target.closest("[data-vx]"); if (vx){ const lang = edition().lang; const w = vx.dataset.vx; const known = vHidden(lang).has(w); setHidden(lang, w, !known); const sc = ne0.scrollTop; renderNotes(); ne0.scrollTop = sc; return; }
       if (e.target.closest("[data-vshow]")){ showHidden = !showHidden; renderNotes(); return; }
+      const row = e.target.closest(".nv"); if (row && !e.target.closest("[data-vx]")){ openWord = row.dataset.w; ne0.querySelectorAll(".nv.open").forEach(r => { if (r !== row && !r.querySelector(".vn").textContent.trim()) r.classList.remove("open"); }); row.classList.add("open"); if (!e.target.closest("[contenteditable]")){ const vn = row.querySelector(".vn"); vn.focus(); } }
       if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
+    ne0.addEventListener("input", e => { const ve = e.target.closest("[data-ve]"); if (ve){ const row = ve.closest(".nv"); saveVEdit(edition().lang, row.dataset.w, ve.dataset.ve, ve.textContent); return; } });
     ne0.addEventListener("input", e => { const ta = e.target.closest(".nmine"); if (ta && ta.dataset.nk) saveNote(ta.dataset.nk, ta.textContent.trim() || ta.querySelector("img,table,hr") ? cleanHTML(ta.innerHTML) : ""); });
     ne0.addEventListener("paste", e => { const ta = e.target.closest(".nmine"); if (!ta) return; const html = e.clipboardData && e.clipboardData.getData("text/html"); if (!html) return; e.preventDefault(); const body = html.replace(/^[\s\S]*?<body[^>]*>/i, "").replace(/<\/body>[\s\S]*$/i, "").replace(/<!--(Start|End)Fragment-->/g, ""); document.execCommand("insertHTML", false, cleanHTML(body)); });
     ne0.addEventListener("keydown", e => {
+      const ve = e.target.closest("[data-ve]"); if (ve){ e.stopPropagation(); if (e.key === "Enter" && ve.dataset.ve !== "n"){ e.preventDefault(); ve.blur(); } if (e.key === "Escape") ve.blur(); return; }
       const ta = e.target.closest(".nmine"); if (!ta) return; e.stopPropagation();
       const mod = e.ctrlKey || e.metaKey;
       if (mod && e.shiftKey && (e.code === "Digit8" || e.code === "Digit7")){ e.preventDefault(); document.execCommand(e.code === "Digit8" ? "insertUnorderedList" : "insertOrderedList"); ta.dispatchEvent(new Event("input", { bubbles: true })); return; }
@@ -1811,7 +1825,7 @@ const Book = (() => {
     ne0.addEventListener("mouseleave", () => { hoverNv = null; });
     document.addEventListener("keydown", e => {
       if ((e.key !== "Delete" && e.key !== "Backspace") || !hoverNv || !hoverNv.isConnected || ne0.hidden) return;
-      if (e.target.closest && e.target.closest("input,textarea,select,[contenteditable=true]")) return;
+      if (e.target.closest && e.target.closest("input,textarea,select,[contenteditable]")) return;
       const x = hoverNv.querySelector("[data-vx]"); if (!x) return;
       e.preventDefault(); const next = hoverNv.nextElementSibling; x.click();
       requestAnimationFrame(() => { const rows = [...ne0.querySelectorAll(".nv")]; hoverNv = rows.find(r => r.matches(":hover")) || null; });
