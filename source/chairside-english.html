@@ -602,6 +602,15 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .bk .dlg.speaking .main,.bk .dlg.nfocus .main{background:none}
 .bk .dlg.speaking>.avt{box-shadow:inset 0 0 0 1px var(--pg-rule),0 0 0 2px var(--pg-gold)}
 
+/* ---- notes: docked beside or under the book; free sheet small, big when you write ---- */
+.notes.docked{resize:none;border-radius:14px}
+.notes.docked .nh{cursor:grab}
+.notes.dock-bottom{box-shadow:0 -6px 24px -16px var(--shadow)}
+.notes .nh button[data-ndock]{font-size:16px}
+.notes .nmine{min-height:0;height:auto;max-height:96px;overflow:hidden;resize:none;cursor:text;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
+.notes .nmine:empty{-webkit-mask-image:none;mask-image:none;min-height:72px}
+.notes .nmine.big{position:fixed;left:50%;top:9vh;transform:translateX(-50%);width:min(760px,92vw);height:72vh;max-height:none;overflow:auto;z-index:70;margin:0;padding:16px 22px;font-size:17px;line-height:28px;background-size:100% 28px;background-image:repeating-linear-gradient(180deg,transparent 0 27px,rgba(13,102,108,.16) 27px 28px);background-position:0 16px;-webkit-mask-image:none;mask-image:none;box-shadow:0 30px 80px -20px rgba(0,0,0,.45);border:1px solid var(--line);border-radius:14px}
+.notes .nbig-back{position:fixed;inset:0;background:rgba(20,30,34,.28);z-index:69}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -858,7 +867,7 @@ function langBadges(t){ return `<div class="lang-badges">${Object.entries(LANGS)
 const Book = (() => {
   let desk, bookEl, pL, pR, leaf, fF, fB, cover, cF, cB, ribbon, mPin, mSheetWrap, bar;
   let wasOpen = false;
-  let K = 1, fitK = 1, Z = 1, docked = false, notesSheet = false, notesLine = null, metasG = [], unitsG = [], drawerOpen = false, pages = [], cur = 0, opened = false, busy = false, single = false, L = {}, pending = null, refreshT = null, flip = null, actx = null, chapters = [];
+  let NW = 0, NH = 0, dockSide = "", K = 1, fitK = 1, Z = 1, docked = false, notesSheet = false, notesLine = null, metasG = [], unitsG = [], drawerOpen = false, pages = [], cur = 0, opened = false, busy = false, single = false, L = {}, pending = null, refreshT = null, flip = null, actx = null, chapters = [];
   const ICON = {
     toc: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 4h10M3 8h10M3 12h7"/></svg>',
     prev: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3 5 8l5 5"/></svg>',
@@ -930,15 +939,20 @@ const Book = (() => {
     const hdr = document.querySelector("header.bar").offsetHeight;
     const barH = (bar && bar.parentElement ? bar.parentElement.offsetHeight : 66), W = Math.max(280, document.documentElement.clientWidth - 24), H = Math.max(360, window.innerHeight - hdr - barH - 20);
     const pw = 480, ph = 686, fs = 15.5;
-    const kSpread = Math.min(H / ph, (W / 2) / pw, 2.2);
-    single = W < 640 || kSpread * pw < 300;
-    fitK = single ? Math.min(H / ph, W / pw, 2.2) : kSpread;
-    if (single && fitK * pw < Math.min(W, 300)) fitK = Math.min(W, 300) / pw;
-    K = fitK * Z;
-    desk.style.paddingRight = ""; desk.classList.toggle("zoomed", Z > 1.01);
-    desk.style.height = Z > 1.01 ? H + 10 + "px" : "";
-    bookEl.style.touchAction = Z > 1.01 ? "pan-x pan-y" : "pan-y";
     if (P.notesOpen === undefined) P.notesOpen = document.documentElement.clientWidth >= 900;
+    const dockOn = P.notesOpen && (P.notesMode || "dock") === "dock";
+    dockSide = !dockOn ? "" : W >= 900 ? "right" : "bottom";
+    NW = dockSide === "right" ? Math.round(Math.max(300, Math.min(400, W * 0.28))) : 0;
+    NH = dockSide === "bottom" ? Math.round(Math.max(200, Math.min(H - 240, H * 0.42))) : 0;
+    const Wb = W - (NW ? NW + 16 : 0), Hb = H - (NH ? NH + 8 : 0);
+    const kSpread = Math.min(Hb / ph, (Wb / 2) / pw, 2.2);
+    single = Wb < 640 || kSpread * pw < 300;
+    fitK = single ? Math.min(Hb / ph, Wb / pw, 2.2) : kSpread;
+    if (single && fitK * pw < Math.min(Wb, 300)) fitK = Math.min(Wb, 300) / pw;
+    K = fitK * Z;
+    desk.style.paddingRight = NW ? NW + 28 + "px" : ""; desk.style.paddingBottom = NH ? NH + 12 + "px" : ""; desk.classList.toggle("zoomed", Z > 1.01);
+    desk.style.height = Z > 1.01 ? (NH ? H - NH - 8 + 10 + NH + 12 : H + 10) + "px" : "";
+    bookEl.style.touchAction = Z > 1.01 ? "pan-x pan-y" : "pan-y";
     const ne = desk.querySelector("#bbNotes"); if (ne){ ne.hidden = !P.notesOpen; if (!ne.hidden) placeNotes(ne); }
     syncZoom();
     L = { pw, ph, fs, mt: 52, mb: 56, mo: 50, mi: 38, ms: 44 };
@@ -1515,7 +1529,7 @@ const Book = (() => {
     const text = line ? englishOf(line) : pageLines().map(englishOf).join(" ");
     const A = analyse(text); notesHits = [];
     const f = single ? [pages[cur]] : [pages[cur], pages[cur + 1]]; const fol = f.filter(x => x && x.folio).map(x => x.folio).join("–");
-    let h = `<div class="nh"><b>Study notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-nx aria-label="Close">×</button></div>`;
+    let h = `<div class="nh"><b>Study notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-ndock title="${dockSide ? "Float the panel (or drag it)" : "Dock beside the book"}" aria-label="${dockSide ? "Float" : "Dock"}">${dockSide ? "⧉" : "⇥"}</button><button data-nx aria-label="Close">×</button></div>`;
     h += `<!--sheet-->`;
     if (line){ const trEl = line.querySelector(".tr") || (line.closest(".dlg") && line.closest(".dlg").querySelector(".tr")); const who = line.closest(".dlg") ? line.closest(".dlg").querySelector(".who") : null;
       h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`; }
@@ -1533,15 +1547,14 @@ const Book = (() => {
     if (!ed.lang && A.words.length) h += `<p class="nnone">Choose English · 中文 or English · 한국어 below the book to see meanings.</p>`;
     const nk = noteKey(); const mine = nk ? (myNotes()[nk] || "") : "";
     const mineHTML = /<[a-z][\s\S]*>/i.test(mine) ? cleanHTML(mine) : esc(mine).replace(/\n/g, "<br>");
-    h = h.replace(`<!--sheet-->`, `<div class="nmine" contenteditable="true" role="textbox" aria-multiline="true" data-nk="${esc(nk)}" data-ph="My notes for this page. Ctrl/⌘ B I U · Ctrl/⌘ Shift 8 bullets · Ctrl/⌘ Shift 7 numbers, or start a line with - or 1." aria-label="My notes for this page" spellcheck="false">${mineHTML}</div>`);
+    h = h.replace(`<!--sheet-->`, `<div class="nbig-back" data-nbigback hidden></div><div class="nmine" contenteditable="true" role="textbox" aria-multiline="true" data-nk="${esc(nk)}" data-ph="My notes for this page. Ctrl/⌘ B I U · Ctrl/⌘ Shift 8 bullets · Ctrl/⌘ Shift 7 numbers, or start a line with - or 1." aria-label="My notes for this page" spellcheck="false">${mineHTML}</div>`);
     if (vl.length) h += `<p class="nfoot">${ed.lang === "zh" ? "Chinese words: CC-CEDICT (MDBG), CC BY-SA 4.0." : "Korean words: Kengdic, MPL 2.0."} Dental terms added for this book.</p>`;
     ne.innerHTML = h;
   }
-  function focusLine(el){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = el; el.classList.add("nfocus"); if (!P.notesOpen){ P.notesOpen = true; saveP(); layout(); } renderNotes(); }
+  function focusLine(el){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = el; el.classList.add("nfocus"); if (!P.notesOpen){ P.notesOpen = true; saveP(); layout(); const k = el.dataset.k; paintAll(); const again = k ? desk.querySelector(`.dlg[data-k="${k}"]`) : null; if (again){ notesLine = again; again.classList.add("nfocus"); } } renderNotes(); }
   function toggleNotes(force){
     P.notesOpen = force != null ? force : !P.notesOpen; saveP();
-    const ne = desk.querySelector("#bbNotes"); ne.hidden = !P.notesOpen; if (!ne.hidden) placeNotes(ne);
-    renderNotes();
+    const ne = desk.querySelector("#bbNotes"); layout(); if (opened) paintAll(); else renderNotes();
     const b = bar && bar.querySelector("#bbNotesBtn"); if (b) b.setAttribute("aria-pressed", String(!ne.hidden));
   }
 
@@ -1562,6 +1575,13 @@ const Book = (() => {
   /* ---- the floating notes panel ---- */
   function placeNotes(ne){
     const vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    ne.classList.toggle("docked", !!dockSide); ne.classList.toggle("dock-bottom", dockSide === "bottom");
+    if (dockSide){
+      const top = Math.round(document.querySelector("header.bar").getBoundingClientRect().bottom + 8), bb = bar ? bar.parentElement.getBoundingClientRect() : null, bot = bb ? Math.round(vh - bb.top + 4) : 80;
+      if (dockSide === "right") Object.assign(ne.style, { left: vw - NW - 12 + "px", top: top + "px", width: NW + "px", height: Math.max(200, vh - top - bot) + "px" });
+      else Object.assign(ne.style, { left: "12px", top: vh - bot - NH + "px", width: vw - 24 + "px", height: NH + "px" });
+      return;
+    }
     const pos = P.notesPos || {};
     const w = Math.max(260, Math.min(pos.w || 340, vw - 16)), h = Math.max(220, Math.min(pos.h || Math.round(vh * 0.62), vh - 80));
     let x = pos.x != null ? pos.x : vw - w - 20, y = pos.y != null ? pos.y : 72;
@@ -1570,11 +1590,11 @@ const Book = (() => {
   }
   function wireNotesDrag(ne){
     let dr = null;
-    ne.addEventListener("pointerdown", e => { const hd = e.target.closest(".nh"); if (!hd || e.target.closest("button")) return; const r = ne.getBoundingClientRect(); dr = { dx: e.clientX - r.left, dy: e.clientY - r.top, id: e.pointerId }; try { ne.setPointerCapture(e.pointerId); } catch(err){} ne.classList.add("dragging"); e.preventDefault(); });
+    ne.addEventListener("pointerdown", e => { const hd = e.target.closest(".nh"); if (!hd || e.target.closest("button")) return; if (dockSide){ const r0 = ne.getBoundingClientRect(); P.notesMode = "float"; P.notesPos = { x: Math.round(r0.left - 24), y: Math.round(r0.top + 12), w: Math.min(360, Math.round(r0.width)), h: Math.min(Math.round(window.innerHeight * 0.62), Math.round(r0.height)) }; saveP(); layout(); if (opened) paintAll(); } const r = ne.getBoundingClientRect(); dr = { dx: e.clientX - r.left, dy: e.clientY - r.top, id: e.pointerId }; try { ne.setPointerCapture(e.pointerId); } catch(err){} ne.classList.add("dragging"); e.preventDefault(); });
     ne.addEventListener("pointermove", e => { if (!dr || e.pointerId !== dr.id) return; const vw = document.documentElement.clientWidth, vh = window.innerHeight; const x = Math.max(8 - ne.offsetWidth + 120, Math.min(e.clientX - dr.dx, vw - 120)), y = Math.max(8, Math.min(e.clientY - dr.dy, vh - 48)); ne.style.left = x + "px"; ne.style.top = y + "px"; });
-    const end = () => { if (!dr) return; dr = null; ne.classList.remove("dragging"); P.notesPos = Object.assign({}, P.notesPos, { x: parseInt(ne.style.left), y: parseInt(ne.style.top) }); saveP(); };
+    const end = () => { if (!dr) return; dr = null; if (dockSide) return; ne.classList.remove("dragging"); P.notesPos = Object.assign({}, P.notesPos, { x: parseInt(ne.style.left), y: parseInt(ne.style.top) }); saveP(); };
     ne.addEventListener("pointerup", end); ne.addEventListener("pointercancel", end);
-    if (window.ResizeObserver){ let t = null; new ResizeObserver(() => { if (ne.hidden) return; clearTimeout(t); t = setTimeout(() => { const w = ne.offsetWidth, h = ne.offsetHeight; if (!w || !h) return; const pos = P.notesPos || {}; if (pos.w !== w || pos.h !== h){ P.notesPos = Object.assign({}, pos, { w, h }); saveP(); } }, 250); }).observe(ne); }
+    if (window.ResizeObserver){ let t = null; new ResizeObserver(() => { if (ne.hidden || dockSide) return; clearTimeout(t); t = setTimeout(() => { const w = ne.offsetWidth, h = ne.offsetHeight; if (!w || !h) return; const pos = P.notesPos || {}; if (pos.w !== w || pos.h !== h){ P.notesPos = Object.assign({}, pos, { w, h }); saveP(); } }, 250); }).observe(ne); }
   }
 
   /* ---- contents and progress drawer ---- */
@@ -1812,12 +1832,16 @@ const Book = (() => {
     ne0.addEventListener("click", e => { if (e.target.closest("[data-nx]")){ toggleNotes(false); return; }
       const vx = e.target.closest("[data-vx]"); if (vx){ const lang = edition().lang; const w = vx.dataset.vx; const known = vHidden(lang).has(w); setHidden(lang, w, !known); const sc = ne0.scrollTop; renderNotes(); ne0.scrollTop = sc; return; }
       if (e.target.closest("[data-vshow]")){ showHidden = !showHidden; renderNotes(); return; }
+      if (e.target.closest("[data-ndock]")){ if (dockSide){ const r0 = ne0.getBoundingClientRect(); P.notesMode = "float"; P.notesPos = Object.assign({}, P.notesPos, P.notesPos && P.notesPos.x != null ? {} : { x: Math.round(r0.left - 24), y: Math.round(r0.top + 12) }); } else P.notesMode = "dock"; saveP(); layout(); if (opened) paintAll(); else renderNotes(); return; }
       const row = e.target.closest(".nv"); if (row && !e.target.closest("[data-vx]")){ openWord = row.dataset.w; ne0.querySelectorAll(".nv.open").forEach(r => { if (r !== row && !r.querySelector(".vn").textContent.trim()) r.classList.remove("open"); }); row.classList.add("open"); if (!e.target.closest("[contenteditable]")){ const vn = row.querySelector(".vn"); vn.focus(); } }
       if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
     ne0.addEventListener("input", e => { const ve = e.target.closest("[data-ve]"); if (ve){ const row = ve.closest(".nv"); saveVEdit(edition().lang, row.dataset.w, ve.dataset.ve, ve.textContent); return; } });
     ne0.addEventListener("input", e => { const ta = e.target.closest(".nmine"); if (ta && ta.dataset.nk) saveNote(ta.dataset.nk, ta.textContent.trim() || ta.querySelector("img,table,hr") ? cleanHTML(ta.innerHTML) : ""); });
     ne0.addEventListener("paste", e => { const ta = e.target.closest(".nmine"); if (!ta) return; const html = e.clipboardData && e.clipboardData.getData("text/html"); if (!html) return; e.preventDefault(); const body = html.replace(/^[\s\S]*?<body[^>]*>/i, "").replace(/<\/body>[\s\S]*$/i, "").replace(/<!--(Start|End)Fragment-->/g, ""); document.execCommand("insertHTML", false, cleanHTML(body)); });
+    ne0.addEventListener("focusin", e => { const ta = e.target.closest(".nmine"); if (ta && !ta.classList.contains("big")){ ta.classList.add("big"); const bk = ne0.querySelector("[data-nbigback]"); if (bk) bk.hidden = false; } });
+    ne0.addEventListener("focusout", e => { const ta = e.target.closest(".nmine"); if (ta){ ta.classList.remove("big"); const bk = ne0.querySelector("[data-nbigback]"); if (bk) bk.hidden = true; } });
     ne0.addEventListener("keydown", e => {
+      if (e.key === "Escape" && e.target.closest(".nmine")){ e.stopPropagation(); e.target.closest(".nmine").blur(); return; }
       const ve = e.target.closest("[data-ve]"); if (ve){ e.stopPropagation(); if (e.key === "Enter" && ve.dataset.ve !== "n"){ e.preventDefault(); ve.blur(); } if (e.key === "Escape") ve.blur(); return; }
       const ta = e.target.closest(".nmine"); if (!ta) return; e.stopPropagation();
       const mod = e.ctrlKey || e.metaKey;
