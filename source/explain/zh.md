@@ -2453,3 +2453,385 @@
 **Pinyin:** Hǎo de, xièxie nín de jiěshì.
 **Dịch:** Được, cảm ơn chị đã giải thích.
 - **解释** (jiěshì): giải thích
+
+## Chương 1 · Đau răng · Giai đoạn 1–5
+
+### 你好，嗯……我牙疼得很厉害。想问一下今天能不能看？
+**Pinyin:** Nǐ hǎo, ńg…… wǒ yá téng de hěn lìhai. Xiǎng wèn yíxià jīntiān néng bu néng kàn?
+**Dịch:** Chào chị, ừm… tôi đau răng dữ lắm. Tôi muốn hỏi hôm nay có khám được không?
+- **V + 得很厉害** (lìhai): … dữ dội · **能不能 + V**: có thể… không
+- **看** (kàn): ở đây = khám bệnh (看牙 = khám răng)
+
+### 哎呀，真不好受。我帮您看看怎么安排。先请问您贵姓？
+**Pinyin:** Āiyā, zhēn bù hǎoshòu. Wǒ bāng nín kànkan zěnme ānpái. Xiān qǐngwèn nín guìxìng?
+**Dịch:** Ôi, chắc khó chịu lắm. Để tôi xem sắp xếp thế nào cho anh. Trước tiên xin hỏi anh họ gì?
+- **不好受** (bù hǎoshòu): khó chịu, khổ · **安排** (ānpái): sắp xếp
+- **贵姓** (guìxìng): quý danh, họ (hỏi lịch sự)
+
+#### Nên nhớ
+- **哎呀，真不好受。** — câu đồng cảm khi nghe bệnh nhân đau.
+
+### 谢谢，卢卡斯。您以前来过我们诊所吗？
+**Pinyin:** Xièxie, Lúkǎsī. Nín yǐqián lái guo wǒmen zhěnsuǒ ma?
+**Dịch:** Cảm ơn anh Lucas. Trước đây anh đã đến phòng khám chúng tôi chưa?
+- **以前 + V + 过**: trước đây đã từng…
+
+### 没有，第一次。是同事推荐的。
+**Pinyin:** Méiyǒu, dì yī cì. Shì tóngshì tuījiàn de.
+**Dịch:** Chưa, lần đầu. Đồng nghiệp giới thiệu.
+- **同事** (tóngshì): đồng nghiệp · **推荐** (tuījiàn): giới thiệu · **是……的**: nhấn mạnh ai làm
+
+### 好的，欢迎。我先问几个简单的问题，好判断一下紧急程度。您的脸或下巴有没有肿？吞咽或呼吸有没有困难？发不发烧？
+**Pinyin:** Hǎo de, huānyíng. Wǒ xiān wèn jǐ ge jiǎndān de wèntí, hǎo pànduàn yíxià jǐnjí chéngdù. Nín de liǎn huò xiàba yǒu méiyǒu zhǒng? Tūnyàn huò hūxī yǒu méiyǒu kùnnan? Fā bu fāshāo?
+**Dịch:** Vâng, chào mừng anh. Tôi hỏi trước vài câu đơn giản để đánh giá mức độ khẩn cấp. Mặt hoặc cằm anh có sưng không? Nuốt hoặc thở có khó không? Có sốt không?
+
+#### 1. 好判断一下紧急程度 — để đánh giá mức độ khẩn cấp
+- **好 + V**: để dễ… · **判断** (pànduàn): đánh giá · **紧急程度** (jǐnjí chéngdù): mức độ khẩn
+
+#### 2. Ba câu sàng lọc cấp cứu
+- **肿** (zhǒng): sưng · **吞咽** (tūnyàn): nuốt · **呼吸困难** (hūxī kùnnan): khó thở · **发烧** (fāshāo): sốt
+- **有没有 / 发不发**: dạng hỏi khẳng định–phủ định
+
+#### Nên nhớ
+- **有没有肿？吞咽或呼吸有没有困难？发不发烧？** — ba câu hỏi triage qua điện thoại.
+
+### 没有，没肿。就是疼。时好时坏，但昨晚几乎一直在疼。
+**Pinyin:** Méiyǒu, méi zhǒng. Jiù shì téng. Shí hǎo shí huài, dàn zuówǎn jīhū yìzhí zài téng.
+**Dịch:** Không, không sưng. Chỉ đau thôi. Lúc đỡ lúc nặng, nhưng tối qua gần như đau suốt.
+- **时好时坏** (shí hǎo shí huài): lúc tốt lúc xấu · **几乎** (jīhū): gần như · **一直在 + V**: cứ… suốt
+
+### 好，明白了。我们每天都留了几个急诊名额。今天上午11点40分帕特尔医生有空，或者下午4点15分。
+**Pinyin:** Hǎo, míngbai le. Wǒmen měitiān dōu liú le jǐ ge jízhěn míng'é. Jīntiān shàngwǔ shíyī diǎn sìshí fēn Pàtè'ěr yīshēng yǒu kòng, huòzhě xiàwǔ sì diǎn shíwǔ fēn.
+**Dịch:** Vâng, tôi hiểu rồi. Mỗi ngày chúng tôi đều để dành vài suất cấp cứu. Hôm nay bác sĩ Patel rảnh lúc 11 giờ 40 sáng, hoặc 4 giờ 15 chiều.
+- **留** (liú): để dành · **急诊名额** (jízhěn míng'é): suất khám cấp cứu · **有空** (yǒu kòng): rảnh
+
+### 11点40。拜托了。我这样根本没法上班。
+**Pinyin:** Shíyī diǎn sìshí. Bàituō le. Wǒ zhèyàng gēnběn méi fǎ shàngbān.
+**Dịch:** 11 giờ 40. Nhờ chị nhé. Thế này tôi không thể nào đi làm được.
+- **拜托了** (bàituō le): nhờ cả vào chị · **根本 + phủ định** (gēnběn): hoàn toàn không · **没法** (méi fǎ): không có cách
+
+### 已经帮您约好了。麻烦您提前15分钟左右到，填一下表格。另外，方便的话带上保险卡和带照片的证件。
+**Pinyin:** Yǐjīng bāng nín yuē hǎo le. Máfan nín tíqián shíwǔ fēnzhōng zuǒyòu dào, tián yíxià biǎogé. Lìngwài, fāngbiàn de huà dài shàng bǎoxiǎnkǎ hé dài zhàopiàn de zhèngjiàn.
+**Dịch:** Tôi đã đặt hẹn cho anh rồi. Phiền anh đến sớm khoảng 15 phút để điền mẫu đơn. Ngoài ra, nếu tiện thì mang theo thẻ bảo hiểm và giấy tờ có ảnh.
+- **约好** (yuē hǎo): hẹn xong · **提前** (tíqián): trước (thời gian) · **填表格** (tián biǎogé): điền mẫu
+- **保险卡** (bǎoxiǎnkǎ): thẻ bảo hiểm · **证件** (zhèngjiàn): giấy tờ tùy thân
+
+#### Nên nhớ
+- **麻烦您提前15分钟左右到。** — dặn bệnh nhân mới đến sớm.
+
+### 好的。来之前要不要先吃点止痛药？
+**Pinyin:** Hǎo de. Lái zhīqián yào bu yào xiān chī diǎn zhǐtòngyào?
+**Dịch:** Vâng. Trước khi đến tôi có nên uống chút thuốc giảm đau không?
+- **要不要**: có nên… không · **止痛药** (zhǐtòngyào): thuốc giảm đau
+
+### 电话里我没办法给您医疗建议。如果您已经在吃药，就按说明书吃，再把吃了什么、几点吃的记下来，医生会问。要是在这之前开始肿了，或者感觉不舒服，请马上给我们打电话，或者直接去急诊。
+**Pinyin:** Diànhuà lǐ wǒ méi bànfǎ gěi nín yīliáo jiànyì. Rúguǒ nín yǐjīng zài chī yào, jiù àn shuōmíngshū chī, zài bǎ chī le shénme, jǐ diǎn chī de jì xiàlai, yīshēng huì wèn. Yàoshi zài zhè zhīqián kāishǐ zhǒng le, huòzhě gǎnjué bù shūfu, qǐng mǎshàng gěi wǒmen dǎ diànhuà, huòzhě zhíjiē qù jízhěn.
+**Dịch:** Qua điện thoại tôi không thể tư vấn y khoa. Nếu anh đang uống thuốc thì cứ uống theo hướng dẫn, và ghi lại đã uống gì, lúc mấy giờ, bác sĩ sẽ hỏi. Nếu trước giờ hẹn bắt đầu sưng hoặc thấy mệt, xin gọi cho chúng tôi ngay hoặc đi thẳng cấp cứu.
+
+#### 1. 没办法给您医疗建议 — không thể cho lời khuyên y khoa
+- **医疗建议** (yīliáo jiànyì): lời khuyên y khoa — lễ tân không được kê thuốc
+
+#### 2. 按说明书吃 — uống theo hướng dẫn
+- **按** (àn): theo · **说明书** (shuōmíngshū): tờ hướng dẫn sử dụng
+- **把……记下来** (jì xiàlai): ghi lại…
+
+#### 3. 要是……，请…… — nếu… thì xin…
+- **要是** (yàoshi): nếu (khẩu ngữ) · **直接** (zhíjiē): thẳng
+
+#### Nên nhớ
+- **电话里我没办法给您医疗建议。** — giới hạn vai trò lễ tân, nói lịch sự.
+
+### 早上好！您就是卢卡斯吧。
+**Pinyin:** Zǎoshang hǎo! Nín jiù shì Lúkǎsī ba.
+**Dịch:** Chào buổi sáng! Anh là Lucas phải không ạ.
+- **就是……吧**: chắc chính là… nhỉ (đoán và xác nhận)
+
+### 是我。不好意思，我来得太早了吗？
+**Pinyin:** Shì wǒ. Bù hǎoyìsi, wǒ lái de tài zǎo le ma?
+**Dịch:** Là tôi. Xin lỗi, tôi đến sớm quá à?
+- **不好意思** (bù hǎoyìsi): xin lỗi (ngại ngùng) · **V + 得 + 太……了**: … quá
+
+### 一点都不早，刚刚好。这是登记表，这张是病史表。能填的尽量都填一下。
+**Pinyin:** Yìdiǎn dōu bù zǎo, gānggāng hǎo. Zhè shì dēngjìbiǎo, zhè zhāng shì bìngshǐbiǎo. Néng tián de jǐnliàng dōu tián yíxià.
+**Dịch:** Không sớm chút nào, vừa đúng lúc. Đây là phiếu đăng ký, còn tờ này là phiếu tiền sử bệnh. Chỗ nào điền được thì cố điền hết nhé.
+- **刚刚好** (gānggāng hǎo): vừa vặn · **登记表** (dēngjìbiǎo): phiếu đăng ký · **病史表** (bìngshǐbiǎo): phiếu tiền sử
+- **能填的** : những chỗ điền được · **尽量** (jǐnliàng): cố hết sức
+
+### 好……"Next of kin"，就是紧急联系人吗？
+**Pinyin:** Hǎo…… "Next of kin", jiù shì jǐnjí liánxìrén ma?
+**Dịch:** Được… "Next of kin" tức là người liên hệ khẩn cấp à?
+- **紧急联系人** (jǐnjí liánxìrén): người liên hệ khẩn cấp · **就是……吗**: tức là… phải không
+
+### 对，一个意思。万一需要的时候我们可以联系的人。
+**Pinyin:** Duì, yí ge yìsi. Wànyī xūyào de shíhou wǒmen kěyǐ liánxì de rén.
+**Dịch:** Đúng, cùng một nghĩa. Là người chúng tôi có thể liên lạc khi cần, phòng trường hợp.
+- **一个意思**: cùng nghĩa · **万一** (wànyī): lỡ như, phòng khi · **联系** (liánxì): liên lạc
+
+### 那就填我太太。这是保险卡。说实话，我也不知道它到底报销什么。
+**Pinyin:** Nà jiù tián wǒ tàitai. Zhè shì bǎoxiǎnkǎ. Shuō shíhuà, wǒ yě bù zhīdào tā dàodǐ bàoxiāo shénme.
+**Dịch:** Vậy điền vợ tôi. Đây là thẻ bảo hiểm. Nói thật, tôi cũng không biết rốt cuộc nó chi trả những gì.
+- **太太** (tàitai): vợ · **到底** (dàodǐ): rốt cuộc · **报销** (bàoxiāo): thanh toán, chi trả (bảo hiểm)
+
+### 很正常，大多数人都不清楚。我扫描一下，先跟保险公司确认。跟您说实话：今天的急诊检查和X光一般都能报，但大一点的治疗报销情况不一样，有时候还需要保险公司预先批准。不管怎样，开始任何治疗之前，我们都会先给您一份书面报价。
+**Pinyin:** Hěn zhèngcháng, dàduōshù rén dōu bù qīngchu. Wǒ sǎomiáo yíxià, xiān gēn bǎoxiǎn gōngsī quèrèn. Gēn nín shuō shíhuà: jīntiān de jízhěn jiǎnchá hé X guāng yìbān dōu néng bào, dàn dà yìdiǎn de zhìliáo bàoxiāo qíngkuàng bù yíyàng, yǒu shíhou hái xūyào bǎoxiǎn gōngsī yùxiān pīzhǔn. Bùguǎn zěnyàng, kāishǐ rènhé zhìliáo zhīqián, wǒmen dōu huì xiān gěi nín yí fèn shūmiàn bàojià.
+**Dịch:** Rất bình thường, đa số người đều không rõ. Tôi scan thẻ rồi xác nhận với công ty bảo hiểm trước. Nói thật với anh: khám cấp cứu và X-quang hôm nay thường đều được chi trả, nhưng điều trị lớn hơn thì tình hình chi trả khác nhau, đôi khi còn cần bảo hiểm duyệt trước. Dù thế nào, trước khi bắt đầu bất kỳ điều trị nào, chúng tôi đều đưa anh báo giá bằng văn bản.
+
+#### 1. 先跟保险公司确认 — xác nhận với bảo hiểm trước
+- **扫描** (sǎomiáo): scan · **确认** (quèrèn): xác nhận
+
+#### 2. 能报 — được chi trả
+- **报** = **报销** · **情况不一样**: tình hình khác nhau
+- **预先批准** (yùxiān pīzhǔn): duyệt trước (pre-approval)
+
+#### 3. 不管怎样 — dù thế nào đi nữa
+- **不管** (bùguǎn): bất kể · **书面报价** (shūmiàn bàojià): báo giá bằng văn bản
+
+#### Nên nhớ
+- **开始任何治疗之前，我们都会先给您一份书面报价。** — cam kết minh bạch chi phí.
+
+### 那就好。花钱的事我不喜欢有意外。
+**Pinyin:** Nà jiù hǎo. Huā qián de shì wǒ bù xǐhuan yǒu yìwài.
+**Dịch:** Vậy thì tốt. Chuyện tiền bạc tôi không thích bất ngờ.
+- **花钱** (huā qián): tiêu tiền · **意外** (yìwài): bất ngờ
+
+### 谁都不喜欢。最后一件事：麻烦在这里签个字，表示您已经看过我们的隐私声明。上面写了我们怎么保管您的病历。
+**Pinyin:** Shéi dōu bù xǐhuan. Zuìhòu yí jiàn shì: máfan zài zhèlǐ qiān ge zì, biǎoshì nín yǐjīng kàn guo wǒmen de yǐnsī shēngmíng. Shàngmiàn xiě le wǒmen zěnme bǎoguǎn nín de bìnglì.
+**Dịch:** Chẳng ai thích cả. Việc cuối cùng: phiền anh ký vào đây, xác nhận anh đã đọc tuyên bố bảo mật của chúng tôi. Trên đó ghi cách chúng tôi lưu giữ hồ sơ bệnh án của anh.
+- **签个字** (qiān ge zì): ký tên · **表示** (biǎoshì): biểu thị, xác nhận
+- **隐私声明** (yǐnsī shēngmíng): tuyên bố bảo mật · **保管** (bǎoguǎn): lưu giữ · **病历** (bìnglì): bệnh án
+
+### 好的。您先坐一下，帕特尔医生马上来叫您。
+**Pinyin:** Hǎo de. Nín xiān zuò yíxià, Pàtè'ěr yīshēng mǎshàng lái jiào nín.
+**Dịch:** Vâng. Anh ngồi chờ một chút, bác sĩ Patel sẽ ra gọi anh ngay.
+- **叫** (jiào): gọi
+
+### 卢卡斯？您好，我是帕特尔医生。请进，请坐。我们先把椅子立着，聊几句。
+**Pinyin:** Lúkǎsī? Nín hǎo, wǒ shì Pàtè'ěr yīshēng. Qǐng jìn, qǐng zuò. Wǒmen xiān bǎ yǐzi lìzhe, liáo jǐ jù.
+**Dịch:** Lucas? Chào anh, tôi là bác sĩ Patel. Mời vào, mời ngồi. Mình để ghế dựng thẳng, nói chuyện vài câu trước đã.
+- **把椅子立着** (lìzhe): để ghế ở tư thế thẳng · **聊几句** (liáo jǐ jù): nói vài câu
+- Nói chuyện khi bệnh nhân còn ngồi thẳng giúp họ đỡ căng thẳng.
+
+### 好的。不好意思，我有点紧张。我跟牙医……不太合得来。
+**Pinyin:** Hǎo de. Bù hǎoyìsi, wǒ yǒudiǎn jǐnzhāng. Wǒ gēn yáyī…… bú tài hé de lái.
+**Dịch:** Vâng. Xin lỗi, tôi hơi căng thẳng. Tôi với nha sĩ… không hợp lắm.
+- **紧张** (jǐnzhāng): căng thẳng · **合得来** (hé de lái): hợp nhau · **不太合得来**: không hợp lắm (cách nói giảm)
+
+### 这很常见，您愿意告诉我，我很高兴。我的习惯是这样的：做任何事之前，我都会先跟您解释。如果您任何时候想让我停下来，就举起左手，我马上停。可以吗？
+**Pinyin:** Zhè hěn chángjiàn, nín yuànyì gàosu wǒ, wǒ hěn gāoxìng. Wǒ de xíguàn shì zhèyàng de: zuò rènhé shì zhīqián, wǒ dōu huì xiān gēn nín jiěshì. Rúguǒ nín rènhé shíhou xiǎng ràng wǒ tíng xiàlai, jiù jǔ qǐ zuǒshǒu, wǒ mǎshàng tíng. Kěyǐ ma?
+**Dịch:** Chuyện này rất thường gặp, anh sẵn lòng nói với tôi, tôi rất vui. Thói quen của tôi là thế này: trước khi làm bất cứ việc gì, tôi đều giải thích với anh trước. Nếu bất kỳ lúc nào anh muốn tôi dừng lại thì giơ tay trái lên, tôi dừng ngay. Được không?
+
+#### 1. 您愿意告诉我，我很高兴 — anh sẵn lòng nói, tôi rất vui
+- **愿意** (yuànyì): sẵn lòng · Khen bệnh nhân vì đã chia sẻ nỗi sợ.
+
+#### 2. 我的习惯是这样的 — thói quen của tôi là thế này
+- **习惯** (xíguàn): thói quen · **解释** (jiěshì): giải thích
+
+#### 3. 举起左手 — giơ tay trái lên
+- **举起** (jǔ qǐ): giơ lên · **让我停下来**: để tôi dừng lại
+
+#### Nên nhớ
+- **如果您任何时候想让我停下来，就举起左手，我马上停。** — thỏa thuận tín hiệu dừng với bệnh nhân sợ nha khoa.
+
+### 好的。这样我放心多了。
+**Pinyin:** Hǎo de. Zhèyàng wǒ fàngxīn duō le.
+**Dịch:** Vâng. Như vậy tôi yên tâm hơn nhiều.
+- **tính từ + 多了**: … hơn nhiều
+
+### 我看了您的表格。您在吃降压药，氨氯地平是吗？
+**Pinyin:** Wǒ kàn le nín de biǎogé. Nín zài chī jiàngyāyào, ānlǜdìpíng shì ma?
+**Dịch:** Tôi đã xem phiếu của anh. Anh đang uống thuốc hạ huyết áp, amlodipine phải không?
+- **降压药** (jiàngyāyào): thuốc hạ áp · **氨氯地平** (ānlǜdìpíng): amlodipine · **……是吗？**: … phải không?
+
+### 对，5毫克，每天早上吃。
+**Pinyin:** Duì, wǔ háokè, měitiān zǎoshang chī.
+**Dịch:** Đúng, 5 mg, uống mỗi sáng.
+- **毫克** (háokè): miligam
+
+### 血压控制得怎么样？最近一次是什么时候量的？
+**Pinyin:** Xuèyā kòngzhì de zěnmeyàng? Zuìjìn yí cì shì shénme shíhou liáng de?
+**Dịch:** Huyết áp kiểm soát thế nào? Lần đo gần nhất là khi nào?
+- **血压** (xuèyā): huyết áp · **控制得怎么样**: kiểm soát thế nào · **量** (liáng): đo
+- **是什么时候 + V + 的**: … lúc nào (是……的 hỏi thời điểm)
+
+### 两个月前。医生说挺好的。130，多少来着……
+**Pinyin:** Liǎng ge yuè qián. Yīshēng shuō tǐng hǎo de. Yìbǎi sānshí, duōshao láizhe……
+**Dịch:** Hai tháng trước. Bác sĩ nói khá tốt. 130 trên mấy ấy nhỉ…
+- **来着** (láizhe): … ấy nhỉ (cố nhớ lại)
+
+### 好。治疗前我们还是会再量一下，这是常规。您还写了青霉素过敏，还记得当时是什么反应吗？
+**Pinyin:** Hǎo. Zhìliáo qián wǒmen háishi huì zài liáng yíxià, zhè shì chángguī. Nín hái xiě le qīngméisù guòmǐn, hái jìde dāngshí shì shénme fǎnyìng ma?
+**Dịch:** Được. Trước khi điều trị chúng tôi vẫn sẽ đo lại, đây là thường quy. Anh còn ghi dị ứng penicillin, anh còn nhớ lúc đó phản ứng thế nào không?
+- **常规** (chángguī): thường quy · **青霉素** (qīngméisù): penicillin · **过敏** (guòmǐn): dị ứng
+- **当时** (dāngshí): lúc đó · **反应** (fǎnyìng): phản ứng
+
+#### Nên nhớ
+- **还记得当时是什么反应吗？** — luôn hỏi loại phản ứng dị ứng (nổi mề đay hay sốc phản vệ).
+
+### 那时候我十几岁。全身起红疙瘩，特别痒，荨麻疹。不过呼吸没问题。
+**Pinyin:** Nà shíhou wǒ shí jǐ suì. Quánshēn qǐ hóng gēda, tèbié yǎng, xúnmázhěn. Búguò hūxī méi wèntí.
+**Dịch:** Hồi đó tôi mười mấy tuổi. Toàn thân nổi mẩn đỏ, ngứa lắm, mề đay. Nhưng thở thì không sao.
+- **十几岁**: mười mấy tuổi · **起疙瘩** (qǐ gēda): nổi mẩn · **痒** (yǎng): ngứa · **荨麻疹** (xúnmázhěn): mề đay
+
+### 这个细节非常有用，谢谢。还有没有吃别的药、维生素、保健品？这颗牙您吃过什么药吗？
+**Pinyin:** Zhège xìjié fēicháng yǒuyòng, xièxie. Hái yǒu méiyǒu chī bié de yào, wéishēngsù, bǎojiànpǐn? Zhè kē yá nín chī guo shénme yào ma?
+**Dịch:** Chi tiết này rất hữu ích, cảm ơn anh. Anh còn uống thuốc khác, vitamin, thực phẩm chức năng không? Vì cái răng này anh đã uống thuốc gì chưa?
+- **细节** (xìjié): chi tiết · **维生素** (wéishēngsù): vitamin · **保健品** (bǎojiànpǐn): thực phẩm chức năng
+
+### 布洛芬。昨晚吃了三次，每次400。今天早上七点又吃了一片。
+**Pinyin:** Bùluòfēn. Zuówǎn chī le sān cì, měi cì sìbǎi. Jīntiān zǎoshang qī diǎn yòu chī le yí piàn.
+**Dịch:** Ibuprofen. Tối qua uống ba lần, mỗi lần 400. Sáng nay 7 giờ lại uống một viên.
+- **布洛芬** (bùluòfēn): ibuprofen · **片** (piàn): viên · **又** (yòu): lại
+
+### 好，这还在每日最大剂量以内。不过您在吃降压药，我不太希望您长时间靠布洛芬止痛。这个我们待会儿再说。您上次看牙是什么时候？
+**Pinyin:** Hǎo, zhè hái zài měi rì zuìdà jìliàng yǐnèi. Búguò nín zài chī jiàngyāyào, wǒ bú tài xīwàng nín cháng shíjiān kào bùluòfēn zhǐtòng. Zhège wǒmen dāi huìr zài shuō. Nín shàng cì kàn yá shì shénme shíhou?
+**Dịch:** Được, vẫn trong liều tối đa mỗi ngày. Nhưng anh đang uống thuốc hạ áp, tôi không muốn anh dựa vào ibuprofen để giảm đau lâu dài. Chuyện này lát nữa mình nói. Lần cuối anh khám răng là khi nào?
+- **每日最大剂量** (měi rì zuìdà jìliàng): liều tối đa mỗi ngày · **以内**: trong phạm vi
+- **靠……止痛** (kào): dựa vào… để giảm đau · **待会儿再说** (dāi huìr): lát nữa nói tiếp
+
+### 大概三年前？可能更久。在老家。
+**Pinyin:** Dàgài sān nián qián? Kěnéng gèng jiǔ. Zài lǎojiā.
+**Dịch:** Khoảng ba năm trước? Có khi lâu hơn. Ở quê.
+- **老家** (lǎojiā): quê nhà
+
+### 右下这边以前做过什么治疗，您还记得吗？
+**Pinyin:** Yòu xià zhè biān yǐqián zuò guo shénme zhìliáo, nín hái jìde ma?
+**Dịch:** Bên dưới phải này trước đây đã điều trị gì, anh còn nhớ không?
+- **右下** (yòu xià): hàm dưới bên phải
+
+### 有一个很大的旧补牙，银色的那种。很久了，我那时候才二十岁左右。
+**Pinyin:** Yǒu yí ge hěn dà de jiù bǔyá, yínsè de nà zhǒng. Hěn jiǔ le, wǒ nà shíhou cái èrshí suì zuǒyòu.
+**Dịch:** Có một miếng trám cũ rất to, loại màu bạc. Lâu lắm rồi, hồi đó tôi mới khoảng 20 tuổi.
+- **补牙** (bǔyá): trám răng · **银色** (yínsè): màu bạc (amalgam) · **才** (cái): mới chỉ
+
+### 那您跟我说说，是怎么回事？
+**Pinyin:** Nà nín gēn wǒ shuōshuo, shì zěnme huí shì?
+**Dịch:** Vậy anh kể tôi nghe, chuyện là thế nào?
+- **怎么回事** (zěnme huí shì): chuyện thế nào · Câu mở để bệnh nhân kể triệu chứng chính.
+
+### 就是这颗牙，右下最后面这里。疼死我了。从星期四开始，就像……牙里面有心跳一样。
+**Pinyin:** Jiù shì zhè kē yá, yòu xià zuì hòumiàn zhèlǐ. Téng sǐ wǒ le. Cóng xīngqīsì kāishǐ, jiù xiàng…… yá lǐmiàn yǒu xīntiào yíyàng.
+**Dịch:** Chính là cái răng này, ở cuối cùng hàm dưới bên phải. Đau chết đi được. Từ thứ Năm, cứ như… trong răng có tim đập vậy.
+- **疼死我了**: đau chết mất (cường điệu) · **从……开始**: bắt đầu từ…
+- **心跳** (xīntiào): nhịp tim · **就像……一样**: cứ như…
+
+### 一跳一跳地疼？
+**Pinyin:** Yí tiào yí tiào de téng?
+**Dịch:** Đau giật giật theo nhịp?
+- **一跳一跳地** : từng nhịp từng nhịp (đau nhói theo mạch, throbbing)
+
+### 您最早是什么时候注意到不对劲的？哪怕是一点点小感觉。
+**Pinyin:** Nín zuì zǎo shì shénme shíhou zhùyì dào bú duìjìn de? Nǎpà shì yìdiǎndiǎn xiǎo gǎnjué.
+**Dịch:** Sớm nhất là lúc nào anh để ý thấy có gì không ổn? Dù chỉ là cảm giác rất nhỏ.
+- **最早** (zuì zǎo): sớm nhất · **不对劲** (bú duìjìn): không ổn, có gì lạ
+- **哪怕** (nǎpà): dù cho
+
+### 大概三周前吧。喝冷水的时候会"嗖"一下，然后就没了。
+**Pinyin:** Dàgài sān zhōu qián ba. Hē lěngshuǐ de shíhou huì "sōu" yíxià, ránhòu jiù méi le.
+**Dịch:** Khoảng ba tuần trước. Lúc uống nước lạnh thì buốt "xoẹt" một cái rồi hết.
+- **嗖一下** (sōu yíxià): xoẹt một cái (tượng thanh, buốt thoáng qua)
+
+### 那现在呢，碰到冷的，疼一下就过去，还是会持续一阵？
+**Pinyin:** Nà xiànzài ne, pèng dào lěng de, téng yíxià jiù guòqu, háishi huì chíxù yízhèn?
+**Dịch:** Thế còn bây giờ, gặp lạnh thì đau một cái rồi qua, hay kéo dài một lúc?
+- **碰到** (pèng dào): gặp phải · **过去** (guòqu): qua đi · **持续一阵** (chíxù yízhèn): kéo dài một lúc
+
+#### Nên nhớ
+- **疼一下就过去，还是会持续一阵？** — câu hỏi then chốt phân biệt viêm tủy hồi phục/không hồi phục.
+
+### 会持续，很久，一分钟甚至更久。其实这两天喝冷水有时候反而舒服一点。奇怪吧？
+**Pinyin:** Huì chíxù, hěn jiǔ, yì fēnzhōng shènzhì gèng jiǔ. Qíshí zhè liǎng tiān hē lěngshuǐ yǒu shíhou fǎn'ér shūfu yìdiǎn. Qíguài ba?
+**Dịch:** Kéo dài, rất lâu, một phút hoặc thậm chí lâu hơn. Thật ra hai hôm nay uống nước lạnh đôi khi lại thấy dễ chịu hơn. Lạ nhỉ?
+- **甚至** (shènzhì): thậm chí · **反而** (fǎn'ér): ngược lại · **奇怪吧**: lạ nhỉ
+
+### 没您想的那么奇怪，这反而能说明一些问题。喝热的呢？
+**Pinyin:** Méi nín xiǎng de nàme qíguài, zhè fǎn'ér néng shuōmíng yìxiē wèntí. Hē rè de ne?
+**Dịch:** Không lạ như anh nghĩ đâu, điều này ngược lại còn cho thấy được vài điều. Còn uống nóng thì sao?
+- **没……那么 + tính từ**: không… như… · **说明问题** (shuōmíng wèntí): nói lên vấn đề
+
+### 热的最要命。今天早上的咖啡我都喝不下去。
+**Pinyin:** Rè de zuì yàomìng. Jīntiān zǎoshang de kāfēi wǒ dōu hē bu xiàqu.
+**Dịch:** Nóng là kinh khủng nhất. Cà phê sáng nay tôi uống không nổi.
+- **要命** (yàomìng): chết người, kinh khủng · **喝不下去**: không uống nổi
+
+### 有没有在不吃不喝的时候，自己突然疼起来？
+**Pinyin:** Yǒu méiyǒu zài bù chī bù hē de shíhou, zìjǐ tūrán téng qǐlai?
+**Dịch:** Có khi nào không ăn không uống gì mà tự nhiên đau lên không?
+- **自己** (zìjǐ): tự nó · **突然** (tūrán): đột nhiên · **疼起来**: bắt đầu đau
+- Thuật ngữ: **自发痛** (zìfātòng): đau tự phát
+
+### 有。我就坐在办公桌前，突然"砰"一下就疼了。晚上躺下更厉害。
+**Pinyin:** Yǒu. Wǒ jiù zuò zài bàngōngzhuō qián, tūrán "pēng" yíxià jiù téng le. Wǎnshang tǎng xià gèng lìhai.
+**Dịch:** Có. Tôi đang ngồi trước bàn làm việc, đột nhiên "bùm" một cái là đau. Tối nằm xuống càng dữ hơn.
+- **办公桌** (bàngōngzhuō): bàn làm việc · **躺下** (tǎng xià): nằm xuống · **更厉害**: dữ hơn
+
+### 有疼醒过吗？
+**Pinyin:** Yǒu téng xǐng guo ma?
+**Dịch:** Có bị đau đến thức giấc không?
+- **疼醒** (téng xǐng): đau đến tỉnh giấc
+
+### 如果用0到10分来打分，10分是您能想象到的最痛，昨晚有几分？
+**Pinyin:** Rúguǒ yòng líng dào shí fēn lái dǎfēn, shí fēn shì nín néng xiǎngxiàng dào de zuì tòng, zuówǎn yǒu jǐ fēn?
+**Dịch:** Nếu chấm điểm từ 0 đến 10, 10 là đau nhất anh có thể tưởng tượng, thì tối qua mấy điểm?
+- **打分** (dǎfēn): chấm điểm · **想象** (xiǎngxiàng): tưởng tượng
+
+#### Nên nhớ
+- **如果用0到10分来打分，……有几分？** — thang điểm đau chuẩn.
+
+### 8分，可能8分半。现在大概5分，因为吃了布洛芬。
+**Pinyin:** Bā fēn, kěnéng bā fēn bàn. Xiànzài dàgài wǔ fēn, yīnwèi chī le bùluòfēn.
+**Dịch:** 8 điểm, có khi 8 rưỡi. Giờ khoảng 5 điểm, vì đã uống ibuprofen.
+
+### 咬东西疼吗？
+**Pinyin:** Yǎo dōngxi téng ma?
+**Dịch:** Cắn đồ ăn có đau không?
+- **咬** (yǎo): cắn — đau khi cắn gợi ý tổn thương vùng quanh chóp.
+
+### 从昨天开始疼。我现在都用左边嚼。
+**Pinyin:** Cóng zuótiān kāishǐ téng. Wǒ xiànzài dōu yòng zuǒbian jiáo.
+**Dịch:** Từ hôm qua bắt đầu đau. Giờ tôi toàn nhai bên trái.
+- **嚼** (jiáo): nhai
+
+### 您能指出具体是哪一颗牙吗，还是感觉一片都疼？
+**Pinyin:** Nín néng zhǐ chū jùtǐ shì nǎ yì kē yá ma, háishi gǎnjué yí piàn dōu téng?
+**Dịch:** Anh có chỉ ra được chính xác là răng nào không, hay thấy cả vùng đều đau?
+- **指出** (zhǐ chū): chỉ ra · **具体** (jùtǐ): cụ thể · **一片** (yí piàn): cả vùng
+
+### 我觉得是……这颗。可有时候会疼到耳朵。有时候又觉得是上面那颗。
+**Pinyin:** Wǒ juéde shì…… zhè kē. Kě yǒu shíhou huì téng dào ěrduo. Yǒu shíhou yòu juéde shì shàngmiàn nà kē.
+**Dịch:** Tôi nghĩ là… cái này. Nhưng đôi khi đau lan lên tai. Có lúc lại thấy là cái răng phía trên.
+- **疼到耳朵**: đau lan đến tai · **有时候……有时候又……**: lúc thì… lúc lại…
+
+### 这很典型。这种疼会扩散，所以很难说清是哪颗，这也是为什么我要一颗一颗地测试。有没有肿、嘴里有怪味，或者牙龈流东西出来？
+**Pinyin:** Zhè hěn diǎnxíng. Zhè zhǒng téng huì kuòsàn, suǒyǐ hěn nán shuō qīng shì nǎ kē, zhè yě shì wèishénme wǒ yào yì kē yì kē de cèshì. Yǒu méiyǒu zhǒng, zuǐ lǐ yǒu guàiwèi, huòzhě yáyín liú dōngxi chūlai?
+**Dịch:** Cái này rất điển hình. Kiểu đau này lan tỏa, nên khó nói rõ là răng nào, đó cũng là lý do tôi phải thử từng răng một. Có sưng, trong miệng có mùi vị lạ, hay nướu chảy dịch ra không?
+- **典型** (diǎnxíng): điển hình · **扩散** (kuòsàn): lan tỏa · **说清** (shuō qīng): nói rõ
+- **这也是为什么……**: đó cũng là lý do vì sao… · **测试** (cèshì): thử nghiệm
+- **怪味** (guàiwèi): mùi vị lạ · **流东西出来**: chảy dịch ra (mủ)
+
+#### Nên nhớ
+- **这种疼会扩散，所以很难说清是哪颗。** — giải thích đau quy chiếu.
+
+### 没肿。怪味……可能有？我说不准。
+**Pinyin:** Méi zhǒng. Guàiwèi…… kěnéng yǒu? Wǒ shuō bu zhǔn.
+**Dịch:** Không sưng. Mùi lạ… có lẽ có? Tôi không chắc.
+- **说不准** (shuō bu zhǔn): không nói chắc được
+
+### 有没有发烧、发冷，或者全身不舒服？
+**Pinyin:** Yǒu méiyǒu fāshāo, fālěng, huòzhě quánshēn bù shūfu?
+**Dịch:** Có sốt, ớn lạnh hay mệt toàn thân không?
+- **发冷** (fālěng): ớn lạnh · **全身不舒服**: khó chịu toàn thân
+
+### 没有。就是累，睡不好。
+**Pinyin:** Méiyǒu. Jiù shì lèi, shuì bu hǎo.
+**Dịch:** Không. Chỉ mệt, ngủ không ngon.
+- **睡不好**: ngủ không ngon
+
+### 可以理解。您知道自己有没有咬牙或磨牙的习惯吗？
+**Pinyin:** Kěyǐ lǐjiě. Nín zhīdào zìjǐ yǒu méiyǒu yǎoyá huò móyá de xíguàn ma?
+**Dịch:** Có thể hiểu được. Anh có biết mình có thói quen nghiến chặt hoặc nghiến ken két răng không?
+- **咬牙** (yǎoyá): nghiến chặt răng (clenching) · **磨牙** (móyá): nghiến răng (grinding)
+
+### 我太太说我晚上磨牙。最近工作压力特别大。
+**Pinyin:** Wǒ tàitai shuō wǒ wǎnshang móyá. Zuìjìn gōngzuò yālì tèbié dà.
+**Dịch:** Vợ tôi nói ban đêm tôi nghiến răng. Dạo này áp lực công việc rất lớn.
+- **压力** (yālì): áp lực
