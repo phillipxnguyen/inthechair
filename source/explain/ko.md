@@ -3741,3 +3741,432 @@
 
 #### Nên nhớ
 - **참고 계시지 않고 전화 주셔서 감사해요.**
+
+## Chương 2 · Chảy máu nướu · E–G. Phản ứng khác, nhánh hội thoại, tình huống khó
+
+### "검진은 필요 없어요. 스케일링만 받을 거예요. 그걸로 예약해 주실 수 있어요?"
+**Dịch:** Tôi không cần khám. Tôi chỉ lấy cao răng thôi. Đặt hẹn cái đó giúp tôi được không?
+
+### "스케일링 예약은 해 드릴 수 있어요. 다만 치과위생사가 보고 일반 스케일링 이상이 필요하다고 판단하면 먼저 선생님께 진료받으시라고 할 거라서, 어차피 한 번 더 오셔야 할 수도 있어요."
+**Dịch:** Tôi đặt hẹn lấy cao răng được. Có điều nếu chuyên viên thấy cần nhiều hơn lấy cao răng thông thường, họ sẽ bảo chị khám bác sĩ trước, nên đằng nào chị cũng có thể phải đến thêm một lần.
+
+### "저… 10년 만이에요. 혼나는 거 아니에요?"
+**Dịch:** Tôi… mười năm rồi mới đi. Có bị mắng không?
+- **혼나다**: bị mắng
+
+### "전혀요. 몇 년 만에 오시는 분들 매주 뵈어요. 여기서 아무도 판단하지 않아요. 연락 주셔서 저희는 그저 반가워요."
+**Dịch:** Hoàn toàn không. Tuần nào chúng tôi cũng gặp những người mấy năm mới đến. Ở đây không ai phán xét. Chị liên lạc là chúng tôi mừng rồi.
+
+#### Nên nhớ
+- **여기서 아무도 판단하지 않아요.** — trấn an bệnh nhân xấu hổ.
+
+### "당뇨는 있는데 수치는 몰라요."
+**Dịch:** Tôi bị tiểu đường nhưng không biết chỉ số.
+
+### "괜찮아요. 다니시는 병원에 최근 당화혈색소를 물어봐 주시겠어요? 잇몸이 얼마나 잘 회복될지 아는 데 도움이 돼요."
+**Dịch:** Không sao. Chị hỏi bệnh viện chị đang khám về HbA1c gần nhất giúp được không? Giúp biết nướu sẽ hồi phục tốt đến đâu.
+
+### "담배 피우는지는 왜 알아야 해요? 제 일이잖아요."
+**Dịch:** Sao phải biết tôi có hút thuốc không? Chuyện của tôi mà.
+
+### "맞아요, 본인 일이고 말씀 안 하셔도 돼요. 여쭤보는 건 흡연이 잇몸 출혈을 가리고 회복을 늦추기 때문이에요. 모르면 상태가 얼마나 심각한지 제가 잘못 판단할 수 있어요."
+**Dịch:** Đúng, là chuyện riêng của anh và anh không nói cũng được. Tôi hỏi vì hút thuốc che đi chảy máu nướu và làm hồi phục chậm. Không biết thì tôi có thể đánh giá sai mức độ nghiêm trọng.
+- **본인** (本人): bản thân · **늦추다**: làm chậm
+
+### "심장 때문에 아픽사반 먹어요. 문제가 되나요?"
+**Dịch:** Vì tim nên tôi uống apixaban. Có vấn đề gì không?
+
+### "말씀해 주셔서 감사해요. 잇몸 치료를 못 하는 건 아니지만 계획을 거기에 맞출게요. 깊은 세정은 보통 약을 끊지 않고 하는데, 주치의와 확인하고 한 번에 좁은 부위씩 치료할 수 있어요."
+**Dịch:** Cảm ơn anh đã cho biết. Không phải không điều trị nướu được, nhưng tôi sẽ điều chỉnh kế hoạch theo đó. Làm sạch sâu thường không cần ngưng thuốc, tôi có thể xác nhận với bác sĩ của anh và mỗi lần làm vùng hẹp hơn.
+- **맞추다**: điều chỉnh theo · **좁다**: hẹp
+
+### "피 나는 건 정상 아니에요? 다들 잇몸에서 피 나잖아요."
+**Dịch:** Chảy máu là bình thường mà? Ai cũng chảy máu nướu mà.
+
+### "흔하긴 해도 정상은 아니에요. 건강한 잇몸은 양치할 때 피가 안 나요. 피부로 생각해 보세요. 손 씻을 때마다 손에서 피가 나면 병원에 가시겠죠."
+**Dịch:** Phổ biến thì có nhưng không bình thường. Nướu khỏe đánh răng không chảy máu. Hãy nghĩ về da: nếu mỗi lần rửa tay mà tay chảy máu, chắc anh sẽ đi khám.
+- **-긴 해도**: dù có… · **피부** (皮膚, bì phu): da
+
+#### Nên nhớ
+- **흔하긴 해도 정상은 아니에요.**
+
+### "가끔 피가 나는 것 같기도 하고요. 잘 안 봐서요."
+**Dịch:** Hình như thỉnh thoảng có chảy máu. Tôi không để ý lắm.
+
+### "괜찮아요. 다음에 양치하고 뱉을 때 세면대를 한번 보세요. 분홍색이나 빨간색이면 그게 저희가 찾는 신호예요."
+**Dịch:** Không sao. Lần sau đánh răng xong lúc nhổ ra, nhìn thử bồn rửa. Màu hồng hay đỏ là tín hiệu chúng ta cần tìm.
+- **뱉다**: nhổ · **세면대** (洗面臺): bồn rửa mặt
+
+### "임신하고 나서 시작됐어요. 지금 5개월이에요."
+**Dịch:** Bắt đầu sau khi mang thai. Giờ tôi được năm tháng.
+
+### "아주 흔한 일이에요. 임신 호르몬 때문에 잇몸이 치태에 더 강하게 반응하거든요. 임신 중 잇몸 청소는 안전하고 오히려 권장돼요. 임신 중기, 바로 지금이 가장 좋아요."
+**Dịch:** Chuyện rất thường gặp. Vì hormone thai kỳ làm nướu phản ứng mạnh hơn với mảng bám. Làm sạch nướu khi mang thai là an toàn và còn được khuyến nghị. Giữa thai kỳ, chính là bây giờ, là tốt nhất.
+- **호르몬**: hormone · **권장** (勸獎, khuyến tưởng): khuyến nghị · **임신 중기** (中期): giữa thai kỳ
+
+### "숫자가 너무 많아요. 그냥 나쁜 거예요, 아니에요?"
+**Dịch:** Nhiều con số quá. Nói thẳng là xấu hay không?
+
+### "짧게 말씀드리면, 가볍지는 않지만 치료할 수 있고, 아직 이를 지킬 수 있는 단계에 오셨어요."
+**Dịch:** Nói ngắn gọn: không nhẹ, nhưng điều trị được, và chị đến lúc vẫn còn ở giai đoạn giữ được răng.
+
+#### Nên nhớ
+- **가볍지는 않지만 치료할 수 있어요.**
+
+### "예전 치과에서는 치주낭 얘기를 한 번도 안 했어요. 확실해요?"
+**Dịch:** Nha khoa trước chưa bao giờ nói đến túi nha chu. Bác sĩ chắc không?
+
+### "4년 전 진료는 제가 말씀드릴 수가 없어요. 그때는 상태가 달랐을 수도 있고요. 대신 오늘 수치랑 X선을 나란히 보여 드리고 복사본도 드릴게요."
+**Dịch:** Tôi không thể nói về lần khám bốn năm trước. Lúc đó tình trạng có thể đã khác. Thay vào đó tôi cho chị xem số liệu hôm nay và X-quang cạnh nhau, rồi đưa bản sao.
+- **나란히**: song song, cạnh nhau · **복사본** (複寫本): bản sao
+
+### "그냥 일반 스케일링을 아주 꼼꼼하게 해 주시면 안 돼요?"
+**Dịch:** Không thể lấy cao răng thông thường thật kỹ cho tôi sao?
+
+### "일반 스케일링은 잇몸 위 치석까지 닿아요. 한나 님은 대부분 잇몸 아래, 깊게는 7mm 치주낭 안에 있어요. 일반 스케일링으로는 겉은 깔끔해 보여도 원인은 그대로 남아요."
+**Dịch:** Lấy cao răng thông thường chỉ với tới cao răng trên nướu. Của chị phần lớn ở dưới nướu, sâu nhất trong túi 7 mm. Lấy cao răng thông thường thì bề ngoài trông sạch nhưng nguyên nhân vẫn còn nguyên.
+- **겉**: bề ngoài · **깔끔하다**: gọn sạch
+
+### "깊은 세정은 아파요?"
+**Dịch:** Làm sạch sâu có đau không?
+
+### "마취하면 대부분 아프다기보다 누르는 느낌이랑 진동을 느끼세요. 끝나고 하루 이틀 잇몸이 쑤실 수 있는데, 보통 일반 진통제면 돼요."
+**Dịch:** Gây tê rồi thì đa số chỉ thấy cảm giác ép và rung hơn là đau. Xong một hai ngày nướu có thể nhức, thường thuốc giảm đau thông thường là được.
+
+### "하는 김에 미백도 해 주실 수 있어요?"
+**Dịch:** Tiện thể tẩy trắng luôn được không?
+- **-는 김에**: nhân tiện
+
+### "좋은 질문인데, 아직은 안 돼요. 잇몸에 염증이 있고 뿌리가 드러난 상태에서 미백하면 엄청 시릴 수 있어요. 잇몸이 건강해지면 꼭 얘기해 봐요."
+**Dịch:** Câu hỏi hay, nhưng chưa được. Tẩy trắng khi nướu đang viêm và chân răng lộ ra có thể ê buốt kinh khủng. Khi nướu khỏe rồi nhất định mình bàn.
+
+### "그냥 치간 칫솔로 6개월 해 보고 볼게요."
+**Dịch:** Tôi cứ dùng bàn chải kẽ sáu tháng rồi xem.
+
+### "존중할게요. 치간 칫솔은 표면 염증에는 도움이 돼요. 다만 잇몸 아래 치석은 없애지 못해요. 효과가 있는지 알 수 있게, 적어도 3개월 뒤에 다시 재 볼 수 있을까요?"
+**Dịch:** Tôi tôn trọng. Bàn chải kẽ giúp ích cho viêm bề mặt. Nhưng không lấy được cao răng dưới nướu. Để biết có hiệu quả không, ít nhất ba tháng sau mình đo lại được không?
+
+### "그냥 해 주세요. 자세한 건 몰라도 돼요."
+**Dịch:** Cứ làm đi. Chi tiết tôi không cần biết.
+
+### "짧게 할게요. 그래도 시작 전에 꼭 아셔야 할 게 두 가지 있어요. 시린 것, 그리고 틈이 생길 수 있다는 것. 30초면 돼요."
+**Dịch:** Tôi nói ngắn thôi. Nhưng trước khi bắt đầu có hai điều chị phải biết: ê buốt, và có thể có khe hở. 30 giây là xong.
+
+### "그 진동하는 거 싫어요. 드릴로 가는 것 같아요."
+**Dịch:** Tôi không thích cái máy rung đó. Giống như đang khoan.
+
+### "드릴 아니에요. 진동하면서 물을 뿌려서 치석을 떨어뜨리는 것뿐이에요. 더 편하시면 한동안 손 기구로 바꿔서 할게요."
+**Dịch:** Không phải khoan. Chỉ rung và phun nước để làm bong cao răng thôi. Nếu chị thấy dễ chịu hơn, tôi đổi sang dụng cụ cầm tay một lúc.
+- **뿌리다**: phun · **떨어뜨리다**: làm rơi ra
+
+### *(기침하며)* "죄송해요, 뒤쪽 물이…"
+**Dịch:** (Ho) Xin lỗi, nước ở phía sau…
+- **기침**: ho
+
+### "괜찮아요. 의자를 조금 세우고, 톰이 석션을 더 가까이 댈게요. 코로 숨 쉬시고, 쉬고 싶으시면 발을 움직여 주세요."
+**Dịch:** Không sao. Tôi dựng ghế lên chút, Tom sẽ đưa ống hút lại gần hơn. Thở bằng mũi, muốn nghỉ thì cử động chân.
+
+### 설명은 감사해요. 근데 저는 스케일링 받으러 왔고, 그걸 원해요. 140달러, 끝. 깊은 뭐시기는 안 할래요.
+**Dịch:** Cảm ơn đã giải thích. Nhưng tôi đến để lấy cao răng, và tôi muốn cái đó. 140 đô, hết. Cái "sâu sâu" gì đó tôi không làm.
+- **뭐시기**: cái gì đó (khẩu ngữ)
+
+### 네. 제가 제대로 이해했는지 확인할게요. 오늘은 일반 스케일링만, 깊은 세정은 당분간 안 하신다는 거죠?
+**Dịch:** Vâng. Tôi kiểm tra xem mình hiểu đúng không: hôm nay chỉ lấy cao răng thông thường, tạm thời không làm sạch sâu, phải không?
+- **당분간** (當分間): tạm thời
+
+#### Nên nhớ
+- **제가 제대로 이해했는지 확인할게요.** — nhắc lại yêu cầu trước khi trả lời.
+
+### 잇몸 위 스케일링은 해 드릴 수 있어요. 겉의 치석이랑 착색은 좋아질 거예요. 다만 분명히 말씀드려야 할 건, 그걸로 잇몸병이 치료되지는 않는다는 거예요. 원인이 잇몸 아래, 그 방법으로는 제대로 닿지 않는 치주낭 안에 있거든요.
+**Dịch:** Lấy cao răng trên nướu thì tôi làm được. Cao răng và vết ố bề mặt sẽ đỡ. Có điều tôi phải nói rõ: như vậy không chữa được bệnh nướu. Vì nguyên nhân ở dưới nướu, trong túi nha chu mà cách đó không với tới được.
+- **착색** (着色, trước sắc): vết ố
+
+### 그러니까 제가 원하는 건 안 해 주시겠다는 거예요?
+**Dịch:** Tức là bác sĩ không làm điều tôi muốn à?
+
+### 아니요, 그게 한나 님 선택이면 해 드릴게요. 다만 그걸 저희가 찾은 문제의 치료라고 말씀드리지는 않을 거예요. 그건 정직하지 않으니까요. 제가 깊은 세정을 권했고 한나 님이 지금은 일반 스케일링을 선택하셨다고 기록해도 될까요?
+**Dịch:** Không, nếu đó là lựa chọn của chị thì tôi làm. Có điều tôi sẽ không nói đó là điều trị cho vấn đề chúng ta phát hiện. Vì như vậy không trung thực. Tôi ghi lại là tôi đã đề nghị làm sạch sâu và chị hiện chọn lấy cao răng thông thường được không?
+- **정직하다** (正直): trung thực
+
+#### Nên nhớ
+- **그건 정직하지 않으니까요.**
+
+### 감사해요. 제안 하나 할게요. 3개월 뒤에 간단히 재검사를 잡아요. 깊은 곳 몇 군데만 다시 잴게요. 생각보다 좋으면 정말 다행이고, 아니면 그 수치를 놓고 얘기하면 되니까요.
+**Dịch:** Cảm ơn chị. Tôi có một đề nghị: ba tháng sau mình hẹn kiểm tra lại ngắn. Tôi chỉ đo lại vài chỗ sâu. Nếu tốt hơn dự đoán thì thật tốt, không thì mình dựa vào số liệu đó mà nói chuyện.
+- **재검사** (再檢査): kiểm tra lại · **N을 놓고**: dựa vào N
+
+### 진짜 나빠질 거라고 생각하세요?
+**Dịch:** Bác sĩ thật sự nghĩ nó sẽ tệ đi à?
+
+### 저절로 좋아지지는 않을 것 같아요. 그래도 제가 틀렸으면 좋겠어요.
+**Dịch:** Tôi nghĩ nó sẽ không tự tốt lên. Nhưng tôi mong là tôi sai.
+- **틀리다**: sai
+
+### …알겠어요. 재검사 잡아 주세요. 그리고 그 작은 칫솔들 주세요.
+**Dịch:** … Được rồi. Hẹn kiểm tra lại cho tôi. Và cho tôi mấy cái bàn chải nhỏ đó.
+
+### 인터넷에서 봤는데 '깊은 세정'이 치과의 대표적인 과잉 진료래요. 새 치과 가면 다들 해야 한다고 한다고요.
+**Dịch:** Tôi đọc trên mạng là "làm sạch sâu" là kiểu điều trị quá mức điển hình của nha khoa. Đến nha khoa mới là ai cũng bảo phải làm.
+- **대표적** (代表的): điển hình
+
+### 충분히 걱정하실 만하고, 안타깝게도 실제로 그런 일이 있어요. 그러니까 제 의견만 믿지 마시고, 직접 확인하실 수 있는 걸 봐요. 이게 측정값이에요, 전부 168개요. 이건 X선이고 뼈 높이를 표시해 뒀어요. 이건 의견이 아니라 측정 결과예요.
+**Dịch:** Lo cũng hoàn toàn phải, và đáng tiếc là thực tế có chuyện như vậy. Nên chị đừng chỉ tin ý kiến tôi, hãy xem những gì chị tự kiểm chứng được. Đây là số đo, tổng cộng 168. Đây là X-quang, tôi đã đánh dấu mức xương. Đây không phải ý kiến mà là kết quả đo.
+- **안타깝게도**: đáng tiếc là · **측정값** (測定): số đo · **표시** (表示): đánh dấu
+
+#### Nên nhớ
+- **이건 의견이 아니라 측정 결과예요.**
+
+### 근데 저는 해석을 못 하잖아요.
+**Dịch:** Nhưng tôi đâu có đọc hiểu được.
+- **해석** (解釋, giải thích): đọc hiểu, diễn giải
+
+### 그래서 복사본을 가지고 다른 치과나 치주과 전문의한테 바로 가셔서 다른 의견을 들어 보셔도 좋아요. 이름도 알려 드릴게요. 필요 없다고 하면 잃으시는 건 없잖아요.
+**Dịch:** Vì vậy chị cứ mang bản sao đến nha khoa khác hoặc bác sĩ chuyên khoa nha chu để nghe ý kiến khác. Tôi còn cho chị tên. Nếu họ nói không cần thì chị cũng chẳng mất gì.
+
+### 경쟁 병원으로 보내 주신다고요?
+**Dịch:** Bác sĩ gửi tôi sang phòng khám đối thủ à?
+- **경쟁** (競爭, cạnh tranh)
+
+### 그래서 진단을 믿으실 수 있다면 당연하죠. 어디서 치료받으시느냐보다 잇몸이 더 중요해요.
+**Dịch:** Nếu nhờ vậy chị tin được chẩn đoán thì tất nhiên. Nướu của chị quan trọng hơn chuyện chị điều trị ở đâu.
+
+#### Nên nhớ
+- **어디서 치료받으시느냐보다 잇몸이 더 중요해요.**
+
+### 음. 솔직히 설득력 있네요. 여기서 시작할게요.
+**Dịch:** Ừm. Nói thật là thuyết phục. Tôi bắt đầu ở đây.
+- **설득력** (說得力): sức thuyết phục
+
+### 담배 얘기 한 번만 더 하시면 저 갈 거예요.
+**Dịch:** Bác sĩ nhắc thuốc lá thêm một lần nữa là tôi về.
+
+### 알겠어요. 한나 님이 먼저 꺼내지 않으시면 다시 안 할게요. 흡연이 회복에 영향을 준다는 사실만 기록에 딱 한 번 적어도 될까요? 그다음엔 세정 얘기만 할게요.
+**Dịch:** Hiểu rồi. Nếu chị không nhắc trước, tôi sẽ không nói nữa. Tôi chỉ ghi đúng một lần trong hồ sơ là hút thuốc ảnh hưởng đến hồi phục được không? Sau đó chỉ nói về làm sạch.
+- **꺼내다**: nêu ra · **딱 한 번**: đúng một lần
+
+### 왼쪽이 오른쪽보다 더 잘 나았어요. 왜요?
+**Dịch:** Bên trái lành tốt hơn bên phải. Sao vậy?
+
+### 이유는 여러 가지일 수 있어요. 집에서 닦기 유난히 어려운 부위가 있고, 뼈 모양도 영향을 줘요. 생각나는 요인을 전부 말씀드릴까요, 아니면 담배랑 상관없는 것만 말씀드릴까요?
+**Dịch:** Có thể có nhiều lý do. Có chỗ ở nhà đặc biệt khó chải, hình dạng xương cũng ảnh hưởng. Tôi nói hết các yếu tố tôi nghĩ ra, hay chỉ nói những cái không liên quan thuốc lá?
+- **유난히**: đặc biệt · **상관없다** (相關): không liên quan
+
+### *(웃으며)* 알겠어요. 전부요.
+**Dịch:** (Cười) Được rồi. Nói hết đi.
+
+### 그럼 솔직히, 담배도 그중 하나예요. 모든 부위의 회복을 늦추는데, 깊은 치주낭에서 더 그래요. 오른쪽 치주낭이 더 깊었거든요.
+**Dịch:** Vậy nói thật, thuốc lá cũng là một trong số đó. Nó làm chậm hồi phục ở mọi chỗ, mà ở túi sâu càng rõ. Túi nha chu bên phải sâu hơn.
+
+### 네. 제가 물어본 거니까요. 알겠어요.
+**Dịch:** Vâng. Tại tôi hỏi mà. Được rồi.
+
+### 대니얼 님, 잇몸에서 피가 난 지 얼마나 됐어요?
+**Dịch:** Anh Daniel, nướu chảy máu bao lâu rồi?
+
+### 몇 주, 몇 달, 몇 년 중에요?
+**Dịch:** Trong mấy tuần, mấy tháng, mấy năm thì là cái nào?
+
+### 양치할 때마다요, 아니면 가끔요?
+**Dịch:** Lần nào đánh răng cũng chảy, hay thỉnh thoảng?
+
+### 좋아지거나 나빠지게 하는 게 있어요?
+**Dịch:** Có gì làm nó đỡ hơn hay nặng hơn không?
+
+### 괜찮아요. 타이핑하는 게 더 편한 분들도 있어요. 태블릿으로 짧은 문진표를 작성하시고, 제가 불분명한 것만 여쭤볼까요?
+**Dịch:** Không sao. Có người gõ chữ thì dễ hơn. Anh điền phiếu hỏi bệnh ngắn trên máy tính bảng, rồi tôi chỉ hỏi những chỗ chưa rõ nhé?
+- **타이핑**: gõ chữ · **태블릿**: máy tính bảng · **불분명하다** (不分明): không rõ
+
+#### Nên nhớ
+- **타이핑하는 게 더 편한 분들도 있어요.**
+
+### 좋아요. 천천히 하세요. 서두르실 필요 없어요.
+**Dịch:** Tốt. Cứ từ từ. Không cần vội.
+
+### 아침에 일어나면 가끔 베개에 피가 묻어 있고, 요즘 코피가 자주 난다고 적으셨네요. 적어 주셔서 감사해요. 중요한 내용이에요. 이렇게 저절로 나는 출혈은 주치의께 간단한 혈액 검사를 받아 보셨으면 해요.
+**Dịch:** Anh ghi là sáng thức dậy đôi khi có máu dính trên gối, và dạo này hay chảy máu cam. Cảm ơn anh đã ghi lại. Nội dung quan trọng. Chảy máu tự phát như vậy, tôi muốn anh làm một xét nghiệm máu đơn giản ở bác sĩ gia đình.
+
+### 심각한 게 아닐 가능성이 커요. 다만 잇몸만으로 예상하는 것보다 더해서 확인하고 싶어요. 오늘 주치의께 드릴 소견서를 써 드릴게요.
+**Dịch:** Khả năng cao là không nghiêm trọng. Chỉ là nó nhiều hơn mức tôi dự đoán nếu chỉ xét từ nướu nên tôi muốn kiểm tra. Hôm nay tôi viết thư gửi bác sĩ gia đình của anh.
+- **더하다**: hơn, nặng hơn
+
+### 보험 빼고 450달러에, 유지 관리에, 어쩌면 전문의까지. 지금 애들 대학 등록금 내고 있어서 부담돼요.
+**Dịch:** Trừ bảo hiểm còn 450 đô, thêm duy trì, có khi cả chuyên khoa. Giờ tôi đang đóng học phí đại học cho con nên thấy nặng gánh.
+- **등록금** (登錄金): học phí · **부담되다**: thấy nặng gánh
+
+### 이해해요. 지금 꼭 해야 할 것과 기다려도 되는 걸 나눠 봐요. 깊은 세정이 치료의 핵심이라 그걸 우선으로 할게요.
+**Dịch:** Tôi hiểu. Mình chia ra việc nào phải làm bây giờ và việc nào có thể đợi. Làm sạch sâu là cốt lõi của điều trị nên tôi ưu tiên nó.
+- **핵심** (核心, hạch tâm): cốt lõi · **우선** (優先, ưu tiên)
+
+### 지금 한쪽 하고, 1월에 나머지 한쪽 하면 안 돼요?
+**Dịch:** Giờ làm một bên, tháng Một làm bên còn lại không được sao?
+
+### 그래도 돼요. 보험 연도가 1월에 새로 시작되니까 나머지 쪽은 내년 한도로 하실 수 있어요. 단점은 치료 안 한 쪽에서 세균이 조금 더 오래 활동한다는 거예요. 몇 달 간격은 괜찮지만, 1년은 안 돼요.
+**Dịch:** Được ạ. Năm bảo hiểm bắt đầu lại vào tháng Một nên bên còn lại có thể dùng hạn mức năm sau. Nhược điểm là vi khuẩn ở bên chưa điều trị hoạt động lâu hơn chút. Cách vài tháng thì được, một năm thì không.
+- **간격** (間隔, gian cách): khoảng cách · **활동** (活動, hoạt động)
+
+### 전문의는요?
+**Dịch:** Còn chuyên khoa?
+
+### 그건 필요할 때만이고, 다시 잰 다음 얘기예요. 그러니 어차피 최소 서너 달 뒤예요. 그때 수치 보고 결정해요.
+**Dịch:** Cái đó chỉ khi cần, và là chuyện sau khi đo lại. Nên đằng nào cũng ít nhất ba bốn tháng nữa. Lúc đó xem số liệu rồi quyết định.
+
+### 도움이 되면 아이샤가 분할 납부도 잡아 드릴 수 있어요. 한나 님 상황에 맞춰서 해 봐요.
+**Dịch:** Nếu có ích, Aisha cũng có thể sắp xếp trả góp. Mình làm theo hoàn cảnh của chị.
+
+### 이 부위는 평소보다 피가 좀 많이 나네요. 드시는 약 때문에 예상했던 거예요. 걱정하실 건 없고, 잠깐 멈추고 눌러 둘게요.
+**Dịch:** Chỗ này chảy máu nhiều hơn bình thường chút. Do thuốc anh dùng nên đã lường trước. Không có gì phải lo, tôi dừng một chút và ấn giữ.
+
+### 다음엔 약을 끊고 올까요?
+**Dịch:** Lần sau tôi ngưng thuốc rồi đến nhé?
+
+### 아니요, 주치의와 상의 없이 절대 끊지 마세요. 약을 끊는 위험이 잇몸에서 피가 좀 더 나는 것보다 훨씬 커요. 대신 매번 치료 범위를 줄이고, 지혈을 돕는 특수 드레싱을 쓸게요.
+**Dịch:** Không, chưa bàn với bác sĩ thì tuyệt đối đừng ngưng. Rủi ro khi ngưng thuốc lớn hơn nhiều so với nướu chảy thêm chút máu. Thay vào đó mỗi lần tôi thu hẹp phạm vi điều trị và dùng băng đặc biệt giúp cầm máu.
+- **지혈** (止血, chỉ huyết): cầm máu · **드레싱**: băng
+
+#### Nên nhớ
+- **주치의와 상의 없이 절대 끊지 마세요.**
+
+### 그럼 더 자주 와야 해요?
+**Dịch:** Vậy phải đến thường hơn à?
+
+### 긴 두 번 대신 짧은 네 번 정도일 수 있어요. 그게 더 안전하고 더 편하실 거예요.
+**Dịch:** Có thể là bốn lần ngắn thay cho hai lần dài. Như vậy an toàn hơn và anh cũng dễ chịu hơn.
+
+### 한나 님, 솔직하게 말씀드릴게요. 수치가 제가 기대한 만큼 좋아지지 않았어요. 출혈이 아직 40% 정도고, 깊은 치주낭 대부분이 그대로예요.
+**Dịch:** Chị Hannah, tôi nói thật. Số liệu không tốt lên như tôi mong. Chảy máu vẫn khoảng 40%, phần lớn túi sâu vẫn như cũ.
+- **기대** (期待, kỳ đãi): mong đợi
+
+### 시키신 대로 다 했잖아요!
+**Dịch:** Tôi làm hết đúng như bác sĩ bảo mà!
+- **시키다**: bảo, sai làm
+
+### 많이 하셨을 거라고 믿어요. 뭐가 걸림돌인지 같이 볼 수 있을까요? 탓하려는 게 아니라 같이 원인을 찾으려는 거예요. 치간 칫솔은 실제로 얼마나 자주 하세요?
+**Dịch:** Tôi tin chị đã làm nhiều. Mình cùng xem cái gì đang cản trở được không? Không phải để trách, mà để cùng tìm nguyên nhân. Thực tế chị dùng bàn chải kẽ bao lâu một lần?
+- **걸림돌**: chướng ngại vật · **실제로** (實際): thực tế
+
+#### Nên nhớ
+- **탓하려는 게 아니라 같이 원인을 찾으려는 거예요.**
+
+### 솔직히… 일주일에 두세 번이요. 밤엔 너무 피곤해서요.
+**Dịch:** Nói thật… một tuần hai ba lần. Vì tối mệt quá.
+
+### 솔직하게 말씀해 주셔서 감사해요. 정말 도움이 돼요. 혈당은요? 최근에 검사하셨어요?
+**Dịch:** Cảm ơn chị đã nói thật. Thật sự có ích. Còn đường huyết? Gần đây có xét nghiệm không?
+
+### 올랐어요. 8.4요. 이번 분기가 스트레스가 많아서요.
+**Dịch:** Tăng rồi. 8,4. Quý này căng thẳng nhiều.
+- **분기** (分期): quý
+
+### 그럼 회복에 분명히 영향이 있었을 거예요. 이렇게 해 봐요. 치간 칫솔을 덜 피곤한 아침으로 옮기고요. 오늘 결과로 주치의께 다시 소견서를 쓸게요. 그리고 진행이 빠른 경우처럼 보여서, 이제는 치주과 전문의에게 의뢰할 만하다고 생각해요.
+**Dịch:** Vậy chắc chắn đã ảnh hưởng đến hồi phục. Mình thử thế này: chuyển bàn chải kẽ sang buổi sáng lúc ít mệt hơn. Tôi viết thư lại cho bác sĩ gia đình với kết quả hôm nay. Và vì trông như ca tiến triển nhanh, tôi nghĩ giờ đáng chuyển đến bác sĩ chuyên khoa nha chu.
+- **옮기다**: dời · **-(으)ㄹ 만하다**: đáng để…
+
+### 실패한 기분이에요.
+**Dịch:** Tôi thấy như mình thất bại.
+- **기분** (氣分): cảm giác, tâm trạng
+
+### 실패하신 거 아니에요. 이미 좋아진 부위도 있어요. 이건 오래 관리하는 병이고, 늘 직선으로 좋아지진 않아요. 조정해서 계속 가면 돼요.
+**Dịch:** Chị không thất bại. Đã có chỗ tốt lên rồi. Đây là bệnh phải quản lý lâu dài, không phải lúc nào cũng tốt lên theo đường thẳng. Mình điều chỉnh rồi đi tiếp là được.
+- **직선** (直線, trực tuyến): đường thẳng
+
+#### Nên nhớ
+- **늘 직선으로 좋아지진 않아요.**
+
+### 아버지는 쉰다섯에 틀니를 하셨어요. 저도 그렇게 될까요?
+**Dịch:** Bố tôi 55 tuổi đã đeo răng giả. Tôi cũng sẽ như vậy sao?
+
+### 왜 그게 마음에 걸리시는지 이해해요. 정확히 어떻게 될지 예측할 수는 없지만, 무엇이 다른지는 말씀드릴 수 있어요. 한나 님은 모든 이를 아직 치료할 수 있는 단계에 오셨어요. 아버님이 지금 한나 님 나이셨을 때보다 저희는 잇몸병 관리에 대해 훨씬 많이 알아요. 그리고 가장 중요한 요인들, 청소, 흡연, 혈당은 한나 님이 어느 정도 조절하실 수 있는 거예요.
+**Dịch:** Tôi hiểu vì sao chị lo về điều đó. Tôi không dự đoán chính xác được, nhưng có thể nói những gì khác biệt. Chị đến khi tất cả răng vẫn còn điều trị được. Chúng ta hiểu về quản lý bệnh nướu nhiều hơn nhiều so với hồi bố chị bằng tuổi chị bây giờ. Và các yếu tố quan trọng nhất — làm sạch, hút thuốc, đường huyết — là thứ chị có thể kiểm soát phần nào.
+- **마음에 걸리다**: canh cánh trong lòng · **예측** (豫測, dự trắc): dự đoán · **아버님**: bố (kính ngữ)
+
+### 그럼 틀니는 안 하는 거예요?
+**Dịch:** Vậy là tôi sẽ không phải đeo răng giả?
+
+### 관리를 잘하면 한나 님 같은 분들 대부분이 수십 년 동안 이의 대부분이나 전부를 지켜요. 모든 이를 약속드릴 수는 없어요. 특히 왼쪽 아래 어금니는요. 하지만 쉰다섯에 틀니는 제가 예상하는 한나 님의 미래가 아니에요.
+**Dịch:** Nếu quản lý tốt, đa số người như chị giữ được phần lớn hoặc toàn bộ răng suốt mấy chục năm. Tôi không thể hứa từng cái. Nhất là răng hàm dưới trái. Nhưng răng giả lúc 55 tuổi không phải tương lai tôi dự đoán cho chị.
+- **수십 년** (數十年): mấy chục năm · **미래** (未來, vị lai): tương lai
+
+### 오늘 처음 듣는 좋은 소식이네요.
+**Dịch:** Đây là tin tốt đầu tiên tôi nghe hôm nay.
+
+### 혼나는 기분이에요. 저 마흔일곱이에요. 일곱 살이 아니라고요.
+**Dịch:** Tôi thấy như bị mắng. Tôi 47 tuổi rồi. Đâu phải 7 tuổi.
+
+### 맞는 말씀이에요. 그렇게 느끼셨다면 죄송해요. 그럴 의도가 아니었어요. 결정은 한나 님이 하시는 거예요. 제 일은 분명한 정보를 드리는 거고요. 핵심 사실만 말씀드리고 질문은 한나 님이 하시는 건 어떨까요?
+**Dịch:** Chị nói đúng. Nếu chị cảm thấy vậy thì tôi xin lỗi. Tôi không có ý đó. Quyết định là của chị. Việc của tôi là đưa thông tin rõ ràng. Hay tôi chỉ nói những sự thật cốt lõi, còn chị đặt câu hỏi, thế nào?
+- **의도** (意圖, ý đồ): ý định
+
+#### Nên nhớ
+- **그럴 의도가 아니었어요.** — sửa cách giao tiếp khi bệnh nhân thấy bị lên lớp.
+
+### 좋아요. 훈계는 줄이고 사실은 늘리고요.
+**Dịch:** Được. Bớt giáo huấn, thêm sự thật.
+- **훈계** (訓戒, huấn giới): giáo huấn · **늘리다**: tăng
+
+### 예전 치과에서 몇 년 동안 스케일링 받았는데 아무 말도 안 했어요. 진작 발견했어야죠.
+**Dịch:** Nha khoa cũ lấy cao răng cho tôi mấy năm mà chẳng nói gì. Lẽ ra phải phát hiện từ sớm chứ.
+- **진작**: từ sớm
+
+### 그렇게 느끼실 만해요. 그때 잇몸 상태가 어땠는지, 무슨 이야기가 오갔는지 제가 몰라서 공정하게 판단하기는 어려워요. 말씀드릴 수 있는 건, 잇몸병은 대개 조용히 진행되고 4년이면 많이 변할 수 있다는 거예요. 지금 상황에 집중해 봐요.
+**Dịch:** Chị cảm thấy vậy cũng phải. Tôi không biết lúc đó nướu thế nào, đã có những trao đổi gì, nên khó đánh giá công bằng. Điều tôi có thể nói là bệnh nướu thường tiến triển âm thầm, và bốn năm có thể thay đổi nhiều. Mình tập trung vào tình hình hiện tại nhé.
+- **오가다**: qua lại · **공정하게** (公正): công bằng · **조용히**: lặng lẽ · **집중** (集中)
+
+### 이거 다 하면 제 이 지킬 수 있다고 보장해 주실 수 있어요?
+**Dịch:** Làm hết những việc này thì bác sĩ có bảo đảm tôi giữ được răng không?
+
+### 그럴 수 있으면 좋겠어요. 어떤 결과도 보장해 드릴 수는 없어요. 보장한다는 사람이 있으면 저는 오히려 의심할 거예요. 말씀드릴 수 있는 건, 치료와 꼼꼼한 가정 관리가 가장 좋은 기회를 준다는 것, 그리고 끝까지 해내신 분들 대부분이 이의 대부분을 지킨다는 거예요.
+**Dịch:** Tôi mong là được vậy. Tôi không thể bảo đảm bất kỳ kết quả nào. Nếu có ai nói bảo đảm, tôi ngược lại sẽ nghi ngờ. Điều tôi có thể nói là điều trị và chăm sóc kỹ tại nhà cho cơ hội tốt nhất, và đa số người kiên trì đến cùng giữ được phần lớn răng.
+- **끝까지 해내다**: làm đến cùng
+
+#### Nên nhớ
+- **보장한다는 사람이 있으면 저는 오히려 의심할 거예요.**
+
+### *(작은 목소리로)* 입 냄새요… 정말 티가 나요?
+**Dịch:** (Nói nhỏ) Chuyện hôi miệng… có thật sự lộ rõ không?
+- **목소리**: giọng nói
+
+### 티가 난다고까지는 안 할게요. 다만 잇몸병은 치주낭 속 세균 때문에 특유의 냄새가 나요. 좋은 소식은 치료 후에 가장 먼저 좋아지는 것 중 하나라는 거예요. 몇 주 안에 차이를 느끼시는 분들이 많아요.
+**Dịch:** Tôi sẽ không nói là lộ rõ. Nhưng bệnh nướu có mùi đặc trưng do vi khuẩn trong túi nha chu. Tin tốt là đó là một trong những thứ cải thiện sớm nhất sau điều trị. Nhiều người thấy khác trong vài tuần.
+- **특유** (特有, đặc hữu): đặc trưng
+
+### 너무 창피해요.
+**Dịch:** Xấu hổ quá.
+- **창피하다** (猖披): xấu hổ
+
+### 그러지 마세요. 기침이 증상인 것처럼 이것도 증상일 뿐이에요. 한나 님이 어떤 사람인지를 말해 주는 게 아니에요.
+**Dịch:** Đừng nghĩ vậy. Giống như ho là triệu chứng, cái này cũng chỉ là triệu chứng. Nó không nói lên chị là người thế nào.
+
+#### Nên nhớ
+- **이것도 증상일 뿐이에요.**
+
+### 그냥 항생제 먹으면 안 돼요? 네 번이나 올 시간이 진짜 없어요.
+**Dịch:** Tôi uống kháng sinh thôi không được sao? Tôi thật sự không có thời gian đến tận bốn lần.
+
+### 이해해요. 시간이 정말 문제죠. 잇몸 아래 치석이 세균을 지켜 주는 단단한 껍데기 같은 거라서, 항생제가 뚫고 들어가지 못해요. 그걸 없애지 않으면 약을 끊자마자 세균이 다시 돌아와요. 그래서 세정은 어떻게든 해야 해요.
+**Dịch:** Tôi hiểu. Thời gian thật sự là vấn đề. Cao răng dưới nướu giống như lớp vỏ cứng bảo vệ vi khuẩn, kháng sinh không xuyên qua được. Không lấy nó đi thì vừa ngưng thuốc vi khuẩn lại quay về. Vì vậy dù thế nào cũng phải làm sạch.
+- **껍데기**: vỏ · **뚫다**: xuyên qua · **-자마자**: vừa… là · **어떻게든**: dù thế nào
+
+### 그럼 한 번에 다 해 주세요.
+**Dịch:** Vậy làm hết một lần cho tôi.
+
+### 가능해요. 어떤 치과는 한두 번의 긴 진료로 입 전체를 해요. 의자에 꽤 오래, 세 시간 정도 앉아 계셔야 하고 양쪽이 다 마취돼요. 그렇게 해 보시겠어요?
+**Dịch:** Được. Có nha khoa làm cả miệng trong một hai buổi dài. Chị phải ngồi ghế khá lâu, khoảng ba tiếng, và cả hai bên đều tê. Chị muốn thử như vậy không?
+
+### 전동 칫솔은 그냥 마케팅이에요. 제 수동 칫솔로 충분해요.
+**Dịch:** Bàn chải điện chỉ là chiêu tiếp thị. Bàn chải tay của tôi là đủ.
+- **마케팅**: tiếp thị · **수동** (手動): bằng tay
+
+### 수동 칫솔로도 충분한 분들이 있어요. 가장 중요한 건 방법이랑 얼마나 살살 닦느냐예요. 세게 닦는다고 하셨고, 잇몸 경계에 마모도 좀 보여요. 압력 센서가 있는 전동 칫솔이 도움이 될 수 있어요. 그래도 수동이 좋으시면 더 부드러운 방법을 알려 드릴게요.
+**Dịch:** Có người dùng bàn chải tay là đủ. Quan trọng nhất là cách chải và chải nhẹ nhàng đến đâu. Chị nói chải mạnh, và tôi thấy viền nướu có mòn. Bàn chải điện có cảm biến lực có thể giúp ích. Nhưng nếu chị thích bàn chải tay, tôi chỉ chị cách chải nhẹ nhàng hơn.
+- **마모** (磨耗, ma hao): mòn · **압력 센서** (壓力): cảm biến lực
+
+### 이젠 잇몸까지 당뇨 얘기예요? 뭐든지 당뇨예요. 정말 지쳤어요.
+**Dịch:** Giờ đến nướu cũng là chuyện tiểu đường à? Cái gì cũng là tiểu đường. Tôi thật sự kiệt sức rồi.
+- **지치다**: kiệt sức
+
+### 솔직히 정말 지치실 것 같아요. 만성 질환을 매일 관리하는 건 쉽지 않죠. 부담을 더 드리려는 게 아니에요. 오히려 잇몸 치료가 혈당 조절을 조금 쉽게 해 줄 수도 있어요. 짐을 더 얹는 게 아니라 조금 덜어 드리는 걸 수도 있어요.
+**Dịch:** Nói thật, chắc chị kiệt sức lắm. Ngày nào cũng quản lý bệnh mạn tính đâu có dễ. Tôi không định thêm gánh nặng cho chị. Ngược lại điều trị nướu có thể giúp kiểm soát đường huyết dễ hơn chút. Có thể không phải chất thêm gánh mà là gỡ bớt chút gánh.
+- **만성 질환** (慢性疾患, mạn tính tật hoạn): bệnh mạn tính · **짐**: gánh · **얹다**: chất lên · **덜다**: gỡ bớt
+
+#### Nên nhớ
+- **짐을 더 얹는 게 아니라 조금 덜어 드리는 걸 수도 있어요.**
