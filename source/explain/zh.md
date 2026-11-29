@@ -5868,3 +5868,405 @@
 
 #### Nên nhớ
 - **我不是来给您加压力的。** — đồng cảm với gánh nặng bệnh mạn tính.
+
+## Chương 3 · Răng khôn · Giai đoạn 1–7
+
+### 你好。嗯，不好意思，我电话里的英语不太好。我嘴巴后面疼。
+**Pinyin:** Nǐ hǎo. Ńg, bù hǎoyìsi, wǒ diànhuà lǐ de Yīngyǔ bú tài hǎo. Wǒ zuǐba hòumiàn téng.
+**Dịch:** Chào chị. Ừm, xin lỗi, tiếng Anh qua điện thoại của tôi không tốt lắm. Tôi đau ở phía trong miệng.
+- **嘴巴后面**: phía sau trong miệng
+
+### 完全没关系，您慢慢说。请问您叫什么名字？
+**Pinyin:** Wánquán méi guānxi, nín mànmàn shuō. Qǐngwèn nín jiào shénme míngzi?
+**Dịch:** Hoàn toàn không sao, anh cứ nói từ từ. Xin hỏi anh tên gì?
+- **慢慢说**: nói từ từ — trấn an người nói tiếng nước ngoài
+
+### 谢谢您，朴先生。我叫您志浩可以吗？
+**Pinyin:** Xièxie nín, Piáo xiānsheng. Wǒ jiào nín Zhìhào kěyǐ ma?
+**Dịch:** Cảm ơn anh Park. Tôi gọi anh là Jiho được không?
+- **朴** (Piáo): họ Park (họ Hàn) · **叫您……可以吗**: gọi anh là… được không
+
+### 好的，志浩。是牙疼，还是牙龈疼？
+**Pinyin:** Hǎo de, Zhìhào. Shì yá téng, háishi yáyín téng?
+**Dịch:** Vâng, Jiho. Là đau răng hay đau nướu?
+
+### 我觉得是……最后一颗牙后面的牙龈。肿了。现在嘴张不太开。
+**Pinyin:** Wǒ juéde shì…… zuìhòu yì kē yá hòumiàn de yáyín. Zhǒng le. Xiànzài zuǐ zhāng bu tài kāi.
+**Dịch:** Tôi nghĩ là… nướu phía sau cái răng cuối cùng. Sưng rồi. Giờ miệng há không ra mấy.
+- **张不开** (zhāng bu kāi): há không ra → **张口受限** (há miệng hạn chế, trismus)
+
+### 明白了。您能张开到放进两根手指吗？
+**Pinyin:** Míngbai le. Nín néng zhāng kāi dào fàng jìn liǎng gēn shǒuzhǐ ma?
+**Dịch:** Tôi hiểu. Anh có há được đến mức đặt vừa hai ngón tay không?
+- **张开到……**: há đến mức… · **放进** (fàng jìn): đặt vào · **根** (gēn): lượng từ cho ngón tay
+
+#### Nên nhớ
+- **您能张开到放进两根手指吗？** — câu đánh giá há miệng hạn chế qua điện thoại.
+
+### 等一下……不行。大概一根半。
+**Pinyin:** Děng yíxià…… bù xíng. Dàgài yì gēn bàn.
+**Dịch:** Đợi chút… không được. Khoảng một ngón rưỡi.
+
+### 谢谢您试一下。吞咽正常吗？呼吸怎么样？
+**Pinyin:** Xièxie nín shì yíxià. Tūnyàn zhèngcháng ma? Hūxī zěnmeyàng?
+**Dịch:** Cảm ơn anh đã thử. Nuốt có bình thường không? Thở thế nào?
+
+### 呼吸没问题。右边吞东西有点疼，但能咽。
+**Pinyin:** Hūxī méi wèntí. Yòubian tūn dōngxi yǒudiǎn téng, dàn néng yàn.
+**Dịch:** Thở không sao. Nuốt đồ ăn bên phải hơi đau, nhưng nuốt được.
+- **吞** (tūn), **咽** (yàn): nuốt
+
+### 肿是只在嘴里面，还是脸也肿了？
+**Pinyin:** Zhǒng shì zhǐ zài zuǐ lǐmiàn, háishi liǎn yě zhǒng le?
+**Dịch:** Sưng chỉ ở trong miệng, hay mặt cũng sưng?
+
+### 脸……下巴这里有一点。
+**Pinyin:** Liǎn…… xiàba zhèlǐ yǒu yìdiǎn.
+**Dịch:** Mặt… ở cằm chỗ này có một chút.
+
+### 好。我希望医生今天就能看看您。下午2点半有空。
+**Pinyin:** Hǎo. Wǒ xīwàng yīshēng jīntiān jiù néng kànkan nín. Xiàwǔ liǎng diǎn bàn yǒu kòng.
+**Dịch:** Được. Tôi muốn bác sĩ khám cho anh ngay hôm nay. 2 giờ rưỡi chiều có chỗ trống.
+
+### 我有实验课到三点。明天可以吗？
+**Pinyin:** Wǒ yǒu shíyànkè dào sān diǎn. Míngtiān kěyǐ ma?
+**Dịch:** Tôi có giờ thực hành đến ba giờ. Ngày mai được không?
+- **实验课** (shíyànkè): giờ thí nghiệm, thực hành
+
+### 因为有肿胀，嘴也张不开，我真的建议今天来。还有5点10分。
+**Pinyin:** Yīnwèi yǒu zhǒngzhàng, zuǐ yě zhāng bu kāi, wǒ zhēn de jiànyì jīntiān lái. Hái yǒu wǔ diǎn shí fēn.
+**Dịch:** Vì có sưng, miệng cũng há không ra, tôi thật sự khuyên anh đến hôm nay. Còn có giờ 5 giờ 10.
+
+#### Nên nhớ
+- **因为……，我真的建议今天来。** — nêu lý do khi khuyên khám gấp.
+
+### 好的。还有一件很重要的事：在这之前，如果肿胀往脖子下面扩散，吞咽或呼吸困难，或者嘴完全张不开，请直接去急诊，别等我们。清楚了吗？
+**Pinyin:** Hǎo de. Hái yǒu yí jiàn hěn zhòngyào de shì: zài zhè zhīqián, rúguǒ zhǒngzhàng wǎng bózi xiàmiàn kuòsàn, tūnyàn huò hūxī kùnnan, huòzhě zuǐ wánquán zhāng bu kāi, qǐng zhíjiē qù jízhěn, bié děng wǒmen. Qīngchu le ma?
+**Dịch:** Vâng. Còn một việc rất quan trọng: trước giờ hẹn, nếu sưng lan xuống cổ, khó nuốt hoặc khó thở, hoặc miệng hoàn toàn không há được, xin đi thẳng cấp cứu, đừng đợi chúng tôi. Rõ chưa ạ?
+- **往脖子下面扩散**: lan xuống cổ · **别等我们**: đừng đợi chúng tôi · **清楚了吗？**: rõ chưa?
+
+### 清楚。如果更严重就去急诊。
+**Pinyin:** Qīngchu. Rúguǒ gèng yánzhòng jiù qù jízhěn.
+**Dịch:** Rõ. Nếu nặng hơn thì đi cấp cứu.
+
+### 没错。请带上保险卡和学生证。
+**Pinyin:** Méi cuò. Qǐng dài shàng bǎoxiǎnkǎ hé xuéshēngzhèng.
+**Dịch:** Đúng vậy. Xin mang theo thẻ bảo hiểm và thẻ sinh viên.
+- **学生证** (xuéshēngzhèng): thẻ sinh viên
+
+### 志浩，你好，你来啦。现在疼得怎么样？
+**Pinyin:** Zhìhào, nǐ hǎo, nǐ lái la. Xiànzài téng de zěnmeyàng?
+**Dịch:** Jiho, chào anh, anh đến rồi. Giờ đau thế nào?
+- **你来啦**: anh đến rồi (thân thiện) · **疼得怎么样**: đau thế nào
+
+### 一样。可能更厉害了一点。
+**Pinyin:** Yíyàng. Kěnéng gèng lìhai le yìdiǎn.
+**Dịch:** Vẫn vậy. Có lẽ dữ hơn chút.
+
+### 真不好受。这是病史表。您要英文版还是韩文版？两种都有。
+**Pinyin:** Zhēn bù hǎoshòu. Zhè shì bìngshǐbiǎo. Nín yào Yīngwén bǎn háishi Hánwén bǎn? Liǎng zhǒng dōu yǒu.
+**Dịch:** Khổ thật. Đây là phiếu tiền sử. Anh muốn bản tiếng Anh hay tiếng Hàn? Có cả hai.
+- **英文版/韩文版**: bản tiếng Anh/tiếng Hàn
+
+### 韩文的？真的吗？那要韩文的，谢谢。
+**Pinyin:** Hánwén de? Zhēn de ma? Nà yào Hánwén de, xièxie.
+**Dịch:** Tiếng Hàn? Thật à? Vậy cho tôi bản tiếng Hàn, cảm ơn.
+
+### 没问题。以后的同意书也有韩文版，需要的话可以给您。我看到您的保险是国际学生保险。急诊一般报得挺好的。手术的报销比例不一样，不过约之前我们会告诉您准确的金额。
+**Pinyin:** Méi wèntí. Yǐhòu de tóngyìshū yě yǒu Hánwén bǎn, xūyào de huà kěyǐ gěi nín. Wǒ kàn dào nín de bǎoxiǎn shì guójì xuéshēng bǎoxiǎn. Jízhěn yìbān bào de tǐng hǎo de. Shǒushù de bàoxiāo bǐlì bù yíyàng, búguò yuē zhīqián wǒmen huì gàosu nín zhǔnquè de jīn'é.
+**Dịch:** Không vấn đề. Bản đồng ý sau này cũng có bản tiếng Hàn, cần thì có thể đưa anh. Tôi thấy bảo hiểm của anh là bảo hiểm sinh viên quốc tế. Cấp cứu thường được chi trả khá tốt. Tỷ lệ chi trả phẫu thuật thì khác, nhưng trước khi hẹn chúng tôi sẽ báo anh số tiền chính xác.
+- **国际学生保险**: bảo hiểm sinh viên quốc tế · **报得挺好**: chi trả khá tốt
+
+### 好。我是学生，所以……费用很重要。
+**Pinyin:** Hǎo. Wǒ shì xuéshēng, suǒyǐ…… fèiyòng hěn zhòngyào.
+**Dịch:** Được. Tôi là sinh viên nên… chi phí rất quan trọng.
+
+### 当然。帕特尔医生会跟您详细说明的。
+**Pinyin:** Dāngrán. Pàtè'ěr yīshēng huì gēn nín xiángxì shuōmíng de.
+**Dịch:** Tất nhiên. Bác sĩ Patel sẽ giải thích chi tiết với anh.
+
+### 志浩？你好，我是帕特尔医生。进来坐吧。看得出来挺疼的，你右边脸有点肿。
+**Pinyin:** Zhìhào? Nǐ hǎo, wǒ shì Pàtè'ěr yīshēng. Jìnlai zuò ba. Kàn de chūlái tǐng téng de, nǐ yòubian liǎn yǒudiǎn zhǒng.
+**Dịch:** Jiho? Chào em, tôi là bác sĩ Patel. Vào ngồi đi. Nhìn là biết khá đau, má phải em hơi sưng.
+- **看得出来** (kàn de chūlái): nhìn ra được
+
+### 是的。很高兴见到您。
+**Pinyin:** Shì de. Hěn gāoxìng jiàn dào nín.
+**Dịch:** Vâng. Rất vui được gặp bác sĩ.
+
+### 我也是。我先问几个问题，然后再看。如果有听不懂的词，请随时打断我。牙科里有些词，连说英语的人都觉得很奇怪。
+**Pinyin:** Wǒ yě shì. Wǒ xiān wèn jǐ ge wèntí, ránhòu zài kàn. Rúguǒ yǒu tīng bu dǒng de cí, qǐng suíshí dǎduàn wǒ. Yákē lǐ yǒuxiē cí, lián shuō Yīngyǔ de rén dōu juéde hěn qíguài.
+**Dịch:** Tôi cũng vậy. Tôi hỏi vài câu trước rồi mới khám. Nếu có từ nào nghe không hiểu, cứ ngắt lời tôi bất cứ lúc nào. Trong nha khoa có những từ mà ngay cả người nói tiếng Anh cũng thấy lạ.
+- **听不懂** (tīng bu dǒng): nghe không hiểu · **打断** (dǎduàn): ngắt lời · **连……都……**: ngay cả… cũng…
+
+#### Nên nhớ
+- **如果有听不懂的词，请随时打断我。** — mời bệnh nhân nước ngoài hỏi lại.
+
+### 你表格上写了哮喘。吸入剂多久用一次？
+**Pinyin:** Nǐ biǎogé shàng xiě le xiàochuǎn. Xīrùjì duō jiǔ yòng yí cì?
+**Dịch:** Phiếu của em ghi hen suyễn. Bình xịt bao lâu dùng một lần?
+- **哮喘** (xiàochuǎn): hen suyễn · **吸入剂** (xīrùjì): thuốc hít, bình xịt
+
+### 不常用。大概一个月一次。跑步的时候，或者天特别冷的时候。
+**Pinyin:** Bù cháng yòng. Dàgài yí ge yuè yí cì. Pǎobù de shíhou, huòzhě tiān tèbié lěng de shíhou.
+**Dịch:** Không hay dùng. Khoảng một tháng một lần. Lúc chạy bộ, hoặc lúc trời rất lạnh.
+
+### 吃布洛芬或阿司匹林以后有没有哮喘发作过？
+**Pinyin:** Chī bùluòfēn huò āsīpǐlín yǐhòu yǒu méiyǒu xiàochuǎn fāzuò guo?
+**Dịch:** Sau khi uống ibuprofen hoặc aspirin có từng lên cơn hen không?
+- **发作** (fāzuò): lên cơn
+
+#### Nên nhớ
+- **吃布洛芬或阿司匹林以后有没有哮喘发作过？** — hỏi bắt buộc trước khi dùng NSAID cho người hen.
+
+### 没有。我昨天吃了布洛芬，没事。
+**Pinyin:** Méiyǒu. Wǒ zuótiān chī le bùluòfēn, méi shì.
+**Dịch:** Không. Hôm qua tôi uống ibuprofen, không sao.
+
+### 好。有些哮喘患者对这些药反应不好，所以我每次都会确认。对药物过敏吗？
+**Pinyin:** Hǎo. Yǒuxiē xiàochuǎn huànzhě duì zhèxiē yào fǎnyìng bù hǎo, suǒyǐ wǒ měi cì dōu huì quèrèn. Duì yàowù guòmǐn ma?
+**Dịch:** Được. Một số người hen phản ứng không tốt với các thuốc này, nên lần nào tôi cũng xác nhận. Em có dị ứng thuốc không?
+- **药物** (yàowù): thuốc
+
+### 还有别的健康问题或者在吃的药吗？
+**Pinyin:** Hái yǒu bié de jiànkāng wèntí huòzhě zài chī de yào ma?
+**Dịch:** Còn vấn đề sức khỏe nào khác hoặc thuốc đang uống không?
+
+### 没有。只有能量饮料。很多能量饮料。考试期间。
+**Pinyin:** Méiyǒu. Zhǐyǒu néngliàng yǐnliào. Hěn duō néngliàng yǐnliào. Kǎoshì qījiān.
+**Dịch:** Không. Chỉ có nước tăng lực. Rất nhiều nước tăng lực. Trong mùa thi.
+- **能量饮料** (néngliàng yǐnliào): nước tăng lực · **考试期间** (kǎoshì qījiān): trong kỳ thi
+
+### *（笑）* 这个我也记下来。什么时候考试？
+**Pinyin:** (Xiào) Zhège wǒ yě jì xiàlai. Shénme shíhou kǎoshì?
+**Dịch:** (Cười) Cái này tôi cũng ghi lại. Khi nào thi?
+
+### 九天后开始。
+**Pinyin:** Jiǔ tiān hòu kāishǐ.
+**Dịch:** Chín ngày nữa bắt đầu.
+
+### 好，安排治疗的时候这点很有用。有没有牙医跟你说过智齿的事？
+**Pinyin:** Hǎo, ānpái zhìliáo de shíhou zhè diǎn hěn yǒuyòng. Yǒu méiyǒu yáyī gēn nǐ shuō guo zhìchǐ de shì?
+**Dịch:** Được, khi sắp xếp điều trị thì điểm này rất hữu ích. Có nha sĩ nào từng nói với em về răng khôn chưa?
+- **智齿** (zhìchǐ): răng khôn
+
+### 智齿……是最后面的牙吗？
+**Pinyin:** Zhìchǐ…… shì zuì hòumiàn de yá ma?
+**Dịch:** Răng khôn… là răng trong cùng à?
+
+### 对，最里面那几颗。大多数人十几岁末到二十几岁长出来。
+**Pinyin:** Duì, zuì lǐmiàn nà jǐ kē. Dàduōshù rén shí jǐ suì mò dào èrshí jǐ suì zhǎng chūlai.
+**Dịch:** Đúng, mấy cái trong cùng. Đa số người mọc từ cuối tuổi teen đến tuổi hai mươi mấy.
+- **最里面** (zuì lǐmiàn): trong cùng · **十几岁末**: cuối tuổi thiếu niên · **长出来**: mọc ra
+
+### 啊。在韩国，我十九岁的时候，牙医说下面的是横着长的。可能以后要拔。
+**Pinyin:** À. Zài Hánguó, wǒ shíjiǔ suì de shíhou, yáyī shuō xiàmiàn de shì héngzhe zhǎng de. Kěnéng yǐhòu yào bá.
+**Dịch:** À. Ở Hàn Quốc, lúc tôi 19 tuổi, nha sĩ nói răng dưới mọc nằm ngang. Có thể sau này phải nhổ.
+- **横着长** (héngzhe zhǎng): mọc nằm ngang
+
+### 这很有帮助。这个地方以前疼过吗？
+**Pinyin:** Zhè hěn yǒu bāngzhù. Zhège dìfang yǐqián téng guo ma?
+**Dịch:** Điều này rất có ích. Chỗ này trước đây từng đau chưa?
+
+### 去年两次。有点疼，几天，后来就好了。
+**Pinyin:** Qùnián liǎng cì. Yǒudiǎn téng, jǐ tiān, hòulái jiù hǎo le.
+**Dịch:** Năm ngoái hai lần. Hơi đau, vài ngày, sau đó khỏi.
+- **后来** (hòulái): về sau
+
+### 那这次是怎么回事？
+**Pinyin:** Nà zhè cì shì zěnme huí shì?
+**Dịch:** Vậy lần này là thế nào?
+
+### 三天前，右边最后一颗牙后面的牙龈肿了。现在很疼，嘴张不开，嘴里有怪味。还疼到耳朵。
+**Pinyin:** Sān tiān qián, yòubian zuìhòu yì kē yá hòumiàn de yáyín zhǒng le. Xiànzài hěn téng, zuǐ zhāng bu kāi, zuǐ lǐ yǒu guàiwèi. Hái téng dào ěrduo.
+**Dịch:** Ba ngày trước, nướu phía sau răng cuối cùng bên phải bị sưng. Giờ rất đau, miệng há không ra, trong miệng có mùi lạ. Còn đau lan đến tai.
+
+### 谢谢，你描述得非常清楚。
+**Pinyin:** Xièxie, nǐ miáoshù de fēicháng qīngchu.
+**Dịch:** Cảm ơn, em mô tả rất rõ.
+- **描述** (miáoshù): mô tả
+
+### 是一直疼，还是一阵一阵的？
+**Pinyin:** Shì yìzhí téng, háishi yízhèn yízhèn de?
+**Dịch:** Đau liên tục hay từng cơn?
+- **一阵一阵** (yízhèn yízhèn): từng cơn
+
+### 现在一直疼。就像……咚、咚、咚。
+**Pinyin:** Xiànzài yìzhí téng. Jiù xiàng…… dōng, dōng, dōng.
+**Dịch:** Giờ đau liên tục. Giống như… thình, thình, thình.
+- **咚** (dōng): thình (tượng thanh)
+
+### 跳着疼。有什么会让它更疼吗？
+**Pinyin:** Tiàozhe téng. Yǒu shénme huì ràng tā gèng téng ma?
+**Dịch:** Đau giật theo nhịp. Có gì làm nó đau hơn không?
+- **跳着疼**: đau giật
+
+### 吃东西。合上牙的时候，上面的牙会碰到肿的牙龈。还有打哈欠。
+**Pinyin:** Chī dōngxi. Hé shàng yá de shíhou, shàngmiàn de yá huì pèng dào zhǒng de yáyín. Hái yǒu dǎ hāqian.
+**Dịch:** Ăn uống. Lúc cắn răng lại, răng trên chạm vào nướu sưng. Còn có lúc ngáp.
+- **合上牙**: khép răng · **打哈欠** (dǎ hāqian): ngáp
+
+### 你的嘴是不是一天比一天张得小？
+**Pinyin:** Nǐ de zuǐ shì bu shì yì tiān bǐ yì tiān zhāng de xiǎo?
+**Dịch:** Miệng em có phải ngày càng há nhỏ đi không?
+- **一天比一天** (yì tiān bǐ yì tiān): ngày càng
+
+### 对。第一天正常。现在这样。*（张开约两指宽）*
+**Pinyin:** Duì. Dì yī tiān zhèngcháng. Xiànzài zhèyàng. (Zhāng kāi yuē liǎng zhǐ kuān)
+**Dịch:** Đúng. Ngày đầu bình thường. Giờ thế này. (Há rộng khoảng hai ngón tay)
+
+### 好。有没有发烧，或者发冷？
+**Pinyin:** Hǎo. Yǒu méiyǒu fāshāo, huòzhě fālěng?
+**Dịch:** Được. Có sốt hay ớn lạnh không?
+
+### 昨晚觉得有点热。但我没有体温计。
+**Pinyin:** Zuówǎn juéde yǒudiǎn rè. Dàn wǒ méiyǒu tǐwēnjì.
+**Dịch:** Tối qua thấy hơi nóng người. Nhưng tôi không có nhiệt kế.
+- **体温计** (tǐwēnjì): nhiệt kế
+
+### 我们今天量一下。有没有呼吸困难，或者感觉舌头被往上顶？
+**Pinyin:** Wǒmen jīntiān liáng yíxià. Yǒu méiyǒu hūxī kùnnan, huòzhě gǎnjué shétou bèi wǎng shàng dǐng?
+**Dịch:** Hôm nay mình đo. Có khó thở, hoặc thấy lưỡi bị đẩy lên không?
+- **往上顶** (wǎng shàng dǐng): đẩy lên (dấu hiệu nhiễm trùng sàn miệng)
+
+#### Nên nhớ
+- **感觉舌头被往上顶？** — hỏi dấu hiệu nguy hiểm của nhiễm trùng lan sàn miệng.
+
+### 没有。呼吸正常。
+**Pinyin:** Méiyǒu. Hūxī zhèngcháng.
+**Dịch:** Không. Thở bình thường.
+
+### 好。最近都吃些什么？
+**Pinyin:** Hǎo. Zuìjìn dōu chī xiē shénme?
+**Dịch:** Được. Dạo này em ăn những gì?
+
+### 只吃软的。方便面、香蕉、酸奶。还有能量饮料。
+**Pinyin:** Zhǐ chī ruǎn de. Fāngbiànmiàn, xiāngjiāo, suānnǎi. Hái yǒu néngliàng yǐnliào.
+**Dịch:** Chỉ ăn đồ mềm. Mì gói, chuối, sữa chua. Và nước tăng lực.
+- **方便面** (fāngbiànmiàn): mì ăn liền
+
+### 有什么能缓解疼痛吗？
+**Pinyin:** Yǒu shénme néng huǎnjiě téngtòng ma?
+**Dịch:** Có gì làm dịu cơn đau không?
+
+### 布洛芬，有一点。我还用漱口水漱了，但是很烧。
+**Pinyin:** Bùluòfēn, yǒu yìdiǎn. Wǒ hái yòng shùkǒushuǐ shù le, dànshì hěn shāo.
+**Dịch:** Ibuprofen, có chút. Tôi còn súc bằng nước súc miệng, nhưng rát lắm.
+- **烧** (shāo): rát, bỏng
+
+### 睡眠呢？快考试了，睡得多吗？
+**Pinyin:** Shuìmián ne? Kuài kǎoshì le, shuì de duō ma?
+**Dịch:** Còn giấc ngủ? Sắp thi rồi, ngủ có nhiều không?
+- **睡眠** (shuìmián): giấc ngủ · **快……了**: sắp… rồi
+
+### 大概五个小时。
+**Pinyin:** Dàgài wǔ ge xiǎoshí.
+**Dịch:** Khoảng năm tiếng.
+
+### 这个值得一提。累、压力大，是这种牙龈感染非常常见的诱因。考试期间经常发作。
+**Pinyin:** Zhège zhíde yì tí. Lèi, yālì dà, shì zhè zhǒng yáyín gǎnrǎn fēicháng chángjiàn de yòuyīn. Kǎoshì qījiān jīngcháng fāzuò.
+**Dịch:** Điều này đáng nói. Mệt, áp lực lớn là nguyên nhân khởi phát rất thường gặp của loại nhiễm trùng nướu này. Hay bùng phát trong mùa thi.
+- **值得一提** (zhíde yì tí): đáng nhắc đến · **诱因** (yòuyīn): yếu tố khởi phát
+
+### 真的吗？每次都是考试期间。我从来没想过。
+**Pinyin:** Zhēn de ma? Měi cì dōu shì kǎoshì qījiān. Wǒ cónglái méi xiǎng guo.
+**Dịch:** Thật à? Lần nào cũng trong mùa thi. Tôi chưa bao giờ nghĩ đến.
+
+### 我们来看看。先量体温，再摸一下你下巴下面。
+**Pinyin:** Wǒmen lái kànkan. Xiān liáng tǐwēn, zài mō yíxià nǐ xiàba xiàmiàn.
+**Dịch:** Mình xem nhé. Đo nhiệt độ trước, rồi sờ dưới cằm em.
+- **量体温** (liáng tǐwēn): đo nhiệt độ
+
+### 37.6度，有点低烧。右边下巴下面这里，疼吗？
+**Pinyin:** Sānshíqī diǎn liù dù, yǒudiǎn dīshāo. Yòubian xiàba xiàmiàn zhèlǐ, téng ma?
+**Dịch:** 37,6 độ, hơi sốt nhẹ. Chỗ dưới cằm bên phải này có đau không?
+- **低烧** (dīshāo): sốt nhẹ
+
+### 疼。有一点。
+**Pinyin:** Téng. Yǒu yìdiǎn.
+**Dịch:** Đau. Một chút.
+
+### 这是淋巴结，帮助身体对抗感染的腺体之一。有点肿，跟现在的情况相符。现在尽量张大嘴，别勉强。
+**Pinyin:** Zhè shì línbājié, bāngzhù shēntǐ duìkàng gǎnrǎn de xiàntǐ zhī yī. Yǒudiǎn zhǒng, gēn xiànzài de qíngkuàng xiāngfú. Xiànzài jǐnliàng zhāng dà zuǐ, bié miǎnqiǎng.
+**Dịch:** Đây là hạch bạch huyết, một trong những tuyến giúp cơ thể chống nhiễm trùng. Hơi sưng, phù hợp với tình trạng hiện tại. Giờ cố há to miệng, đừng gượng.
+- **淋巴结** (línbājié): hạch bạch huyết · **对抗** (duìkàng): chống lại · **腺体** (xiàntǐ): tuyến
+- **相符** (xiāngfú): phù hợp · **勉强** (miǎnqiǎng): gượng ép
+
+### 大约28毫米。正常大概是45左右。好，我用小镜子看看后面，会很轻的。
+**Pinyin:** Dàyuē èrshíbā háomǐ. Zhèngcháng dàgài shì sìshíwǔ zuǒyòu. Hǎo, wǒ yòng xiǎo jìngzi kànkan hòumiàn, huì hěn qīng de.
+**Dịch:** Khoảng 28 mm. Bình thường khoảng 45. Được, tôi dùng gương nhỏ xem phía sau, sẽ rất nhẹ.
+
+### 啊……那里。
+**Pinyin:** À…… nàlǐ.
+**Dịch:** Á… chỗ đó.
+
+### 不好意思。我看到智齿了。它只长出来一小部分，剩下的被一块牙龈瓣盖着。那块牙龈非常肿，下面有一些脓。你上面的智齿正好咬在上面，所以它一直受刺激。
+**Pinyin:** Bù hǎoyìsi. Wǒ kàn dào zhìchǐ le. Tā zhǐ zhǎng chūlai yì xiǎo bùfen, shèng xià de bèi yí kuài yáyínbàn gàizhe. Nà kuài yáyín fēicháng zhǒng, xiàmiàn yǒu yìxiē nóng. Nǐ shàngmiàn de zhìchǐ zhènghǎo yǎo zài shàngmiàn, suǒyǐ tā yìzhí shòu cìjī.
+**Dịch:** Xin lỗi. Tôi thấy răng khôn rồi. Nó chỉ mọc ra một phần nhỏ, phần còn lại bị một vạt nướu che. Vạt nướu đó rất sưng, bên dưới có ít mủ. Răng khôn hàm trên của em lại cắn đúng vào đó, nên nó liên tục bị kích thích.
+- **剩下的** (shèng xià de): phần còn lại · **牙龈瓣** (yáyínbàn): vạt nướu (lợi trùm) · **盖着**: che phủ
+- **脓** (nóng): mủ · **受刺激** (shòu cìjī): bị kích thích
+- Chẩn đoán: **冠周炎** (guānzhōuyán): viêm quanh thân răng
+
+### 我也在检查舌头下面和口底。那里是软的，正常，这很好。喉咙看起来也没问题。我想拍一张全景片，就是机器绕着你的头转一圈的那种大片子。能看到所有的牙，还有下巴里的神经。
+**Pinyin:** Wǒ yě zài jiǎnchá shétou xiàmiàn hé kǒudǐ. Nàlǐ shì ruǎn de, zhèngcháng, zhè hěn hǎo. Hóulóng kàn qǐlai yě méi wèntí. Wǒ xiǎng pāi yì zhāng quánjǐngpiàn, jiù shì jīqì ràozhe nǐ de tóu zhuàn yì quān de nà zhǒng dà piànzi. Néng kàn dào suǒyǒu de yá, hái yǒu xiàba lǐ de shénjīng.
+**Dịch:** Tôi cũng đang kiểm tra dưới lưỡi và sàn miệng. Chỗ đó mềm, bình thường, tốt lắm. Họng trông cũng không sao. Tôi muốn chụp một phim toàn cảnh, là loại phim lớn mà máy quay một vòng quanh đầu em. Thấy được tất cả răng, cả dây thần kinh trong hàm.
+- **口底** (kǒudǐ): sàn miệng · **全景片** (quánjǐngpiàn): phim toàn cảnh · **转一圈** (zhuàn yì quān): quay một vòng
+
+### 这是你的X光片。这是你右下的智齿。看到它是怎么往前倒、靠在前面那颗牙上的吗？就像一本书倒在另一本书上。
+**Pinyin:** Zhè shì nǐ de X guāngpiàn. Zhè shì nǐ yòu xià de zhìchǐ. Kàn dào tā shì zěnme wǎng qián dǎo, kào zài qiánmiàn nà kē yá shàng de ma? Jiù xiàng yì běn shū dǎo zài lìng yì běn shū shàng.
+**Dịch:** Đây là phim X-quang của em. Đây là răng khôn dưới phải. Thấy nó đổ về phía trước, tựa vào cái răng phía trước thế nào không? Giống như một quyển sách đổ lên quyển sách khác.
+- **往前倒** (wǎng qián dǎo): đổ về trước · **靠在……上** (kào): tựa vào…
+- Thuật ngữ: **近中阻生** (mọc lệch gần, mesioangular impaction)
+
+#### Nên nhớ
+- **就像一本书倒在另一本书上。** — so sánh dễ hiểu cho răng khôn mọc lệch.
+
+### 看到了。它躺着。
+**Pinyin:** Kàn dào le. Tā tǎngzhe.
+**Dịch:** Thấy rồi. Nó nằm.
+
+### 就是这样。前面的牙挡住了，它没办法正常长出来。所以卡在一半，上面的牙龈瓣会藏食物和细菌，这就是它反复感染的原因。
+**Pinyin:** Jiù shì zhèyàng. Qiánmiàn de yá dǎng zhù le, tā méi bànfǎ zhèngcháng zhǎng chūlai. Suǒyǐ qiǎ zài yí bàn, shàngmiàn de yáyínbàn huì cáng shíwù hé xìjūn, zhè jiù shì tā fǎnfù gǎnrǎn de yuányīn.
+**Dịch:** Đúng vậy. Răng phía trước chặn lại, nó không thể mọc bình thường. Nên kẹt ở giữa chừng, vạt nướu phía trên giấu thức ăn và vi khuẩn, đó là lý do nó nhiễm trùng tái đi tái lại.
+- **挡住** (dǎng zhù): chặn · **卡在一半**: kẹt nửa chừng · **反复** (fǎnfù): lặp đi lặp lại
+
+### 好。
+**Pinyin:** Hǎo.
+**Dịch:** Vâng.
+
+### X光上还有两件事。前面这颗牙，也就是第二磨牙，后面这块暗的地方看起来像是蛀了。食物卡在两颗牙中间，你清洁不到。
+**Pinyin:** X guāng shàng hái yǒu liǎng jiàn shì. Qiánmiàn zhè kē yá, yě jiù shì dì èr móyá, hòumiàn zhè kuài àn de dìfang kàn qǐlai xiàng shì zhù le. Shíwù qiǎ zài liǎng kē yá zhōngjiān, nǐ qīngjié bu dào.
+**Dịch:** Trên phim còn hai điều. Cái răng phía trước, tức là răng hàm lớn thứ hai, chỗ tối phía sau trông như bị sâu. Thức ăn kẹt giữa hai răng, em không làm sạch tới được.
+- **第二磨牙** (dì èr móyá): răng hàm lớn thứ hai · **暗** (àn): tối · **清洁不到**: không làm sạch tới
+
+### 所以智齿在损害好的牙？
+**Pinyin:** Suǒyǐ zhìchǐ zài sǔnhài hǎo de yá?
+**Dịch:** Vậy răng khôn đang làm hại răng tốt?
+- **损害** (sǔnhài): làm hại
+
+### 对，这个说法很准确。第二件事：这条深色的线是神经管。里面的神经负责下嘴唇和下巴的感觉。在X光上，智齿的牙根跟它重叠在一起。
+**Pinyin:** Duì, zhège shuōfǎ hěn zhǔnquè. Dì èr jiàn shì: zhè tiáo shēnsè de xiàn shì shénjīngguǎn. Lǐmiàn de shénjīng fùzé xià zuǐchún hé xiàba de gǎnjué. Zài X guāng shàng, zhìchǐ de yágēn gēn tā chóngdié zài yìqǐ.
+**Dịch:** Đúng, cách nói này rất chính xác. Điều thứ hai: đường màu tối này là ống thần kinh. Dây thần kinh trong đó phụ trách cảm giác ở môi dưới và cằm. Trên phim, chân răng khôn chồng lên nó.
+- **神经管** (shénjīngguǎn): ống thần kinh (下牙槽神经管) · **负责** (fùzé): phụ trách
+- **重叠** (chóngdié): chồng lên nhau
+
+### 志浩，我说了很多。你能用自己的话说说我们发现了什么吗？不是考试，我只是想确认我讲清楚了。
+**Pinyin:** Zhìhào, wǒ shuō le hěn duō. Nǐ néng yòng zìjǐ de huà shuōshuo wǒmen fāxiàn le shénme ma? Bú shì kǎoshì, wǒ zhǐshì xiǎng quèrèn wǒ jiǎng qīngchu le.
+**Dịch:** Jiho, tôi nói nhiều rồi. Em có thể dùng lời của mình nói lại chúng ta phát hiện gì không? Không phải bài thi đâu, tôi chỉ muốn chắc là tôi đã giải thích rõ.
+- **不是考试**: không phải thi — giảm áp lực khi teach-back
+
+### 嗯……智齿是……横的。牙龈感染。还有……神经？
+**Pinyin:** Ńg…… zhìchǐ shì…… héng de. Yáyín gǎnrǎn. Hái yǒu…… shénjīng?
+**Dịch:** Ừm… răng khôn… nằm ngang. Nhiễm trùng nướu. Còn… thần kinh?
+
+### 很好。那前面那颗牙呢？
+**Pinyin:** Hěn hǎo. Nà qiánmiàn nà kē yá ne?
+**Dịch:** Tốt lắm. Còn cái răng phía trước?
+
+### 啊，对。因为智齿，它有蛀牙。
+**Pinyin:** À, duì. Yīnwèi zhìchǐ, tā yǒu zhùyá.
+**Dịch:** À đúng. Vì răng khôn mà nó bị sâu.
+
+### 完全正确。神经的部分我待会儿再慢慢讲，因为那很重要。
+**Pinyin:** Wánquán zhèngquè. Shénjīng de bùfen wǒ dāi huìr zài mànmàn jiǎng, yīnwèi nà hěn zhòngyào.
+**Dịch:** Hoàn toàn đúng. Phần thần kinh lát nữa tôi sẽ giảng từ từ, vì cái đó rất quan trọng.
