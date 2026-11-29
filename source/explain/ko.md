@@ -710,3 +710,226 @@
 
 #### Nên nhớ
 - **준비되시면 서명하세요.** — không ép ký ngay.
+
+## Chương Chỉnh nha · E. Ngày gắn mắc cài
+
+### 오늘은 어금니 사이에 작은 고무링만 넣을 거예요. 세퍼레이터라고 해요.
+**Dịch:** Hôm nay cô chỉ đặt vòng cao su nhỏ giữa các răng hàm thôi. Gọi là thun tách kẽ (separator).
+- **고무링**: vòng cao su · **N만**: chỉ N · **-(으)ㄹ 거예요**: sẽ…
+
+### 그게 뭘 하는 거예요?
+**Dịch:** Cái đó để làm gì ạ?
+- **뭘 하는 거예요?**: dùng để làm gì?
+
+### 다음 주에 금속 밴드가 어금니에 맞게 들어가도록 공간을 아주 조금 만들어 줘요. 하루이틀은 이가 꽉 끼거나 음식이 낀 것처럼 뻐근할 수 있어요.
+**Dịch:** Nó tạo một chút khoảng trống để tuần sau khâu kim loại lồng vừa vào răng hàm. Một hai ngày răng có thể thấy chật hoặc ê như bị giắt thức ăn.
+- **밴드**: khâu (band) · **-게 / -도록**: để cho… · **하루이틀**: một hai ngày
+- **꽉 끼다**: chật cứng · **-(으)ㄴ 것처럼**: như thể… · **뻐근하다**: ê, mỏi
+
+### 치실 해도 돼요?
+**Dịch:** Con dùng chỉ nha khoa được không ạ?
+- **치실** (齒-, xỉ): chỉ nha khoa · **-아/어도 돼요?**: … được không?
+
+### 이번 주에는 그 이들에 치실을 하지 마세요. 세퍼레이터가 빠질 수 있어요. 하나 빠지면 전화 주세요. 다시 넣어 줄게요.
+**Dịch:** Tuần này đừng dùng chỉ ở mấy răng đó. Thun tách kẽ có thể rơi ra. Nếu rơi một cái thì gọi cho cô. Cô sẽ đặt lại cho.
+- **-지 마세요**: đừng… · **빠지다**: rơi, tuột ra · **다시**: lại
+
+### 오늘이 중요한 날이에요. 아프지 않고 마취 주사도 없어요. 제일 오래 걸리는 건 입을 벌리고 있는 거예요.
+**Dịch:** Hôm nay là ngày quan trọng. Không đau, cũng không chích tê. Lâu nhất là việc phải há miệng.
+- **중요하다** (重要, trọng yếu) · **마취 주사** (痲醉注射, ma túy chú xạ): mũi tiêm tê
+- **-고 있다**: đang (duy trì) · **-는 거예요**: là việc…
+
+### 한 시간 정도요. 먼저 소피가 치아를 연마하고, 마르게 유지하려고 볼 견인기를 넣어요. 그다음 제가 치아마다 접착제를 조금 바르고 브라켓을 하나씩 붙여요.
+**Dịch:** Khoảng một tiếng. Trước tiên Sophie đánh bóng răng, rồi đặt banh má để giữ khô. Sau đó tôi bôi một chút keo lên từng răng và gắn từng cái mắc cài.
+- **연마** (硏磨, nghiên ma): đánh bóng · **마르다**: khô · **유지하다**: giữ
+- **볼 견인기** (牽引器, khiên dẫn khí): banh má · **접착제** (接着劑, tiếp trước tễ): keo
+- **바르다**: bôi · **하나씩**: từng cái một · **붙이다**: gắn, dán
+
+#### Collocations
+| Tiếng Hàn | Nghĩa |
+|---|---|
+| 치아를 연마하다 | đánh bóng răng |
+| 접착제를 바르다 | bôi keo |
+| 브라켓을 붙이다 | gắn mắc cài |
+| 와이어를 끼우다 | lắp dây cung |
+
+### 접착제 맛이 이상해요?
+**Dịch:** Keo có vị lạ không ạ?
+- **맛**: vị · **이상하다** (異常, dị thường): lạ
+
+### 처리제가 좀 시큼하긴 한데 헹궈 낼 거예요. …… 이제 소피가 파란 빛을 비춰서 접착제를 굳힐 거예요. …… 브라켓 다 붙었어요. 이제 와이어예요.
+**Dịch:** Dung dịch xử lý thì hơi chua, nhưng sẽ được rửa sạch. … Giờ Sophie chiếu đèn xanh để làm cứng keo. … Mắc cài gắn xong hết rồi. Giờ đến dây cung.
+- **처리제** (處理劑, xử lý tễ): dung dịch xử lý · **시큼하다**: chua · **-긴 한데**: thì có… nhưng
+- **헹궈 내다**: rửa trôi đi · **빛을 비추다**: chiếu đèn · **굳히다**: làm cứng · **와이어**: dây cung
+
+### 느낌이 정말 이상해요.
+**Dịch:** Cảm giác lạ thật.
+- **느낌**: cảm giác
+
+### 정상이에요. 혀로 한번 훑어보세요. 1~2주면 신경 안 쓰이실 거예요.
+**Dịch:** Bình thường thôi. Lấy lưỡi rà thử một lượt xem. Một hai tuần là anh/chị không để ý nữa đâu.
+- **훑어보다**: rà, lướt qua · **신경 쓰이다**: bận tâm, để ý
+
+### 이제 재미있는 시간이에요. 브라켓에 끼우는 고무링, 색깔 있는 걸로 할래, 투명한 걸로 할래?
+**Dịch:** Giờ là lúc vui nè. Thun gắn trên mắc cài, con chọn loại có màu hay loại trong suốt?
+- **색깔**: màu · **N(으)로 할래?**: con chọn N không? · **A 할래, B 할래?**: A hay B?
+
+### 두 가지 색 해도 돼요?
+**Dịch:** Con chọn hai màu được không ạ?
+
+### 그럼, 번갈아 가며 끼울 수 있어. 학교 색이나 좋아하는 팀 색으로 많이들 해.
+**Dịch:** Được chứ, có thể gắn xen kẽ. Nhiều bạn chọn màu trường hoặc màu đội mình thích.
+- **번갈아 가며**: luân phiên, xen kẽ · **N이나**: hoặc N
+
+### 좋은 선택이야. 올 때마다 바꿀 수 있어. 참고로 투명한 걸로 하면 카레랑 커피는 피하는 게 좋아. 물이 들 수 있거든.
+**Dịch:** Chọn hay đấy. Mỗi lần đến đều đổi được. Nói thêm là nếu chọn trong suốt thì nên tránh cà ri và cà phê. Vì có thể bị ngấm màu.
+- **-(으)ㄹ 때마다**: mỗi khi · **참고로** (參考): nói thêm để tham khảo
+- **-는 게 좋아**: nên… · **물이 들다**: bị nhuộm màu, ngấm màu
+
+### 다 끝났어요. 거울 한번 보세요.
+**Dịch:** Xong hết rồi. Anh/chị nhìn gương thử xem.
+
+### 와, 이제 진짜네요.
+**Dịch:** Wow, giờ thì thật rồi nhỉ.
+- **진짜**: thật
+
+### 그렇죠. 중요한 것 몇 가지요. 오늘 밤이랑 앞으로 사나흘은 이가 아플 거예요. 부드러운 음식이 좋아요. 수프, 파스타, 요거트, 계란 같은 거요. 진통제가 필요하면 평소 두통 때 드시는 걸 드세요.
+**Dịch:** Đúng vậy. Có vài điều quan trọng. Tối nay và ba bốn ngày tới răng sẽ đau. Đồ ăn mềm thì tốt: súp, mì Ý, sữa chua, trứng chẳng hạn. Nếu cần thuốc giảm đau thì uống loại anh/chị vẫn dùng khi đau đầu.
+- **앞으로**: từ nay về sau · **사나흘**: ba bốn ngày · **부드럽다**: mềm
+- **N 같은 거**: những thứ như N · **진통제** (鎭痛劑, trấn thống tễ): thuốc giảm đau
+- **두통** (頭痛, đầu thống) · **드시다**: ăn/uống (kính ngữ)
+
+#### Nên nhớ
+- **부드러운 음식이 좋아요.** — lời dặn sau gắn mắc cài và thay dây.
+
+### 볼이 긁히면 어떻게 해요?
+**Dịch:** Nếu má bị cọ xước thì làm sao?
+- **볼**: má · **긁히다**: bị cào, cọ xước · **어떻게 해요?**: làm thế nào?
+
+### 이 왁스를 쓰세요. 휴지로 브라켓을 말리고, 왁스를 작게 굴려서 눌러 붙이세요. 일주일쯤 지나면 볼 안쪽이 적응해요.
+**Dịch:** Dùng sáp này. Lấy khăn giấy lau khô mắc cài, vo sáp thành viên nhỏ rồi ấn dính lên. Khoảng một tuần là mặt trong má quen.
+- **왁스**: sáp · **휴지**: khăn giấy · **말리다**: làm khô · **굴리다**: vo, lăn
+- **눌러 붙이다**: ấn cho dính · **지나다**: qua
+
+### 그리고 이건 관리 키트예요. 교정용 칫솔, 브라켓 사이를 닦는 작은 솔, 왁스, 안내문이 들어 있어요. 조금 있다가 양치하는 법을 보여 드릴게요.
+**Dịch:** Và đây là bộ chăm sóc. Trong có bàn chải chỉnh nha, bàn chải nhỏ làm sạch giữa các mắc cài, sáp, và tờ hướng dẫn. Lát nữa tôi chỉ cách đánh răng.
+- **관리** (管理, quản lý): chăm sóc · **교정용** (矯正用): dùng cho chỉnh nha · **칫솔**: bàn chải
+- **솔**: bàn chải nhỏ · **안내문** (案內文, án nội văn): tờ hướng dẫn
+- **조금 있다가**: lát nữa · **-는 법**: cách…
+
+### 6주 뒤에요. 그 전에 뭐가 떨어지거나 찌르면 그냥 전화 주세요.
+**Dịch:** Sáu tuần sau. Trước đó nếu có gì rơi ra hoặc đâm vào thì cứ gọi cho chúng tôi.
+- **떨어지다**: rơi ra · **찌르다**: đâm · **그냥**: cứ
+
+## Chương Chỉnh nha · F. Sống chung với mắc cài
+
+### 맛있는 건 이제 다 못 먹어요?
+**Dịch:** Giờ con không được ăn đồ ngon nữa ạ?
+- **못 + V**: không thể… · **다 못 먹다**: không ăn được hết (mọi thứ)
+
+### 다는 아니야! 규칙은 이거야. 아주 딱딱한 것 안 되고, 아주 끈적한 것 안 되고, 원래 베어 먹는 건 잘라서 먹기.
+**Dịch:** Đâu phải tất cả! Quy tắc là thế này: đồ rất cứng thì không, đồ rất dính thì không, còn đồ thường cắn ăn thì cắt ra mà ăn.
+- **다는 아니다**: không phải tất cả · **규칙** (規則, quy tắc) · **딱딱하다**: cứng
+- **끈적하다**: dính · **베어 먹다**: cắn ăn · **자르다**: cắt · **-기**: (dạng liệt kê quy tắc)
+
+#### Nên nhớ
+- **딱딱한 것 안 되고, 끈적한 것 안 되고, 잘라서 먹기.** — ba quy tắc ăn uống.
+
+### 피자는요?
+**Dịch:** Còn pizza ạ?
+
+### 피자는 괜찮아. 딱딱한 끝부분만 피하고 잘라서 먹어. 브라켓을 떨어뜨리는 건 딱딱한 사탕, 견과류, 팝콘, 얼음, 캐러멜 같은 거야.
+**Dịch:** Pizza thì được. Chỉ tránh phần viền cứng và cắt ra ăn. Những thứ làm bung mắc cài là kẹo cứng, các loại hạt, bỏng ngô, đá, caramel.
+- **끝부분** (部分): phần rìa · **떨어뜨리다**: làm rơi · **사탕**: kẹo
+- **견과류** (堅果類, kiên quả loại): các loại hạt · **얼음**: đá
+
+### 사과는요?
+**Dịch:** Còn táo ạ?
+
+### 먹어도 되는데 먼저 썰어서 먹어. 당근이랑 옥수수도 마찬가지야. 그대로 베어 물면 브라켓이 떨어질 수 있어.
+**Dịch:** Ăn được, nhưng thái ra trước rồi ăn. Cà rốt và ngô cũng vậy. Cắn nguyên miếng thì mắc cài có thể bung.
+- **썰다**: thái · **당근**: cà rốt · **옥수수**: ngô · **마찬가지**: cũng như vậy
+- **그대로**: nguyên như thế · **베어 물다**: cắn
+
+### 단 음료는요?
+**Dịch:** Còn đồ uống ngọt thì sao?
+- **달다**: ngọt · **음료** (飮料, ẩm liệu): đồ uống
+
+### 저는 그게 더 걱정이에요. 브라켓 주변에 당분이 있으면 하얀 자국이 생겨요. 물이 제일 좋고, 단 걸 마신다면 오후 내내 홀짝이는 것보다 식사 때 같이 마시는 게 나아요.
+**Dịch:** Cái đó tôi còn lo hơn. Có đường quanh mắc cài thì sẽ có vết trắng. Nước lọc là tốt nhất, còn nếu uống đồ ngọt thì uống cùng bữa ăn tốt hơn là nhâm nhi suốt buổi chiều.
+- **당분** (糖分, đường phân): đường · **내내**: suốt · **홀짝이다**: nhấp từng ngụm
+- **A는 것보다 B는 게 낫다**: B tốt hơn A · **식사** (食事, thực sự): bữa ăn
+
+#### Nên nhớ
+- **오후 내내 홀짝이는 것보다 식사 때 같이 마시는 게 나아요.**
+
+### 교정 장치 있을 때 양치하는 법을 보여 드릴게요. 먼저 칫솔을 잇몸 선에 비스듬히 대고 작은 원을 그리세요. 그다음 브라켓 위에서 아래로 비스듬히, 아래에서 위로도 닦으세요.
+**Dịch:** Tôi chỉ cách đánh răng khi có khí cụ. Trước tiên đặt bàn chải nghiêng vào đường viền nướu và chải theo vòng tròn nhỏ. Sau đó chải nghiêng mắc cài từ trên xuống, rồi từ dưới lên.
+- **잇몸 선** (線): đường viền nướu · **비스듬히**: nghiêng · **대다**: đặt, áp vào
+- **원을 그리다** (圓): vẽ vòng tròn · **위에서 아래로**: từ trên xuống
+
+### 엄청 오래 걸리겠네요.
+**Dịch:** Chắc mất lâu lắm đây.
+- **엄청**: cực kỳ · **-겠네요**: chắc là… nhỉ
+
+### 3분 정도요. 그다음 작은 치간 칫솔로 와이어 밑, 브라켓 사이를 닦으세요. 이렇게요.
+**Dịch:** Khoảng 3 phút. Rồi dùng bàn chải kẽ nhỏ chải dưới dây cung, giữa các mắc cài. Như thế này.
+- **치간 칫솔** (齒間, xỉ gian): bàn chải kẽ · **밑**: dưới
+
+### 치실은요?
+**Dịch:** Còn chỉ nha khoa?
+
+### 이 치실 끼우개를 쓰셔도 되고, 편하시면 구강 세정기를 쓰셔도 돼요. 하루에 한 번이면 충분해요.
+**Dịch:** Có thể dùng dụng cụ xỏ chỉ này, hoặc nếu tiện thì dùng máy tăm nước. Một ngày một lần là đủ.
+- **끼우개**: dụng cụ xỏ · **구강 세정기** (口腔洗淨器, khẩu khang tẩy tịnh khí): máy tăm nước
+- **충분하다** (充分, sung phân): đủ
+
+### 제대로 닦았는지 어떻게 알아요?
+**Dịch:** Làm sao tôi biết mình chải đúng chưa?
+- **제대로**: đúng cách · **-았/었는지**: đã… hay chưa
+
+### 일주일에 한 번 이 치태 착색제를 쓰세요. 치태를 분홍색으로 물들여서 어디를 놓쳤는지 볼 수 있어요.
+**Dịch:** Mỗi tuần một lần dùng thuốc nhuộm mảng bám này. Nó nhuộm mảng bám thành màu hồng để anh/chị thấy chỗ nào bị sót.
+- **착색제** (着色劑, trước sắc tễ): chất nhuộm màu · **물들이다**: nhuộm · **놓치다**: bỏ sót
+
+### 저 럭비 하는데, 계속해도 돼요?
+**Dịch:** Con chơi bóng bầu dục, con chơi tiếp được không ạ?
+- **계속** (繼續, kế tục): tiếp tục
+
+### 당연하지. 하지만 마우스가드는 꼭 껴야 해. 일반 건 이제 안 맞으니까 교정 장치 위에 낄 수 있는 걸 줄게.
+**Dịch:** Tất nhiên. Nhưng nhất định phải đeo máng bảo vệ. Loại thường giờ không vừa nữa nên cô đưa con loại đeo được bên ngoài khí cụ.
+- **당연하다** (當然, đương nhiên) · **마우스가드**: máng bảo vệ răng · **일반** (一般, nhất ban): thông thường
+
+### 그리고 트럼펫도 불어요.
+**Dịch:** Con còn thổi kèn trumpet nữa.
+- **불다**: thổi
+
+### 그건 적응하는 데 시간이 좀 걸려. 마우스피스 압력 때문에 입술이 브라켓에 눌리거든. 앞쪽 브라켓에 왁스를 붙이는 사람도 있고, 금관악기 연주자용 입술 보호대도 있어. 대부분 2주 정도면 원래대로 불 수 있어.
+**Dịch:** Cái đó cần thời gian để quen. Vì áp lực của miệng kèn ép môi vào mắc cài. Có người dán sáp lên mắc cài phía trước, cũng có miếng bảo vệ môi dành cho người chơi kèn đồng. Phần lớn khoảng 2 tuần là thổi lại như cũ được.
+- **-는 데 시간이 걸리다**: mất thời gian để… · **압력** (壓力, áp lực) · **눌리다**: bị ép
+- **금관악기** (金管樂器, kim quản nhạc khí): kèn đồng · **연주자** (演奏者, diễn tấu giả): người chơi
+- **보호대** (保護帶): miếng bảo vệ · **원래대로**: như cũ
+
+### 다행이네요.
+**Dịch:** May quá.
+- **다행** (多幸, đa hạnh): may mắn
+
+### 사흘이나 됐는데 아직도 씹을 때 아파요.
+**Dịch:** Đã ba ngày rồi mà nhai vẫn còn đau.
+- **사흘**: ba ngày · **N이나 되다**: đã tận N · **아직도**: vẫn còn
+
+### 새 와이어로 바꾼 뒤엔 정상이에요. 하루이틀 지나면 나아질 거예요. 부드러운 음식 드시고, 필요하면 진통제 드세요.
+**Dịch:** Sau khi thay dây mới thì thế là bình thường. Một hai ngày nữa sẽ đỡ. Ăn đồ mềm, cần thì uống thuốc giảm đau.
+- **바꾸다**: thay · **나아지다**: đỡ hơn
+
+### 와이어가 쓸리는 데 구내염도 생겼어요.
+**Dịch:** Chỗ dây cung cọ vào còn bị loét miệng nữa.
+- **쓸리다**: bị cọ xát · **데**: chỗ · **구내염** (口內炎, khẩu nội viêm): loét miệng, nhiệt miệng
+
+### 한번 볼게요. 아, 네. 하루 두 번 따뜻한 소금물로 헹구시고, 그 브라켓에는 왁스를 계속 붙여 두세요. 일주일쯤이면 나을 거예요. 더 커지거나 열이 나면 전화 주세요.
+**Dịch:** Để tôi xem. À, đúng rồi. Mỗi ngày súc miệng nước muối ấm hai lần, và cứ dán sáp ở mắc cài đó. Khoảng một tuần sẽ khỏi. Nếu nó to ra hoặc bị sốt thì gọi cho tôi.
+- **따뜻하다**: ấm · **소금물**: nước muối · **헹구다**: súc, tráng
+- **-아/어 두다**: để sẵn, giữ nguyên · **낫다**: khỏi · **열이 나다**: sốt
+
+#### Nên nhớ
+- **더 커지거나 열이 나면 전화 주세요.** — dấu hiệu cần gọi lại.
