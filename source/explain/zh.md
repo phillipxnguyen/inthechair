@@ -1202,3 +1202,284 @@
 
 #### Nên nhớ
 - **您带回家看看，准备好了再签。** — không ép ký ngay tại chỗ.
+
+## Chương Chỉnh nha · E. Ngày gắn mắc cài
+
+### 今天我只是在你的后牙之间放几个小橡皮圈，叫分牙圈。
+**Pinyin:** Jīntiān wǒ zhǐshì zài nǐ de hòuyá zhījiān fàng jǐ ge xiǎo xiàngpíquān, jiào fēnyáquān.
+**Dịch:** Hôm nay cô chỉ đặt vài cái vòng cao su nhỏ giữa các răng sau của con, gọi là thun tách kẽ.
+- **在……之间** (zhījiān): ở giữa… · **橡皮圈** (xiàngpíquān): vòng cao su
+- **分牙圈** (fēnyáquān): thun tách kẽ (separator)
+
+### 它们是干什么的？
+**Pinyin:** Tāmen shì gàn shénme de?
+**Dịch:** Chúng để làm gì ạ?
+- **是干什么的**: dùng để làm gì (khẩu ngữ)
+
+### 它们会撑出一点点空间，这样下周金属带环才能套上后牙。牙齿可能会有一两天觉得紧、有点酸，像塞了东西一样。
+**Pinyin:** Tāmen huì chēng chū yìdiǎndiǎn kōngjiān, zhèyàng xià zhōu jīnshǔ dàihuán cái néng tào shàng hòuyá. Yáchǐ kěnéng huì yǒu yì liǎng tiān juéde jǐn, yǒudiǎn suān, xiàng sāi le dōngxi yíyàng.
+**Dịch:** Chúng sẽ tạo ra một chút khoảng trống, như vậy tuần sau khâu kim loại mới lồng vào răng sau được. Răng có thể có một hai ngày thấy chặt, hơi ê, giống như bị giắt gì đó.
+- **撑出** (chēng chū): nong ra, tạo ra (bằng cách đẩy căng)
+- **这样……才能……**: như vậy… mới có thể…
+- **带环** (dàihuán): khâu (band) · **套上** (tào shàng): lồng vào
+- **紧** (jǐn): chặt · **酸** (suān): ê ẩm · **像……一样**: giống như…
+
+#### Nên nhớ
+- **觉得紧、有点酸** — cách mô tả cảm giác sau khi đặt thun tách kẽ hoặc thay dây.
+
+### 我可以用牙线吗？
+**Pinyin:** Wǒ kěyǐ yòng yáxiàn ma?
+**Dịch:** Con dùng chỉ nha khoa được không ạ?
+- **牙线** (yáxiàn): chỉ nha khoa
+
+### 这周那几颗牙先别用牙线，不然分牙圈可能会掉。如果掉了一个，给我们打电话，我们再给你放一个。
+**Pinyin:** Zhè zhōu nà jǐ kē yá xiān bié yòng yáxiàn, bùrán fēnyáquān kěnéng huì diào. Rúguǒ diào le yí ge, gěi wǒmen dǎ diànhuà, wǒmen zài gěi nǐ fàng yí ge.
+**Dịch:** Tuần này mấy cái răng đó tạm đừng dùng chỉ, không thì thun tách kẽ có thể rơi. Nếu rơi một cái thì gọi cho tụi cô, tụi cô đặt lại cái khác.
+- **先别 + V**: tạm thời đừng… · **不然** (bùrán): nếu không thì
+- **掉** (diào): rơi, tuột · **再……一个**: thêm/lại một cái
+
+### 今天是大日子。一点也不疼，不用打麻药。最久的部分就是一直张着嘴。
+**Pinyin:** Jīntiān shì dà rìzi. Yìdiǎn yě bù téng, bú yòng dǎ máyào. Zuì jiǔ de bùfen jiù shì yìzhí zhāngzhe zuǐ.
+**Dịch:** Hôm nay là ngày trọng đại. Không đau chút nào, không cần chích tê. Phần lâu nhất chỉ là phải há miệng suốt.
+- **大日子** (dà rìzi): ngày trọng đại · **打麻药** (dǎ máyào): chích thuốc tê
+- **一直 + V + 着**: cứ… mãi · **张着嘴**: há miệng (trạng thái)
+
+### 大约一个小时。先由苏菲给您抛光牙面，再放一个开口器保持干燥。然后我在每颗牙上点一点胶，把托槽一个一个粘上去。
+**Pinyin:** Dàyuē yí ge xiǎoshí. Xiān yóu Sūfēi gěi nín pāoguāng yámiàn, zài fàng yí ge kāikǒuqì bǎochí gānzào. Ránhòu wǒ zài měi kē yá shàng diǎn yìdiǎn jiāo, bǎ tuōcáo yí ge yí ge zhān shàngqu.
+**Dịch:** Khoảng một tiếng. Trước tiên Sophie đánh bóng mặt răng, rồi đặt banh miệng để giữ khô. Sau đó tôi chấm một ít keo lên mỗi răng và gắn từng cái mắc cài lên.
+- **先……再……然后……**: trước… rồi… sau đó… (trình tự)
+- **抛光** (pāoguāng): đánh bóng · **牙面** (yámiàn): mặt răng · **保持干燥** (bǎochí gānzào): giữ khô
+- **点一点胶** (diǎn yìdiǎn jiāo): chấm một chút keo · **一个一个**: từng cái một
+- **粘上去** (zhān shàngqu): dán lên
+
+#### Collocations
+| Tiếng Trung | Nghĩa |
+|---|---|
+| 抛光牙面 | đánh bóng mặt răng |
+| 保持干燥 | giữ khô |
+| 粘托槽 | gắn mắc cài |
+| 放弓丝 | đặt dây cung |
+
+### 胶的味道难吃吗？
+**Pinyin:** Jiāo de wèidào nánchī ma?
+**Dịch:** Keo có vị khó chịu không?
+- **味道** (wèidào): vị · **难吃** (nánchī): khó ăn, dở
+
+### 处理液有点酸，不过我们会冲掉……现在苏菲用蓝光把胶固化……托槽都粘好了。现在放弓丝。
+**Pinyin:** Chǔlǐyè yǒudiǎn suān, búguò wǒmen huì chōng diào…… xiànzài Sūfēi yòng lánguāng bǎ jiāo gùhuà…… tuōcáo dōu zhān hǎo le. Xiànzài fàng gōngsī.
+**Dịch:** Dung dịch xử lý hơi chua, nhưng chúng tôi sẽ rửa sạch… giờ Sophie dùng đèn xanh làm cứng keo… mắc cài gắn xong hết rồi. Giờ đặt dây cung.
+- **处理液** (chǔlǐyè): dung dịch xử lý (etching) · **酸** (suān): chua
+- **冲掉** (chōng diào): rửa trôi · **蓝光** (lánguāng): đèn xanh (đèn quang trùng hợp)
+- **固化** (gùhuà): làm cứng, đông cứng · **V + 好了**: làm xong
+- **弓丝** (gōngsī): dây cung
+
+### 感觉好奇怪。
+**Pinyin:** Gǎnjué hǎo qíguài.
+**Dịch:** Cảm giác lạ quá.
+- **好 + tính từ**: … quá (khẩu ngữ) · **奇怪** (qíguài): lạ
+
+### 这很正常。用舌头舔一舔。一两周以后您就不会注意到它们了。
+**Pinyin:** Zhè hěn zhèngcháng. Yòng shétou tiǎn yi tiǎn. Yì liǎng zhōu yǐhòu nín jiù bú huì zhùyì dào tāmen le.
+**Dịch:** Chuyện đó bình thường. Dùng lưỡi liếm thử xem. Một hai tuần sau anh/chị sẽ không còn để ý đến chúng nữa.
+- **舌头** (shétou): lưỡi · **舔一舔** (tiǎn yi tiǎn): liếm thử (V 一 V)
+- **注意到** (zhùyì dào): để ý thấy · **不会……了**: sẽ không còn… nữa
+
+### 现在是好玩的部分。托槽上的橡皮圈，你想要彩色的还是透明的？
+**Pinyin:** Xiànzài shì hǎowán de bùfen. Tuōcáo shàng de xiàngpíquān, nǐ xiǎng yào cǎisè de háishi tòumíng de?
+**Dịch:** Giờ là phần vui nè. Thun trên mắc cài, con muốn loại có màu hay trong suốt?
+- **好玩** (hǎowán): vui · **彩色** (cǎisè): nhiều màu · **透明** (tòumíng): trong suốt
+- Thuật ngữ: **结扎圈** (jiézāquān): thun buộc mắc cài
+
+### 可以要两种颜色吗？
+**Pinyin:** Kěyǐ yào liǎng zhǒng yánsè ma?
+**Dịch:** Con lấy hai màu được không?
+- **种** (zhǒng): loại · **颜色** (yánsè): màu
+
+### 当然，可以交替着来。很多人选学校的颜色，或者喜欢的球队的颜色。
+**Pinyin:** Dāngrán, kěyǐ jiāotì zhe lái. Hěn duō rén xuǎn xuéxiào de yánsè, huòzhě xǐhuan de qiúduì de yánsè.
+**Dịch:** Tất nhiên, có thể xen kẽ. Nhiều người chọn màu của trường, hoặc màu đội bóng mình thích.
+- **交替着来** (jiāotì zhe lái): làm xen kẽ · **球队** (qiúduì): đội bóng · **或者** (huòzhě): hoặc
+
+### 选得好。每次复诊都可以换。提醒一下：如果选透明的，少吃咖喱、少喝咖啡，容易染色。
+**Pinyin:** Xuǎn de hǎo. Měi cì fùzhěn dōu kěyǐ huàn. Tíxǐng yíxià: rúguǒ xuǎn tòumíng de, shǎo chī gālí, shǎo hē kāfēi, róngyì rǎnsè.
+**Dịch:** Chọn hay đấy. Mỗi lần tái khám đều đổi được. Nhắc một chút: nếu chọn trong suốt thì hạn chế ăn cà ri, uống cà phê, dễ bị nhuộm màu.
+- **V + 得好**: … hay/giỏi · **换** (huàn): đổi
+- **提醒一下** (tíxǐng): nhắc nhở một chút · **少 + V**: … ít thôi
+- **咖喱** (gālí): cà ri · **染色** (rǎnsè): nhuộm màu
+
+### 是啊。有几件重要的事。今晚和接下来三四天，牙齿会酸痛。吃软一点的东西会好些：汤、面条、酸奶、鸡蛋。如果需要止痛药，就吃您平时头疼吃的那种。
+**Pinyin:** Shì a. Yǒu jǐ jiàn zhòngyào de shì. Jīn wǎn hé jiē xiàlái sān sì tiān, yáchǐ huì suāntòng. Chī ruǎn yìdiǎn de dōngxi huì hǎo xiē: tāng, miàntiáo, suānnǎi, jīdàn. Rúguǒ xūyào zhǐtòngyào, jiù chī nín píngshí tóuténg chī de nà zhǒng.
+**Dịch:** Đúng vậy. Có vài việc quan trọng. Tối nay và 3–4 ngày tới răng sẽ ê đau. Ăn đồ mềm một chút sẽ đỡ hơn: canh, mì, sữa chua, trứng. Nếu cần thuốc giảm đau thì uống loại anh/chị vẫn uống khi đau đầu.
+
+#### 1. 有几件重要的事 — có vài việc quan trọng
+- **件** (jiàn): lượng từ cho việc
+
+#### 2. 接下来三四天 — ba bốn ngày tới
+- **接下来** (jiē xiàlái): tiếp theo · **酸痛** (suāntòng): ê đau
+
+#### 3. 吃软一点的东西会好些 — ăn đồ mềm sẽ đỡ hơn
+- **软** (ruǎn): mềm · **好些**: đỡ hơn
+- **汤** (tāng): canh · **面条** (miàntiáo): mì · **酸奶** (suānnǎi): sữa chua
+
+#### 4. 您平时头疼吃的那种 — loại anh/chị vẫn uống khi đau đầu
+- **止痛药** (zhǐtòngyào): thuốc giảm đau · **平时** (píngshí): thường ngày
+
+#### Nên nhớ
+- **吃软一点的东西会好些。** — lời dặn sau gắn mắc cài và sau mỗi lần thay dây.
+
+### 如果有东西刮到脸颊怎么办？
+**Pinyin:** Rúguǒ yǒu dōngxi guā dào liǎnjiá zěnme bàn?
+**Dịch:** Nếu có gì cọ vào má thì làm sao?
+- **刮到** (guā dào): cọ phải, cào vào · **脸颊** (liǎnjiá): má · **怎么办**: làm thế nào
+
+### 用这个正畸蜡。先用纸巾把托槽擦干，搓一个小蜡球按上去。一周左右，脸颊内侧就会适应了。
+**Pinyin:** Yòng zhège zhèngjī là. Xiān yòng zhǐjīn bǎ tuōcáo cā gān, cuō yí ge xiǎo làqiú àn shàngqu. Yì zhōu zuǒyòu, liǎnjiá nèicè jiù huì shìyìng le.
+**Dịch:** Dùng sáp chỉnh nha này. Trước tiên lấy khăn giấy lau khô mắc cài, vê một viên sáp nhỏ rồi ấn lên. Khoảng một tuần, mặt trong má sẽ quen.
+- **正畸蜡** (zhèngjī là): sáp chỉnh nha · **纸巾** (zhǐjīn): khăn giấy
+- **擦干** (cā gān): lau khô · **搓** (cuō): vê, xoa · **按上去** (àn shàngqu): ấn lên
+- **左右** (zuǒyòu): khoảng · **内侧** (nèicè): mặt trong
+
+### 这是您的护理包：一把专用牙刷、清洁托槽缝隙的小刷子、正畸蜡，还有一份说明。我们等一下教您怎么刷牙。
+**Pinyin:** Zhè shì nín de hùlǐbāo: yì bǎ zhuānyòng yáshuā, qīngjié tuōcáo fèngxì de xiǎo shuāzi, zhèngjī là, hái yǒu yí fèn shuōmíng. Wǒmen děng yíxià jiāo nín zěnme shuāyá.
+**Dịch:** Đây là bộ chăm sóc của anh/chị: một bàn chải chuyên dụng, bàn chải nhỏ làm sạch khe mắc cài, sáp chỉnh nha và một tờ hướng dẫn. Lát nữa chúng tôi chỉ anh/chị cách đánh răng.
+- **护理包** (hùlǐbāo): bộ chăm sóc · **把** (bǎ): lượng từ cho bàn chải · **专用** (zhuānyòng): chuyên dụng
+- **缝隙** (fèngxì): khe · **份** (fèn): lượng từ cho tài liệu · **说明** (shuōmíng): hướng dẫn
+- **等一下** (děng yíxià): lát nữa · **教 + người + V**: dạy ai làm
+
+### 六周以后。这之间如果有东西掉了或者扎嘴，直接打电话给我们。
+**Pinyin:** Liù zhōu yǐhòu. Zhè zhījiān rúguǒ yǒu dōngxi diào le huòzhě zhā zuǐ, zhíjiē dǎ diànhuà gěi wǒmen.
+**Dịch:** Sáu tuần sau. Trong thời gian đó nếu có gì bị rơi ra hoặc đâm vào miệng thì gọi thẳng cho chúng tôi.
+- **这之间**: trong khoảng thời gian này · **扎嘴** (zhā zuǐ): đâm vào miệng
+- **直接** (zhíjiē): trực tiếp
+
+## Chương Chỉnh nha · F. Sống chung với mắc cài
+
+### 我是不是所有好吃的都不能吃了？
+**Pinyin:** Wǒ shì bu shì suǒyǒu hǎochī de dōu bù néng chī le?
+**Dịch:** Có phải con không được ăn mọi món ngon nữa không?
+- **是不是……？**: có phải là… không? · **好吃的**: đồ ngon
+- **都不能……了**: đều không được… nữa
+
+### 当然不是！规矩就是：太硬的不吃，太黏的不吃，平时要直接啃的东西先切开。
+**Pinyin:** Dāngrán bú shì! Guīju jiù shì: tài yìng de bù chī, tài nián de bù chī, píngshí yào zhíjiē kěn de dōngxi xiān qiē kāi.
+**Dịch:** Tất nhiên là không! Quy tắc là: đồ quá cứng không ăn, đồ quá dính không ăn, đồ bình thường phải cắn trực tiếp thì cắt ra trước.
+- **规矩** (guīju): quy tắc · **硬** (yìng): cứng · **黏** (nián): dính
+- **啃** (kěn): gặm, cắn · **切开** (qiē kāi): cắt ra
+
+#### Nên nhớ
+- **太硬的不吃，太黏的不吃，……先切开。** — ba quy tắc ăn uống dễ nhớ.
+
+### 披萨可以吃，别啃硬的饼边，切成小块就行。容易把托槽弄掉的是硬糖、坚果、爆米花、冰块和太妃糖这些。
+**Pinyin:** Pīsà kěyǐ chī, bié kěn yìng de bǐngbiān, qiē chéng xiǎo kuài jiù xíng. Róngyì bǎ tuōcáo nòng diào de shì yìngtáng, jiānguǒ, bàomǐhuā, bīngkuài hé tàifēitáng zhèxiē.
+**Dịch:** Pizza ăn được, đừng gặm phần vỏ bánh cứng, cắt thành miếng nhỏ là được. Những thứ dễ làm bung mắc cài là kẹo cứng, các loại hạt, bỏng ngô, đá viên và kẹo bơ cứng.
+- **饼边** (bǐngbiān): viền bánh · **切成小块** (qiē chéng xiǎo kuài): cắt thành miếng nhỏ
+- **把托槽弄掉** (nòng diào): làm bung/rơi mắc cài
+- **坚果** (jiānguǒ): hạt · **爆米花** (bàomǐhuā): bỏng ngô · **冰块** (bīngkuài): đá viên · **太妃糖** (tàifēitáng): kẹo toffee
+
+### 可以，但要先切片。胡萝卜和玉米棒也一样，直接啃可能会把托槽磕掉。
+**Pinyin:** Kěyǐ, dàn yào xiān qiē piàn. Húluóbo hé yùmǐbàng yě yíyàng, zhíjiē kěn kěnéng huì bǎ tuōcáo kē diào.
+**Dịch:** Được, nhưng phải thái lát trước. Cà rốt và bắp ngô cũng vậy, cắn trực tiếp có thể làm bung mắc cài.
+- **切片** (qiē piàn): thái lát · **胡萝卜** (húluóbo): cà rốt · **玉米棒** (yùmǐbàng): bắp ngô
+- **也一样**: cũng như vậy · **磕掉** (kē diào): va làm rơi ra
+
+### 那含糖饮料呢？
+**Pinyin:** Nà hán táng yǐnliào ne?
+**Dịch:** Vậy còn đồ uống có đường?
+- **含糖** (hán táng): có đường · **饮料** (yǐnliào): đồ uống
+
+### 这个我更担心。托槽周围有糖，就会出现白斑。最好喝水，如果要喝甜的，最好跟着正餐一起喝，别一下午小口小口地喝。
+**Pinyin:** Zhège wǒ gèng dānxīn. Tuōcáo zhōuwéi yǒu táng, jiù huì chūxiàn báibān. Zuìhǎo hē shuǐ, rúguǒ yào hē tián de, zuìhǎo gēnzhe zhèngcān yìqǐ hē, bié yí xiàwǔ xiǎo kǒu xiǎo kǒu de hē.
+**Dịch:** Cái này tôi lo hơn. Có đường quanh mắc cài thì sẽ xuất hiện đốm trắng. Tốt nhất là uống nước lọc, nếu muốn uống đồ ngọt thì nên uống cùng bữa chính, đừng nhâm nhi cả buổi chiều.
+- **这个我更担心**: cái này tôi lo hơn (tân ngữ đưa lên đầu để nhấn mạnh)
+- **最好** (zuìhǎo): tốt nhất là · **跟着……一起** (gēnzhe): cùng với…
+- **正餐** (zhèngcān): bữa chính · **一下午** (yí xiàwǔ): cả buổi chiều
+- **小口小口地喝**: uống từng ngụm nhỏ (nhâm nhi)
+
+#### Nên nhớ
+- **最好跟着正餐一起喝，别一下午小口小口地喝。** — lời khuyên chống sâu răng/mất khoáng.
+
+### 我教您戴牙套怎么刷牙。先把刷头斜对着牙龈线，小圈圈刷。然后从上往下斜着刷托槽，再从下往上刷。
+**Pinyin:** Wǒ jiāo nín dài yátào zěnme shuāyá. Xiān bǎ shuātóu xié duìzhe yáyínxiàn, xiǎo quānquān shuā. Ránhòu cóng shàng wǎng xià xiézhe shuā tuōcáo, zài cóng xià wǎng shàng shuā.
+**Dịch:** Tôi chỉ anh/chị cách đánh răng khi đeo mắc cài. Trước tiên đặt đầu bàn chải nghiêng về phía đường viền nướu, chải xoay vòng nhỏ. Sau đó chải nghiêng mắc cài từ trên xuống, rồi từ dưới lên.
+- **刷头** (shuātóu): đầu bàn chải · **斜对着** (xié duìzhe): hướng nghiêng về
+- **牙龈线** (yáyínxiàn): đường viền nướu · **小圈圈刷**: chải xoay vòng nhỏ
+- **从上往下** (cóng shàng wǎng xià): từ trên xuống · **斜着** (xiézhe): nghiêng
+
+### 这得刷好久啊。
+**Pinyin:** Zhè děi shuā hǎo jiǔ a.
+**Dịch:** Thế này phải chải lâu lắm đấy.
+- **得** (děi): phải · **好久** (hǎo jiǔ): rất lâu
+
+### 大约三分钟。然后用小的牙间刷，从弓丝下面刷托槽之间，像这样。
+**Pinyin:** Dàyuē sān fēnzhōng. Ránhòu yòng xiǎo de yájiānshuā, cóng gōngsī xiàmiàn shuā tuōcáo zhījiān, xiàng zhèyàng.
+**Dịch:** Khoảng ba phút. Sau đó dùng bàn chải kẽ nhỏ, chải giữa các mắc cài từ dưới dây cung, như thế này.
+- **牙间刷** (yájiānshuā): bàn chải kẽ · **像这样**: như thế này
+
+### 可以用这种牙线穿引器，喜欢的话也可以用冲牙器。一天一次就够了。
+**Pinyin:** Kěyǐ yòng zhè zhǒng yáxiàn chuānyǐnqì, xǐhuan de huà yě kěyǐ yòng chōngyáqì. Yì tiān yí cì jiù gòu le.
+**Dịch:** Có thể dùng loại xỏ chỉ này, thích thì cũng có thể dùng máy tăm nước. Một ngày một lần là đủ.
+- **穿引器** (chuānyǐnqì): dụng cụ xỏ chỉ · **冲牙器** (chōngyáqì): máy tăm nước
+- **……的话**: nếu… · **就够了** (gòu): là đủ
+
+### 我怎么知道自己刷对了没有？
+**Pinyin:** Wǒ zěnme zhīdào zìjǐ shuā duì le méiyǒu?
+**Dịch:** Làm sao tôi biết mình chải đúng hay chưa?
+- **V + 对了没有**: làm đúng chưa · **自己** (zìjǐ): bản thân
+
+### 每周用一次这种菌斑显示片。它会把牙菌斑染成粉红色，您就能看到哪里没刷干净。
+**Pinyin:** Měi zhōu yòng yí cì zhè zhǒng jūnbān xiǎnshìpiàn. Tā huì bǎ yájūnbān rǎn chéng fěnhóngsè, nín jiù néng kàn dào nǎlǐ méi shuā gānjìng.
+**Dịch:** Mỗi tuần dùng một lần loại viên nhuộm mảng bám này. Nó sẽ nhuộm mảng bám thành màu hồng, anh/chị sẽ thấy chỗ nào chưa chải sạch.
+- **菌斑显示片** (jūnbān xiǎnshìpiàn): viên nhuộm mảng bám
+- **把 A 染成 B** (rǎn chéng): nhuộm A thành B · **粉红色** (fěnhóngsè): hồng
+- **哪里没刷干净**: chỗ nào chưa chải sạch · **干净** (gānjìng): sạch
+
+### 我打橄榄球，还能打吗？
+**Pinyin:** Wǒ dǎ gǎnlǎnqiú, hái néng dǎ ma?
+**Dịch:** Con chơi bóng bầu dục, còn chơi được không ạ?
+- **橄榄球** (gǎnlǎnqiú): bóng bầu dục · **还能……吗**: còn… được không
+
+### 当然能。但一定要戴护齿。我们给你一个能套在牙套外面的，因为普通的已经戴不进去了。
+**Pinyin:** Dāngrán néng. Dàn yídìng yào dài hùchǐ. Wǒmen gěi nǐ yí ge néng tào zài yátào wàimiàn de, yīnwèi pǔtōng de yǐjīng dài bu jìnqù le.
+**Dịch:** Tất nhiên được. Nhưng nhất định phải đeo máng bảo vệ răng. Cô sẽ đưa con loại đeo được bên ngoài mắc cài, vì loại thường giờ đeo không vừa nữa.
+- **一定要** (yídìng yào): nhất định phải · **护齿** (hùchǐ): máng bảo vệ răng (mouthguard)
+- **套在……外面**: lồng ra ngoài… · **普通** (pǔtōng): thông thường
+- **戴不进去** (dài bu jìnqù): đeo không vào được
+
+### 我还吹小号。
+**Pinyin:** Wǒ hái chuī xiǎohào.
+**Dịch:** Con còn thổi kèn trumpet.
+- **吹** (chuī): thổi · **小号** (xiǎohào): kèn trumpet
+
+### 这个需要适应一段时间。号嘴的压力会把嘴唇压在托槽上。有人会在前面的托槽上贴蜡，也有专门给铜管乐手用的护唇套。大多数人两周左右就恢复正常了。
+**Pinyin:** Zhège xūyào shìyìng yí duàn shíjiān. Hàozuǐ de yālì huì bǎ zuǐchún yā zài tuōcáo shàng. Yǒu rén huì zài qiánmiàn de tuōcáo shàng tiē là, yě yǒu zhuānmén gěi tóngguǎn yuèshǒu yòng de hùchúntào. Dàduōshù rén liǎng zhōu zuǒyòu jiù huīfù zhèngcháng le.
+**Dịch:** Cái này cần làm quen một thời gian. Áp lực của miệng kèn sẽ ép môi vào mắc cài. Có người dán sáp lên mắc cài phía trước, cũng có loại bọc môi chuyên dùng cho người chơi kèn đồng. Đa số khoảng hai tuần là trở lại bình thường.
+- **一段时间** (yí duàn shíjiān): một khoảng thời gian · **号嘴** (hàozuǐ): miệng kèn
+- **压力** (yālì): áp lực · **把 A 压在 B 上** (yā): ép A lên B · **贴蜡** (tiē là): dán sáp
+- **专门** (zhuānmén): chuyên · **铜管乐手** (tóngguǎn yuèshǒu): người chơi kèn đồng · **护唇套**: bọc bảo vệ môi
+- **恢复正常** (huīfù zhèngcháng): trở lại bình thường
+
+### 已经三天了，嚼东西还是疼。
+**Pinyin:** Yǐjīng sān tiān le, jiáo dōngxi háishi téng.
+**Dịch:** Đã ba ngày rồi mà nhai vẫn còn đau.
+- **已经……了**: đã… rồi · **嚼** (jiáo): nhai · **还是** (háishi): vẫn còn
+
+### 换了新弓丝以后这很正常，再过一两天应该会好一些。先吃软的，需要的话吃点止痛药。
+**Pinyin:** Huàn le xīn gōngsī yǐhòu zhè hěn zhèngcháng, zài guò yì liǎng tiān yīnggāi huì hǎo yìxiē. Xiān chī ruǎn de, xūyào de huà chī diǎn zhǐtòngyào.
+**Dịch:** Sau khi thay dây cung mới thì thế là bình thường, thêm một hai ngày nữa chắc sẽ đỡ. Tạm ăn đồ mềm, cần thì uống chút thuốc giảm đau.
+- **换了……以后**: sau khi thay… · **再过 + thời gian**: thêm… nữa
+- **应该会** (yīnggāi huì): chắc là sẽ · **好一些**: đỡ hơn một chút
+
+### 弓丝磨的地方还长了个溃疡。
+**Pinyin:** Gōngsī mó de dìfang hái zhǎng le ge kuìyáng.
+**Dịch:** Chỗ dây cung cọ vào còn bị nổi một vết loét.
+- **磨** (mó): cọ xát · **长了个……** (zhǎng): mọc/nổi lên một… · **溃疡** (kuìyáng): vết loét (口腔溃疡: loét miệng, nhiệt miệng)
+
+### 我看看。嗯，是的。每天用温盐水漱口两次，那个托槽上一直贴着蜡。大约一周会好。如果溃疡变大，或者发烧，就给我们打电话。
+**Pinyin:** Wǒ kànkan. Ńg, shì de. Měitiān yòng wēn yánshuǐ shùkǒu liǎng cì, nàge tuōcáo shàng yìzhí tiēzhe là. Dàyuē yì zhōu huì hǎo. Rúguǒ kuìyáng biàn dà, huòzhě fāshāo, jiù gěi wǒmen dǎ diànhuà.
+**Dịch:** Để tôi xem. Ừ, đúng vậy. Mỗi ngày súc miệng nước muối ấm hai lần, cái mắc cài đó luôn dán sáp. Khoảng một tuần sẽ khỏi. Nếu vết loét to ra hoặc bị sốt thì gọi cho chúng tôi.
+- **温盐水** (wēn yánshuǐ): nước muối ấm · **漱口** (shùkǒu): súc miệng
+- **一直贴着**: luôn dán (着 = trạng thái duy trì)
+- **变大** (biàn dà): to ra · **发烧** (fāshāo): sốt
+
+#### Nên nhớ
+- **如果溃疡变大，或者发烧，就给我们打电话。** — dặn dấu hiệu cần quay lại (red flags).
