@@ -1,6 +1,6 @@
 // Keeps the book readable offline. Online, the newest files are always fetched first.
-const CACHE = "inthechair-20261128213116";
-const CORE = ["./", "index.html", "data.js", "claude-local.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg"];
+const CACHE = "inthechair-20261129021514";
+const CORE = ["./", "index.html", "data.js", "vocab.js", "claude-local.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {

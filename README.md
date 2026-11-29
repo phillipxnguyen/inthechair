@@ -37,7 +37,7 @@ A reference part, "When the patient says…", is planned next.
 - **Workbook:** choose your role (dentist, patient or receptionist). Your lines become ruled blanks, with the translation as a cue in a bilingual edition; say the line, then tap to check.
 - **Toolbar:** where you are (chapter › section › stage), a page slider with a mark at each chapter, the page numbers and how far through the chapter you are; Listen; the edition; Bookmark; and ⋯ for Workbook, page-turn sound and closing the book.
 - **Listen:** the big Listen button reads the open pages aloud, line by line, highlighting each line and turning the page by itself. While it reads, ⏮ and ⏭ go to the previous or next line and the speed button switches between 0.8×, 1× and 1.2×; Pause stops, and Resume carries on from the same line. Each speaker has their own voice when the computer has more than one. Tap a speaker's face or name to hear just that line. Keys: L listen, C contents, B bookmark.
-- **Study notes (Aa):** a panel beside the book (a sheet from the bottom on a phone) that follows the page you are on. **My notes** is a free notes box for each page, saved in your browser and shown again whenever you come back to that page. Below it, the words and phrases on the page that are in the book's key-phrase lists, with their meaning in the edition's language and an example. Click a line on the page to see just its words, with its translation; point at an item to see it marked on the page. Key: N.
+- **Study notes (Aa):** a panel beside the book (a sheet from the bottom on a phone) that follows the page you are on. **My notes** is a free notes box for each page, saved in your browser and shown again whenever you come back to that page. **Vocabulary** lists every Chinese or Korean word in the page's translation, in the order it appears: for Chinese the word, its pinyin coloured by tone and its English meaning; for Korean the dictionary form, its hanja when it has one and its English meaning. Below that, the book's key phrases found on the page. Click a line on the page to see just its words; point at a word to see it marked on the page. Key: N.
 - **Contents and progress:** ☰ opens a panel with every chapter, how much of each you have read, and for the chapter you are in, its sections and stages with page numbers, the one you are on marked. Tap any of them to go there.
 - **Voices:** the same choice as wikiPhidia: novelty voices are skipped, and natural voices come first (in Edge, Microsoft's "Online (Natural)" voices), then Google and Premium voices. A voice that does not start within 3 seconds is replaced by one installed on the computer.
 - **Look words up:** with the mouse you can select text on a page (dragging on text selects it instead of turning the page; turn pages from the margins, the arrows or the keys), so the wikiPhidia browser extension shows a word's meaning and can save it to your Vocabulary.
@@ -55,6 +55,8 @@ A reference part, "When the patient says…", is planned next.
 Changes you make (status, imported chapters, book details) are saved in your own browser. Speech input needs Chrome or Edge.
 
 ## Source
+
+- `vocab.js`: the Chinese and Korean words used in the translations, for the study notes, built by `source/make_vocab.py` from CC-CEDICT (MDBG, CC BY-SA 4.0) and Kengdic (MPL 2.0), with dental terms, names and Korean verb forms added by hand in `source/vocab_extra.tsv`.
 
 - `index.html`: the app.
 - `data.js`: the chapters and translations.

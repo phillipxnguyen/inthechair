@@ -320,6 +320,14 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .notes .nline button{border:0;background:none;color:var(--accent);font:500 12px var(--display);cursor:pointer;padding:0}
 .notes .nmine{width:100%;min-height:88px;resize:vertical;font:14px/1.5 var(--read);padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
 .notes .nmine:focus{outline:2px solid var(--accent);outline-offset:1px}
+.notes .nvoc{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.notes .nv{display:grid;grid-template-columns:minmax(3.2em,auto) minmax(0,1fr);column-gap:10px;padding:7px 6px;border-bottom:1px solid var(--line);cursor:pointer}
+.notes .nv:hover{background:var(--paper)}
+.notes .nv .vw{grid-row:1/span 2;font:600 18px/1.3 var(--cjk);color:var(--ink)}
+.notes .nv .vr{font:500 13px/1.3 var(--read);color:var(--muted)}
+.notes .nv .vm{font:13px/1.4 var(--display);color:var(--ink)}
+.notes .nv .t1{color:#C62828}.notes .nv .t2{color:#B7791F}.notes .nv .t3{color:#2E7D32}.notes .nv .t4{color:#1565C0}.notes .nv .t5{color:var(--muted)}
+.notes .nfoot{font-size:11px;color:var(--muted);margin-top:12px}
 .notes .nw,.notes .ng{padding:8px 10px;border-radius:10px;cursor:pointer;border:1px solid transparent}
 .notes .nw:hover,.notes .ng:hover{border-color:var(--line);background:var(--paper)}
 .notes .nw b{display:block;font:600 14px var(--read);color:#3D4E9A}
@@ -1382,7 +1390,8 @@ const Book = (() => {
     clearMarks(); if (!re) return;
     const g = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
     (notesLine && notesLine.isConnected ? [notesLine] : pageLines()).forEach(el => {
-      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest(".tr,.trw,.hint,.who") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+      const box = el.closest(".dlg") || el;
+      const walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest(".hint,.who,.avt") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
       const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
       nodes.forEach(n => { const tx = n.nodeValue; g.lastIndex = 0; let m, last = 0, frag = null;
         while ((m = g.exec(tx)) && m[0]){ frag = frag || document.createDocumentFragment(); frag.append(tx.slice(last, m.index)); const mk = document.createElement("mark"); mk.className = "nmk"; mk.textContent = m[0]; frag.append(mk); last = m.index + m[0].length; }
@@ -1390,6 +1399,24 @@ const Book = (() => {
     });
   }
   let notesHits = [];
+  const TONEC = [["āēīōūǖĀĒĪŌŪǕ", 1], ["áéíóúǘÁÉÍÓÚǗ", 2], ["ǎěǐǒǔǚǍĚǏǑǓǙ", 3], ["àèìòùǜÀÈÌÒÙǛ", 4]];
+  const toneOf = syl => { for (const [set, t] of TONEC) for (const ch of syl) if (set.includes(ch)) return t; return 5; };
+  const pyHTML = p => p.split(/\s+/).map(x => `<span class="t${toneOf(x)}">${esc(x)}</span>`).join(" ");
+  function vocabOf(text, lang){
+    const V = window.CHAIRSIDE_VOCAB; if (!V || !V[lang]) return [];
+    const out = [], seen = new Set();
+    if (lang === "zh"){
+      const D = V.zh; let i = 0; const t = text;
+      while (i < t.length){ let hit = ""; for (let L = Math.min(7, t.length - i); L > 0; L--){ const w = t.substr(i, L); if (D[w]){ hit = w; break; } }
+        if (hit){ if (/[一-鿿]/.test(hit) && !seen.has(hit)){ seen.add(hit); out.push({ w: hit, r: D[hit][0], m: D[hit][1] }); } i += hit.length; } else i++; }
+    } else {
+      (text.match(/[가-힣]+/g) || []).forEach(tok => { const lem = V.ko_forms[tok] || (V.ko[tok] ? tok : ""); if (!lem || seen.has(lem) || !V.ko[lem]) return; seen.add(lem); out.push({ w: lem, r: V.ko[lem][0], m: V.ko[lem][1], form: tok }); });
+    }
+    return out;
+  }
+  function trTextOf(els, ed){
+    return els.map(el => { if (ed.mode === "tr") return el.textContent; const box = el.closest(".dlg") || el; return [...box.querySelectorAll(".tr")].map(x => x.textContent).join(" "); }).join("\n");
+  }
   const myNotes = () => { try { return JSON.parse(localStorage.getItem("chairside.mynotes") || "{}"); } catch(e){ return {}; } };
   const noteKey = () => { const f = single ? [pages[cur]] : [pages[cur], pages[cur + 1]]; for (const pg of f){ if (pg && pg.anchors && pg.anchors.length) return pg.anchors[0]; } return ""; };
   let noteT = null;
@@ -1406,13 +1433,18 @@ const Book = (() => {
     let h = `<div class="nh"><b>Study notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-nx aria-label="Close">×</button></div>`;
     if (line){ const trEl = line.querySelector(".tr") || (line.closest(".dlg") && line.closest(".dlg").querySelector(".tr")); const who = line.closest(".dlg") ? line.closest(".dlg").querySelector(".who") : null;
       h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`; }
-    else h += `<p class="nhint">Click a line on the page to see just its words. Point at an item to see it on the page.</p>`;
-    h += `<h4>Words and phrases <i>${A.words.length}</i></h4>`;
+    else h += `<p class="nhint">Click a line on the page to see just its words. Point at a word to see it on the page.</p>`;
+    const vl = ed.lang === "zh" || ed.lang === "ko" ? vocabOf(trTextOf(line ? [line] : pageLines(), ed), ed.lang) : [];
+    if (vl.length){
+      h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${vl.length}</i></h4><div class="nvoc" lang="${esc(ed.lang)}">` + vl.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); return `<div class="nv" data-hit="${notesHits.length - 1}"><span class="vw">${esc(v.w)}</span><span class="vr">${ed.lang === "zh" ? pyHTML(v.r) : esc(v.r.trim())}</span><span class="vm">${esc(v.m)}</span></div>`; }).join("") + `</div>`;
+    }
+    h += `<h4>Key phrases <i>${A.words.length}</i></h4>`;
     if (A.words.length) h += A.words.map(w => { notesHits.push(w.re); return `<div class="nw" data-hit="${notesHits.length - 1}"><b>${esc(w.g.term)}</b>${w.g.mean ? `<span class="nm" lang="${esc(ed.lang)}">${esc(w.g.mean)}</span>` : ""}<i>${esc(w.g.ex)}</i></div>`; }).join("");
     else h += `<p class="nnone">No key phrases on this ${line ? "line" : "page"}.</p>`;
     if (!ed.lang && A.words.length) h += `<p class="nnone">Choose English · 中文 or English · 한국어 below the book to see meanings.</p>`;
     const nk = noteKey(); const mine = nk ? (myNotes()[nk] || "") : "";
     h = h.replace(`<h4>Words and phrases`, `<h4>My notes</h4><textarea class="nmine" data-nk="${esc(nk)}" placeholder="Write anything about this page: words to remember, questions, how you would say it…" aria-label="My notes for this page">${esc(mine)}</textarea><h4>Words and phrases`);
+    if (vl.length) h += `<p class="nfoot">${ed.lang === "zh" ? "Chinese words: CC-CEDICT (MDBG), CC BY-SA 4.0." : "Korean words: Kengdic, MPL 2.0."} Dental terms added for this book.</p>`;
     ne.innerHTML = h;
   }
   function focusLine(el){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = el; el.classList.add("nfocus"); if (!docked && !notesSheet){ notesSheet = true; layout(); } renderNotes(); }

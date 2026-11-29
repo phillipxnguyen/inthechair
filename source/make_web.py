@@ -20,8 +20,10 @@ tmp = tempfile.mkdtemp()
 subprocess.run([sys.executable, "-I", os.path.join(HERE, "build.py"), data_dir, os.path.join(tmp, "out")], check=True)
 app = os.path.join(tmp, "out", "app")
 
-# 2. Clear the site folder, keeping git history
+# 2. Clear the site folder, keeping git history (and vocab.js, which make_vocab.py builds)
 os.makedirs(site, exist_ok=True)
+vocab = os.path.join(site, "vocab.js")
+vocab_text = open(vocab, encoding="utf-8").read() if os.path.exists(vocab) else None
 for name in os.listdir(site):
     if name == ".git":
         continue
@@ -48,6 +50,8 @@ html = html[:cut] + sw + html[cut:]
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(html)
 for f in ("data.js", "claude-local.js"):
     shutil.copy(os.path.join(app, f), os.path.join(site, f))
+if vocab_text is not None:
+    open(vocab, "w", encoding="utf-8").write(vocab_text)
 
 # 4. Icons, manifest, offline worker
 icons = os.path.join(site, "icons")
@@ -73,7 +77,7 @@ manifest = {
 json.dump(manifest, open(os.path.join(site, "manifest.webmanifest"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 open(os.path.join(site, "sw.js"), "w", encoding="utf-8").write(f"""// Keeps the book readable offline. Online, the newest files are always fetched first.
 const CACHE = "inthechair-{version}";
-const CORE = ["./", "index.html", "data.js", "claude-local.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg"];
+const CORE = ["./", "index.html", "data.js", "vocab.js", "claude-local.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg"];
 self.addEventListener("install", e => {{ e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); }});
 self.addEventListener("activate", e => {{ e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); }});
 self.addEventListener("fetch", e => {{

@@ -1,0 +1,297 @@
+# Hand-written additions to the dictionaries, used first. Columns: lang, word, reading (pinyin or hanja), meaning.
+# "kof" lines map a written Korean form to its dictionary word: kof, form, word.
+zh	托槽	tuō cáo	bracket (orthodontics)
+zh	弓丝	gōng sī	archwire (orthodontics)
+zh	扩弓器	kuò gōng qì	expander (orthodontic appliance that widens the upper jaw)
+zh	分牙圈	fēn yá quān	separator, spacer (rubber ring placed between back teeth)
+zh	带环	dài huán	orthodontic band (metal ring around a back tooth)
+zh	结扎圈	jié zā quān	elastic tie, coloured module around a bracket
+zh	链状圈	liàn zhuàng quān	power chain (joined elastic rings that close gaps)
+zh	橡皮筋	xiàng pí jīn	rubber band; (orthodontics) elastics
+zh	咬胶	yǎo jiāo	chewie (foam roll for seating aligners)
+zh	片切	piàn qiē	interproximal reduction, IPR (slight reshaping between teeth)
+zh	邻面去釉	lín miàn qù yòu	interproximal reduction, IPR
+zh	附件	fù jiàn	attachment (tooth-coloured bump for aligners); appendix, accessory
+zh	覆盖	fù gài	overjet (how far the top front teeth sit in front); to cover
+zh	覆合	fù hé	overbite (vertical overlap of the front teeth)
+zh	反咬合	fǎn yǎo hé	crossbite
+zh	开咬合	kāi yǎo hé	open bite
+zh	咬合	yǎo hé	bite, occlusion
+zh	正颌手术	zhèng hé shǒu shù	jaw surgery, orthognathic surgery
+zh	头颅侧位片	tóu lú cè wèi piàn	cephalometric (side-view) X-ray
+zh	全景片	quán jǐng piàn	panoramic X-ray
+zh	牙根吸收	yá gēn xī shōu	root resorption
+zh	脱矿	tuō kuàng	decalcification (white marks on the teeth)
+zh	冲牙器	chōng yá qì	water flosser
+zh	牙间刷	yá jiān shuā	interdental brush
+zh	牙线穿引器	yá xiàn chuān yǐn qì	floss threader
+zh	菌斑显示片	jūn bān xiǎn shì piàn	disclosing tablet
+zh	正畸蜡	zhèng jī là	orthodontic wax
+zh	护齿	hù chǐ	mouthguard
+zh	隐形牙套	yǐn xíng yá tào	clear aligners
+zh	保持器	bǎo chí qì	retainer (orthodontics)
+zh	精调	jīng tiáo	refinement (extra aligners to finish treatment)
+zh	开口器	kāi kǒu qì	lip or cheek retractor; mouth prop
+zh	口内扫描	kǒu nèi sǎo miáo	intraoral scan
+zh	印模	yìn mó	(dental) impression
+zh	根管	gēn guǎn	root canal
+zh	根管治疗	gēn guǎn zhì liáo	root canal treatment
+zh	牙周	yá zhōu	periodontal (around the teeth)
+zh	牙周袋	yá zhōu dài	periodontal pocket, gum pocket
+zh	牙周病	yá zhōu bìng	gum disease, periodontal disease
+zh	龋坏	qǔ huài	tooth decay, caries
+zh	龋齿	qǔ chǐ	tooth decay, a decayed tooth
+zh	窝沟	wō gōu	pits and fissures (grooves on the biting surface)
+zh	窝沟封闭	wō gōu fēng bì	fissure sealant
+zh	阻生	zǔ shēng	impacted (of a tooth)
+zh	阻生齿	zǔ shēng chǐ	impacted tooth
+zh	刮治	guā zhì	scaling (deep cleaning below the gum)
+zh	洗牙	xǐ yá	to have one's teeth cleaned; dental cleaning
+zh	牙龈	yá yín	gums
+zh	牙髓	yá suǐ	pulp (the nerve inside the tooth)
+zh	牙冠	yá guān	crown (of a tooth); dental crown
+zh	乳牙	rǔ yá	baby tooth, primary tooth
+zh	恒牙	héng yá	permanent tooth, adult tooth
+zh	磨牙	mó yá	molar; to grind one's teeth
+zh	拔牙	bá yá	to extract a tooth
+zh	补牙	bǔ yá	to fill a tooth; filling
+zh	麻药	má yào	anaesthetic
+zh	打麻药	dǎ má yào	to give an anaesthetic injection
+zh	知情同意书	zhī qíng tóng yì shū	consent form
+zh	知情同意	zhī qíng tóng yì	informed consent
+zh	复诊	fù zhěn	follow-up visit, return visit
+zh	面诊	miàn zhěn	in-person consultation
+zh	转诊信	zhuǎn zhěn xìn	referral letter
+zh	帕特尔	Pà tè ěr	Patel (name)
+zh	艾莎	Ài shā	Aisha (name)
+zh	阿宝	Ā Bǎo	Bao (name)
+zh	志浩	Zhì hào	Ji-ho (name)
+zh	艾米莉	Ài mǐ lì	Emily (name)
+zh	卢卡斯	Lú kǎ sī	Lucas (name)
+zh	苏菲	Sū fēi	Sophie (name)
+zh	莉莉	Lì lì	Lily (name)
+zh	花子	Huā zǐ	Hana (name)
+zh	杰克	Jié kè	Jake (name)
+zh	小本	Xiǎo Běn	Ben (name)
+zh	阿梅	Ā Méi	Mai (name)
+zh	金医生	Jīn yī shēng	Dr. Kim
+zh	陈医生	Chén yī shēng	Dr. Chen
+ko	교정	矯正	orthodontic treatment; correction, straightening
+ko	브라켓	 	bracket (orthodontics)
+ko	와이어	 	wire; (orthodontics) archwire
+ko	왁스	 	(orthodontic) wax
+ko	어시스턴트	 	assistant
+ko	발치	拔齒	tooth extraction
+ko	양치	養齒	brushing one's teeth
+ko	항생제	抗生劑	antibiotic
+ko	림프절	-節	lymph node
+ko	혈당	血糖	blood sugar
+ko	유지	維持	keeping, maintenance; (orthodontics) retention
+ko	장치	裝置	device, appliance
+ko	확장	擴張	expansion, widening
+ko	교합	咬合	bite, occlusion
+ko	총생	叢生	crowding (of teeth)
+ko	반대교합	反對咬合	crossbite
+ko	개방교합	開放咬合	open bite
+ko	수평피개	水平被蓋	overjet
+ko	수직피개	垂直被蓋	overbite
+ko	정중선	正中線	midline
+ko	치근	齒根	root (of a tooth)
+ko	흡수	吸收	absorption; (dentistry) resorption
+ko	탈회	脫灰	decalcification
+ko	치태	齒苔	plaque
+ko	치석	齒石	tartar, calculus
+ko	잇몸	 	gums
+ko	신경	神經	nerve; (dentistry) pulp
+ko	신경치료	神經治療	root canal treatment
+ko	충치	蟲齒	tooth decay, a decayed tooth
+ko	사랑니	 	wisdom tooth
+ko	유치	乳齒	baby tooth, primary tooth
+ko	영구치	永久齒	permanent tooth, adult tooth
+ko	어금니	 	molar, back tooth
+ko	앞니	 	front tooth
+ko	마취	痲醉	anaesthesia
+ko	세퍼레이터	 	separator, spacer (orthodontics)
+ko	어태치먼트	 	attachment (bump on a tooth for aligners)
+ko	츄이	 	chewie (foam roll for seating aligners)
+ko	파노라마	 	panoramic (X-ray)
+ko	엑스레이	 	X-ray
+ko	스캔	 	scan
+ko	스캐너	 	scanner
+ko	구강	口腔	mouth, oral cavity
+ko	견적	見積	estimate, quote
+ko	의뢰서	依賴書	referral letter
+ko	동의서	同意書	consent form
+ko	내원	來院	visiting the clinic
+ko	검진	檢診	check-up
+ko	진통제	鎭痛劑	painkiller
+ko	구내염	口內炎	mouth ulcer
+ko	마우스가드	 	mouthguard
+ko	실장	室長	practice manager, office manager
+ko	원장	院長	clinic director (often used for the dentist)
+ko	루카스	 	Lucas (name)
+ko	에밀리	 	Emily (name)
+ko	첸	 	Chen (name)
+ko	톰	 	Tom (name)
+ko	벤	 	Ben (name)
+ko	응우옌	 	Nguyen (name)
+ko	아이샤	 	Aisha (name)
+ko	소피	 	Sophie (name)
+ko	릴리	 	Lily (name)
+ko	하나	 	Hana (name); one
+ko	제이크	 	Jake (name)
+ko	되다	 	to become; to be possible, to work
+ko	하다	 	to do
+ko	보다	 	to see, to look; to try (doing)
+ko	아프다	 	to hurt, to be painful; to be sick
+ko	드시다	 	to eat, to drink (honorific)
+ko	드리다	 	to give (humble); to do for someone (humble)
+ko	계시다	 	to be, to stay (honorific)
+ko	주다	 	to give; to do for someone
+ko	생기다	 	to appear, to develop, to happen
+ko	크다	 	to be big
+ko	차다	 	to be cold
+ko	흔하다	 	to be common
+ko	딱딱하다	 	to be hard
+ko	어렵다	 	to be difficult
+ko	부러지다	 	to break (a tooth, a bone)
+ko	붓다	 	to swell
+ko	빼다	 	to take out, to remove
+ko	끼다	 	to put on, to wear (an appliance)
+ko	빠지다	 	to come out, to fall out
+ko	쓰다	 	to use; to write; to wear
+ko	멈추다	 	to stop
+ko	권하다	勸-	to recommend
+ko	누르다	 	to press
+ko	끈적하다	 	to be sticky
+ko	무섭다	 	to be scary, to be afraid
+ko	다치다	 	to get hurt
+ko	빠르다	 	to be fast
+ko	만들다	 	to make
+ko	헹구다	 	to rinse
+ko	바르다	 	to apply, to put on
+ko	만지다	 	to touch
+ko	느껴지다	 	to be felt, to feel
+ko	끝나다	 	to end, to finish
+ko	다르다	 	to be different
+ko	그것	 	that, it
+ko	것	 	thing, the fact that
+ko	어떻다	 	to be how, what … like
+ko	여쭈다	 	to ask (humble)
+ko	뵙다	 	to see, to meet (humble)
+ko	아니다	 	not to be
+ko	못하다	 	cannot, to be unable
+ko	변하다	變-	to change
+ko	인하다	因-	to be caused by
+ko	드러나다	 	to be exposed, to show
+ko	알다	 	to know
+ko	살다	 	to live
+ko	듣다	 	to hear, to listen
+ko	걷다	 	to walk
+ko	돕다	 	to help
+ko	고르다	 	to choose
+kof	돼요	되다
+kof	돼	되다
+kof	될	되다
+kof	된	되다
+kof	될까요	되다
+kof	됩니다	되다
+kof	됐어요	되다
+kof	할	하다
+kof	할게요	하다
+kof	합니다	하다
+kof	할래	하다
+kof	해요	하다
+kof	했어요	하다
+kof	해	하다
+kof	볼게요	보다
+kof	봤어요	보다
+kof	볼래	보다
+kof	봐요	보다
+kof	아파요	아프다
+kof	아픈	아프다
+kof	아플	아프다
+kof	아파서	아프다
+kof	아파	아프다
+kof	드세요	드시다
+kof	드시는	드시다
+kof	드시고	드시다
+kof	드시면	드시다
+kof	드려요	드리다
+kof	드릴게요	드리다
+kof	드립니다	드리다
+kof	계세요	계시다
+kof	줘요	주다
+kof	줬어요	주다
+kof	줘	주다
+kof	생길	생기다
+kof	생긴	생기다
+kof	생겨요	생기다
+kof	생겼어요	생기다
+kof	생겨서	생기다
+kof	큰	크다
+kof	커요	크다
+kof	찬	차다
+kof	흔한	흔하다
+kof	흔해요	흔하다
+kof	딱딱한	딱딱하다
+kof	어려운	어렵다
+kof	어려워요	어렵다
+kof	부러진	부러지다
+kof	부었어요	붓다
+kof	부어	붓다
+kof	빼	빼다
+kof	뺀	빼다
+kof	뺄	빼다
+kof	껴요	끼다
+kof	껴야	끼다
+kof	낀	끼다
+kof	빠진	빠지다
+kof	빠졌어요	빠지다
+kof	빠져서	빠지다
+kof	써	쓰다
+kof	쓸	쓰다
+kof	멈출게요	멈추다
+kof	권해	권하다
+kof	권해요	권하다
+kof	눌러	누르다
+kof	끈적한	끈적하다
+kof	무서워요	무섭다
+kof	다친	다치다
+kof	빠른	빠르다
+kof	만드는	만들다
+kof	헹구지	헹구다
+kof	발라	바르다
+kof	만져	만지다
+kof	느껴져요	느껴지다
+kof	느껴질	느껴지다
+kof	끝났어요	끝나다
+kof	다른	다르다
+kof	그게	그것
+kof	그건	그것
+kof	그걸	그것
+kof	그걸로	그것
+kof	걸	것
+kof	거죠	것
+kof	거라고	것
+kof	거라	것
+kof	건데	것
+kof	건가요	것
+kof	어떠세요	어떻다
+kof	어떠셨어요	어떻다
+kof	어떨까요	어떻다
+kof	여쭤볼게요	여쭈다
+kof	뵐게요	뵙다
+kof	아닌	아니다
+kof	못한	못하다
+kof	못할	못하다
+kof	변할	변하다
+kof	인한	인하다
+kof	드러난	드러나다
+kof	알아요	알다
+kof	아세요	알다
+kof	사세요	살다
+kof	들어요	듣다
+kof	도와	돕다
+kof	도와드릴게요	돕다
+kof	골라	고르다
