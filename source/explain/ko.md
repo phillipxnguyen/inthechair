@@ -406,3 +406,307 @@
 ### 40분 정도요. 계획 설명은 보통 1~2주 뒤에 해요.
 **Dịch:** Khoảng 40 phút. Buổi giải thích kế hoạch thường 1–2 tuần sau.
 - **N 뒤에**: sau N
+
+## Chương Chỉnh nha · C. Ngày lấy hồ sơ
+
+### 안녕하세요, 오늘 자료를 채득할 소피예요. 먼저 얼굴이랑 치아 사진을 찍을게요. 똑바로 앉아서 벽에 있는 점을 봐 주세요.
+**Dịch:** Xin chào, tôi là Sophie, hôm nay tôi sẽ lấy hồ sơ. Trước tiên tôi chụp ảnh mặt và răng. Anh/chị ngồi thẳng rồi nhìn vào điểm trên tường giúp tôi.
+- **-(으)ㄹ + N**: N sẽ làm… — 자료를 채득할 소피 → Sophie (người) sẽ lấy hồ sơ
+- **똑바로**: thẳng · **벽**: tường · **점** (點, điểm) · **-아/어 주세요**: xin hãy… giúp
+
+### 여권 사진처럼요?
+**Dịch:** Giống ảnh hộ chiếu à?
+- **여권** (旅券, lữ khoán): hộ chiếu · **N처럼**: giống như N
+
+### 맞아요. 이건 웃지 마세요. …… 이제 자연스럽게 활짝 웃어 주세요. …… 좋아요. 이제 입술을 젖혀서 치아를 찍을 수 있게 이 플라스틱 개구기를 넣을게요.
+**Dịch:** Đúng rồi. Tấm này đừng cười. … Giờ cười thật tươi tự nhiên. … Tốt lắm. Giờ tôi đặt cái banh miệng bằng nhựa này để kéo môi ra cho chụp được răng.
+- **자연스럽다** (自然, tự nhiên) · **활짝**: (cười) tươi rói
+- **젖히다**: lật ra, kéo ra · **-(으)ㄹ 수 있게**: để có thể…
+- **개구기** (開口器, khai khẩu khí): banh miệng · **넣다**: đặt vào
+
+### 좀 무서워 보이네요.
+**Dịch:** Trông hơi đáng sợ nhỉ.
+- **무섭다**: đáng sợ · **-아/어 보이다**: trông có vẻ
+
+### 보기보다는 괜찮아요. 입술이 조금 당길 수 있어요. 불편하면 말씀하세요. 바로 빼 드릴게요.
+**Dịch:** Không đến mức như nhìn đâu. Môi có thể hơi bị căng. Khó chịu thì nói nhé, tôi sẽ lấy ra ngay.
+- **보기보다**: so với vẻ ngoài · **당기다**: căng, kéo · **바로**: ngay · **빼다**: rút ra
+
+#### Nên nhớ
+- **불편하면 말씀하세요. 바로 빼 드릴게요.** — câu trấn an cho mọi thao tác trong miệng.
+
+### 어금니로 물어 주세요. …… 이제 작은 거울로 씹는 면을 찍을게요. 크게 벌리세요. …… 사진은 다 끝났어요.
+**Dịch:** Cắn bằng răng hàm giúp tôi. … Giờ tôi chụp mặt nhai bằng gương nhỏ. Há to. … Ảnh xong hết rồi.
+- **씹는 면** (面): mặt nhai · **끝나다**: kết thúc
+
+### 다음은 3D 스캔이에요. 이 작은 스캐너가 사진을 수천 장 찍어서 화면에 치아 모형을 만들어요. 끈적한 본뜨기 재료는 필요 없어요.
+**Dịch:** Tiếp theo là scan 3D. Máy scan nhỏ này chụp hàng nghìn tấm ảnh rồi tạo mô hình răng trên màn hình. Không cần chất lấy dấu dính dính.
+- **수천** (數千, số thiên): hàng nghìn · **화면** (畫面, họa diện): màn hình
+- **끈적하다**: dính nhớp · **본뜨기**: lấy dấu · **재료** (材料, tài liệu): vật liệu
+
+### 좀 걱정돼요. 제가 헛구역질을 잘 하거든요.
+**Dịch:** Tôi hơi lo. Tôi rất dễ buồn nôn.
+- **걱정되다**: lo · **헛구역질** (-嘔逆-): nôn khan · **잘 하다**: hay bị (ở đây = dễ)
+- **-거든요**: vì… mà (giải thích)
+
+### 말씀해 주셔서 감사해요. 스캐너가 작고, 적응하실 수 있게 앞니부터 시작할게요. 코로 천천히 숨 쉬세요. 쉬고 싶으면 손을 드세요. 바로 멈출게요.
+**Dịch:** Cảm ơn anh/chị đã cho biết. Máy scan nhỏ thôi, tôi bắt đầu từ răng cửa để anh/chị quen dần. Thở chậm bằng mũi. Muốn nghỉ thì giơ tay, tôi sẽ dừng ngay.
+- **적응** (適應, thích ứng): quen · **N부터**: từ N · **숨 쉬다**: thở
+- **손을 들다**: giơ tay · **멈추다**: dừng
+
+#### Nên nhớ
+- **쉬고 싶으면 손을 드세요. 바로 멈출게요.** — tín hiệu dừng chuẩn.
+
+### 죄송할 것 없어요, 정말 흔한 일이에요. 잠깐 쉬었다 해요. 제가 어금니를 스캔하는 동안 발가락을 꼼지락거려 보세요. 좀 우스워 보여도 몸의 주의를 돌리는 데 도움이 돼요.
+**Dịch:** Không có gì phải xin lỗi, chuyện rất thường gặp. Mình nghỉ một chút rồi làm tiếp. Trong lúc tôi scan răng hàm, anh/chị thử ngọ nguậy ngón chân xem. Trông hơi buồn cười nhưng giúp cơ thể phân tán sự chú ý.
+- **-(으)ㄹ 것 없다**: không cần phải… · **흔하다**: thường gặp
+- **-았/었다 하다**: … một lúc rồi làm (tiếp) · **발가락**: ngón chân · **꼼지락거리다**: ngọ nguậy
+- **우습다**: buồn cười · **주의를 돌리다** (注意): đánh lạc sự chú ý
+
+### 좋아요, 아래는 끝났어요. 보세요, 화면에 치아가 3D로 나와요.
+**Dịch:** Tốt, hàm dưới xong rồi. Nhìn này, răng hiện lên dạng 3D trên màn hình.
+- **나오다**: hiện ra
+
+### 이제 김 원장님이 엑스레이 두 장을 요청하셨어요. 한 장은 치아와 턱 전체가 보이는 거고, 다른 한 장은 머리 옆모습이에요. 위턱과 아래턱의 관계를 보여 줘요.
+**Dịch:** Bây giờ bác sĩ Kim yêu cầu hai phim X-quang. Một phim thấy toàn bộ răng và hàm, phim kia là đầu nhìn nghiêng. Nó cho thấy tương quan giữa hàm trên và hàm dưới.
+- **요청** (要請, yêu thỉnh): yêu cầu · **전체** (全體, toàn thể): toàn bộ
+- **옆모습**: dáng nhìn nghiêng · **관계** (關係, quan hệ)
+- Thuật ngữ: **파노라마** (phim toàn cảnh), **두부 측면 방사선 사진** (頭部側面, phim sọ nghiêng)
+
+### 엑스레이 안전한가요?
+**Dịch:** Chụp X-quang có an toàn không ạ?
+- **안전** (安全, an toàn)
+
+### 이 두 장은 방사선량이 낮고, 원장님은 치료 계획에 도움이 되는 엑스레이만 요청하세요. 저희도 선명하게 나오는 가장 낮은 설정을 써요. 혹시 임신 가능성이 있으세요?
+**Dịch:** Hai phim này liều tia thấp, và bác sĩ chỉ yêu cầu phim có ích cho kế hoạch điều trị. Chúng tôi cũng dùng mức cài đặt thấp nhất mà vẫn rõ. Xin hỏi, chị có khả năng đang mang thai không?
+- **방사선량** (放射線量, phóng xạ tuyến lượng): liều bức xạ · **선명하다** (鮮明, tiên minh): rõ nét
+- **가장**: nhất · **설정** (設定, thiết định): cài đặt
+- **혹시** (或是, hoặc thị): liệu có, xin hỏi · **임신** (妊娠, nhâm thần): mang thai · **가능성** (可能性)
+
+#### Nên nhớ
+- **혹시 임신 가능성이 있으세요?** — câu hỏi bắt buộc trước khi chụp X-quang.
+
+### 감사합니다. 가임기 분들께는 모두 여쭤봐요. 귀걸이랑 목걸이 좀 빼 주시겠어요? 금속이 사진에 나와서요.
+**Dịch:** Cảm ơn. Với người trong độ tuổi sinh sản chúng tôi đều hỏi. Chị tháo bông tai và dây chuyền giúp tôi được không? Vì kim loại sẽ hiện lên phim.
+- **가임기** (可姙期, khả nhâm kỳ): độ tuổi có thể mang thai · **N께는**: với N (kính ngữ của 에게는)
+- **귀걸이**: bông tai · **목걸이**: dây chuyền · **-아/어 주시겠어요?**: … giúp được không ạ?
+
+### 머리핀도요?
+**Dịch:** Cả kẹp tóc nữa ạ?
+
+### 금속이면 빼 주세요. 이제 앞으로 한 걸음 나와서 이 작은 막대를 살짝 물어 주세요. 기계가 돌아가는 동안 움직이지 마세요. 15초 정도예요.
+**Dịch:** Nếu là kim loại thì tháo ra giúp tôi. Giờ bước lên trước một bước, cắn nhẹ que nhỏ này. Trong lúc máy quay xin đừng cử động. Khoảng 15 giây thôi.
+- **한 걸음**: một bước · **막대**: que · **기계** (機械, cơ giới): máy · **돌아가다**: quay
+- **움직이지 마세요**: đừng cử động · **초** (秒): giây
+
+### 안녕, 릴리. 오늘은 네 이를 사진으로 찍을 거야. 먼저 카메라 볼래?
+**Dịch:** Chào Lily. Hôm nay mình sẽ chụp ảnh răng con. Con muốn xem máy ảnh trước không?
+- **네** (= 너의): của con (thân mật) · **-(으)ㄹ래?**: muốn… không?
+
+### 하나도 안 아파. 그냥 카메라야. 그리고 이건 이를 입체 사진으로 찍어 주는 마법 지팡이야. 텔레비전으로 볼 수 있어.
+**Dịch:** Không đau tí nào. Chỉ là máy ảnh thôi. Còn đây là cây đũa thần chụp ảnh nổi cho răng con. Con xem được trên TV đấy.
+- **그냥**: chỉ là · **입체** (立體, lập thể): 3D, nổi · **마법 지팡이** (魔法): đũa thần
+
+### 제 이를 텔레비전에서 볼 수 있어요?
+**Dịch:** Con xem được răng con trên TV ạ?
+- **제** (= 저의): của con/của tôi (khiêm nhường)
+
+### 그럼! 화면에서 이가 무슨 색이었으면 좋겠는지도 말해 줘.
+**Dịch:** Tất nhiên! Con cũng nói cô biết con muốn răng trên màn hình màu gì nhé.
+- **그럼!**: tất nhiên! · **-았/었으면 좋겠다**: mong là… · **-는지도**: cả việc… nữa
+
+### 이 아이도 엑스레이를 찍어야 하나요?
+**Dịch:** Cháu cũng phải chụp X-quang à?
+
+### 원장님이 잇몸 아래에서 자라고 있는 이까지 모든 치아가 보이는 사진 한 장을 요청하셨어요. 영구치가 다 있는지, 제대로 된 방향으로 나오고 있는지 확인하시려는 거예요.
+**Dịch:** Bác sĩ yêu cầu một phim thấy tất cả răng, kể cả răng đang mọc dưới nướu. Bác sĩ muốn kiểm tra xem răng vĩnh viễn có đủ không và có mọc đúng hướng không.
+- **N까지**: kể cả N · **영구치** (永久齒, vĩnh cửu xỉ): răng vĩnh viễn
+- **제대로 된**: đúng đắn · **방향** (方向, phương hướng) · **확인** (確認, xác nhận)
+- **-(으)려는 거예요**: là định… / là để…
+
+## Chương Chỉnh nha · D. Trình bày kế hoạch điều trị
+
+### 다시 와 주셔서 감사합니다. 자료를 다 검토했으니 찾은 것을 차근차근 설명드릴게요. 화면에 보이는 게 환자분 치아예요.
+**Dịch:** Cảm ơn anh/chị đã quay lại. Tôi đã xem hết hồ sơ, giờ tôi giải thích từng bước những gì tìm thấy. Cái trên màn hình là răng của anh/chị.
+- **-았/었으니**: vì đã… · **차근차근**: từ từ từng bước (walk you through)
+- **환자분** (患者, hoạn giả): bệnh nhân (kính ngữ, dùng để gọi trực tiếp)
+
+#### Nên nhớ
+- **찾은 것을 차근차근 설명드릴게요.** — mở đầu buổi trình bày kế hoạch.
+
+### 3D로 보니까 더 심해 보이네요.
+**Dịch:** Xem bằng 3D thấy còn nặng hơn nhỉ.
+- **-(으)니까**: khi… thì (phát hiện) · **심해 보이다**: trông nặng
+
+### 다들 그렇게 말씀하세요. 세 가지예요. 첫째, 아래 치아 총생이 4밀리미터 정도 있어요. 둘째, 위 앞니가 앞으로 나와 있어요. 수평피개가 5밀리미터예요. 셋째, 정중선이 안 맞아요. 위 치아 중심이 아래보다 오른쪽으로 2밀리미터 가 있어요.
+**Dịch:** Ai cũng nói vậy. Có ba điểm. Thứ nhất, răng dưới chen chúc khoảng 4 mm. Thứ hai, răng cửa trên chìa ra trước, độ cắn chìa 5 mm. Thứ ba, đường giữa không khớp: tâm răng trên lệch sang phải 2 mm so với răng dưới.
+- **다들**: mọi người · **첫째/둘째/셋째**: thứ nhất/hai/ba
+- **정중선** (正中線, chính trung tuyến): đường giữa · **중심** (中心, trung tâm)
+- **-(으)로 가 있다**: lệch về…
+
+### 턱은 괜찮은가요? 엑스레이 얘기를 하셨잖아요.
+**Dịch:** Hàm thì ổn chứ? Bác sĩ có nhắc đến X-quang mà.
+- **얘기** (= 이야기): chuyện · **-잖아요**: … mà (nhắc điều cả hai đều biết)
+
+### 네, 턱 크기도 정상이고 위치도 좋아요. 좋은 소식이에요. 치아만 움직여서 다 교정할 수 있다는 뜻이거든요. 양악 수술은 필요 없어요.
+**Dịch:** Vâng, kích thước hàm bình thường, vị trí cũng tốt. Đó là tin tốt. Nghĩa là chỉ cần di chuyển răng là chỉnh được hết. Không cần phẫu thuật hai hàm.
+- **정상** (正常, chính thường) · **위치** (位置, vị trí) · **소식** (消息, tiêu tức): tin
+- **-다는 뜻이다**: có nghĩa là · **양악 수술** (兩顎手術, lưỡng ngạc thủ thuật): phẫu thuật hai hàm
+
+### 그럼 브라켓이에요, 투명한 거예요?
+**Dịch:** Vậy là mắc cài hay loại trong suốt?
+
+### 환자분 치아는 둘 다 잘 될 거예요. 비교해 드릴게요. 고정식 브라켓은 치아에 붙어 있어서 늘 작동하니까 따로 신경 쓸 게 없어요. 대신 눈에 보이고, 피해야 할 음식이 있고, 더 꼼꼼히 닦아야 해요.
+**Dịch:** Với răng của anh/chị thì cả hai đều tốt. Tôi so sánh cho anh/chị. Mắc cài cố định gắn trên răng nên lúc nào cũng hoạt động, không cần bận tâm gì riêng. Bù lại thì nhìn thấy được, có đồ ăn phải tránh, và phải chải kỹ hơn.
+- **비교** (比較, tỷ giảo): so sánh · **고정식** (固定式): loại cố định · **작동** (作動, tác động): hoạt động
+- **따로**: riêng · **신경 쓸 게 없다**: không phải bận tâm · **대신**: bù lại
+- **피하다** (避, tị): tránh · **꼼꼼히**: kỹ lưỡng
+
+### 투명 교정 장치는 거의 안 보이고 먹고 양치할 때 빼요. 문제는 하루에 최소 22시간은 껴야 효과가 있다는 거예요. 서랍 안에 있으면 아무 일도 안 일어나요.
+**Dịch:** Khay trong suốt hầu như không nhìn thấy, lúc ăn và đánh răng thì tháo ra. Vấn đề là mỗi ngày phải đeo ít nhất 22 tiếng mới có hiệu quả. Để trong ngăn kéo thì chẳng có gì xảy ra cả.
+- **양치** (養齒): đánh răng · **문제는 ……다는 거예요**: vấn đề là… (the catch is)
+- **최소** (最少, tối thiểu): ít nhất · **-아/어야**: phải… thì mới · **효과** (效果, hiệu quả)
+- **서랍**: ngăn kéo · **일어나다**: xảy ra
+
+### 저는 교사라서 하루 종일 말을 해요. 투명 교정하면 발음에 영향이 있나요?
+**Dịch:** Tôi là giáo viên nên nói cả ngày. Niềng trong suốt có ảnh hưởng đến phát âm không?
+- **교사** (敎師, giáo sư): giáo viên · **하루 종일** (終日): cả ngày
+- **발음** (發音, phát âm) · **영향** (影響, ảnh hưởng)
+
+### 처음 며칠은 혀가 적응할 때까지 살짝 새는 발음이 날 수 있어요. 대부분 일주일 안에 정상으로 돌아와요.
+**Dịch:** Mấy ngày đầu, cho đến khi lưỡi quen, có thể hơi nói ngọng (phát âm xì hơi). Phần lớn trong một tuần là trở lại bình thường.
+- **혀**: lưỡi · **-(으)ㄹ 때까지**: cho đến khi · **새다**: rò, xì (새는 발음: phát âm bị xì)
+- **N 안에**: trong vòng N · **돌아오다**: trở lại
+
+### 환자분 경우엔 거의 비슷해요. 투명 교정이 5백 달러 정도 더 비싸요.
+**Dịch:** Trường hợp của anh/chị thì gần như nhau. Niềng trong suốt đắt hơn khoảng 500 đô.
+- **비슷하다**: tương tự · **비싸다**: đắt
+
+### 투명 교정으로 할게요. 저 루틴은 잘 지키거든요.
+**Dịch:** Tôi chọn niềng trong suốt. Tôi giữ thói quen hằng ngày tốt lắm.
+- **N(으)로 하다**: chọn N · **루틴**: thói quen (routine) · **지키다**: giữ, tuân thủ
+
+### 치과에서 멀쩡한 이를 네 개나 뺄 수도 있다고 하던데요. 끔찍하게 들려요.
+**Dịch:** Nha khoa nói có thể phải nhổ tận bốn cái răng lành. Nghe kinh khủng quá.
+- **멀쩡하다**: lành lặn · **N이나**: tận N (nhấn mạnh nhiều) · **이를 빼다**: nhổ răng
+- **-다고 하던데요**: nghe nói là… (kể lại, chờ phản hồi) · **끔찍하다**: kinh khủng · **들리다**: nghe có vẻ
+
+### 이해해요. 정말 극단적으로 들리죠. 왜 그렇게 권하는지 설명드릴게요. 하나는 아래쪽에 9밀리미터, 위쪽에 8밀리미터 정도 공간이 더 필요해요. 꽤 많은 양이에요.
+**Dịch:** Tôi hiểu. Nghe thật sự cực đoan nhỉ. Tôi giải thích vì sao tôi khuyên như vậy. Hana cần thêm khoảng 9 mm chỗ ở hàm dưới và 8 mm ở hàm trên. Đó là lượng khá nhiều.
+- **이해** (理解, lý giải): hiểu · **극단적** (極端的, cực đoan) · **-죠**: … nhỉ (đồng cảm)
+- **양** (量, lượng)
+
+#### Nên nhớ
+- **이해해요. 정말 극단적으로 들리죠.** — đồng cảm trước khi giải thích nhổ răng.
+
+### 대신 턱을 넓힐 수는 없나요?
+**Dịch:** Thay vào đó không nong rộng hàm được sao?
+
+### 열여섯 살이면 턱뼈 성장이 거의 끝나서 많이 넓히긴 어려워요. 공간을 만들지 않고 이를 다 정렬하면 치아가 앞으로 밀리고, 입술이 튀어나오고, 결과도 유지되기 어려워요.
+**Dịch:** 16 tuổi thì xương hàm gần như đã phát triển xong nên khó nong nhiều. Nếu không tạo chỗ mà xếp hết răng, răng sẽ bị đẩy ra trước, môi nhô ra, và kết quả cũng khó giữ.
+- **성장** (成長, thành trưởng): tăng trưởng · **-긴 어렵다**: khó mà…
+- **정렬** (整列, chỉnh liệt): sắp xếp đều · **튀어나오다**: nhô ra
+- **결과** (結果, kết quả) · **유지되다** (維持): được duy trì
+
+### 이 사이가 벌어지나요?
+**Dịch:** Răng con có bị hở kẽ không ạ?
+- **벌어지다**: hở ra
+
+### 잠깐 동안만요. 그 공간을 이용해서 다른 이를 가지런하게 만들고, 끝날 때쯤엔 틈이 다 닫혀요. 아무도 모를 거예요.
+**Dịch:** Chỉ tạm thời thôi. Mình dùng khoảng trống đó để xếp đều các răng khác, đến lúc kết thúc thì khe hở đóng hết. Không ai biết đâu.
+- **잠깐 동안**: trong chốc lát · **이용** (利用, lợi dụng): tận dụng
+- **-(으)ㄹ 때쯤**: khoảng lúc… · **틈**: khe · **닫히다**: được đóng lại
+
+### 다른 방법은 없나요?
+**Dịch:** Không có cách khác sao?
+- **방법** (方法, phương pháp)
+
+### 있어요. 치아 사이를 조금 다듬어서 비발치로 시도해 볼 수도 있어요. 하지만 결과가 덜 안정적이고 입술이 더 도톰해 보일 거라고 생각해요. 두 가지 계획을 다 서면으로 드릴게요. 결정은 두 분이 하시는 거고, 천천히 생각하셔도 돼요.
+**Dịch:** Có. Có thể mài bớt một chút giữa các răng và thử phương án không nhổ. Nhưng tôi nghĩ kết quả kém ổn định hơn và môi trông dày hơn. Tôi sẽ đưa cả hai kế hoạch bằng văn bản. Quyết định là của hai bố con, cứ từ từ suy nghĩ.
+- **다듬다**: mài gọt (IPR) · **비발치** (非拔齒, phi bạt xỉ): không nhổ răng · **시도** (試圖, thí đồ): thử
+- **덜**: kém hơn · **안정적** (安定的, an định đích): ổn định · **도톰하다**: dày, đầy đặn
+- **-아/어도 돼요**: … cũng được
+
+#### Nên nhớ
+- **결정은 두 분이 하시는 거고, 천천히 생각하셔도 돼요.** — tôn trọng quyền quyết định.
+
+### 20개월 정도로 예상해요. 약속이 아니라 참고용이에요. 치아가 움직이는 속도는 사람마다 다르고, 약속을 지키고 고무줄을 잘 끼는 게 큰 차이를 만들어요.
+**Dịch:** Tôi dự kiến khoảng 20 tháng. Đây là để tham khảo, không phải lời hứa. Tốc độ răng di chuyển mỗi người mỗi khác, và giữ đúng lịch hẹn, đeo thun đầy đủ tạo nên khác biệt lớn.
+- **예상** (豫想, dự tưởng): dự đoán · **참고용** (參考用): để tham khảo · **속도** (速度, tốc độ)
+- **N마다**: mỗi N · **약속을 지키다**: giữ hẹn · **고무줄**: thun · **차이** (差異, sai dị): khác biệt
+
+#### Nên nhớ
+- **약속이 아니라 참고용이에요.** — a guide, not a promise.
+
+### 얼마나 자주 와야 해요?
+**Dịch:** Tôi phải đến thường xuyên thế nào?
+- **자주**: thường xuyên
+
+### 브라켓은 6~8주마다요. 한 번에 20분 정도 걸려요.
+**Dịch:** Mắc cài thì 6–8 tuần một lần. Mỗi lần mất khoảng 20 phút.
+- **한 번에**: mỗi lần
+
+### 비용은 제가 설명드릴게요. 이 계획은 총 5천8백 달러예요. 모든 내원, 첫 유지 장치, 그리고 1년간의 유지 장치 검진이 포함돼요.
+**Dịch:** Phần chi phí để tôi giải thích. Kế hoạch này tổng cộng 5.800 đô. Bao gồm mọi lần đến khám, hàm duy trì đầu tiên và một năm kiểm tra hàm duy trì.
+- **총** (總, tổng): tổng cộng · **내원** (來院, lai viện): đến phòng khám
+- **N간** (間): trong khoảng N · **포함** (包含, bao hàm): bao gồm
+
+### 추가로 생각해야 할 비용이 있나요?
+**Dịch:** Có chi phí phát sinh nào tôi cần tính đến không?
+- **추가** (追加, truy gia): thêm
+
+### 잘못 사용해서 잃어버리거나 망가진 경우에만요. 유지 장치를 잃어버리면 다시 만드는 데 150달러예요. 정상적으로 쓰다가 생긴 수리는 포함돼 있어요.
+**Dịch:** Chỉ khi dùng sai cách dẫn đến mất hoặc hỏng thôi. Mất hàm duy trì thì làm lại 150 đô. Sửa chữa phát sinh do dùng bình thường thì đã bao gồm.
+- **잘못**: sai · **사용** (使用, sử dụng) · **잃어버리다**: làm mất · **망가지다**: hỏng
+- **-는 데**: cho việc… · **-다가**: đang… thì · **수리** (修理, tu lý): sửa chữa
+
+### 매달 낼 수 있나요?
+**Dịch:** Có thể trả hằng tháng không?
+
+### 네. 선금 8백 달러를 내시고, 그다음 20개월 동안 매달 250달러씩 무이자로 내시면 돼요.
+**Dịch:** Được. Trả trước 800 đô, sau đó trong 20 tháng mỗi tháng trả 250 đô, không lãi.
+- **선금** (先金, tiên kim): tiền trả trước · **N씩**: mỗi… (phân bổ đều)
+
+### 결정하시기 전에 위험에 대해 말씀드려야 해요. 대부분은 순조롭게 진행되지만, 어떤 일이 생길 수 있는지 아셔야 해요.
+**Dịch:** Trước khi anh/chị quyết định, tôi phải nói về rủi ro. Phần lớn đều diễn ra suôn sẻ, nhưng anh/chị cần biết điều gì có thể xảy ra.
+- **N에 대해**: về N · **순조롭다** (順調, thuận điều): suôn sẻ · **진행** (進行, tiến hành)
+
+### 가장 흔한 문제는 치아에 생기는 하얀 자국이에요. 탈회라고 해요. 브라켓 주변에 치태가 쌓이면 생겨요. 양치를 잘하면 막을 수 있어요. 둘째, 치근이 조금 짧아질 수 있어요. 치근 흡수라고 해요. 보통 아주 조금이고 치아에 영향은 없지만, 치료 중에 엑스레이로 확인해요. 셋째, 일부 부위에서 잇몸이 약간 내려갈 수 있어요.
+**Dịch:** Vấn đề thường gặp nhất là vết trắng trên răng, gọi là mất khoáng. Mảng bám tích quanh mắc cài thì sẽ bị. Chải răng tốt là ngăn được. Thứ hai, chân răng có thể ngắn đi một chút, gọi là tiêu chân răng. Thường rất ít và không ảnh hưởng đến răng, nhưng trong quá trình điều trị chúng tôi kiểm tra bằng X-quang. Thứ ba, ở một vài vùng nướu có thể tụt nhẹ.
+- **자국**: vết · **탈회** (脫灰, thoát hôi): mất khoáng · **주변** (周邊, chu biên): xung quanh
+- **치태** (齒苔, xỉ đài): mảng bám · **쌓이다**: tích tụ · **막다**: ngăn
+- **치근** (齒根, xỉ căn): chân răng · **흡수** (吸收, hấp thu): tiêu
+- **일부** (一部, nhất bộ): một phần · **부위** (部位, bộ vị): vùng · **내려가다**: tụt xuống
+
+#### Collocations
+| Tiếng Hàn | Nghĩa |
+|---|---|
+| 치태가 쌓이다 | mảng bám tích tụ |
+| 탈회 | mất khoáng (đốm trắng) |
+| 치근 흡수 | tiêu chân răng |
+| 잇몸이 내려가다 | tụt nướu |
+
+### 치료가 끝난 뒤에는요?
+**Dịch:** Còn sau khi điều trị xong thì sao?
+- **-(으)ㄴ 뒤에**: sau khi
+
+### 치아는 원래 자리로 돌아가려는 성질이 있어요. 장기적으로 가장 큰 위험이 그거예요. 그래서 유지 장치는 평생, 적어도 밤에는 껴야 해요.
+**Dịch:** Răng có tính quay về chỗ cũ. Về lâu dài đó là rủi ro lớn nhất. Vì vậy hàm duy trì phải đeo cả đời, ít nhất là ban đêm.
+- **자리**: chỗ · **-(으)려는 성질** (性質): tính muốn… · **장기적** (長期的, trường kỳ đích): lâu dài
+- **평생** (平生, bình sinh): cả đời · **적어도**: ít nhất
+
+#### Nên nhớ
+- **유지 장치는 평생, 적어도 밤에는 껴야 해요.** — retainers for life.
+
+### 네. 이건 처음부터 항상 솔직하게 말씀드려요. 안 끼시면 어느 정도 움직일 가능성이 아주 높아요.
+**Dịch:** Vâng. Điều này tôi luôn nói thẳng ngay từ đầu. Nếu không đeo thì khả năng răng di chuyển ít nhiều là rất cao.
+- **처음부터**: từ đầu · **항상** (恒常, hằng thường): luôn · **어느 정도**: ở mức nào đó
+
+### 이게 동의서예요. 오늘 이야기한 내용이 다 들어 있어요. 집에 가져가서 읽어 보시고, 준비되시면 서명하세요. 이해가 안 되는 부분이 있으면 전화 주세요.
+**Dịch:** Đây là bản đồng ý điều trị. Trong đó có tất cả nội dung hôm nay chúng ta đã nói. Anh/chị mang về nhà đọc, khi nào sẵn sàng thì ký. Có chỗ nào chưa hiểu thì gọi cho tôi.
+- **동의서** (同意書, đồng ý thư): giấy đồng ý · **내용** (內容, nội dung) · **들어 있다**: có ở trong
+- **가져가다**: mang đi · **준비되다** (準備): sẵn sàng · **서명** (署名, thự danh): ký tên
+- **부분** (部分, bộ phận): phần
+
+#### Nên nhớ
+- **준비되시면 서명하세요.** — không ép ký ngay.
