@@ -338,6 +338,8 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .notes .nline p{margin:0 0 6px;font:15px/1.45 var(--read)}
 .notes .nline .ntr{font:14px/1.5 var(--cjk);color:var(--muted)}
 .notes .nline button{border:0;background:none;color:var(--accent);font:500 12px var(--display);cursor:pointer;padding:0}
+.notes .nmine{width:100%;min-height:88px;resize:vertical;font:14px/1.5 var(--read);padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.notes .nmine:focus{outline:2px solid var(--accent);outline-offset:1px}
 .notes .nw,.notes .ng{padding:8px 10px;border-radius:10px;cursor:pointer;border:1px solid transparent}
 .notes .nw:hover,.notes .ng:hover{border-color:var(--line);background:var(--paper)}
 .notes .nw b{display:block;font:600 14px var(--read);color:#3D4E9A}
@@ -1408,6 +1410,10 @@ const Book = (() => {
     });
   }
   let notesHits = [];
+  const myNotes = () => { try { return JSON.parse(localStorage.getItem("chairside.mynotes") || "{}"); } catch(e){ return {}; } };
+  const noteKey = () => { const f = single ? [pages[cur]] : [pages[cur], pages[cur + 1]]; for (const pg of f){ if (pg && pg.anchors && pg.anchors.length) return pg.anchors[0]; } return ""; };
+  let noteT = null;
+  function saveNote(k, v){ clearTimeout(noteT); noteT = setTimeout(() => { const all = myNotes(); if (v.trim()) all[k] = v; else delete all[k]; try { localStorage.setItem("chairside.mynotes", JSON.stringify(all)); } catch(e){ toast("Couldn't save your note in this browser."); } }, 300); }
   function renderNotes(){
     const ne = desk && desk.querySelector("#bbNotes"); if (!ne || ne.hidden) return;
     const b = bar && bar.querySelector("#bbNotesBtn"); if (b) b.setAttribute("aria-pressed", String(!ne.hidden));
@@ -1420,14 +1426,13 @@ const Book = (() => {
     let h = `<div class="nh"><b>Study notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-nx aria-label="Close">×</button></div>`;
     if (line){ const trEl = line.querySelector(".tr") || (line.closest(".dlg") && line.closest(".dlg").querySelector(".tr")); const who = line.closest(".dlg") ? line.closest(".dlg").querySelector(".who") : null;
       h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`; }
-    else h += `<p class="nhint">Click a line on the page to analyse it. Point at an item to see it on the page.</p>`;
+    else h += `<p class="nhint">Click a line on the page to see just its words. Point at an item to see it on the page.</p>`;
     h += `<h4>Words and phrases <i>${A.words.length}</i></h4>`;
     if (A.words.length) h += A.words.map(w => { notesHits.push(w.re); return `<div class="nw" data-hit="${notesHits.length - 1}"><b>${esc(w.g.term)}</b>${w.g.mean ? `<span class="nm" lang="${esc(ed.lang)}">${esc(w.g.mean)}</span>` : ""}<i>${esc(w.g.ex)}</i></div>`; }).join("");
     else h += `<p class="nnone">No key phrases on this ${line ? "line" : "page"}.</p>`;
     if (!ed.lang && A.words.length) h += `<p class="nnone">Choose English · 中文 or English · 한국어 below the book to see meanings.</p>`;
-    h += `<h4>Grammar <i>${A.gram.length}</i></h4>`;
-    if (A.gram.length) h += A.gram.map(g => { notesHits.push(g.re); return `<div class="ng" data-hit="${notesHits.length - 1}"><b>${esc(g.name)}${g.n > 1 ? ` <i>×${g.n}</i>` : ""}</b><code>${esc(g.form)}</code><p>${esc(g.use)}</p><q>${esc(g.ex.length > 120 ? g.ex.slice(0, 117) + "…" : g.ex)}</q></div>`; }).join("");
-    else h += `<p class="nnone">No grammar patterns found here.</p>`;
+    const nk = noteKey(); const mine = nk ? (myNotes()[nk] || "") : "";
+    h = h.replace(`<h4>Words and phrases`, `<h4>My notes</h4><textarea class="nmine" data-nk="${esc(nk)}" placeholder="Write anything about this page: words to remember, questions, how you would say it…" aria-label="My notes for this page">${esc(mine)}</textarea><h4>Words and phrases`);
     ne.innerHTML = h;
   }
   function focusLine(el){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = el; el.classList.add("nfocus"); if (!docked && !notesSheet){ notesSheet = true; layout(); } renderNotes(); }
@@ -1660,6 +1665,8 @@ const Book = (() => {
     });
     const ne0 = container.querySelector("#bbNotes");
     ne0.addEventListener("click", e => { if (e.target.closest("[data-nx]")){ if (docked){ P.notes = false; saveP(); layout(); if (opened) paintAll(); } else { notesSheet = false; layout(); } bar.querySelector("#bbNotesBtn").setAttribute("aria-pressed", "false"); return; } if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
+    ne0.addEventListener("input", e => { const ta = e.target.closest(".nmine"); if (ta && ta.dataset.nk) saveNote(ta.dataset.nk, ta.value); });
+    ne0.addEventListener("keydown", e => { if (e.target.closest(".nmine")) e.stopPropagation(); });
     ne0.addEventListener("mouseover", e => { const it = e.target.closest("[data-hit]"); if (it) markIn(notesHits[+it.dataset.hit]); });
     ne0.addEventListener("mouseleave", () => clearMarks());
     container.querySelector("#bbDrawer").addEventListener("click", e => {
