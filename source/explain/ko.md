@@ -2459,3 +2459,572 @@
 ### 당연한 말씀이에요. 앞으로는 무엇을 하든 그 전에 서면으로 금액을 받아 보실 거예요.
 **Dịch:** Anh nói hoàn toàn đúng. Từ nay làm gì thì trước đó anh cũng sẽ nhận số tiền bằng văn bản.
 - **당연하다** (當然): đương nhiên · **앞으로는**: từ nay về sau
+
+## Chương 1 · Đau răng · E–G. Phản ứng khác, nhánh hội thoại, tình huống khó
+
+### "오늘이요? 아니요, 지금 당장 봐야 돼요. 중간에 좀 끼워 주시면 안 돼요?"
+**Dịch:** Hôm nay à? Không, tôi phải được khám ngay bây giờ. Không cho tôi chen vào giữa được sao?
+- **당장** (當場): ngay lập tức · **끼워 주다**: cho chen vào · **-(으)면 안 돼요?**: … không được sao?
+
+### "충분히 이해해요. 지금은 모든 진료 의자에 치료 중인 환자분이 계셔서 11시 40분이 가장 빠른 시간이에요. 자리가 나면 바로 전화드릴게요. 그리고 붓기 시작하면 응급실로 가세요."
+**Dịch:** Tôi hoàn toàn hiểu. Hiện ghế nào cũng có bệnh nhân đang điều trị nên 11 giờ 40 là sớm nhất. Có chỗ trống tôi gọi ngay. Và nếu bắt đầu sưng thì đến phòng cấp cứu.
+- **자리가 나다**: có chỗ trống
+
+### "예약하기 전에요, 그냥 보기만 하는 데 얼마예요?"
+**Dịch:** Trước khi đặt hẹn, chỉ khám thôi thì bao nhiêu?
+- **-기만 하다**: chỉ… · **-는 데**: cho việc
+
+### "응급 진료에 X선 한 장 해서 120달러예요. 선생님이 다른 치료를 권하시면 먼저 서면 견적을 드리고, 오늘 꼭 하실 필요는 없어요."
+**Dịch:** Khám cấp cứu cộng một phim X-quang là 120 đô. Nếu bác sĩ đề nghị điều trị khác, chúng tôi đưa báo giá văn bản trước, hôm nay anh không nhất thiết phải làm.
+
+### "아픈 건 아니고, 그냥… 좀 이상해요. 이것도 응급인가요?"
+**Dịch:** Không hẳn là đau, chỉ là… hơi lạ. Cái này cũng là cấp cứu à?
+
+### "같이 한번 판단해 봐요. 잠자거나 식사하는 데 지장이 있으세요? 부은 데는 없고요?"
+**Dịch:** Mình cùng đánh giá thử. Có ảnh hưởng đến ngủ hay ăn không? Không có chỗ nào sưng chứ?
+- **판단** (判斷, phán đoán): đánh giá · **지장** (支障, chi chướng): trở ngại
+
+### "저 건강해요. 약 안 먹어요. 아, 혈압약은 먹는데 그건 안 쳐도 되죠?"
+**Dịch:** Tôi khỏe. Không uống thuốc. À, có uống thuốc huyết áp nhưng cái đó không tính cũng được nhỉ?
+- **치다**: tính, kể đến
+
+### "그것도 쳐야 해요. 혈압약에 따라 어떤 진통제가 맞는지가 달라지거든요. 약 이름이 뭐예요?"
+**Dịch:** Cái đó cũng phải tính. Vì tùy thuốc huyết áp mà loại thuốc giảm đau phù hợp sẽ khác. Tên thuốc là gì?
+
+#### Nên nhớ
+- **그것도 쳐야 해요.** — nhẹ nhàng sửa quan niệm "thuốc mạn tính không tính".
+
+### "어떤 항생제에 알레르기가 있는데, 뭔지 기억이 안 나요."
+**Dịch:** Tôi dị ứng với một loại kháng sinh, nhưng không nhớ là loại nào.
+
+### "괜찮아요. 예전 진료 기록을 찾아보시거나 주치의한테 물어봐 주실 수 있을까요? 확인될 때까지는 원인 불명 알레르기로 보고, 확실하지 않은 약은 처방하지 않을게요."
+**Dịch:** Không sao. Anh tìm lại hồ sơ khám cũ hoặc hỏi bác sĩ gia đình giúp được không? Cho đến khi xác nhận, tôi coi như dị ứng không rõ nguyên nhân, thuốc nào không chắc thì không kê.
+- **원인 불명** (原因不明, nguyên nhân bất minh): không rõ nguyên nhân · **처방** (處方, xử phương): kê đơn
+
+### "음, 심장내과 선생님은 이렇게 말하고, 엄마는 저렇게 말하고, 인터넷에서는 또…"
+**Dịch:** Ừm, bác sĩ tim mạch nói thế này, mẹ tôi nói thế kia, trên mạng lại…
+- **심장내과** (心臟內科, tâm tạng nội khoa): khoa tim mạch
+
+### "조언을 정말 많이 들으셨네요. 두 가지만 짚어 볼게요. 지금 드시는 약, 그리고 의사가 정식으로 내린 진단이요."
+**Dịch:** Anh đã nghe rất nhiều lời khuyên nhỉ. Mình chỉ điểm qua hai điều: thuốc anh đang dùng, và chẩn đoán chính thức bác sĩ đã đưa ra.
+- **짚어 보다**: điểm qua · **정식으로** (正式): chính thức · **진단** (診斷, chẩn đoán)
+
+#### Nên nhớ
+- **두 가지만 짚어 볼게요.** — kéo cuộc nói chuyện lan man về trọng tâm.
+
+### "그냥 아파요. 모르겠어요. 그냥 아파요."
+**Dịch:** Thì đau. Tôi không biết. Chỉ là đau.
+
+### "괜찮아요, 쉽게 여쭤볼게요. 콕콕 찌르는 느낌이에요, 아니면 계속 묵직하게 아픈 느낌이에요?"
+**Dịch:** Không sao, tôi hỏi dễ hơn nhé. Cảm giác nhói như kim chích, hay đau âm ỉ nặng nề liên tục?
+- **콕콕 찌르다**: châm chích · **묵직하다**: nặng nề, âm ỉ
+
+### "편하시면 고개만 끄덕이거나 저으셔도 돼요. 밤에 아파서 깨세요?"
+**Dịch:** Nếu tiện thì chỉ cần gật hoặc lắc đầu cũng được. Đêm có đau đến tỉnh giấc không?
+- **고개를 끄덕이다**: gật đầu · **젓다**: lắc
+
+### "혹시 당뇨약 때문일까요? 아니면 지난주에 비행기 탄 것 때문에요?"
+**Dịch:** Có phải do thuốc tiểu đường không? Hay do tuần trước đi máy bay?
+- **당뇨약** (糖尿藥): thuốc tiểu đường
+
+### "좋은 질문이에요. 비행기에서 기압이 변하면 원래 문제가 있던 이가 더 티가 날 때가 있어요. 원인은 아니어도 문제를 드러나게 할 수는 있죠. 검사해 보고 말씀드릴게요."
+**Dịch:** Câu hỏi hay. Khi áp suất thay đổi trên máy bay, cái răng vốn có vấn đề đôi khi lộ rõ hơn. Dù không phải nguyên nhân, nó có thể làm vấn đề lộ ra. Tôi khám rồi sẽ nói anh.
+- **기압** (氣壓, khí áp) · **티가 나다**: lộ ra · **드러나다**: bộc lộ
+
+### "그러니까 신경 문제예요, 충치예요, 때운 거 문제예요? 헷갈려요."
+**Dịch:** Vậy là vấn đề ở tủy, sâu răng, hay miếng trám? Tôi rối quá.
+
+### "죄송해요, 한꺼번에 세 가지를 말씀드렸네요. 다 연결된 거예요. 때운 데 틈이 생겼고, 그 밑에 충치가 생겼고, 그 충치가 신경을 자극한 거예요. 하나로 이어진 일이에요."
+**Dịch:** Xin lỗi, tôi nói một lúc ba điều. Tất cả đều liên quan với nhau. Miếng trám bị hở, bên dưới bị sâu, chỗ sâu đó kích thích tủy. Là một chuỗi nối liền.
+- **한꺼번에**: cùng một lúc · **연결되다** (連結): liên kết · **이어지다**: nối tiếp
+
+#### Nên nhớ
+- **죄송해요, 한꺼번에 세 가지를 말씀드렸네요.** — nhận lỗi giải thích rối.
+
+### "그 그림자는 뭐든 될 수 있잖아요. 충치인지 어떻게 알아요?"
+**Dịch:** Cái bóng đó có thể là bất cứ thứ gì mà. Làm sao biết là sâu răng?
+
+### "맞는 말씀이에요. X선만으로는 완벽하지 않아요. 그래서 아까 한 검사들이랑 같이 보는 거예요. 때운 걸 빼면 충치를 직접 볼 수 있고, 사진도 보여 드릴 수 있어요."
+**Dịch:** Anh nói đúng. Chỉ X-quang thì không hoàn hảo. Vì vậy tôi xem cùng với các phép thử lúc nãy. Tháo miếng trám ra thì thấy trực tiếp chỗ sâu, còn có thể cho anh xem ảnh.
+
+### "그냥 빼 주세요. 죽은 이에 돈 쓰기 싫어요."
+**Dịch:** Cứ nhổ đi. Tôi không muốn tiêu tiền vào răng chết.
+
+### "충분히 선택하실 수 있는 방법이고, 존중할게요. 결정하시기 전에 2분만, 어금니 하나를 잃는 게 길게 보면 어떤 의미인지 말씀드릴게요. 다 알고 결정하시도록요."
+**Dịch:** Đó là cách anh hoàn toàn có thể chọn, tôi tôn trọng. Trước khi quyết định, cho tôi 2 phút nói về việc mất một răng hàm về lâu dài có ý nghĩa gì. Để anh quyết định khi đã biết đủ.
+- **존중** (尊重, tôn trọng) · **잃다**: mất · **의미** (意味, ý vị): ý nghĩa
+
+### "항생제만 주세요. 시간 날 때 다시 올게요."
+**Dịch:** Cho tôi kháng sinh thôi. Khi nào rảnh tôi quay lại.
+
+### "그게 편해 보이는 거 이해해요. 솔직히 말씀드리면 항생제로는 이런 통증이 안 가라앉아요. 효과 없는 걸 알면서 처방해 드리는 셈이에요."
+**Dịch:** Tôi hiểu nghe như vậy tiện. Nói thật, kháng sinh không làm dịu kiểu đau này. Như thế chẳng khác gì tôi kê thứ biết rõ là vô hiệu.
+- **-(으)ㄴ/는 셈이다**: coi như là…
+
+### "이를 빼서 깨끗이 씻고 다시 넣으면 안 돼요?"
+**Dịch:** Nhổ răng ra rửa sạch rồi cắm lại không được sao?
+
+### "하하, 실제로 있는 치료예요. 의도적 재식술이라고 하는데, 다른 방법이 다 실패한 아주 드문 경우에만 해요. 이 이에는 신경 치료가 훨씬 확실해요."
+**Dịch:** Haha, thật sự có điều trị đó. Gọi là cấy lại có chủ đích, chỉ làm trong trường hợp rất hiếm khi mọi cách khác đều thất bại. Với răng này điều trị tủy chắc chắn hơn nhiều.
+- **의도적 재식술** (意圖的再植術, ý đồ đích tái thực thuật): cấy lại răng có chủ đích · **확실하다** (確實): chắc chắn
+
+### "완전히 이해하지 못한 건 서명 안 해요."
+**Dịch:** Cái gì chưa hiểu hoàn toàn thì tôi không ký.
+
+### "좋아요. 저도 그렇게 하시는 게 맞다고 생각해요. 한 줄씩 같이 볼게요. 어떤 부분부터 설명드릴까요?"
+**Dịch:** Tốt lắm. Tôi cũng nghĩ làm vậy là đúng. Mình cùng xem từng dòng. Tôi giải thích phần nào trước?
+- **한 줄씩**: từng dòng
+
+### "네네, 알겠어요. 어디에 서명해요? 빨리 해요."
+**Dịch:** Vâng vâng, hiểu rồi. Ký ở đâu? Làm nhanh đi.
+
+### "빨리 할게요. 그래도 주요 위험 세 가지는 꼭 들으셔야 해요. 1분이면 돼요."
+**Dịch:** Tôi sẽ nhanh. Nhưng ba rủi ro chính anh nhất định phải nghe. Một phút là xong.
+
+### *(숨이 가빠지며)* "잠깐만요. 숨을 못 쉬겠어요."
+**Dịch:** (Thở gấp) Khoan đã. Tôi không thở được.
+- **숨이 가빠지다**: thở gấp
+
+### "바로 멈출게요. 러버댐 한쪽을 풀게요. 안전하세요. 코로 천천히 들이마시고… 입으로 천천히 내쉬세요. 준비되셨을 때만 다시 할게요."
+**Dịch:** Dừng ngay. Tôi tháo một bên đê cao su. Anh an toàn. Hít vào chậm bằng mũi… thở ra chậm bằng miệng. Chỉ khi anh sẵn sàng mình mới làm lại.
+- **풀다**: tháo · **들이마시다**: hít vào
+
+#### Nên nhớ
+- **안전하세요. 코로 천천히 들이마시고… 입으로 천천히 내쉬세요.**
+
+### "그런데 선생님은 원래 어디 출신이세요? 여기 사는 거 좋으세요?"
+**Dịch:** Mà bác sĩ quê gốc ở đâu vậy? Có thích sống ở đây không?
+- **출신** (出身, xuất thân): quê gốc
+
+### "저도 이야기하고 싶은데, 5분 정도는 입을 가만히 있어 주셔야 해요. 그 질문은 아껴 두세요."
+**Dịch:** Tôi cũng muốn nói chuyện, nhưng khoảng 5 phút anh phải giữ miệng yên. Câu hỏi đó anh để dành nhé.
+- **가만히**: yên · **아껴 두다**: để dành
+
+### 신경 치료랑 크라운에 2,100달러요? 지금은 도저히 안 돼요. 그냥 빼 주세요.
+**Dịch:** Điều trị tủy và mão 2.100 đô? Giờ thì hoàn toàn không được. Cứ nhổ đi.
+- **도저히** (到底): hoàn toàn (không)
+
+### 네, 알겠어요. 결정은 환자분이 하시는 거예요. 몇 가지만 먼저 말씀드려도 될까요? 다 알고 고르시도록요. 그다음엔 어떤 결정이든 존중할게요.
+**Dịch:** Vâng, tôi hiểu. Quyết định là của anh. Tôi nói trước vài điều được không? Để anh chọn khi đã biết đủ. Sau đó quyết định thế nào tôi cũng tôn trọng.
+
+### 좋아요. 근데 마음은 안 바뀔 거예요.
+**Dịch:** Được. Nhưng tôi sẽ không đổi ý đâu.
+
+### 괜찮아요. 이를 빼도 빈자리가 당장 문제를 일으키지는 않아요. 하지만 몇 년 지나면 뒤에 있는 이가 앞으로 기울고, 위쪽 이가 내려올 수 있어요. 그러면 씹는 효율이 떨어지고 청소도 더 어려워져요.
+**Dịch:** Không sao. Nhổ răng thì chỗ trống chưa gây vấn đề ngay. Nhưng vài năm sau, răng phía sau có thể nghiêng về trước, răng trên trồi xuống. Khi đó hiệu quả nhai giảm và vệ sinh cũng khó hơn.
+- **일으키다**: gây ra · **효율** (效率, hiệu suất)
+
+### 그래도 이 빠진 채로 잘 사는 사람 많잖아요.
+**Dịch:** Nhưng nhiều người mất răng vẫn sống tốt mà.
+- **-(으)ㄴ 채로**: trong tình trạng…
+
+### 맞아요. 잘 지내시는 분들 많아요. 큰일 난다는 말씀이 아니에요. 오늘 싼 선택이 아니라 길게 보면 주고받는 게 있는 선택이라는 걸 알려 드리고 싶었어요.
+**Dịch:** Đúng vậy. Nhiều người sống tốt. Tôi không nói là sẽ có chuyện lớn. Tôi chỉ muốn anh biết đây không chỉ là lựa chọn rẻ hôm nay, mà về lâu dài là lựa chọn có đánh đổi.
+- **큰일 나다**: có chuyện lớn · **주고받다**: cho và nhận (đánh đổi)
+
+#### Nên nhớ
+- **길게 보면 주고받는 게 있는 선택이에요.**
+
+### 중간쯤 되는 방법은 없어요?
+**Dịch:** Không có cách nào ở giữa sao?
+
+### 있어요. 오늘은 신경 치료 첫 단계만 할 수 있어요. 400달러 정도예요. 그러면 통증을 잡고 시간을 벌 수 있어요. 다음 달에 신경 치료를 마무리하고 크라운은 나중에 하시면 돼요.
+**Dịch:** Có. Hôm nay có thể chỉ làm bước đầu điều trị tủy. Khoảng 400 đô. Như vậy cắt được cơn đau và có thêm thời gian. Tháng sau hoàn tất điều trị tủy, mão làm sau.
+- **시간을 벌다**: câu giờ, có thêm thời gian
+
+### 그때도 돈이 없으면요?
+**Dịch:** Nếu lúc đó vẫn không có tiền thì sao?
+
+### 그럼 다시 생각해 봐야죠. 신경 치료를 시작만 하고 마무리 안 한 이는 계속 건강하게 버티지 못해요. 보통 몇 주에서 두어 달이지, 1년은 안 돼요.
+**Dịch:** Thì phải nghĩ lại. Răng chỉ bắt đầu điều trị tủy mà không hoàn tất thì không thể khỏe mãi được. Thường là vài tuần đến hai tháng, chứ không được một năm.
+- **버티다**: chịu đựng, trụ · **두어 달**: khoảng hai tháng
+
+### 음. 아니요. 그냥 오늘 끝내고 싶어요. 빼 주세요.
+**Dịch:** Ừm. Không. Tôi muốn xong hôm nay. Nhổ đi.
+
+### 알겠어요. 이를 살리는 방법을 상의했고 발치를 선택하셨다고 기록해 둘게요. 전혀 문제없어요. 발치 동의서 같이 볼까요?
+**Dịch:** Tôi hiểu. Tôi sẽ ghi lại là chúng ta đã bàn cách giữ răng và anh chọn nhổ. Hoàn toàn không sao. Mình cùng xem bản đồng ý nhổ răng nhé?
+- **상의** (相議): bàn bạc · **기록** (記錄): ghi lại
+
+#### Nên nhớ
+- **……선택하셨다고 기록해 둘게요.** — ghi quyết định vào hồ sơ.
+
+### 솔직히 항생제만 받고 싶어요. 이틀 뒤에 비행기 타요. 다음 달에 본국 가서 치료할게요.
+**Dịch:** Nói thật tôi chỉ muốn lấy kháng sinh. Hai ngày nữa tôi bay. Tháng sau về nước rồi điều trị.
+- **본국** (本國, bản quốc): nước mình
+
+### 이해해요. 여행 일정 때문에 곤란하시죠. 항생제가 왜 도움이 안 된다고 보는지 설명드리고, 도움이 될 만한 방법을 하나 제안해도 될까요?
+**Dịch:** Tôi hiểu. Vì lịch trình đi lại nên khó xử nhỉ. Tôi giải thích vì sao tôi nghĩ kháng sinh không giúp được, rồi đề xuất một cách có thể giúp được không?
+- **일정** (日程, nhật trình): lịch trình · **곤란하다** (困難): khó xử · **제안** (提案, đề án): đề xuất
+
+### 통증은 신경 안의 염증에서 오는 거지, 퍼지는 감염이 아니에요. 항생제는 그 염증 조직까지 잘 들어가지도 않고 통증도 줄여 주지 못해요. 이걸 직접 확인한 연구들이 있어요. 그러니 처방하면 부작용만 생기고, 알레르기 병력까지 있어서 위험은 있는데 이득은 없어요.
+**Dịch:** Cơn đau đến từ viêm trong tủy, chứ không phải nhiễm trùng lan rộng. Kháng sinh vừa không vào tới mô viêm đó, vừa không giảm được đau. Có những nghiên cứu đã trực tiếp xác nhận điều này. Nên nếu kê thì chỉ gây tác dụng phụ, lại thêm tiền sử dị ứng, có rủi ro mà không có lợi.
+- **-지**: … chứ (không phải…) · **줄이다**: giảm · **이득** (利得, lợi đắc): lợi ích
+
+### 근데 저희 나라 의사는 맨날 줘요.
+**Dịch:** Nhưng bác sĩ ở nước tôi lúc nào cũng cho.
+- **맨날**: lúc nào cũng
+
+### 나라마다 진료 방식이 달라요. 예전엔 치통에 항생제를 주는 의사가 많았죠. 제가 해 드릴 수 있는 건, 40분 정도 들여서 이 윗부분의 신경을 빼고 막아 두는 거예요. 그러면 가장 심한 통증은 대개 사라지고, 비행기 타실 때도 훨씬 편하실 거예요.
+**Dịch:** Mỗi nước cách khám khác nhau. Trước đây nhiều bác sĩ cho kháng sinh khi đau răng. Điều tôi làm được là dành khoảng 40 phút lấy tủy phần trên của răng rồi bịt lại. Như vậy cơn đau dữ nhất thường hết, lúc đi máy bay anh cũng dễ chịu hơn nhiều.
+- **방식** (方式) · **치통** (齒痛, xỉ thống): đau răng · **들이다**: bỏ ra (thời gian)
+
+#### Nên nhớ
+- **나라마다 진료 방식이 달라요.** — trả lời khéo khi so với nơi khác.
+
+### 아니요. 오늘은 시간이 없어요. 그럼 진통제만 주세요.
+**Dịch:** Không. Hôm nay tôi không có thời gian. Vậy cho tôi thuốc giảm đau thôi.
+
+### 네, 존중할게요. 통증 관리 방법을 정리해서 드릴게요. X선이랑 검사 결과를 담은 소견서도 드릴 테니, 본국 치과에서 이어서 치료받으실 수 있어요. 꼭 기억해 주세요. 붓거나 열이 나거나 삼키기 힘들면 응급이에요. 여행 중이라도 어디서든 바로 진료받으세요.
+**Dịch:** Vâng, tôi tôn trọng. Tôi sẽ viết sẵn cách kiểm soát đau cho anh. Tôi cũng đưa thư nhận xét kèm X-quang và kết quả khám, để nha khoa ở nước anh điều trị tiếp. Xin nhất định nhớ: nếu sưng, sốt hoặc khó nuốt thì đó là cấp cứu. Dù đang đi đường, ở đâu cũng phải đi khám ngay.
+- **관리** (管理): kiểm soát · **정리** (整理): sắp xếp · **소견서** (所見書, sở kiến thư): thư nhận xét y khoa
+- **이어서**: tiếp nối
+
+### 마지막으로 하나만요. 오늘 치료를 권했고 환자분이 미루기로 하셨다고 기록해 둘게요. 탓하는 게 아니라 기록을 정확히 하려는 거예요. 괜찮으세요?
+**Dịch:** Cuối cùng một điều. Tôi ghi lại là hôm nay tôi đã đề nghị điều trị và anh chọn hoãn. Không phải trách anh, chỉ là để hồ sơ chính xác. Được không ạ?
+- **미루다**: hoãn · **탓하다**: đổ lỗi · **정확히** (正確): chính xác
+
+#### Nên nhớ
+- **탓하는 게 아니라 기록을 정확히 하려는 거예요.**
+
+### 김 여사님, 어디가 아프신지 보여 주시겠어요?
+**Dịch:** Bà Kim, bà chỉ cho tôi chỗ nào đau được không ạ?
+- **여사님** (女史): bà (kính ngữ cho phụ nữ trung niên)
+
+### *(오른쪽 얼굴을 막연하게 가리키며)* 여기… 여기 다요.
+**Dịch:** (Chỉ mơ hồ vào nửa mặt phải) Đây… chỗ này hết.
+- **막연하게** (漠然): mơ hồ · **가리키다**: chỉ
+
+### 네, 감사합니다. 아주 간단하게 여쭤볼게요. 네, 아니요로만 대답하셔도 돼요. 위쪽이에요, 아래쪽이에요?
+**Dịch:** Vâng, cảm ơn bà. Tôi hỏi thật đơn giản. Bà chỉ cần trả lời có hay không. Ở trên hay ở dưới?
+
+### 좋아요. 찬물 마시면 아프세요?
+**Dịch:** Tốt. Uống nước lạnh có đau không ạ?
+
+### 뜨거운 차는요?
+**Dịch:** Còn trà nóng?
+
+### *(세게 끄덕이며)* 많이 아파요.
+**Dịch:** (Gật mạnh) Đau lắm.
+
+### 밤에 누워 계실 때도 아프세요?
+**Dịch:** Ban đêm lúc bà nằm cũng đau à?
+
+### 이 카드에 웃는 얼굴부터 많이 슬픈 얼굴까지 있는데요, 지금 통증은 어느 얼굴이에요?
+**Dịch:** Tấm thẻ này có từ mặt cười đến mặt rất buồn, cơn đau bây giờ của bà là mặt nào?
+- **A부터 B까지**: từ A đến B · **슬프다**: buồn
+
+### *(두 번째로 슬픈 얼굴을 가리키며)* 이거요.
+**Dịch:** (Chỉ vào mặt buồn thứ hai) Cái này.
+
+### 감사합니다. 정말 도움이 돼요. 전화로 통역사를 연결하면 더 편하실까요? 저희가 무료로 제공하는 서비스예요.
+**Dịch:** Cảm ơn bà. Thật sự có ích. Nếu nối máy với phiên dịch viên qua điện thoại có tiện hơn cho bà không? Đây là dịch vụ chúng tôi cung cấp miễn phí.
+- **통역사** (通譯士, thông dịch sĩ): phiên dịch viên · **제공** (提供, đề cung): cung cấp
+
+#### Nên nhớ
+- **전화로 통역사를 연결하면 더 편하실까요?** — đề nghị phiên dịch.
+
+### …네. 부탁드려요. 한국어요.
+**Dịch:** … Vâng. Nhờ anh. Tiếng Hàn.
+
+### 물론이죠. 2분만 기다려 주세요. 연결해 드릴게요.
+**Dịch:** Tất nhiên. Đợi hai phút thôi ạ. Tôi sẽ nối máy cho bà.
+
+### 작년에 다른 치과에서 이 이 보고 괜찮다고 했어요. 근데 지금 신경 치료를 하라고요? 과잉 진료 같은데요.
+**Dịch:** Năm ngoái nha khoa khác xem cái răng này nói là ổn. Mà giờ bảo điều trị tủy? Như điều trị quá mức vậy.
+- **과잉 진료** (過剩診療, quá thặng chẩn liệu): điều trị quá mức
+
+### 그렇게 느끼시는 거 이해해요. 저라도 의심했을 거예요. 이는 1년 사이에도 많이 변할 수 있고, 말씀하신 증상은 3주 전에 시작됐잖아요. 그러니 작년에는 정말 괜찮았을 수도 있어요.
+**Dịch:** Tôi hiểu anh cảm thấy vậy. Là tôi thì tôi cũng nghi ngờ. Răng trong một năm có thể thay đổi nhiều, và triệu chứng anh nói bắt đầu ba tuần trước mà. Nên năm ngoái có thể thật sự là ổn.
+- **저라도**: dù là tôi · **의심** (疑心, nghi tâm): nghi ngờ
+
+#### Nên nhớ
+- **저라도 의심했을 거예요.** — công nhận sự hoài nghi.
+
+### 아니면 둘 중 한 명이 틀린 거죠.
+**Dịch:** Hoặc một trong hai người sai.
+
+### 그럴 수도 있죠. 그분 X선을 보지 않고 그분을 평가하진 않을게요. 대신 오늘 제가 본 걸 그대로 보여 드릴게요. 여기 때운 것 밑의 그림자요. 그리고 냉 검사 기억하시죠? 이 이는 40초, 건강한 이는 2초였어요.
+**Dịch:** Có thể vậy. Chưa xem phim X-quang của vị đó thì tôi sẽ không đánh giá. Thay vào đó tôi cho anh xem đúng những gì tôi thấy hôm nay. Cái bóng dưới miếng trám đây. Và anh nhớ phép thử lạnh chứ? Răng này 40 giây, răng khỏe 2 giây.
+- **평가** (評價, bình giá): đánh giá
+
+### 다른 의견을 들어 보고 싶으시면 저는 정말 좋은 생각이라고 봐요. X선이랑 제 기록을 복사해 드릴 테니 어느 치과든 가져가세요. 다만 너무 오래 미루지는 마세요. 특히 계속 아파서 깨신다면요.
+**Dịch:** Nếu anh muốn nghe ý kiến khác, tôi thấy đó thật sự là ý hay. Tôi sao phim và ghi chép của tôi cho anh, mang đến nha khoa nào cũng được. Chỉ là đừng để quá lâu, nhất là nếu vẫn đau tỉnh giấc.
+- **의견** (意見, ý kiến) · **복사** (複寫, phức tả): sao chép
+
+### 진짜 X선을 주신다고요?
+**Dịch:** Bác sĩ thật sự đưa phim cho tôi à?
+
+### 그럼요. 환자분 X선인걸요.
+**Dịch:** Tất nhiên. Phim của anh mà.
+- **-(으)ㄴ걸요**: … mà (hiển nhiên)
+
+### …알겠어요. 그러니까 오히려 더 믿음이 가네요. 할게요.
+**Dịch:** … Được rồi. Như vậy tôi lại càng tin hơn. Tôi làm.
+- **믿음이 가다**: thấy tin tưởng
+
+### 치료해야 하는 건 알아요. 근데 진짜, 진짜 못 하겠어요. 여기 앉아만 있어도 심장이 미친 듯이 뛰어요.
+**Dịch:** Tôi biết phải điều trị. Nhưng thật sự, thật sự không làm nổi. Chỉ ngồi đây thôi tim đã đập như điên.
+- **-기만 해도**: chỉ… thôi cũng · **미친 듯이**: như điên
+
+### 솔직하게 말씀해 주셔서 감사해요. 천천히 해요. 지금은 아무것도 안 할 거예요. 제일 걱정되시는 게 뭔지 여쭤봐도 될까요? 통증이요, 소리요, 주사요, 아니면 다른 거요?
+**Dịch:** Cảm ơn anh đã nói thẳng. Mình làm từ từ. Bây giờ sẽ không làm gì cả. Tôi hỏi anh lo nhất điều gì được không? Đau, tiếng ồn, chích, hay điều khác?
+
+#### Nên nhớ
+- **지금은 아무것도 안 할 거예요.** — câu trấn an đầu tiên với bệnh nhân sợ.
+
+### 주사요. 그리고 입에 뭐가 들어가 있으면 숨을 못 쉴 것 같아요.
+**Dịch:** Chích. Và có gì trong miệng thì tôi cảm giác không thở được.
+
+### 둘 다 방법이 있어요. 주사는 먼저 바르는 마취제를 쓰고 아주 천천히 놓을게요. 대부분 아프다기보다 눌리는 느낌이라고 하세요. 숨 쉬는 건, 러버댐이 오히려 물이 목으로 넘어가는 걸 막아 주고, 그 옆으로 입으로도 숨 쉬실 수 있어요.
+**Dịch:** Cả hai đều có cách. Chích thì tôi dùng thuốc tê bôi trước rồi chích thật chậm. Đa số người nói là cảm giác bị ép hơn là đau. Còn thở thì đê cao su ngược lại chặn nước trôi xuống họng, anh vẫn có thể thở bằng miệng ở bên cạnh.
+
+### 재워 주실 수는 없어요?
+**Dịch:** Không thể cho tôi ngủ sao?
+- **재우다**: cho ngủ
+
+### 저희는 전신 마취는 안 해요. 먹는 진정제, 그러니까 많이 편안해지는 약을 드리거나, 수면 진정(정맥 진정)을 하는 치과로 의뢰해 드릴 수 있어요. 진정제를 드시면 모셔 오고 모셔 갈 분이 필요하고, 예약도 따로 잡아야 해요.
+**Dịch:** Chúng tôi không gây mê toàn thân. Có thể cho anh thuốc an thần uống, tức là thuốc giúp rất thư giãn, hoặc chuyển anh đến nha khoa làm an thần ngủ (an thần tĩnh mạch). Uống thuốc an thần thì cần người đưa đón, và phải đặt lịch riêng.
+- **전신 마취** (全身痲醉): gây mê toàn thân · **진정제** (鎭靜劑): thuốc an thần · **정맥** (靜脈, tĩnh mạch)
+- **모셔 오다/가다**: đưa đến/đưa về (kính ngữ) · **따로**: riêng
+
+### 그럼 오늘은 안 되는 거네요.
+**Dịch:** Vậy hôm nay là không được rồi.
+
+### 오늘 진정 치료는 안 돼요. 오늘 할 수 있는 건 작은 거예요. 통증을 덜어 주는 임시 약만 이에 넣는 거고, 마취 주사는 아주 천천히, 원하실 때 언제든 멈추면서요. 전체 치료는 다른 날 진정하고 하고요.
+**Dịch:** Hôm nay không làm an thần được. Hôm nay làm được một việc nhỏ: chỉ đặt thuốc tạm giảm đau vào răng, chích tê thật chậm, muốn dừng lúc nào cũng được. Điều trị đầy đủ làm ngày khác dưới an thần.
+- **덜어 주다**: giảm bớt
+
+### …그 작은 거 해 볼 수 있을까요?
+**Dịch:** … Tôi thử cái việc nhỏ đó được không?
+
+### 물론이죠. 하다가 마음이 바뀌시면 멈출게요. 결정은 환자분이 하세요.
+**Dịch:** Tất nhiên. Đang làm mà anh đổi ý thì tôi dừng. Anh là người quyết định.
+
+### *(손을 들며)* 아직 아파요. 찌릿해요.
+**Dịch:** (Giơ tay) Vẫn đau. Nhói.
+
+### 네, 멈출게요. 이미 두 번 놓았고 신경에도 한 번 놓았어요. 다른 방법을 하나 더 해 볼게요. 이 바로 옆 뼈 안쪽으로 마취하는 방법이에요.
+**Dịch:** Vâng, tôi dừng. Đã chích hai mũi và một mũi vào tủy. Tôi thử thêm một cách khác: gây tê vào trong xương ngay cạnh răng.
+- **뼈**: xương · **골내 마취** (骨內痲醉): gây tê trong xương
+
+### *(다시 손을 들며)* 아직이요. 죄송해요.
+**Dịch:** (Lại giơ tay) Vẫn chưa. Xin lỗi.
+
+### 사과하지 마세요. 환자분 탓이 아니에요. 염증이 아주 심한 이는 마취가 잘 안 될 때가 있어요. 억지로 밀어붙여서 정말 아프게 해 드리고 싶지 않아요. 이렇게 하면 어떨까요? 강한 소염 약을 이 안에 넣고 막아 둘게요. 그러면 보통 며칠 안에 신경이 진정되고, 다음에는 마취가 훨씬 잘 돼요.
+**Dịch:** Đừng xin lỗi. Không phải lỗi của anh. Răng viêm rất nặng đôi khi khó tê. Tôi không muốn cố đẩy tới làm anh đau thật sự. Làm thế này thì sao? Tôi đặt thuốc chống viêm mạnh trong răng rồi bịt lại. Thường trong vài ngày tủy sẽ dịu, lần sau gây tê ăn hơn nhiều.
+- **사과** (謝過, tạ quá): xin lỗi · **탓**: lỗi · **밀어붙이다**: cố ép tới · **소염** (消炎, tiêu viêm)
+
+#### Nên nhớ
+- **사과하지 마세요. 환자분 탓이 아니에요.** — khi tê không đủ.
+
+### 그럼 오늘 괜히 온 거예요?
+**Dịch:** Vậy hôm nay tôi đến uổng công à?
+- **괜히**: uổng công, vô ích
+
+### 괜히 오신 건 아니에요. 그 약만으로도 통증이 많이 줄어드는 경우가 많아요. 그래도 실망하시는 거 이해해요. 오늘 해결될 거라고 생각하고 오셨잖아요.
+**Dịch:** Không phải đến uổng công. Chỉ thuốc đó thôi cũng thường giảm đau nhiều. Nhưng tôi hiểu anh thất vọng. Anh đến với suy nghĩ hôm nay sẽ giải quyết xong mà.
+- **실망** (失望, thất vọng) · **해결** (解決, giải quyết)
+
+### 오늘 비용은 내야 해요?
+**Dịch:** Hôm nay có phải trả tiền không?
+
+### 오늘 한 것만 내시면 돼요. 응급 진료, X선, 약 넣은 것까지요. 신경 치료 전체 비용이 아니에요. 정확한 금액은 아이샤가 보여 드릴 거예요. 목요일 아침 첫 시간으로 잡아 드릴게요. 제가 제일 컨디션 좋고 여유 있을 때요.
+**Dịch:** Chỉ trả phần làm hôm nay: khám cấp cứu, X-quang, và đặt thuốc. Không phải toàn bộ chi phí điều trị tủy. Số tiền chính xác Aisha sẽ cho anh xem. Tôi xếp anh giờ đầu tiên sáng thứ Năm, lúc tôi khỏe nhất và thong thả nhất.
+- **컨디션**: thể trạng · **여유** (餘裕, dư dụ): thong thả
+
+### 루카스 님, 잠깐 멈추고 의자를 세워 드릴게요. 보여 드려야 할 게 있어서요. 괜찮으세요?
+**Dịch:** Anh Lucas, tôi dừng một chút và dựng ghế lên. Vì có thứ tôi phải cho anh xem. Được không?
+
+### 어이쿠. 뭔데요?
+**Dịch:** Ối. Gì vậy?
+
+### 오래된 충전물을 빼 보니까 금이 보여요. 화면 보시면, 이 어두운 선이요. 이 윗부분에서 뿌리 쪽으로 내려가는데, 제가 바랐던 것보다 깊어요.
+**Dịch:** Tháo miếng trám cũ ra thì thấy vết nứt. Nhìn màn hình, đường tối này. Nó chạy từ phần trên răng xuống phía chân răng, sâu hơn tôi mong.
+- **-(으)니까**: khi… thì (phát hiện)
+
+### 금이 있을 수도 있다고 하셨죠. 그러니까… 그게 이거예요?
+**Dịch:** Bác sĩ đã nói có thể có nứt. Vậy là… chính là cái này?
+
+### 네. 죄송해요. 듣고 싶으셨던 말이 아니라는 거 알아요. 이렇게 깊은 금은 보통 이를 확실하게 살리기 어렵다는 뜻이에요. 신경 치료를 끝내더라도 나중에 쪼개질 가능성이 높아요.
+**Dịch:** Vâng. Rất tiếc. Tôi biết đây không phải điều anh muốn nghe. Vết nứt sâu thế này thường có nghĩa là khó giữ răng một cách chắc chắn. Dù hoàn tất điều trị tủy, sau này khả năng tách vỡ cao.
+- **-더라도**: dù cho
+
+#### Nên nhớ
+- **듣고 싶으셨던 말이 아니라는 거 알아요.** — mở đầu khi báo tin xấu.
+
+### 그럼 오늘 한 게 다 소용없는 거예요?
+**Dịch:** Vậy những gì làm hôm nay đều vô ích à?
+- **소용없다** (所用): vô ích
+
+### 그렇게 느끼시는 거 이해해요. 그래도 오늘 금을 발견한 덕분에 실패할 가능성이 큰 신경 치료랑 크라운에 돈을 쓰지 않으셔도 돼요. 지금은 큰 위로가 안 되겠지만요.
+**Dịch:** Tôi hiểu anh cảm thấy vậy. Nhưng nhờ phát hiện vết nứt hôm nay, anh không phải tốn tiền vào điều trị tủy và mão có khả năng thất bại cao. Dù bây giờ chắc không an ủi được nhiều.
+- **발견** (發見, phát kiến): phát hiện · **덕분에** (德分): nhờ · **위로** (慰勞, úy lao): an ủi
+
+### 이제 어떻게 해요?
+**Dịch:** Giờ làm sao?
+
+### 몇 가지 방법이 있어요. 임시 약을 넣어서 편하게 해 드리고 며칠 생각해 보시게 하거나, 오늘 바로 뺄 수도 있어요. 둘 다 괜찮은 선택이에요. 지금 당장 결정하지 않으셔도 돼요.
+**Dịch:** Có vài cách. Tôi có thể đặt thuốc tạm cho anh dễ chịu và để anh suy nghĩ vài ngày, hoặc nhổ luôn hôm nay. Cả hai đều là lựa chọn hợp lý. Không cần quyết định ngay.
+
+### 다른 분한테도 보여 줄 수 있어요? 전문의요?
+**Dịch:** Có thể cho người khác xem không? Bác sĩ chuyên khoa?
+
+### 네, 신경 치료 전문의한테 한 번 더 보시도록 의뢰해 드릴 수 있어요. 확대 장비가 더 좋거든요. 제가 못 본 걸 보신다면 저도 기쁠 거예요.
+**Dịch:** Được, tôi có thể chuyển anh đến bác sĩ chuyên khoa nội nha xem lại. Thiết bị phóng đại của họ tốt hơn. Nếu họ thấy điều tôi chưa thấy, tôi cũng sẽ vui.
+- **장비** (裝備, trang bị): thiết bị
+
+### 네. 약 넣고, 전문의한테 갈게요.
+**Dịch:** Vâng. Đặt thuốc rồi tôi đi khám chuyên khoa.
+
+### 좋은 선택이에요. 오늘 사진이랑 X선을 보내 둘게요.
+**Dịch:** Lựa chọn tốt. Hôm nay tôi gửi sẵn ảnh và X-quang.
+
+### 그런데 선생님, 치료 끝나고 오늘 밤에 와인 마셔도 돼요? 결혼기념일이거든요.
+**Dịch:** À bác sĩ, điều trị xong tối nay tôi uống rượu vang được không? Hôm nay là kỷ niệm ngày cưới.
+- **결혼기념일** (結婚紀念日): kỷ niệm ngày cưới
+
+### 축하드려요! 마취 풀리고 나서 와인 한 잔은 괜찮아요. 진통제 드시면 설명서에 술 관련 주의사항이 있는지 확인하세요. 특히 파라세타몰이요. 적당히만 드세요.
+**Dịch:** Chúc mừng! Hết tê rồi uống một ly vang thì không sao. Nếu dùng thuốc giảm đau thì xem trong hướng dẫn có lưu ý về rượu không. Nhất là paracetamol. Uống vừa phải thôi.
+- **주의사항** (注意事項): điều lưu ý · **적당히** (適當): vừa phải
+
+### 키스는요? 하하, 죄송해요.
+**Dịch:** Còn hôn thì sao? Haha, xin lỗi.
+
+### 하하, 전혀 괜찮아요. 키스는 안전해요. 입술 감각만 돌아오면요.
+**Dịch:** Haha, hoàn toàn không sao. Hôn thì an toàn. Miễn là môi có cảm giác lại.
+- **돌아오다**: trở lại
+
+### 다음 주에 비행기 타도 돼요? 리스본 가거든요.
+**Dịch:** Tuần sau đi máy bay được không? Tôi đi Lisbon.
+
+### 신경 치료 후에 이가 안정되면 비행기는 보통 괜찮아요. 떠나기 전에 아프면 전화 주세요. 비행기에서 고생하시는 것보다 출발 전에 한 번 보는 게 나아요.
+**Dịch:** Sau điều trị tủy, răng ổn định thì đi máy bay thường không sao. Trước khi đi mà đau thì gọi tôi. Khám một lần trước khi xuất phát còn hơn để anh khổ trên máy bay.
+- **안정되다** (安定): ổn định · **출발** (出發, xuất phát)
+
+### 아, 제 사촌이 신경 치료하고 이가 회색이 됐거든요. 제 것도 회색 돼요?
+**Dịch:** À, anh họ tôi điều trị tủy xong răng thành màu xám. Răng tôi cũng xám à?
+- **사촌** (四寸, tứ thốn): anh chị em họ · **회색** (灰色, hôi sắc): màu xám
+
+### 신경 치료 후에 이가 조금 어두워지는 경우가 있긴 한데, 대부분 앞니예요. 이 이는 크라운을 씌울 거라 어차피 아무도 못 봐요.
+**Dịch:** Sau điều trị tủy đôi khi răng có sẫm đi chút, nhưng phần lớn là răng cửa. Răng này sẽ bọc mão nên đằng nào cũng không ai thấy.
+- **어두워지다**: sẫm đi
+
+### 다행이다. 네, 이제 그만 물어볼게요. 아내가 저보고 말이 너무 많대요.
+**Dịch:** May quá. Thôi, tôi không hỏi nữa. Vợ tôi bảo tôi nói nhiều quá.
+- **그만**: thôi (dừng) · **-대요**: (ai đó) bảo là
+
+### 전혀요. 질문은 좋은 거예요. 나중에 혼자 걱정하시는 것보다 지금 물어보시는 게 훨씬 나아요.
+**Dịch:** Không đâu. Hỏi là tốt. Hỏi bây giờ tốt hơn nhiều so với sau này một mình lo lắng.
+
+#### Nên nhớ
+- **나중에 혼자 걱정하시는 것보다 지금 물어보시는 게 훨씬 나아요.**
+
+### 40분이나 기다렸어요! 예약이 2시였다고요. 제 시간도 소중해요.
+**Dịch:** Tôi đã đợi tận 40 phút! Hẹn là 2 giờ mà. Thời gian của tôi cũng quý giá.
+- **N이나**: tận N · **-다고요**: … đấy (nhấn mạnh) · **소중하다** (所重): quý giá
+
+### 정말 맞는 말씀이에요. 죄송합니다. 앞 환자분께 응급 상황이 생겨서 예상보다 오래 걸렸어요. 그렇다고 기다리게 한 게 괜찮다는 건 아니지만, 이유는 알려 드리고 싶었어요.
+**Dịch:** Anh nói hoàn toàn đúng. Xin lỗi anh. Bệnh nhân trước có tình huống cấp cứu nên lâu hơn dự kiến. Không có nghĩa là để anh đợi là được, nhưng tôi muốn anh biết lý do.
+- **그렇다고 ……는 건 아니지만**: không có nghĩa là… nhưng
+
+#### Nên nhớ
+- **그렇다고 기다리게 한 게 괜찮다는 건 아니지만, 이유는 알려 드리고 싶었어요.**
+
+### 미리 말해 줄 수도 있었잖아요. 누구라도 말해 줬어야죠.
+**Dịch:** Lẽ ra có thể nói trước mà. Lẽ ra phải có ai đó nói với tôi chứ.
+- **미리**: trước · **-았/었어야죠**: lẽ ra phải… chứ
+
+### 네, 그랬어야 했어요. 맞는 말씀이에요. 지금 바로 진료하시겠어요, 아니면 다른 날로 바꾸시겠어요? 다시 오시겠다면 내일 아침 첫 번째로 봐 드릴게요.
+**Dịch:** Vâng, lẽ ra phải vậy. Anh nói đúng. Anh muốn khám ngay bây giờ, hay đổi sang ngày khác? Nếu anh quay lại, sáng mai tôi khám cho anh đầu tiên.
+
+### 아니요, 지금 해요. 대신 다음엔 꼭 말해 주세요.
+**Dịch:** Không, làm bây giờ. Nhưng lần sau nhất định phải báo tôi.
+- **대신** (代身): bù lại, nhưng
+
+### 그럴게요. 접수 데스크에도 꼭 전달할게요.
+**Dịch:** Tôi sẽ làm vậy. Tôi cũng nhất định chuyển lời cho quầy lễ tân.
+- **접수** (接受, tiếp thụ): tiếp nhận · **전달** (傳達, truyền đạt): chuyển lời
+
+### 선생님 말씀을 휴대폰으로 녹음해도 될까요?
+**Dịch:** Tôi ghi âm lời bác sĩ bằng điện thoại được không?
+- **녹음** (錄音, lục âm): ghi âm
+
+### 저희 대화는 녹음하셔도 괜찮아요. 나중에 다시 들으면 도움이 된다는 분들이 많아요. 다만 다른 환자분이나 뒤에 있는 직원은 찍히지 않게 해 주세요. 인쇄된 요약본도 드릴 테니 두 가지 다 갖고 계시면 돼요.
+**Dịch:** Ghi âm cuộc nói chuyện của chúng ta thì được. Nhiều người nói sau này nghe lại rất có ích. Chỉ xin đừng để quay phải bệnh nhân khác hoặc nhân viên phía sau. Tôi cũng đưa bản tóm tắt in sẵn, anh giữ cả hai là được.
+- **대화** (對話, đối thoại) · **찍히다**: bị quay/chụp · **요약본** (要約本): bản tóm tắt
+
+### 인터넷에서 신경 치료가 암이나 다른 병을 일으킨다고 봤어요. 진짜예요?
+**Dịch:** Tôi đọc trên mạng là điều trị tủy gây ung thư hoặc bệnh khác. Có thật không?
+- **암** (癌, nham): ung thư
+
+### 걱정되실 만해요. 그 주장은 100년쯤 전부터 돌던 건데, 나중에 아무도 재현하지 못한 옛날 연구에서 나온 거예요. 최근의 대규모 연구들에서도 그런 연관성은 발견되지 않았어요. 직접 읽어 보고 싶으시면 믿을 만한 자료를 보내 드릴게요.
+**Dịch:** Lo lắng cũng phải thôi. Thuyết đó lan truyền từ khoảng 100 năm trước, xuất phát từ một nghiên cứu cũ mà sau này không ai lặp lại được. Các nghiên cứu quy mô lớn gần đây cũng không tìm thấy mối liên hệ đó. Nếu anh muốn tự đọc, tôi gửi tài liệu đáng tin cho anh.
+- **주장** (主張, chủ trương): luận điểm · **돌다**: lan truyền · **재현** (再現, tái hiện): lặp lại
+- **대규모** (大規模): quy mô lớn · **연관성** (聯關性, liên quan tính): mối liên hệ
+
+### 그럼 왜 인터넷에 그런 얘기가 그렇게 많아요?
+**Dịch:** Vậy sao trên mạng chuyện đó nhiều vậy?
+
+### 아쉽게도 무서운 이야기가 재미없는 연구보다 훨씬 빨리 퍼지거든요. 걱정하시는 건 당연하고, 치료를 피하시는 대신 저한테 물어봐 주셔서 다행이에요.
+**Dịch:** Tiếc là chuyện đáng sợ lan nhanh hơn nghiên cứu nhàm chán nhiều. Anh lo là đương nhiên, và thật may anh hỏi tôi thay vì tránh điều trị.
+- **아쉽게도**: đáng tiếc là · **피하다**: tránh
+
+#### Nên nhớ
+- **치료를 피하시는 대신 저한테 물어봐 주셔서 다행이에요.**
+
+### 솔직하게요. 선생님 이라면 어떻게 하시겠어요?
+**Dịch:** Nói thật đi. Nếu là răng của bác sĩ, bác sĩ sẽ làm gì?
+
+### 솔직히, 깊은 금도 없고 잇몸도 건강한 이라면 저는 살릴 거예요. 하지만 저는 환자분이 아니고, 예산이나 상황도 달라요. 형편이 정말 빠듯하고 임플란트는 절대 안 하실 생각이라면 발치도 충분히 합리적인 선택이에요. 어느 쪽을 고르셔도 나쁜 환자가 되는 건 아니에요.
+**Dịch:** Nói thật, răng không nứt sâu, nướu cũng khỏe thì tôi sẽ giữ. Nhưng tôi không phải anh, ngân sách và hoàn cảnh cũng khác. Nếu tài chính thật sự eo hẹp và anh hoàn toàn không định làm implant, thì nhổ cũng là lựa chọn rất hợp lý. Chọn bên nào anh cũng không thành bệnh nhân xấu.
+- **형편** (形便, hình tiện): hoàn cảnh tài chính · **빠듯하다**: eo hẹp
+
+### 이거 때운 사람이 대충 한 게 분명해요. 고소해야겠어요.
+**Dịch:** Người trám cái này chắc chắn làm qua loa. Tôi phải kiện mới được.
+- **대충**: qua loa · **고소** (告訴, cáo tố): kiện
+
+### 속상하신 거 이해해요. 하지만 때운 것도 평생 가진 않아요. 20년이면 사실 꽤 오래 버틴 거예요. 20년 전 상황을 모르는 상태에서 그때 한 치료를 판단하기는 어려워요.
+**Dịch:** Tôi hiểu anh bực. Nhưng miếng trám cũng không bền cả đời. 20 năm thật ra là đã trụ khá lâu. Không biết tình hình 20 năm trước thì khó đánh giá điều trị lúc đó.
+
+### 그럼 제 잘못이에요?
+**Dịch:** Vậy là lỗi của tôi à?
+
+### 아니요, 누구 잘못도 아니에요. 때운 건 닳고, 세균은 틈을 찾아 들어가요. 이도 재료도 그렇게 나이를 먹는 거예요. 중요한 건 지금 어떻게 하느냐예요.
+**Dịch:** Không, chẳng phải lỗi của ai. Miếng trám thì mòn, vi khuẩn tìm khe hở chui vào. Răng và vật liệu đều già đi như thế. Quan trọng là bây giờ làm thế nào.
+- **닳다**: mòn · **재료** (材料): vật liệu · **나이를 먹다**: già đi
+
+#### Nên nhớ
+- **누구 잘못도 아니에요. 중요한 건 지금 어떻게 하느냐예요.**
+
+### *(계속 고개를 돌리며)* 잠깐, 잠깐만요. 그거 무슨 소리예요?
+**Dịch:** (Liên tục quay đầu) Khoan, khoan đã. Tiếng gì vậy?
+
+### 석션이에요. 물만 빨아들이는 거예요. 이 부분은 고개를 가만히 있어 주셔야 해요. 기구가 날카로워서 미끄러지면 안 되거든요. 고개 돌리시는 대신 손 드는 걸로 약속할까요?
+**Dịch:** Đó là máy hút. Chỉ hút nước thôi. Phần này anh phải giữ đầu yên. Vì dụng cụ sắc, không được trượt. Mình hẹn là giơ tay thay vì quay đầu nhé?
+- **석션**: máy hút · **빨아들이다**: hút vào · **미끄러지다**: trượt
+
+### 네. 죄송해요. 제가 좀 잘 놀라서요.
+**Dịch:** Vâng. Xin lỗi. Tôi hay giật mình.
+
+### 충분히 그럴 수 있어요. 새로운 소리가 날 때마다 먼저 말씀드릴게요, 괜찮죠?
+**Dịch:** Hoàn toàn có thể hiểu. Mỗi khi có tiếng mới tôi sẽ báo trước, được chứ?
+
+### 치과 지긋지긋해요. 그냥 다 빼고 틀니 해 주세요.
+**Dịch:** Tôi chán ngấy nha khoa rồi. Nhổ hết đi rồi làm răng giả cho tôi.
+- **지긋지긋하다**: chán ngấy · **틀니**: răng giả
+
+### 이 때문에 정말 많이 고생하셨나 봐요. 마음이 안 좋네요. 솔직하게 말씀드려도 될까요? 틀니는 생각하시는 것만큼 간단하지 않아요. 불편할 수 있고, 먹을 때 움직이고, 시간이 지나면 턱뼈가 줄어들어요. 남은 이들은 대부분 건강해요. 우선 이 아픈 이 하나부터 해결하고, 안 아프실 때 큰 그림을 같이 얘기해요.
+**Dịch:** Có vẻ anh đã khổ nhiều vì răng. Tôi thấy thương. Tôi nói thật được không? Răng giả không đơn giản như anh nghĩ. Có thể khó chịu, khi ăn bị di động, lâu ngày xương hàm tiêu đi. Phần lớn răng còn lại đều khỏe. Trước hết mình giải quyết cái răng đau này, lúc không đau nữa thì cùng bàn bức tranh lớn.
+- **-나 봐요**: có vẻ… · **마음이 안 좋다**: thấy buồn, thương · **줄어들다**: teo, giảm · **큰 그림**: bức tranh tổng thể
+
+#### Nên nhớ
+- **우선 이 아픈 이 하나부터 해결하고, 안 아프실 때 큰 그림을 같이 얘기해요.**
+
+### 할인 좀 해 주실 수 있어요? 현금으로 내면요?
+**Dịch:** Giảm giá cho tôi được không? Nếu trả tiền mặt?
+- **할인** (割引, cát dẫn): giảm giá · **현금** (現金, hiện kim): tiền mặt
+
+### 비용은 제가 정하는 게 아니라서요. 아이샤나 실장님이 분할 납부나 다른 방법을 안내해 드릴 수 있어요. 제가 지키지 못할 약속을 드리는 것보다 그분들과 이야기하시는 게 나아요.
+**Dịch:** Chi phí không phải do tôi quyết. Aisha hoặc trưởng phòng có thể hướng dẫn anh trả góp hoặc cách khác. Anh nói chuyện với họ tốt hơn là tôi hứa điều không giữ được.
+- **정하다** (定): quyết định · **안내** (案內): hướng dẫn · **지키다**: giữ (lời hứa)
