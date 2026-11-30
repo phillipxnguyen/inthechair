@@ -797,11 +797,6 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .rpst .rp-bub .main{display:block}
 .rpst .rp-bub .main:lang(zh),.rpst .rp-bub .main:lang(ko){font-family:var(--cjk)}
 .rpst .rp-bub .sub{display:block;margin-top:6px;font:15px/1.5 var(--display);color:var(--muted)}
-.rpst .rp-bub.wave{display:flex;align-items:center;justify-content:center;min-width:120px}
-.rpst .rp-bub.mine{background:var(--card);border:2px dashed var(--c)}
-.rpst .rp-bub.mine .yt{display:flex;align-items:center;gap:8px;font:600 13px var(--display);color:var(--c)}
-.rpst .rp-bub.mine .yt svg{width:18px;height:18px}
-.rpst .rp-bub.mine.now{box-shadow:0 0 0 4px var(--bs)}
 .rpst .rp-bub.speaking{box-shadow:0 0 0 2px var(--c)}
 .rpst .rp-wave{display:inline-flex;align-items:center;gap:4px;height:22px}
 .rpst .rp-wave i{display:block;width:4px;height:6px;border-radius:2px;background:var(--c)}
@@ -841,6 +836,17 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .notes .nexpbox h4{margin:8px 0 6px;min-height:0}
 .notes .nexpbox .nexp>:last-child{margin-bottom:0}
 @media (max-width:640px){.bb .edsel{flex:1 1 0;min-width:0}.bb .edbtn{width:100%;max-width:none}.bb .edsel .menu{left:auto;right:0}}
+
+.rpst .rp-bub{position:relative;border:2px solid transparent}
+.rpst .rp-bub.hid .main,.rpst .rp-bub.hid .sub{visibility:hidden}
+.rpst .rp-bub .ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.rpst .rp-bub.mine{background:var(--card);border:2px dashed var(--c)}
+.rpst .rp-bub.mine .mic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:var(--card)}
+.rpst .rp-bub.mine .mic svg{width:22px;height:22px}
+.rpst .rp-bub.mine.now{border-style:solid;box-shadow:none}
+.rpst .rp-bub.mine.now .mic{animation:rpMic 1.4s ease-out infinite}
+@keyframes rpMic{0%{box-shadow:0 0 0 0 var(--bs)}70%{box-shadow:0 0 0 14px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@media (prefers-reduced-motion:reduce){.rpst .rp-bub.mine.now .mic{animation:none}}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -2545,10 +2551,17 @@ function rpText(el){
   return lang === "en" ? { lang, main: say ? say.innerHTML : esc(el.dataset.en), sub: "", say: spoken(el.dataset.en) } : { lang, main: tr.innerHTML, sub: say ? say.innerHTML : "", say: spoken(tr.textContent) };
 }
 function rpGroups(){
-  const gs = []; let g = null;
-  app.querySelectorAll(".md .dlg[data-seq]").forEach(el => { const sd = rpSide(el); if (!g || (g.other && sd === g.first)){ g = { first: sd, other: false, lines: [] }; gs.push(g); } if (sd !== g.first) g.other = true; g.lines.push(el); });
+  const gs = []; let g = null; const lines = [...app.querySelectorAll(".md .dlg[data-seq]")];
+  if (!P.rpRole){ lines.forEach(el => { const sd = rpSide(el); if (!g || (g.other && sd === g.first)){ g = { first: sd, other: false, lines: [], said: new Set() }; gs.push(g); } if (sd !== g.first) g.other = true; g.lines.push(el); }); return gs; }
+  lines.forEach(el => {
+    const last = g && g.lines[g.lines.length - 1];
+    if (!g || (!rpMine(el) && last && rpMine(last) && g.lines.some(x => !rpMine(x)))){ g = { lines: [], said: new Set() }; gs.push(g); }
+    if (rpMine(el) && !g.lines.some(x => !rpMine(x))) g.said.add(el);
+    g.lines.push(el);
+  });
   return gs;
 }
+const rpRecall = (g, el) => rpMine(el) && !g.said.has(el);
 function rpWho(el, side, on){
   if (!el) return `<span class="rp-who ${side}"></span>`;
   const av = el.querySelector(".who .avt"), nm = el.querySelector(".who .nm"), you = rpMine(el);
@@ -2575,9 +2588,10 @@ function rpPaint(){
   let scene = ""; app.querySelectorAll(".md h3, .md h4").forEach(hh => { if (hh.compareDocumentPosition(g.lines[0]) & Node.DOCUMENT_POSITION_FOLLOWING) scene = [...hh.childNodes].map(n => n.textContent.trim()).filter(Boolean).join(" · "); });
   const bubs = shown.map((el, i) => {
     const T = rpText(el), sd = rpSide(el), tone = rpTone(el);
-    if (rp.done || !P.rpRole) return `<button class="rp-bub ${sd} ${tone}" data-rp="line" data-i="${i}" title="Hear this line"><span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}</button>`;
-    if (rpMine(el)) return `<div class="rp-bub ${sd} ${tone} mine${el === cur ? " now" : ""}" data-i="${i}"><span class="yt">${MIC_ICON}Your turn</span></div>`;
-    return `<div class="rp-bub ${sd} ${tone} wave" data-i="${i}"><span class="rp-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>`;
+    const txt = `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`;
+    if (rp.done || !P.rpRole) return `<button class="rp-bub ${sd} ${tone}" data-rp="line" data-i="${i}" title="Hear this line">${txt}</button>`;
+    if (rpRecall(g, el)) return `<div class="rp-bub ${sd} ${tone} hid mine${el === cur ? " now" : ""}" data-i="${i}" aria-label="Your turn">${txt}<span class="ov" aria-hidden="true"><span class="mic">${MIC_ICON}</span></span></div>`;
+    return `<div class="rp-bub ${sd} ${tone} hid" data-i="${i}">${txt}<span class="ov" aria-hidden="true"><span class="rp-wave"><i></i><i></i><i></i><i></i><i></i></span></span></div>`;
   }).join("");
   const onSide = cur ? rpSide(cur) : "";
   h += `<p class="rp-scene">${esc(scene || " ")}</p><div class="rp-row">${rpWho(lastOf("l"), "l", !cur || onSide === "l")}<div class="rp-mid">${bubs}</div>${rpWho(lastOf("r"), "r", !cur || onSide === "r")}</div></div>`;
@@ -2597,12 +2611,12 @@ function rpPlay(pos){
   clearTimeout(rpT);
   if (pos >= g.lines.length){ rp.done = true; rp.wait = false; rpPaint(); rpBar(); rpAfter(); return; }
   const el = g.lines[pos];
-  if (rpMine(el)){
+  if (rpRecall(g, el)){
     rp.pos = pos; rp.wait = true; rpPaint(); rpBar();
     if (P.rpAuto){ const n = rpText(el).say.length; rpT = setTimeout(() => rpContinue(), Math.min(9000, 1600 + n * 70)); }
     return;
   }
-  let end = pos; while (end < g.lines.length && !rpMine(g.lines[end])) end++;
+  let end = pos; while (end < g.lines.length && !rpRecall(g, g.lines[end])) end++;
   rp.pos = end - 1; rp.wait = false; rpPaint(); rpBar();
   if (!tts){ rpPlay(end); return; }
   const run = ++rpRun, els = rpBubbles(), st = document.getElementById("rpStage");
@@ -2659,7 +2673,7 @@ function rpAction(el){
   if (d.rp === "replay"){ if (!stepIdx){ stepIdx = 1; } rpGo(); return; }
   if (d.rp === "line"){ const g = rpG[stepIdx - 1]; const x = g && g.lines[+d.i]; if (!x) return; if (el.classList.contains("speaking")){ stopSpeaking(); return; } const T = rpText(x); speak([{ text: T.say, role: x.dataset.role, lang: T.lang, el }], { rate: P.rate || 1 }); return; }
   if (d.rp === "lang"){ P.lang = d.v; saveP(); rpRun++; stopSpeaking(); render(); return; }
-  if (d.rp === "role"){ P.rpRole = d.v; saveP(); if (stepIdx) rpGo(); else { rpPaint(); rpBar(); } return; }
+  if (d.rp === "role"){ const first = stepIdx && rpG[stepIdx - 1] ? rpG[stepIdx - 1].lines[0] : null; P.rpRole = d.v; saveP(); rpG = rpGroups(); if (stepIdx){ const gi = rpG.findIndex(g => g.lines.includes(first)); stepIdx = gi >= 0 ? gi + 1 : 1; rpGo(); } else { rpPaint(); rpBar(); } return; }
   if (d.rp === "rate"){ P.rate = +d.r; saveP(); rpBar(); return; }
   if (d.rp === "restart"){ clearTimeout(rpT); rpRun++; stopSpeaking(); P.rpAuto = false; saveP(); stepIdx = 0; rp = { pos: -1, done: false, wait: false }; rpPaint(); rpBar(); window.scrollTo(0, 0); return; }
 }
