@@ -12875,3 +12875,99 @@
 ### 在2周、6–8周、3个月、6个月和1年时复查，做冷测和X光。
 **Pinyin:** Zài liǎng zhōu, liù dào bā zhōu, sān ge yuè, liù ge yuè hé yì nián shí fùchá, zuò lěngcè hé X guāng.
 **Dịch:** Tái khám lúc 2 tuần, 6–8 tuần, 3 tháng, 6 tháng và 1 năm, thử lạnh và chụp X-quang.
+
+## Chương 5 · Trẻ em điều trị lần đầu · C. Bối cảnh lâm sàng
+
+### **主诉：** 大约两周来，吃甜食时左下后牙疼。妈妈发现牙上有"一个黑洞"。
+**Pinyin:** Zhǔsù: dàyuē liǎng zhōu lái, chī tiánshí shí zuǒ xià hòuyá téng. Māma fāxiàn yá shang yǒu "yí ge hēi dòng".
+**Dịch:** Lý do khám: khoảng hai tuần nay, ăn đồ ngọt thì răng sau dưới trái đau. Mẹ phát hiện trên răng có "một lỗ đen".
+- **……来** (lái): (khoảng thời gian) nay
+
+### 吃甜食和喝冷饮时短暂锐痛，几秒钟就消失。
+**Pinyin:** Chī tiánshí hé hē lěngyǐn shí duǎnzàn ruìtòng, jǐ miǎozhōng jiù xiāoshī.
+**Dịch:** Ăn ngọt và uống lạnh thì đau nhói ngắn, vài giây là hết.
+
+### 从没在夜里疼醒过。没有自发痛。
+**Pinyin:** Cóng méi zài yèlǐ téng xǐng guo. Méiyǒu zìfātòng.
+**Dịch:** Chưa từng đau tỉnh giấc ban đêm. Không có đau tự phát.
+- **从没……过** (cóng méi … guo): chưa từng bao giờ
+
+### 无肿胀、无异味、无发烧。
+**Pinyin:** Wú zhǒngzhàng, wú yìwèi, wú fāshāo.
+**Dịch:** Không sưng, không mùi hôi, không sốt.
+
+### 食物会卡在牙里。
+**Pinyin:** Shíwù huì qiǎ zài yá lǐ.
+**Dịch:** Thức ăn hay mắc vào răng.
+
+### 面部和颈部：正常，无肿胀，淋巴结无压痛。
+**Pinyin:** Miànbù hé jǐngbù: zhèngcháng, wú zhǒngzhàng, línbājié wú yātòng.
+**Dịch:** Mặt và cổ: bình thường, không sưng, hạch không đau khi ấn.
+
+### 左下第二乳磨牙（75）：咬合面和侧面有一个大龋洞，龋坏组织软而发黑，牙龈无肿胀，无脓肿，不松动。
+**Pinyin:** Zuǒ xià dì èr rǔmóyá (qīshíwǔ): yǎohémiàn hé cèmiàn yǒu yí ge dà qǔdòng, qǔhuài zǔzhī ruǎn ér fāhēi, yáyín wú zhǒngzhàng, wú nóngzhǒng, bù sōngdòng.
+**Dịch:** Răng hàm sữa thứ hai dưới trái (75): mặt nhai và mặt bên có lỗ sâu lớn, mô sâu mềm và đen, nướu không sưng, không áp xe, không lung lay.
+- **乳磨牙** (rǔmóyá): răng hàm sữa · **咬合面** (yǎohémiàn): mặt nhai · **侧面** (cèmiàn): mặt bên · **而** (ér): và
+
+### 两侧下乳磨牙之间（74和84）有小的早期龋，在X光上显示为阴影。
+**Pinyin:** Liǎng cè xià rǔmóyá zhījiān (qīshísì hé bāshísì) yǒu xiǎo de zǎoqīqǔ, zài X guāng shang xiǎnshì wéi yīnyǐng.
+**Dịch:** Giữa các răng hàm sữa dưới hai bên (74 và 84) có sâu sớm nhỏ, trên X-quang hiện là bóng tối.
+- **显示为** (xiǎnshì wéi): hiện ra là · **阴影** (yīnyǐng): bóng mờ
+
+### 第一恒磨牙：上面的已萌出，下面的（36、46）部分萌出，窝沟很深。
+**Pinyin:** Dì yī héngmóyá: shàngmian de yǐ méngchū, xiàmian de (sānshíliù, sìshíliù) bùfen méngchū, wōgōu hěn shēn.
+**Dịch:** Răng hàm vĩnh viễn thứ nhất: hàm trên đã mọc, hàm dưới (36, 46) mọc một phần, hố rãnh rất sâu.
+- **恒磨牙** (héngmóyá): răng hàm vĩnh viễn · **窝沟** (wōgōu): hố rãnh
+
+### 下后牙龈缘有菌斑。
+**Pinyin:** Xià hòuyá yínyuán yǒu jūnbān.
+**Dịch:** Viền nướu răng sau dưới có mảng bám.
+
+### **X光（两张小咬翼片）：** 75深龋，接近牙髓，但还有一层牙本质。牙根之间无骨吸收。74和84有小的釉质—牙本质龋洞。
+**Pinyin:** X guāng (liǎng zhāng xiǎo yǎoyìpiàn): qīshíwǔ shēnqǔ, jiējìn yásuǐ, dàn hái yǒu yì céng yáběnzhì. Yágēn zhījiān wú gǔ xīshōu. Qīshísì hé bāshísì yǒu xiǎo de yòuzhì–yáběnzhì qǔdòng.
+**Dịch:** X-quang (hai phim cắn cánh nhỏ): 75 sâu sâu, gần tủy, nhưng còn một lớp ngà. Giữa các chân răng không tiêu xương. 74 và 84 có lỗ sâu nhỏ ở men–ngà.
+- **深龋** (shēnqǔ): sâu sâu · **接近** (jiējìn): gần · **一层** (yì céng): một lớp
+
+### 75：深龋伴可复性牙髓炎（只有吃甜食或遇冷时疼，时间短；无夜间痛，无脓肿）。
+**Pinyin:** Qīshíwǔ: shēnqǔ bàn kě fù xìng yásuǐyán (zhǐyǒu chī tiánshí huò yù lěng shí téng, shíjiān duǎn; wú yèjiān tòng, wú nóngzhǒng).
+**Dịch:** 75: sâu sâu kèm viêm tủy có hồi phục (chỉ đau khi ăn ngọt hoặc gặp lạnh, thời gian ngắn; không đau đêm, không áp xe).
+- **遇冷** (yù lěng): gặp lạnh · **夜间痛** (yèjiān tòng): đau về đêm
+
+### 74和84：早期龋。
+**Pinyin:** Qīshísì hé bāshísì: zǎoqīqǔ.
+**Dịch:** 74 và 84: sâu sớm.
+
+### 高龋风险：频繁摄入糖分，刷牙无人监督。
+**Pinyin:** Gāo qǔ fēngxiǎn: pínfán shèrù tángfèn, shuāyá wú rén jiāndū.
+**Dịch:** Nguy cơ sâu răng cao: thường xuyên nạp đường, đánh răng không có người giám sát.
+- **频繁** (pínfán): thường xuyên · **摄入** (shèrù): nạp vào · **糖分** (tángfèn): lượng đường · **监督** (jiāndū): giám sát
+
+### 75不可复性牙髓炎或牙髓坏死：可能性不大，因为没有夜间痛、没有肿胀，X光上牙根之间也没有变化。如果发现牙髓已受累，则需要改做牙髓切断术或拔牙。
+**Pinyin:** Qīshíwǔ bù kě fù xìng yásuǐyán huò yásuǐ huàisǐ: kěnéngxìng bú dà, yīnwèi méiyǒu yèjiān tòng, méiyǒu zhǒngzhàng, X guāng shang yágēn zhījiān yě méiyǒu biànhuà. Rúguǒ fāxiàn yásuǐ yǐ shòulěi, zé xūyào gǎi zuò yásuǐ qiēduànshù huò báyá.
+**Dịch:** 75 viêm tủy không hồi phục hoặc hoại tử tủy: ít khả năng, vì không đau đêm, không sưng, X-quang giữa các chân răng cũng không thay đổi. Nếu phát hiện tủy đã bị ảnh hưởng thì cần chuyển sang lấy tủy buồng hoặc nhổ răng.
+- **改做** (gǎi zuò): chuyển sang làm
+
+### 后面正在萌出的恒磨牙引起的疼痛：龈瓣可能有压痛，但疼痛明显是75遇甜食诱发的。
+**Pinyin:** Hòumian zhèngzài méngchū de héngmóyá yǐnqǐ de téngtòng: yínbàn kěnéng yǒu yātòng, dàn téngtòng míngxiǎn shì qīshíwǔ yù tiánshí yòufā de.
+**Dịch:** Đau do răng hàm vĩnh viễn đang mọc phía sau: vạt nướu có thể ấn đau, nhưng cơn đau rõ ràng là do 75 gặp đồ ngọt gây ra.
+- **诱发** (yòufā): gây ra, khởi phát
+
+### 75：先放几天正畸分牙圈，然后用Hall技术做预成金属冠（不打麻药、不钻牙：直接把冠粘在牙上，把龋坏封在里面）。其他选择：局部麻醉下补牙，或拔牙加间隙保持器。
+**Pinyin:** Qīshíwǔ: xiān fàng jǐ tiān zhèngjī fēnyáquān, ránhòu yòng Hall jìshù zuò yùchéng jīnshǔguān (bù dǎ máyào, bù zuàn yá: zhíjiē bǎ guān zhān zài yá shang, bǎ qǔhuài fēng zài lǐmian). Qítā xuǎnzé: júbù mázuì xià bǔyá, huò báyá jiā jiànxì bǎochíqì.
+**Dịch:** 75: trước đặt thun tách kẽ chỉnh nha vài ngày, sau đó dùng kỹ thuật Hall làm mão kim loại làm sẵn (không chích tê, không khoan: gắn thẳng mão lên răng, bịt chỗ sâu bên trong). Lựa chọn khác: trám dưới gây tê tại chỗ, hoặc nhổ kèm khí cụ giữ khoảng.
+- **预成金属冠** (yùchéng jīnshǔguān): mão kim loại làm sẵn · **钻牙** (zuàn yá): khoan răng · **加** (jiā): kèm
+
+### 74和84：每三个月涂一次氟保护漆，由家长用牙线清洁，调整饮食；6到12个月后拍X光复查。其他选择：氟化氨银，能阻止龋坏，但会把龋坏部分染黑。
+**Pinyin:** Qīshísì hé bāshísì: měi sān ge yuè tú yí cì fú bǎohùqī, yóu jiāzhǎng yòng yáxiàn qīngjié, tiáozhěng yǐnshí; liù dào shí'èr ge yuè hòu pāi X guāng fùchá. Qítā xuǎnzé: fúhuà ān yín, néng zǔzhǐ qǔhuài, dàn huì bǎ qǔhuài bùfen rǎn hēi.
+**Dịch:** 74 và 84: ba tháng bôi vecni fluor một lần, phụ huynh dùng chỉ nha khoa làm sạch, điều chỉnh ăn uống; sau 6–12 tháng chụp X-quang kiểm tra lại. Lựa chọn khác: bạc diamine fluoride, chặn được sâu nhưng làm phần sâu bị nhuộm đen.
+- **由家长** (yóu jiāzhǎng): do phụ huynh · **饮食** (yǐnshí): ăn uống · **染黑** (rǎn hēi): nhuộm đen
+
+### 第一恒磨牙一完全萌出就做窝沟封闭。
+**Pinyin:** Dì yī héngmóyá yì wánquán méngchū jiù zuò wōgōu fēngbì.
+**Dịch:** Răng hàm vĩnh viễn thứ nhất vừa mọc hết là trám bít hố rãnh.
+- **一……就……**: vừa… là…
+
+### 预防：8岁左右之前由家长刷牙或检查刷牙，用含氟1450ppm的牙膏，刷完吐掉、不漱口；甜食只在正餐时吃；用水代替果汁。
+**Pinyin:** Yùfáng: bā suì zuǒyòu zhīqián yóu jiāzhǎng shuāyá huò jiǎnchá shuāyá, yòng hán fú yīqiān sìbǎi wǔshí ppm de yágāo, shuā wán tǔ diào, bù shùkǒu; tiánshí zhǐ zài zhèngcān shí chī; yòng shuǐ dàitì guǒzhī.
+**Dịch:** Phòng ngừa: trước khoảng 8 tuổi phụ huynh chải giúp hoặc kiểm tra việc chải, dùng kem có 1450 ppm fluor, chải xong nhổ đi, không súc; đồ ngọt chỉ ăn trong bữa chính; dùng nước thay nước trái cây.
+- **预防** (yùfáng): phòng ngừa · **含氟** (hán fú): chứa fluor · **果汁** (guǒzhī): nước trái cây
