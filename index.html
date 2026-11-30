@@ -23,7 +23,7 @@
 <title>In the Chair</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+SC:wght@400;600&family=Noto+Serif+KR:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;600&family=Noto+Serif+KR:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: a cloth-bound clinical textbook on a desk. The Book view paginates every chapter into real pages and turns them in 3D; the other views are the study tools around it. */
 :root{
@@ -35,8 +35,8 @@
   --pg-dentist:#0E5F64; --pg-patient:#9C3047; --pg-staff:#7A5A12;
   --cloth:#123F45; --cloth-dk:#0A2A2F; --gold:#C9A65C; --gold-hi:#EBD49A;
   --display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
-  --book:"Cormorant Garamond", "Iowan Old Style", Georgia, serif;
-  --read:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --book:"Raleway", "Avenir Next", "Segoe UI", sans-serif;
+  --read:"Work Sans", "Helvetica Neue", Arial, sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
   --cjk:"Noto Serif SC","Noto Serif KR","Songti SC","AppleMyungjo","PingFang SC","Apple SD Gothic Neo",serif;
 }
@@ -134,7 +134,7 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .sheet.l .rh{left:var(--mo)} .sheet.r .rh{right:var(--mo);text-align:right}
 .book.single .sheet .rh{left:var(--ms);right:auto;text-align:left}
 .rh::after{content:"";display:block}
-.fo{position:absolute;bottom:calc(var(--mb) * .38);font:500 calc(var(--fs) * .78)/1 var(--book);font-variant-numeric:oldstyle-nums;color:var(--pg-soft);letter-spacing:.04em}
+.fo{position:absolute;bottom:calc(var(--mb) * .38);font:500 calc(var(--fs) * .78)/1 var(--book);font-variant-numeric:lining-nums;color:var(--pg-soft);letter-spacing:.04em}
 .sheet.l .fo{left:var(--mo)} .sheet.r .fo{right:var(--mo)}
 .book.single .sheet .fo{left:50%;right:auto;transform:translateX(-50%)}
 .k-opener .fo,.k-toc .fo,.k-about .fo{left:50%!important;right:auto!important;transform:translateX(-50%)}
@@ -182,7 +182,7 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .bk h3.sub .tr{font-size:.72em;font-weight:400}
 .bk .li{display:grid;grid-template-columns:1.2em minmax(0,1fr);margin:0 0 .25em}
 .bk .li.last{margin-bottom:.6em}
-.bk .li .mk{color:var(--pg-gold);font-variant-numeric:oldstyle-nums}
+.bk .li .mk{color:var(--pg-gold);font-variant-numeric:lining-nums}
 .bk .row2{display:grid;grid-template-columns:minmax(5.5em,32%) minmax(0,1fr);gap:.8em;padding:.32em 0;border-bottom:1px solid var(--pg-rule);font-size:.9em;line-height:1.4}
 .bk .row2.first{border-top:1.5px solid var(--pg-ink)}
 .bk .row2.lastrow{border-bottom:1.5px solid var(--pg-ink);margin-bottom:.8em}
@@ -224,7 +224,7 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .op .inch a{display:flex;gap:.45em;color:var(--pg-ink);text-decoration:none;cursor:pointer;padding:.1em 0;border-bottom:1px dotted transparent}
 .op .inch a:hover{border-bottom-color:var(--pg-rule)}
 .op .inch .l{color:var(--pg-gold);font-weight:600;width:1em}
-.op .inch .f{margin-left:auto;color:var(--pg-soft);font-variant-numeric:oldstyle-nums}
+.op .inch .f{margin-left:auto;color:var(--pg-soft);font-variant-numeric:lining-nums}
 .op .rehearse{margin-top:auto;align-self:flex-start;font:600 .62em/1 var(--read);letter-spacing:.18em;text-transform:uppercase;color:var(--pg-dentist);background:none;border:1px solid currentColor;border-radius:2px;padding:.9em 1.2em;cursor:pointer}
 .op .note{font-size:.72em;color:var(--pg-soft);font-style:italic;margin-top:.6em}
 /* title & front matter */
@@ -243,14 +243,14 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .ab .sc{font-variant:small-caps;letter-spacing:.04em;font-weight:600}
 .ab .cast{display:grid;grid-template-columns:auto 1fr;gap:.05em .8em;font-size:.8em}
 .tc{display:grid;grid-template-columns:1.6em minmax(0,1fr) auto;gap:.6em;align-items:baseline;padding:.5em 0 .1em;cursor:pointer}
-.tc .n{font:500 1.35em/1 var(--book);color:var(--pg-gold);font-variant-numeric:oldstyle-nums}
+.tc .n{font:500 1.35em/1 var(--book);color:var(--pg-gold);font-variant-numeric:lining-nums}
 .tc .t{font:600 1.05em/1.25 var(--book);display:flex;align-items:baseline;gap:.4em;min-width:0}
 .tc .t::after{content:"";flex:1;border-bottom:1px dotted var(--pg-soft);transform:translateY(-.25em);min-width:1em}
-.tc .f{font:500 1em var(--book);font-variant-numeric:oldstyle-nums}
+.tc .f{font:500 1em var(--book);font-variant-numeric:lining-nums}
 .tcs{margin:0 0 .5em 2.2em;font-size:.74em;color:var(--pg-soft);line-height:1.6}
 .tcs a{color:inherit;text-decoration:none;cursor:pointer;white-space:nowrap}
 .tcs a:hover{color:var(--pg-ink)}
-.tcs b{font-weight:600;color:var(--pg-ink);font-variant-numeric:oldstyle-nums}
+.tcs b{font-weight:600;color:var(--pg-ink);font-variant-numeric:lining-nums}
 .tcf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6em;font:italic .9em var(--book);color:var(--pg-soft);padding:.2em 0;cursor:pointer}
 .k-note .pin{display:flex;align-items:center}
 .measure{position:fixed;left:-20000px;top:0;visibility:hidden;pointer-events:none}
@@ -323,7 +323,7 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .bk .route{display:grid;grid-template-columns:1.8em minmax(0,1fr) auto;gap:.6em;align-items:baseline;padding:.4em 0;border-bottom:1px dotted var(--pg-rule);cursor:pointer}
 .bk .route .stg{display:inline-grid;place-items:center;width:1.7em;height:1.7em;border-radius:50%;background:color-mix(in srgb,var(--sc) 14%,transparent);color:var(--sc);font:600 .7em/1 var(--read)}
 .bk .route .rt small{display:block;font:500 .66em/1.3 var(--read);letter-spacing:.12em;text-transform:uppercase;color:var(--pg-soft)}
-.bk .route .rp{font:500 .86em var(--book);color:var(--pg-soft);font-variant-numeric:oldstyle-nums}
+.bk .route .rp{font:500 .86em var(--book);color:var(--pg-soft);font-variant-numeric:lining-nums}
 .tpart{font:600 .58em/1 var(--read);letter-spacing:.24em;text-transform:uppercase;color:var(--pg-gold);margin:1.1em 0 .2em;padding-bottom:.4em;border-bottom:1px solid var(--pg-rule)}
 .tc.tu .t .place{width:1.4em;height:1.4em;flex:none;margin-right:.2em}
 .drawer .dpart{font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:12px 8px 4px}
@@ -746,6 +746,9 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 
 .rh{white-space:normal;overflow:visible;text-overflow:clip;max-width:calc(var(--pw) - var(--mo) - var(--mi));line-height:1.25;letter-spacing:.12em}
 .op .gl span,.op .scene .bub .q,.narrow .op .scene .bub .q{display:block;-webkit-line-clamp:unset;overflow:visible}
+
+.k-blank .ilb{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font:italic 400 calc(var(--fs) * .78) var(--read);color:var(--pg-soft);letter-spacing:.02em}
+.sheet{font-variant-numeric:lining-nums}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1144,7 +1147,7 @@ const Book = (() => {
           const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)\s*[:.]\s*(.*)$/i); const x = X(tu, mode, lang, b.u, b.text);
           let html;
           if (m && mode !== "tr"){ html = `<span class="stg">${esc(m[1])}</span>${inline(m[2])}${x.sub}`; } else html = x.main + x.sub;
-          out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}">${html}</h3>`, keep: true, stage: plain(b.text), sec: s.key, secTitle: s.title, anchor: a });
+          out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}">${html}</h3>`, keep: true, brk: true, soft: true, stage: plain(b.text), sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "p"){
           const x = X(tu, mode, lang, b.u, b.text); const short = plain(b.text).length < 90; const tt = tu && tu[b.u];
           const sp = splitter(mode === "tr" && tt ? tt : b.text, mode === "bi" && tt ? tt : "", lang, mode, (m, sb, first) => `<p class="${short ? "c" : ""} main${first ? "" : " cont"}">${inline(m)}${sb ? `<span class="tr" lang="${lang}">${inline(sb)}</span>` : ""}</p>`);
@@ -1242,7 +1245,7 @@ const Book = (() => {
     let guard = 0;
     while (queue.length && guard++ < 200000){
       const b = queue.shift();
-      if (b.brk && curB.length){ pagesOut.push(curB); curB = []; mPin.innerHTML = ""; }
+      if (b.brk && curB.length && (!b.soft || curB.some(x => x.stage))){ pagesOut.push(curB); curB = []; mPin.innerHTML = ""; }
       const node = put(b.html);
       if (fits()){ curB.push(b); continue; }
       mPin.removeChild(node);
@@ -1379,7 +1382,7 @@ const Book = (() => {
       R(`<b>CC-CEDICT</b> Chinese–English dictionary. MDBG and contributors. Licensed under Creative Commons Attribution-ShareAlike 4.0. Used for the Chinese word list in the study notes.`),
       R(`<b>Kengdic</b> Korean–English dictionary. Compiled by Joe Speigle and contributors; maintained at github.com/garfieldnate/kengdic. Mozilla Public License 2.0. Used for the Korean word list in the study notes.`),
       H("Typefaces"),
-      R(`Cormorant Garamond (Christian Thalmann), Source Serif 4 (Frank Grießhammer for Adobe), Noto Serif SC and Noto Serif KR (Google and Adobe), Bricolage Grotesque (Mathieu Triay) and IBM Plex Mono (Mike Abbink and Bold Monday for IBM). All under the SIL Open Font License 1.1, served by Google Fonts.`),
+      R(`Raleway (Matt McInerney, Pablo Impallari and Rodrigo Fuenzalida), Work Sans (Wei Huang), Noto Serif SC and Noto Serif KR (Google and Adobe), Bricolage Grotesque (Mathieu Triay) and IBM Plex Mono (Mike Abbink and Bold Monday for IBM). All under the SIL Open Font License 1.1, served by Google Fonts.`),
       H("This book"),
       R(`Conversations, cases, Chinese and Korean translations, Vietnamese sentence explanations and line illustrations were written and drawn for this book. Clinical details are for communication training and follow common practice; they are not treatment advice for a particular patient.`)
     ];
@@ -1413,7 +1416,7 @@ const Book = (() => {
       const first = arr[0]; const secs = arr.filter(b => b.head).map(b => b.sec);
       const top = first && first.head ? "" : first && first.stage && !first.lo ? first.stage : st;
       arr.forEach(b => { if (b.head) st = ""; if (b.stage){ st = b.stage; stages.push({ sec: b.sec, label: b.stage, pi }); } });
-      return { html: arr.map(b => b.html).join(""), anchors: arr.map(b => b.anchor).filter(Boolean), secStarts: secs, rhR: first && first.sec ? `${first.sec} · ${first.secTitle}` : "", sec: first ? first.sec : "", stage: top };
+      return { secHead: !!(first && first.head), html: arr.map(b => b.html).join(""), anchors: arr.map(b => b.anchor).filter(Boolean), secStarts: secs, rhR: first && first.sec ? `${first.sec} · ${first.secTitle}` : "", sec: first ? first.sec : "", stage: top };
     }); return { t, pages: pg, stages, translated: cb.translated, wanted: cb.wanted }; });
     let tocCount = 1, metas = []; const refPages = flow(refsBlocks());
     for (let pass = 0; pass < 4; pass++){
@@ -1421,10 +1424,10 @@ const Book = (() => {
       const tocStart = pages.length; for (let k = 0; k < tocCount; k++) pages.push({ kind: "toc", html: "", anchors: ["toc"] });
       metas = []; const umetas = [];
       if (units.length){
-        if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] });
+        if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
         pages.push({ kind: "part", html: partHTML(1), anchors: ["part:1"] });
         for (const uu of units){
-          if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="orn">❦</div>`, anchors: [] });
+          if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
           const start = pages.length; pages.push({ kind: "opener", html: "", anchors: ["unit:" + uu.u.id], unit: uu.u.id });
           const um = { u: uu.u, n: uu.n, start, scenes: [], kp: null };
           uu.pages.forEach(cp => { const idx = pages.length; cp.heads.forEach(h => { if (h === `u:${uu.u.id}:k`) um.kp = idx; else { const tid = h.split(":")[2]; const t = ts.find(x => x.id === tid); if (t) um.scenes.push({ t, idx }); } }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: `Part One · ${uu.u.title}`, rhR: cp.rhR, unit: uu.u.id, tid: cp.tid, sec: cp.sec, stage: cp.stage }); });
@@ -1433,19 +1436,20 @@ const Book = (() => {
       }
       const specCh = chapters.filter(c => c.t.kind === "specialty"), caseCh = chapters.filter(c => c.t.kind !== "specialty");
       let partOf = new Map();
-      if (specCh.length){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] }); pages.push({ kind: "part", html: partHTML(2), anchors: ["part:2"] }); }
+      if (specCh.length){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); pages.push({ kind: "part", html: partHTML(2), anchors: ["part:2"] }); }
       for (const c of [...specCh, ...caseCh]){
-        if (c === caseCh[0] && (units.length || specCh.length)){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] }); pages.push({ kind: "part", html: partHTML(3), anchors: ["part:3"] }); }
+        if (c === caseCh[0] && (units.length || specCh.length)){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); pages.push({ kind: "part", html: partHTML(3), anchors: ["part:3"] }); }
         if (pages.length % 2 === 0) pages.push({ kind: "front", html: frontHTML(c.t), anchors: [], tid: c.t.id });
         const start = pages.length; pages.push({ kind: "opener", html: "", anchors: ["opener:" + c.t.id], tid: c.t.id });
         const secStart = {};
-        c.pages.forEach(cp => { const idx = pages.length; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: c.t.kind === "specialty" ? `Part Two · ${c.t.title}` : `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR, tid: c.t.id, sec: cp.sec, stage: cp.stage }); });
-        metas.push({ spec: c.t.kind === "specialty", t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: start + 1 + x.pi }, x)), translated: c.translated, wanted: c.wanted });
+        const pIdx = [];
+        c.pages.forEach((cp, pi) => { if (cp.secHead && pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); const idx = pages.length; pIdx[pi] = idx; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: c.t.kind === "specialty" ? `Part Two · ${c.t.title}` : `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR, tid: c.t.id, sec: cp.sec, stage: cp.stage }); });
+        metas.push({ spec: c.t.kind === "specialty", t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: pIdx[x.pi] }, x)), translated: c.translated, wanted: c.wanted });
       }
       if (!chapters.length) pages.push({ kind: "note", html: `<p class="c"><em>The first chapter will appear here as soon as it is written. Ask Claude for a topic, or bring one in from another AI on the Import page.</em></p>`, anchors: ["empty"] });
-      if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] });
+      if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
       refPages.forEach((arr, k) => pages.push({ kind: "content", html: arr.map(b => b.html).join(""), anchors: k ? [] : ["refs"], rhL: "References", rhR: "References" }));
-      if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] });
+      if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
       pages.push({ kind: "endpaper", anchors: ["back"] });
       const firstBody = pages.findIndex(p => p.kind === "part" || p.kind === "opener" || p.kind === "front");
       const bodyStart = firstBody >= 0 ? firstBody : pages.length;
