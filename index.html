@@ -1125,7 +1125,7 @@ const Book = (() => {
     if (pending) refresh(true);
     else if (wasOpen){ const i = findAnchor(P.last); openInstant(i >= 0 ? i : 0); }
     if (document.fonts && document.fonts.status !== "loaded"){ document.fonts.ready.then(() => { if (isMounted()) refresh(true); }); }
-    if (document.fonts && !fontHook){ fontHook = true; let ft = null; const onDone = () => { clearTimeout(ft); ft = setTimeout(() => { if (isMounted()) refresh(true); }, 300); }; document.fonts.addEventListener("loadingdone", onDone); setTimeout(() => document.fonts.removeEventListener("loadingdone", onDone), 20000); }
+    if (document.fonts && !fontHook){ fontHook = true; let ft = null; const onDone = ev => { const fams = (ev && ev.fontfaces ? [...ev.fontfaces] : []).map(f => f.family.replace(/["']/g, "")); if (fams.length && !fams.some(f => /Lora|Nunito/.test(f))) return; clearTimeout(ft); ft = setTimeout(() => { if (isMounted()) refresh(true); }, 300); }; document.fonts.addEventListener("loadingdone", onDone); setTimeout(() => document.fonts.removeEventListener("loadingdone", onDone), 20000); }
   }
   const isMounted = () => !!(bookEl && bookEl.isConnected);
 
@@ -2334,7 +2334,9 @@ const Book = (() => {
       if (pending && findAnchor(pending) >= 0){ const i = findAnchor(pending); pending = null; if (!opened){ paintCover(); paintAll(); open(i); return; } cur = spreadOf(i); }
       else if (anchor){ const i = findAnchor(anchor); cur = i >= 0 ? spreadOf(i) : Math.min(cur, lastSpread()); }
       if (single && cur < 1 && opened) cur = 1;
+      const keep = notesLine && notesLine.isConnected ? { k: notesLine.dataset.k || "", t: notesLine.textContent } : null;
       paintCover(); if (opened) paintAll(); else { if (!single) bookEl.style.transform = `translateX(${-L.pw / 2}px)`; paint(pR, 1, "r"); updateUI(); }
+      if (keep && opened){ const cand = [...desk.querySelectorAll("#pL .pin .dlg, #pR .pin .dlg, #pL .pin p.main, #pR .pin p.main, #pL .pin .voc, #pR .pin .voc, #pL .pin .li, #pR .pin .li, #pL .pin .row2, #pR .pin .row2, #pL .pin h3.sub, #pR .pin h3.sub")].find(x => (keep.k && x.dataset.k === keep.k) || x.textContent === keep.t); if (cand) focusLine(cand); }
     };
     if (now) go_(); else refreshT = setTimeout(go_, 250);
   }
