@@ -12764,3 +12764,114 @@
 ### **47：** 拔除48后补牙。
 **Pinyin:** Sìshíqī: báchú sìshíbā hòu bǔyá.
 **Dịch:** 47: trám răng sau khi nhổ 48.
+
+## Chương 4 · Gãy răng cửa · C. Bối cảnh lâm sàng
+
+### **主诉：** 大约两小时前骑车摔倒，左上前牙折断，吸冷气时剧烈刺痛。
+**Pinyin:** Zhǔsù: dàyuē liǎng xiǎoshí qián qí chē shuāidǎo, zuǒ shàng qiányá zhéduàn, xī lěngqì shí jùliè cìtòng.
+**Dịch:** Lý do khám: khoảng hai giờ trước ngã xe đạp, gãy răng cửa trên trái, hít khí lạnh vào thì buốt dữ dội.
+- **摔倒** (shuāidǎo): ngã · **吸冷气** (xī lěngqì): hít khí lạnh
+
+### **头部外伤筛查：** 无意识丧失。无头痛、呕吐、头晕、复视或记忆断片。头盔有刮痕但完好。颈部活动正常。
+**Pinyin:** Tóubù wàishāng shāichá: wú yìshí sàngshī. Wú tóutòng, ǒutù, tóuyūn, fùshì huò jìyì duànpiàn. Tóukuī yǒu guāhén dàn wánhǎo. Jǐngbù huódòng zhèngcháng.
+**Dịch:** Sàng lọc chấn thương đầu: không mất ý thức. Không đau đầu, nôn, chóng mặt, nhìn đôi hay mất trí nhớ ngắn. Mũ bảo hiểm có vết xước nhưng còn nguyên. Cử động cổ bình thường.
+- **筛查** (shāichá): sàng lọc · **丧失** (sàngshī): mất · **复视** (fùshì): nhìn đôi · **记忆断片** (jìyì duànpiàn): mất trí nhớ đoạn
+- **头盔** (tóukuī): mũ bảo hiểm · **刮痕** (guāhén): vết xước
+
+### 面部：下巴有一小块擦伤，上唇肿胀，内侧有一道6毫米的伤口，不深。唇内未触及牙齿碎片。
+**Pinyin:** Miànbù: xiàba yǒu yì xiǎo kuài cāshāng, shàng chún zhǒngzhàng, nèicè yǒu yí dào liù háomǐ de shāngkǒu, bù shēn. Chún nèi wèi chùjí yáchǐ suìpiàn.
+**Dịch:** Mặt: cằm có vết trầy nhỏ, môi trên sưng, mặt trong có vết rách 6 mm, không sâu. Trong môi không sờ thấy mảnh răng.
+- **一道** (yí dào): một đường (vết) · **触及** (chùjí): sờ thấy · **碎片** (suìpiàn): mảnh vụn
+
+### 左上中切牙（21）：牙冠约缺损三分之一，斜形折断。中央可见一个针尖大小的红点（露髓，约1毫米），少量渗血。
+**Pinyin:** Zuǒ shàng zhōngqièyá (èrshíyī): yáguān yuē quēsǔn sān fēn zhī yī, xiéxíng zhéduàn. Zhōngyāng kějiàn yí ge zhēnjiān dàxiǎo de hóngdiǎn (lùsuǐ, yuē yì háomǐ), shǎoliàng shènxiě.
+**Dịch:** Răng cửa giữa trên trái (21): thân răng mất khoảng một phần ba, gãy chéo. Ở giữa thấy một chấm đỏ cỡ đầu kim (lộ tủy, khoảng 1 mm), rỉ ít máu.
+- **三分之一** (sān fēn zhī yī): một phần ba · **斜形** (xiéxíng): chéo · **可见** (kějiàn): có thể thấy · **露髓** (lùsuǐ): lộ tủy · **渗血** (shènxiě): rỉ máu
+
+### 右上中切牙（11）：无折断，叩痛，轻度松动，龈缘少量出血。无移位。
+**Pinyin:** Yòu shàng zhōngqièyá (shíyī): wú zhéduàn, kòutòng, qīngdù sōngdòng, yínyuán shǎoliàng chūxiě. Wú yíwèi.
+**Dịch:** Răng cửa giữa trên phải (11): không gãy, gõ đau, lung lay nhẹ, viền nướu chảy ít máu. Không lệch chỗ.
+
+### 咬合：正常。无其他牙齿折断。张口正常，颞下颌关节无压痛。
+**Pinyin:** Yǎohé: zhèngcháng. Wú qítā yáchǐ zhéduàn. Zhāngkǒu zhèngcháng, niè xiàhé guānjié wú yātòng.
+**Dịch:** Khớp cắn: bình thường. Không gãy răng khác. Há miệng bình thường, khớp thái dương hàm không đau khi ấn.
+
+### 牙髓活力测试（冷测）：21有反应；11反应较弱，外伤后短时间内这很常见。
+**Pinyin:** Yásuǐ huólì cèshì (lěngcè): èrshíyī yǒu fǎnyìng; shíyī fǎnyìng jiào ruò, wàishāng hòu duǎn shíjiān nèi zhè hěn chángjiàn.
+**Dịch:** Thử sức sống tủy (thử lạnh): 21 có phản ứng; 11 phản ứng yếu hơn, điều này hay gặp trong thời gian ngắn sau chấn thương.
+- **活力** (huólì): sức sống · **较弱** (jiào ruò): khá yếu
+
+### **X光片（前牙多角度拍摄）：** 11和21均无根折。无移位。牙根发育完成。骨组织正常。
+**Pinyin:** X guāngpiàn (qiányá duō jiǎodù pāishè): shíyī hé èrshíyī jūn wú gēnzhé. Wú yíwèi. Yágēn fāyù wánchéng. Gǔ zǔzhī zhèngcháng.
+**Dịch:** Phim X-quang (chụp răng cửa nhiều góc): 11 và 21 đều không gãy chân. Không lệch chỗ. Chân răng đã phát triển hoàn chỉnh. Mô xương bình thường.
+- **多角度** (duō jiǎodù): nhiều góc · **均** (jūn): đều · **发育** (fāyù): phát triển
+
+### **断片：** 一整块大断片，干净，用纸巾干放了约两小时。与断面吻合良好。
+**Pinyin:** Duànpiàn: yì zhěng kuài dà duànpiàn, gānjìng, yòng zhǐjīn gān fàng le yuē liǎng xiǎoshí. Yǔ duànmiàn wěnhé liánghǎo.
+**Dịch:** Mảnh gãy: một mảnh lớn nguyên vẹn, sạch, bọc khăn giấy để khô khoảng hai giờ. Khớp tốt với mặt gãy.
+- **纸巾** (zhǐjīn): khăn giấy · **干放** (gān fàng): để khô · **断面** (duànmiàn): mặt gãy · **良好** (liánghǎo): tốt
+
+### 21：复杂冠折（釉质、牙本质折断并露髓）。
+**Pinyin:** Èrshíyī: fùzá guānzhé (yòuzhì, yáběnzhì zhéduàn bìng lùsuǐ).
+**Dịch:** 21: gãy thân răng phức tạp (gãy men, ngà và lộ tủy).
+- **复杂冠折** (fùzá guānzhé): gãy thân phức tạp · **釉质** (yòuzhì): men · **牙本质** (yáběnzhì): ngà
+
+### 11：亚脱位（松动但未移位）。
+**Pinyin:** Shíyī: yàtuōwèi (sōngdòng dàn wèi yíwèi).
+**Dịch:** 11: bán trật khớp (lung lay nhưng chưa lệch chỗ).
+- **亚脱位** (yàtuōwèi): bán trật (subluxation)
+
+### 上唇及下巴软组织损伤。
+**Pinyin:** Shàng chún jí xiàba ruǎnzǔzhī sǔnshāng.
+**Dịch:** Tổn thương mô mềm môi trên và cằm.
+
+### **鉴别诊断考虑：**
+**Pinyin:** Jiànbié zhěnduàn kǎolǜ
+**Dịch:** Cân nhắc chẩn đoán phân biệt.
+
+### 根折：多角度X光已排除。
+**Pinyin:** Gēnzhé: duō jiǎodù X guāng yǐ páichú.
+**Dịch:** Gãy chân răng: đã loại trừ bằng X-quang nhiều góc.
+
+### 11移位性脱位：牙齿位置正常，咬合正常。
+**Pinyin:** Shíyī yíwèixìng tuōwèi: yáchǐ wèizhi zhèngcháng, yǎohé zhèngcháng.
+**Dịch:** Trật khớp có lệch ở 11: vị trí răng bình thường, khớp cắn bình thường.
+- **脱位** (tuōwèi): trật khớp
+
+### 牙齿碎片嵌入唇内：已检查嘴唇，且断片完整，因此不需要拍唇部X光。
+**Pinyin:** Yáchǐ suìpiàn qiànrù chún nèi: yǐ jiǎnchá zuǐchún, qiě duànpiàn wánzhěng, yīncǐ bù xūyào pāi chúnbù X guāng.
+**Dịch:** Mảnh răng găm vào môi: đã kiểm tra môi, và mảnh gãy còn nguyên, nên không cần chụp X-quang môi.
+- **嵌入** (qiànrù): găm vào
+
+### 头部外伤：筛查问题均为阴性，但已说明警示信号。
+**Pinyin:** Tóubù wàishāng: shāichá wèntí jūn wéi yīnxìng, dàn yǐ shuōmíng jǐngshì xìnhào.
+**Dịch:** Chấn thương đầu: các câu hỏi sàng lọc đều âm tính, nhưng đã giải thích dấu hiệu cảnh báo.
+- **阴性** (yīnxìng): âm tính
+
+### 在麻醉和评估牙齿的同时，用生理盐水给断片补水。
+**Pinyin:** Zài mázuì hé pínggū yáchǐ de tóngshí, yòng shēnglǐ yánshuǐ gěi duànpiàn bǔshuǐ.
+**Dịch:** Trong lúc gây tê và đánh giá răng, ngâm mảnh gãy trong nước muối sinh lý để bù nước.
+- **在……的同时**: trong khi…
+
+### 21做部分牙髓切断术：去除露出的表层约2毫米牙髓，用不着色的硅酸钙类材料封闭，以保留牙髓活力。
+**Pinyin:** Èrshíyī zuò bùfen yásuǐ qiēduànshù: qùchú lù chū de biǎocéng yuē liǎng háomǐ yásuǐ, yòng bù zhuósè de guìsuāngài lèi cáiliào fēngbì, yǐ bǎoliú yásuǐ huólì.
+**Dịch:** 21 làm lấy tủy buồng một phần: bỏ khoảng 2 mm tủy lớp nông bị lộ, bịt bằng vật liệu nhóm calcium silicate không gây đổi màu, để giữ sức sống tủy.
+- **表层** (biǎocéng): lớp nông · **不着色** (bù zhuósè): không nhiễm màu · **硅酸钙** (guìsuāngài): calcium silicate · **以** (yǐ): để
+
+### 用粘接技术把原来的断片粘回去（如果断片不吻合，则用牙色复合树脂修复）。
+**Pinyin:** Yòng zhānjiē jìshù bǎ yuánlái de duànpiàn zhān huiqu (rúguǒ duànpiàn bù wěnhé, zé yòng yásè fùhé shùzhī xiūfù).
+**Dịch:** Dùng kỹ thuật dán để gắn lại mảnh gãy ban đầu (nếu không khớp thì phục hồi bằng composite màu răng).
+- **原来** (yuánlái): ban đầu · **则** (zé): thì (văn viết) · **复合树脂** (fùhé shùzhī): composite
+
+### 11：如果只是轻度松动，不需要夹板；两周内吃软食。如果觉得不舒服，可用弹性夹板固定两周。
+**Pinyin:** Shíyī: rúguǒ zhǐ shì qīngdù sōngdòng, bù xūyào jiābǎn; liǎng zhōu nèi chī ruǎnshí. Rúguǒ juéde bù shūfu, kě yòng tánxìng jiābǎn gùdìng liǎng zhōu.
+**Dịch:** 11: nếu chỉ lung lay nhẹ thì không cần nẹp; ăn mềm hai tuần. Nếu thấy khó chịu, có thể dùng nẹp đàn hồi cố định hai tuần.
+
+### 嘴唇：冲洗伤口，不需要缝针。因为距离上次已超过十年，请找医生补打破伤风疫苗。
+**Pinyin:** Zuǐchún: chōngxǐ shāngkǒu, bù xūyào féngzhēn. Yīnwèi jùlí shàng cì yǐ chāoguò shí nián, qǐng zhǎo yīshēng bǔ dǎ pòshāngfēng yìmiáo.
+**Dịch:** Môi: rửa vết thương, không cần khâu. Vì cách lần trước đã hơn mười năm, hãy đến bác sĩ tiêm bổ sung vắc-xin uốn ván.
+- **缝针** (féngzhēn): khâu · **距离** (jùlí): cách · **疫苗** (yìmiáo): vắc-xin
+
+### 在2周、6–8周、3个月、6个月和1年时复查，做冷测和X光。
+**Pinyin:** Zài liǎng zhōu, liù dào bā zhōu, sān ge yuè, liù ge yuè hé yì nián shí fùchá, zuò lěngcè hé X guāng.
+**Dịch:** Tái khám lúc 2 tuần, 6–8 tuần, 3 tháng, 6 tháng và 1 năm, thử lạnh và chụp X-quang.
