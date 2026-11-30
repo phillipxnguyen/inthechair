@@ -49,7 +49,7 @@ A reference part, "When the patient says…", is planned next.
 
 | Tool | What it does |
 | --- | --- |
-| Role-play | One chapter section at a time. Each line has a round speaker button (press it again to stop); Play scene reads the whole section and becomes Stop while it plays. Hide the dentist, patient or staff lines; show them blurred, as first letters or as a translation cue; go line by line with the other lines read aloud; type or say your line and get a match score with the missed words marked. |
+| Role-play | One chapter section at a time. Each scene names its speakers once at the top; after that each line shows only the speaker's face, with the line in the speaker's colour. Each line has a round speaker button (press it again to stop); Play scene reads the whole section and becomes Stop while it plays. Hide the dentist, patient or staff lines; show them blurred, as first letters or as a translation cue; go line by line with the other lines read aloud; type or say your line and get a match score with the missed words marked. |
 | Phrasebook | Every expression from every chapter's section H, searchable, with translations. |
 | Manuscript | Chapter status (draft, reviewed, book-ready), which chapters go in the book, title and author, and export of the whole manuscript as Markdown or print-ready HTML, in English or English with a translation. |
 | Import | Paste a chapter written by another AI (copy the format instructions from the page first). It is checked and tidied, then bound into the book. |
