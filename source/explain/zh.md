@@ -12533,3 +12533,110 @@
 **Pinyin:** Kàngshēngsù: méiyǒu gǎnrǎn kuòsàn huò quánshēn zhèngzhuàng de yásuǐyán, bù xūyào shǐyòng kàngshēngsù.
 **Dịch:** Kháng sinh: viêm tủy không có nhiễm trùng lan rộng hay triệu chứng toàn thân thì không cần dùng kháng sinh.
 - **全身症状** (quánshēn zhèngzhuàng): triệu chứng toàn thân
+
+## Chương 2 · Chảy máu nướu · C. Bối cảnh lâm sàng
+
+### **主诉：** 刷牙时牙龈出血好几个月，口臭，一颗下前牙轻微松动。
+**Pinyin:** Zhǔsù: shuāyá shí yáyín chūxiě hǎo jǐ ge yuè, kǒuchòu, yì kē xià qiányá qīngwēi sōngdòng.
+**Dịch:** Lý do đến khám: chảy máu nướu khi đánh răng mấy tháng nay, hôi miệng, một răng cửa dưới hơi lung lay.
+- **主诉** (zhǔsù): lý do chính đến khám · **口臭** (kǒuchòu): hôi miệng · **轻微** (qīngwēi): nhẹ
+
+### 牙龈：大部分牙齿周围的牙龈发红、肿胀，尤其是下前牙之间和后面的磨牙周围。探诊出血约占60%的位点。
+**Pinyin:** Yáyín: dà bùfen yáchǐ zhōuwéi de yáyín fāhóng, zhǒngzhàng, yóuqí shì xià qiányá zhījiān hé hòumian de móyá zhōuwéi. Tànzhěn chūxiě yuē zhàn bǎi fēn zhī liùshí de wèidiǎn.
+**Dịch:** Nướu: nướu quanh phần lớn răng đỏ, sưng, nhất là giữa các răng cửa dưới và quanh răng hàm phía sau. Chảy máu khi thăm dò chiếm khoảng 60% vị trí.
+- **发红** (fāhóng): đỏ lên · **探诊出血** (tànzhěn chūxiě): chảy máu khi thăm dò · **占** (zhàn): chiếm
+
+### 菌斑和牙石：下前牙舌侧牙石很多，磨牙周围龈下有牙石。有烟渍。
+**Pinyin:** Jūnbān hé yáshí: xià qiányá shécè yáshí hěn duō, móyá zhōuwéi yínxià yǒu yáshí. Yǒu yānzì.
+**Dịch:** Mảng bám và vôi răng: mặt lưỡi răng cửa dưới nhiều vôi, quanh răng hàm có vôi dưới nướu. Có vết ố thuốc lá.
+- **舌侧** (shécè): mặt lưỡi · **烟渍** (yānzì): vết ố thuốc lá
+
+### 牙周袋深度：磨牙和下前牙周围5–7毫米（健康为1–3毫米）。其他部位有一些4毫米的牙周袋。
+**Pinyin:** Yázhōudài shēndù: móyá hé xià qiányá zhōuwéi wǔ dào qī háomǐ (jiànkāng wéi yī dào sān háomǐ). Qítā bùwèi yǒu yìxiē sì háomǐ de yázhōudài.
+**Dịch:** Độ sâu túi nha chu: quanh răng hàm và răng cửa dưới 5–7 mm (khỏe mạnh là 1–3 mm). Vị trí khác có vài túi 4 mm.
+- **为** (wéi): là · **部位** (bùwèi): vị trí
+
+### 牙龈退缩：下前牙和部分上前磨牙退缩2–3毫米。
+**Pinyin:** Yáyín tuìsuō: xià qiányá hé bùfen shàng qiánmóyá tuìsuō liǎng dào sān háomǐ.
+**Dịch:** Tụt nướu: răng cửa dưới và một số răng hàm nhỏ trên tụt 2–3 mm.
+- **退缩** (tuìsuō): tụt · **前磨牙** (qiánmóyá): răng hàm nhỏ
+
+### 松动度：两颗下中切牙（31和41）轻度（I度）松动。
+**Pinyin:** Sōngdòngdù: liǎng kē xià zhōngqièyá (sānshíyī hé sìshíyī) qīngdù (yī dù) sōngdòng.
+**Dịch:** Độ lung lay: hai răng cửa giữa dưới (31 và 41) lung lay nhẹ (độ I).
+- **中切牙** (zhōngqièyá): răng cửa giữa
+
+### 根分叉病变（磨牙牙根之间的骨吸收）：36和46早期受累。
+**Pinyin:** Gēnfēnchà bìngbiàn (móyá yágēn zhījiān de gǔ xīshōu): sānshíliù hé sìshíliù zǎoqī shòulěi.
+**Dịch:** Tổn thương chẽ chân răng (tiêu xương giữa các chân răng hàm): 36 và 46 bị ảnh hưởng giai đoạn sớm.
+- **根分叉** (gēnfēnchà): chẽ chân răng · **病变** (bìngbiàn): tổn thương · **受累** (shòulěi): bị ảnh hưởng
+
+### 牙齿：未发现活动性龋坏。上前磨牙靠近龈缘处有轻度刷牙磨损。
+**Pinyin:** Yáchǐ: wèi fāxiàn huódòngxìng qǔhuài. Shàng qiánmóyá kàojìn yínyuán chù yǒu qīngdù shuāyá mósǔn.
+**Dịch:** Răng: chưa thấy sâu đang hoạt động. Răng hàm nhỏ trên gần viền nướu có mòn nhẹ do chải răng.
+- **未** (wèi): chưa · **活动性** (huódòngxìng): đang hoạt động · **龈缘** (yínyuán): viền nướu · **磨损** (mósǔn): mòn
+
+### 其他：无溃疡，无异常软组织病变。
+**Pinyin:** Qítā: wú kuìyáng, wú yìcháng ruǎnzǔzhī bìngbiàn.
+**Dịch:** Khác: không loét, không tổn thương mô mềm bất thường.
+- **溃疡** (kuìyáng): loét · **软组织** (ruǎnzǔzhī): mô mềm
+
+### **X光片（咬翼片及部分根尖片）：** 广泛性水平型骨吸收，约为根长的30–40%。左下第一磨牙（36）远中有一个较深的垂直型骨缺损。
+**Pinyin:** X guāngpiàn (yǎoyìpiàn jí bùfen gēnjiānpiàn): guǎngfànxìng shuǐpíngxíng gǔ xīshōu, yuē wéi gēncháng de bǎi fēn zhī sānshí dào sìshí. Zuǒ xià dì yī móyá (sānshíliù) yuǎnzhōng yǒu yí ge jiào shēn de chuízhíxíng gǔ quēsǔn.
+**Dịch:** Phim X-quang (phim cắn cánh và một số phim quanh chóp): tiêu xương ngang lan tỏa, khoảng 30–40% chiều dài chân răng. Phía xa răng hàm lớn thứ nhất dưới trái (36) có một khuyết xương dọc khá sâu.
+- **咬翼片** (yǎoyìpiàn): phim cắn cánh · **广泛性** (guǎngfànxìng): lan tỏa · **水平型** (shuǐpíngxíng): kiểu ngang · **垂直型** (chuízhíxíng): kiểu dọc · **骨缺损** (gǔ quēsǔn): khuyết xương
+
+### **诊断：** 广泛型牙周炎，III期，C级。每天吸烟10支以上，以及糖化血红蛋白高于7%的糖尿病，都会加快病情进展，因此两者都被视为危险因素。
+**Pinyin:** Zhěnduàn: guǎngfànxíng yázhōuyán, sān qī, C jí. Měitiān xīyān shí zhī yǐshàng, yǐjí tánghuà xuèhóng dànbái gāo yú bǎi fēn zhī qī de tángniàobìng, dōu huì jiākuài bìngqíng jìnzhǎn, yīncǐ liǎng zhě dōu bèi shì wéi wēixiǎn yīnsù.
+**Dịch:** Chẩn đoán: viêm nha chu toàn thể, giai đoạn III, độ C. Hút trên 10 điếu mỗi ngày, và tiểu đường có HbA1c trên 7%, đều làm bệnh tiến triển nhanh hơn, nên cả hai được xem là yếu tố nguy cơ.
+- **牙周炎** (yázhōuyán): viêm nha chu · **期** (qī): giai đoạn · **级** (jí): độ · **支** (zhī): điếu
+- **糖化血红蛋白** (tánghuà xuèhóng dànbái): HbA1c · **加快** (jiākuài): tăng tốc · **被视为** (bèi shì wéi): được xem là
+
+### 单纯牙龈炎：已有骨吸收和深牙周袋，予以排除。
+**Pinyin:** Dānchún yáyínyán: yǐ yǒu gǔ xīshōu hé shēn yázhōudài, yǔyǐ páichú.
+**Dịch:** Viêm nướu đơn thuần: đã có tiêu xương và túi sâu, nên loại trừ.
+- **单纯** (dānchún): đơn thuần · **予以排除** (yǔyǐ páichú): loại trừ (văn viết)
+
+### 血液或凝血功能障碍引起的出血：可能性不大，因为只有触碰牙龈时才出血，没有不明原因的瘀青，菌斑和炎症足以解释。如果治疗后出血仍不改善，仍建议抽血检查。
+**Pinyin:** Xuèyè huò níngxuè gōngnéng zhàng'ài yǐnqǐ de chūxiě: kěnéngxìng bú dà, yīnwèi zhǐyǒu chùpèng yáyín shí cái chūxiě, méiyǒu bùmíng yuányīn de yūqīng, jūnbān hé yánzhèng zúyǐ jiěshì. Rúguǒ zhìliáo hòu chūxiě réng bù gǎishàn, réng jiànyì chōuxiě jiǎnchá.
+**Dịch:** Chảy máu do bệnh máu hay rối loạn đông máu: ít khả năng, vì chỉ chảy khi chạm vào nướu, không có bầm tím không rõ lý do, mảng bám và viêm đủ để giải thích. Nếu sau điều trị chảy máu vẫn không đỡ, vẫn nên xét nghiệm máu.
+- **凝血** (níngxuè): đông máu · **功能障碍** (gōngnéng zhàng'ài): rối loạn chức năng · **只有……才**: chỉ khi… mới
+- **瘀青** (yūqīng): bầm tím · **足以** (zúyǐ): đủ để · **仍** (réng): vẫn · **抽血** (chōuxiě): lấy máu
+
+### 药物性牙龈增生：她目前用的药物不会引起。
+**Pinyin:** Yàowùxìng yáyín zēngshēng: tā mùqián yòng de yàowù bú huì yǐnqǐ.
+**Dịch:** Tăng sản nướu do thuốc: thuốc chị ấy đang dùng không gây ra.
+- **增生** (zēngshēng): tăng sản
+
+### 坏死性牙周病：没有溃疡，没有"凿空状"的牙龈乳头，也没有剧烈疼痛。
+**Pinyin:** Huàisǐxìng yázhōubìng: méiyǒu kuìyáng, méiyǒu "záokōngzhuàng" de yáyín rǔtóu, yě méiyǒu jùliè téngtòng.
+**Dịch:** Bệnh nha chu hoại tử: không loét, không có nhú nướu "bị khoét", cũng không đau dữ dội.
+- **坏死性** (huàisǐxìng): hoại tử · **凿空状** (záokōngzhuàng): dạng bị khoét · **牙龈乳头** (yáyín rǔtóu): nhú nướu · **剧烈** (jùliè): dữ dội
+
+### **第一步：** 解释病情，指导家庭护理（软毛或电动牙刷，用牙间隙刷清洁牙缝），龈上洁治，控制危险因素：戒烟，以及和她的医生一起更好地控制血糖。
+**Pinyin:** Dì yī bù: jiěshì bìngqíng, zhǐdǎo jiātíng hùlǐ (ruǎnmáo huò diàndòng yáshuā, yòng yájiànxìshuā qīngjié yáfèng), yínshàng jiézhì, kòngzhì wēixiǎn yīnsù: jièyān, yǐjí hé tā de yīshēng yìqǐ gèng hǎo de kòngzhì xuètáng.
+**Dịch:** Bước 1: giải thích bệnh, hướng dẫn chăm sóc tại nhà (bàn chải lông mềm hoặc điện, dùng bàn chải kẽ làm sạch kẽ răng), cạo vôi trên nướu, kiểm soát yếu tố nguy cơ: bỏ thuốc, và cùng bác sĩ của chị ấy kiểm soát đường huyết tốt hơn.
+- **病情** (bìngqíng): bệnh tình · **指导** (zhǐdǎo): hướng dẫn · **软毛** (ruǎnmáo): lông mềm · **龈上洁治** (yínshàng jiézhì): cạo vôi trên nướu
+
+### **第二步：** 在局部麻醉下进行龈下深度清洁（龈下刮治，有时也叫"刮治和根面平整"），分两次完成。
+**Pinyin:** Dì èr bù: zài júbù mázuì xià jìnxíng yínxià shēndù qīngjié (yínxià guāzhì, yǒu shí yě jiào "guāzhì hé gēnmiàn píngzhěng"), fēn liǎng cì wánchéng.
+**Dịch:** Bước 2: dưới gây tê tại chỗ, làm sạch sâu dưới nướu (cạo dưới nướu, đôi khi gọi là "cạo vôi và xử lý mặt gốc răng"), chia hai lần hoàn thành.
+- **进行** (jìnxíng): tiến hành · **刮治** (guāzhì): cạo · **根面平整** (gēnmiàn píngzhěng): làm nhẵn mặt chân răng
+
+### **再评估：** 8–12周后，重新做一次牙周检查记录。
+**Pinyin:** Zài pínggū: bā dào shí'èr zhōu hòu, chóngxīn zuò yí cì yázhōu jiǎnchá jìlù.
+**Dịch:** Đánh giá lại: sau 8–12 tuần, lập lại bảng khám nha chu.
+
+### **第三步：** 对仍然较深（6毫米或以上）的牙周袋，考虑转诊给牙周专科医生做进一步治疗或手术。
+**Pinyin:** Dì sān bù: duì réngrán jiào shēn (liù háomǐ huò yǐshàng) de yázhōudài, kǎolǜ zhuǎnzhěn gěi yázhōu zhuānkē yīshēng zuò jìnyíbù zhìliáo huò shǒushù.
+**Dịch:** Bước 3: với túi vẫn còn khá sâu (6 mm trở lên), cân nhắc chuyển bác sĩ chuyên khoa nha chu để điều trị thêm hoặc phẫu thuật.
+- **仍然** (réngrán): vẫn · **以上** (yǐshàng): trở lên · **进一步** (jìnyíbù): thêm một bước
+
+### **第四步：** 每3个月做一次维护性清洁。
+**Pinyin:** Dì sì bù: měi sān ge yuè zuò yí cì wéihùxìng qīngjié.
+**Dịch:** Bước 4: mỗi 3 tháng làm sạch duy trì một lần.
+
+### **抗生素：** 一般不需要。对于进展迅速的病例，有时可作为辅助用药考虑，但不能代替清洁。漱口水有一点帮助，但不能代替清洁牙缝。
+**Pinyin:** Kàngshēngsù: yìbān bù xūyào. Duìyú jìnzhǎn xùnsù de bìnglì, yǒu shí kě zuòwéi fǔzhù yòngyào kǎolǜ, dàn bù néng dàitì qīngjié. Shùkǒushuǐ yǒu yìdiǎn bāngzhù, dàn bù néng dàitì qīngjié yáfèng.
+**Dịch:** Kháng sinh: thường không cần. Với ca tiến triển nhanh, đôi khi có thể cân nhắc dùng hỗ trợ, nhưng không thay được làm sạch. Nước súc miệng có ích chút ít, nhưng không thay được làm sạch kẽ răng.
+- **迅速** (xùnsù): nhanh chóng · **作为** (zuòwéi): làm, như là · **辅助** (fǔzhù): hỗ trợ · **代替** (dàitì): thay thế · **漱口水** (shùkǒushuǐ): nước súc miệng
