@@ -12398,3 +12398,138 @@
 **Pinyin:** Kū hé yǒnggǎn kěyǐ tóngshí fāshēng.
 **Dịch:** Khóc và dũng cảm có thể cùng lúc xảy ra.
 - **勇敢** (yǒnggǎn): dũng cảm · **同时** (tóngshí): đồng thời
+
+## Chương 1 · Đau răng · C. Bối cảnh lâm sàng
+
+### **涉及牙齿：** 右下第一磨牙（FDI 46）
+**Pinyin:** Shèjí yáchǐ: yòu xià dì yī móyá (FDI sìshíliù)
+**Dịch:** Răng liên quan: răng hàm lớn thứ nhất dưới bên phải (FDI 46).
+- **涉及** (shèjí): liên quan · **第一磨牙** (dì yī móyá): răng hàm lớn thứ nhất
+
+### 约3周前：喝冷饮时出现短暂锐痛，几秒钟就消失。
+**Pinyin:** Yuē sān zhōu qián: hē lěngyǐn shí chūxiàn duǎnzàn ruìtòng, jǐ miǎozhōng jiù xiāoshī.
+**Dịch:** Khoảng 3 tuần trước: khi uống đồ lạnh có cơn đau nhói ngắn, vài giây là hết.
+- **冷饮** (lěngyǐn): đồ uống lạnh · **短暂** (duǎnzàn): ngắn ngủi · **锐痛** (ruìtòng): đau nhói · **消失** (xiāoshī): biến mất
+
+### 约1周前：冷刺激引起的疼痛开始持续更久。
+**Pinyin:** Yuē yì zhōu qián: lěng cìjī yǐnqǐ de téngtòng kāishǐ chíxù gèng jiǔ.
+**Dịch:** Khoảng 1 tuần trước: cơn đau do kích thích lạnh bắt đầu kéo dài hơn.
+- **刺激** (cìjī): kích thích · **引起** (yǐnqǐ): gây ra
+
+### 最近2–3天：出现自发性跳痛，躺下时更严重，夜里会痛醒。喝热的明显加重，喝冷的有时反而缓解。
+**Pinyin:** Zuìjìn liǎng dào sān tiān: chūxiàn zìfāxìng tiàotòng, tǎng xia shí gèng yánzhòng, yèlǐ huì tòng xǐng. Hē rè de míngxiǎn jiāzhòng, hē lěng de yǒu shí fǎn'ér huǎnjiě.
+**Dịch:** 2–3 ngày gần đây: xuất hiện đau giật tự phát, nằm xuống thì nặng hơn, đêm đau tỉnh giấc. Uống nóng đau rõ hơn, uống lạnh đôi khi lại đỡ.
+- **自发性** (zìfāxìng): tự phát · **躺下** (tǎng xia): nằm xuống · **加重** (jiāzhòng): nặng thêm · **反而** (fǎn'ér): ngược lại
+
+### 从昨天起：咬东西时疼。
+**Pinyin:** Cóng zuótiān qǐ: yǎo dōngxi shí téng.
+**Dịch:** Từ hôm qua: cắn vào thì đau.
+- **从……起** (cóng … qǐ): kể từ…
+
+### 无面部肿胀，无发烧，无吞咽困难。
+**Pinyin:** Wú miànbù zhǒngzhàng, wú fāshāo, wú tūnyàn kùnnan.
+**Dịch:** Không sưng mặt, không sốt, không khó nuốt.
+- **无** (wú): không có (văn viết) · **面部** (miànbù): vùng mặt
+
+### 口外：无肿胀，淋巴结无压痛、无肿大。
+**Pinyin:** Kǒuwài: wú zhǒngzhàng, línbājié wú yātòng, wú zhǒngdà.
+**Dịch:** Ngoài miệng: không sưng, hạch bạch huyết không đau khi ấn, không to.
+- **口外** (kǒuwài): ngoài miệng · **淋巴结** (línbājié): hạch bạch huyết · **压痛** (yātòng): đau khi ấn · **肿大** (zhǒngdà): sưng to
+
+### 46号牙：旧银汞充填体很大，远中（靠后一侧）边缘有龋坏。
+**Pinyin:** Sìshíliù hào yá: jiù yíngǒng chōngtiántǐ hěn dà, yuǎnzhōng (kào hòu yí cè) biānyuán yǒu qǔhuài.
+**Dịch:** Răng 46: miếng trám amalgam cũ rất lớn, bờ phía xa (phía sau) có sâu.
+- **银汞** (yíngǒng): amalgam · **充填体** (chōngtiántǐ): khối trám · **远中** (yuǎnzhōng): phía xa · **边缘** (biānyuán): bờ
+
+### 冷测试：剧痛，持续约40秒。对侧对照牙反应正常。
+**Pinyin:** Lěng cèshì: jùtòng, chíxù yuē sìshí miǎo. Duìcè duìzhào yá fǎnyìng zhèngcháng.
+**Dịch:** Thử lạnh: đau dữ dội, kéo dài khoảng 40 giây. Răng đối chứng bên đối diện phản ứng bình thường.
+- **测试** (cèshì): thử nghiệm · **剧痛** (jùtòng): đau dữ dội · **对侧** (duìcè): bên đối diện · **对照** (duìzhào): đối chứng
+
+### 叩诊（轻敲）：叩痛。
+**Pinyin:** Kòuzhěn (qīng qiāo): kòutòng.
+**Dịch:** Gõ (gõ nhẹ): đau khi gõ.
+- **叩诊** (kòuzhěn): gõ chẩn · **敲** (qiāo): gõ
+
+### 单个牙尖咬合测试：整体酸痛，没有提示裂纹的锐痛。
+**Pinyin:** Dāngè yájiān yǎohé cèshì: zhěngtǐ suāntòng, méiyǒu tíshì lièwén de ruìtòng.
+**Dịch:** Thử cắn từng múi: ê nhức toàn bộ, không có đau nhói gợi ý nứt.
+- **牙尖** (yájiān): múi răng · **整体** (zhěngtǐ): toàn bộ · **提示** (tíshì): gợi ý
+
+### 牙周袋深度：正常（3毫米或以下）。无松动。
+**Pinyin:** Yázhōudài shēndù: zhèngcháng (sān háomǐ huò yǐxià). Wú sōngdòng.
+**Dịch:** Độ sâu túi nha chu: bình thường (3 mm trở xuống). Không lung lay.
+- **以下** (yǐxià): trở xuống
+
+### 右上牙齿：反应正常，因此来自上颌的牵涉痛可能性不大。
+**Pinyin:** Yòu shàng yáchǐ: fǎnyìng zhèngcháng, yīncǐ láizì shànghé de qiānshètòng kěnéngxìng bú dà.
+**Dịch:** Răng trên bên phải: phản ứng bình thường, vì vậy ít khả năng là đau quy chiếu từ hàm trên.
+- **因此** (yīncǐ): vì vậy · **来自** (láizì): đến từ · **牵涉痛** (qiānshètòng): đau quy chiếu · **可能性** (kěnéngxìng): khả năng
+
+### 右下第二磨牙（47）：有一个小的早期龋洞，与目前的疼痛无关。
+**Pinyin:** Yòu xià dì èr móyá (sìshíqī): yǒu yí ge xiǎo de zǎoqī qǔdòng, yǔ mùqián de téngtòng wúguān.
+**Dịch:** Răng hàm lớn thứ hai dưới phải (47): có một lỗ sâu nhỏ giai đoạn sớm, không liên quan cơn đau hiện tại.
+- **龋洞** (qǔdòng): lỗ sâu · **与……无关** (yǔ … wúguān): không liên quan đến · **目前** (mùqián): hiện tại
+
+### **X光片（根尖片）：** 充填体远中边缘下方有深的继发龋，非常接近牙髓。根尖周围的牙周膜间隙轻度增宽。根尖处没有明显的脓肿迹象。
+**Pinyin:** X guāngpiàn (gēnjiānpiàn): chōngtiántǐ yuǎnzhōng biānyuán xiàfāng yǒu shēn de jìfāqǔ, fēicháng jiējìn yásuǐ. Gēnjiān zhōuwéi de yázhōumó jiànxì qīngdù zēngkuān. Gēnjiān chù méiyǒu míngxiǎn de nóngzhǒng jìxiàng.
+**Dịch:** Phim X-quang (phim quanh chóp): dưới bờ xa miếng trám có sâu thứ phát sâu, rất gần tủy. Khoảng dây chằng nha chu quanh chóp giãn rộng nhẹ. Ở chóp không có dấu hiệu áp xe rõ.
+- **根尖片** (gēnjiānpiàn): phim quanh chóp · **继发龋** (jìfāqǔ): sâu thứ phát · **牙髓** (yásuǐ): tủy răng
+- **牙周膜间隙** (yázhōumó jiànxì): khoảng dây chằng nha chu · **增宽** (zēngkuān): giãn rộng · **明显** (míngxiǎn): rõ ràng
+
+### **初步诊断：** 46号牙症状性不可复性牙髓炎，伴症状性根尖周炎。
+**Pinyin:** Chūbù zhěnduàn: sìshíliù hào yá zhèngzhuàngxìng bù kě fù xìng yásuǐyán, bàn zhèngzhuàngxìng gēnjiānzhōuyán.
+**Dịch:** Chẩn đoán sơ bộ: răng 46 viêm tủy không hồi phục có triệu chứng, kèm viêm quanh chóp có triệu chứng.
+- **初步诊断** (chūbù zhěnduàn): chẩn đoán sơ bộ · **不可复性** (bù kě fù xìng): không hồi phục · **牙髓炎** (yásuǐyán): viêm tủy · **根尖周炎** (gēnjiānzhōuyán): viêm quanh chóp
+
+### **鉴别诊断：**
+**Pinyin:** Jiànbié zhěnduàn
+**Dịch:** Chẩn đoán phân biệt.
+- **鉴别** (jiànbié): phân biệt
+
+### 牙隐裂综合征
+**Pinyin:** Yá yǐnliè zōnghézhēng
+**Dịch:** Hội chứng nứt răng.
+- **隐裂** (yǐnliè): nứt ngầm · **综合征** (zōnghézhēng): hội chứng
+
+### 牙周（牙龈）脓肿
+**Pinyin:** Yázhōu (yáyín) nóngzhǒng
+**Dịch:** Áp xe nha chu (nướu).
+
+### 来自上牙的牵涉痛
+**Pinyin:** Láizì shàng yá de qiānshètòng
+**Dịch:** Đau quy chiếu từ răng trên.
+
+### 可复性牙髓炎：由于疼痛持续且为自发痛，可能性不大
+**Pinyin:** Kě fù xìng yásuǐyán: yóuyú téngtòng chíxù qiě wéi zìfātòng, kěnéngxìng bú dà
+**Dịch:** Viêm tủy có hồi phục: ít khả năng vì đau kéo dài và là đau tự phát.
+- **由于** (yóuyú): do · **且** (qiě): và (văn viết) · **为** (wéi): là
+
+### 根管治疗，之后做牙冠
+**Pinyin:** Gēnguǎn zhìliáo, zhīhòu zuò yáguān
+**Dịch:** Điều trị tủy, sau đó làm mão răng.
+
+### 拔牙，之后可选择修复（种植牙、牙桥或保留缺隙）
+**Pinyin:** Báyá, zhīhòu kě xuǎnzé xiūfù (zhòngzhíyá, yáqiáo huò bǎoliú quēxì)
+**Dịch:** Nhổ răng, sau đó có thể chọn phục hình (implant, cầu răng hoặc để trống).
+- **修复** (xiūfù): phục hình · **种植牙** (zhòngzhíyá): implant · **牙桥** (yáqiáo): cầu răng · **缺隙** (quēxì): khoảng mất răng
+
+### 今天先做根管治疗的急诊第一步，之后再做完整决定
+**Pinyin:** Jīntiān xiān zuò gēnguǎn zhìliáo de jízhěn dì yī bù, zhīhòu zài zuò wánzhěng juédìng
+**Dịch:** Hôm nay làm bước cấp cứu đầu tiên của điều trị tủy, sau đó mới quyết định đầy đủ.
+- **完整** (wánzhěng): đầy đủ
+
+### 不治疗或推迟治疗，并说明相关风险
+**Pinyin:** Bú zhìliáo huò tuīchí zhìliáo, bìng shuōmíng xiāngguān fēngxiǎn
+**Dịch:** Không điều trị hoặc hoãn điều trị, và giải thích rủi ro liên quan.
+- **推迟** (tuīchí): hoãn · **相关** (xiāngguān): liên quan
+
+### **参考费用（仅供培训使用）：**
+**Pinyin:** Cānkǎo fèiyòng (jǐn gōng péixùn shǐyòng)
+**Dịch:** Chi phí tham khảo (chỉ dùng cho đào tạo).
+- **仅供** (jǐn gōng): chỉ dùng cho · **培训** (péixùn): đào tạo
+
+### **抗生素：** 没有感染扩散或全身症状的牙髓炎，不需要使用抗生素。
+**Pinyin:** Kàngshēngsù: méiyǒu gǎnrǎn kuòsàn huò quánshēn zhèngzhuàng de yásuǐyán, bù xūyào shǐyòng kàngshēngsù.
+**Dịch:** Kháng sinh: viêm tủy không có nhiễm trùng lan rộng hay triệu chứng toàn thân thì không cần dùng kháng sinh.
+- **全身症状** (quánshēn zhèngzhuàng): triệu chứng toàn thân
