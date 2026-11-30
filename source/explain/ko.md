@@ -8018,3 +8018,244 @@
 ### 알겠습니다. 오늘은 딱딱한 사탕을 주지 말아 주세요. 지금 어머님께 전화해서 내일 진료를 잡을게요. 얼굴이 부으면 저희한테 전화하시거나 응급실로 가세요.
 **Dịch:** Vâng ạ. Hôm nay xin bà đừng cho cháu kẹo cứng nữa. Tôi gọi ngay cho mẹ cháu để đặt lịch khám ngày mai. Nếu mặt cháu sưng thì gọi cho chúng tôi hoặc đến phòng cấp cứu.
 - **-지 말아 주세요**: xin đừng… · **진료를 잡다**: đặt lịch khám · **저희한테**: cho chúng tôi
+
+## Chương Chỉnh nha · Key phrases A–F
+
+### **give you a range (대략적인 범위를 말하다)**: "대략적인 범위는 말씀드릴 수 있지만 정확한 비용은 치료에 따라 달라요."
+**Dịch:** Tôi có thể nói khoảng giá ước chừng, nhưng chi phí chính xác tùy vào cách điều trị.
+- **대략적** (大略的, đại lược đích): ước chừng · **범위** (範圍, phạm vi) · **N에 따라 달라요**: tùy theo N
+
+### **a written estimate (서면 견적)**: "상담 후에 서면 견적을 드려요."
+**Dịch:** Sau buổi tư vấn chúng tôi đưa báo giá bằng văn bản.
+- **서면** (書面, thư diện): văn bản · **견적** (見積): báo giá · **상담** (相談, tương đàm): tư vấn
+
+### **no obligation (의무 없음)**: "상담은 무료이고 꼭 시작하셔야 하는 건 아니에요."
+**Dịch:** Tư vấn miễn phí, và không bắt buộc phải bắt đầu.
+- **의무** (義務, nghĩa vụ) · **무료** (無料, vô liệu): miễn phí · **꼭 -아/어야 하는 건 아니다**: không nhất thiết phải
+
+### **spread the cost (비용을 나눠 내다)**: "대부분 매달 나눠서 내세요."
+**Dịch:** Phần lớn mọi người chia ra trả hằng tháng.
+- **나눠 내다**: chia ra trả · **매달**: mỗi tháng
+
+### **keep an eye on (지켜보다)**: "이가 나는 동안 지켜볼게요."
+**Dịch:** Trong lúc răng mọc chúng tôi sẽ theo dõi.
+- **지켜보다**: theo dõi · **이가 나다**: răng mọc · **-는 동안**: trong lúc
+
+### **a referral letter (의뢰서)**: "의뢰서가 있으면 좋지만 꼭 필요하진 않아요."
+**Dịch:** Có giấy giới thiệu thì tốt, nhưng không nhất thiết cần.
+- **의뢰서** (依賴書, y lại thư): giấy giới thiệu · **필요하진 않다** (= 필요하지는 않다)
+
+### **after-school slots (방과 후 시간)**: "아이들을 위해 방과 후 시간을 비워 둬요."
+**Dịch:** Chúng tôi để trống các giờ sau tan học cho các bé.
+- **방과 후** (放課後, phóng khóa hậu): sau giờ học · **N을/를 위해**: vì N · **비워 두다**: để trống sẵn
+
+### **move back / relapse (치아가 돌아가다, 재발)**: "유지 장치를 안 끼니까 이가 다시 돌아갔어요."
+**Dịch:** Vì không đeo hàm duy trì nên răng lại chạy về chỗ cũ.
+- **재발** (再發, tái phát) · **유지 장치** (維持裝置): hàm duy trì · **끼다**: đeo, lắp · **-니까**: vì
+
+### **tooth-coloured braces (치아색 브라켓)**: "금속, 치아색 브라켓, 투명 교정 장치가 있어요."
+**Dịch:** Có mắc cài kim loại, mắc cài màu răng và khay chỉnh nha trong suốt.
+- **금속** (金屬, kim thuộc): kim loại · **치아색** (齒牙色): màu răng · **투명** (透明, thấu minh): trong suốt · **교정 장치** (矯正裝置): khí cụ chỉnh nha
+
+### **settle quickly (금방 가라앉다)**: "뻐근함은 보통 금방 가라앉아요."
+**Dịch:** Cảm giác ê mỏi thường dịu đi nhanh.
+- **뻐근함**: sự ê mỏi · **가라앉다**: lắng xuống, dịu đi
+
+### **what brings you in (내원 이유)**: "어떤 이유로 교정 상담을 받고 싶으셨어요?"
+**Dịch:** Vì lý do gì mà anh/chị muốn được tư vấn chỉnh nha?
+- **내원** (來院, lai viện): đến khám · **이유** (理由, lý do) · **상담을 받다**: được tư vấn
+
+### **bite together (물다)**: "어금니로 한번 꽉 물어 보세요."
+**Dịch:** Hãy cắn chặt răng hàm lại thử một lần.
+- **어금니**: răng hàm · **꽉**: chặt · **물다**: cắn · **-아/어 보세요**: hãy thử…
+
+### **overjet / overbite (수평피개 / 수직피개)**: "위 앞니가 아래 앞니보다 꽤 앞에 있어요. 수평피개가 크다고 해요."
+**Dịch:** Răng cửa trên ở khá xa phía trước răng cửa dưới. Người ta gọi là độ cắn chìa lớn.
+- **수평피개** (水平被蓋, thủy bình bị cái): độ cắn chìa · **수직피개** (垂直被蓋): độ cắn phủ · **꽤**: khá · **-다고 해요**: gọi là, nói là
+
+### **crowding (총생)**: "아래 앞니가 공간이 부족해서 겹쳐 있어요."
+**Dịch:** Răng cửa dưới thiếu chỗ nên chồng lên nhau.
+- **총생** (叢生, tùng sinh): răng chen chúc · **공간** (空間): khoảng trống · **겹치다**: chồng lên
+
+### **crossbite (반대교합)**: "위 어금니가 아래 어금니 안쪽으로 들어가요. 반대교합이에요."
+**Dịch:** Răng hàm trên lọt vào phía trong răng hàm dưới. Đó là cắn chéo.
+- **반대교합** (反對咬合, phản đối giảo hợp): cắn chéo, cắn ngược · **안쪽**: phía trong
+
+### **a medical emergency vs. a choice (응급 상황이 아닌 선택)**: "응급 상황이 아니라 선택의 문제예요."
+**Dịch:** Đây không phải tình huống cấp cứu mà là vấn đề lựa chọn.
+- **응급 상황** (應急狀況): tình huống cấp cứu · **선택** (選擇, tuyển trạch): lựa chọn
+
+### **treat early (조기 치료하다)**: "이건 저희가 보통 일찍 치료하는 경우예요."
+**Dịch:** Đây là trường hợp chúng tôi thường điều trị sớm.
+- **조기** (早期, tảo kỳ): sớm · **일찍**: sớm · **경우** (境遇): trường hợp
+
+### **a records appointment (자료 채득 예약)**: "다음은 자료 채득 예약이에요."
+**Dịch:** Tiếp theo là lịch hẹn lấy hồ sơ.
+- **자료** (資料, tư liệu): hồ sơ · **채득** (採得, thải đắc): thu thập, lấy (mẫu)
+
+### **a rough idea (대략적인 생각)**: "대략적인 건 말씀드릴 수 있지만 약속은 아니에요."
+**Dịch:** Tôi có thể nói sơ bộ, nhưng đó không phải lời hứa.
+- **약속** (約束): lời hứa
+
+### **jaw clicking (턱 소리)**: "소리 날 때 아프세요? 턱이 걸린 적은 있으세요?"
+**Dịch:** Khi kêu có đau không? Hàm đã từng bị kẹt chưa?
+- **소리(가) 나다**: phát ra tiếng · **걸리다**: bị kẹt · **-(으)ㄴ 적이 있다**: đã từng
+
+### **take records (자료를 채득하다)**: "오늘 제가 자료를 채득할게요."
+**Dịch:** Hôm nay tôi sẽ lấy hồ sơ cho anh/chị.
+
+### **lip retractors (개구기)**: "개구기로 입술을 젖혀서 치아를 찍어요."
+**Dịch:** Dùng banh môi kéo môi ra rồi chụp răng.
+- **개구기** (開口器, khai khẩu khí): banh miệng · **젖히다**: kéo ngửa ra · **찍다**: chụp
+
+### **an intraoral scan (구강 스캔)**: "스캔으로 치아 3D 모형을 만들어요. 본뜨기 재료가 필요 없어요."
+**Dịch:** Quét để tạo mô hình 3D của răng. Không cần vật liệu lấy dấu.
+- **구강** (口腔, khẩu xoang): miệng · **모형** (模型): mô hình · **본뜨기**: lấy dấu · **재료** (材料): vật liệu
+
+### **a strong gag reflex (심한 구역 반사)**: "제가 헛구역질을 잘 해요." "말씀해 주셔서 감사해요. 쉬어 가면서 할게요."
+**Dịch:** "Tôi rất hay bị nôn khan." — "Cảm ơn đã cho tôi biết. Mình sẽ vừa làm vừa nghỉ."
+- **구역 반사** (嘔逆反射, ẩu nghịch phản xạ): phản xạ nôn · **헛구역질**: nôn khan · **쉬어 가면서**: vừa nghỉ vừa…
+
+### **breathe through your nose (코로 숨 쉬다)**: "코로 천천히 숨 쉬세요."
+**Dịch:** Thở chậm bằng mũi.
+- **코**: mũi · **숨 쉬다**: thở
+
+### **a panoramic X-ray (파노라마 엑스레이)**: "치아와 턱 전체가 보이는 사진이에요."
+**Dịch:** Đây là phim thấy toàn bộ răng và hàm.
+- **전체** (全體, toàn thể): toàn bộ
+
+### **a cephalometric (side) X-ray (측모 두부 방사선 사진)**: "옆모습 사진은 위턱과 아래턱의 관계를 보여 줘요."
+**Dịch:** Phim chụp nghiêng cho thấy quan hệ giữa hàm trên và hàm dưới.
+- **측모** (側貌, trắc mạo): mặt nghiêng · **두부** (頭部): đầu · **방사선** (放射線): tia X · **옆모습**: dáng nghiêng · **위턱/아래턱**: hàm trên/dưới
+
+### **any chance you could be pregnant (임신 가능성)**: "혹시 임신 가능성이 있으세요?"
+**Dịch:** Liệu chị có khả năng đang mang thai không ạ?
+- **임신** (妊娠, nhâm thần): mang thai · **가능성** (可能性): khả năng · **혹시**: liệu, không biết
+
+### **keep very still (움직이지 않다)**: "기계가 돌아가는 동안 움직이지 마세요."
+**Dịch:** Trong lúc máy quay xin đừng cử động.
+- **기계** (機械): máy · **돌아가다**: quay · **움직이다**: cử động
+
+### **adult teeth still growing (자라고 있는 영구치)**: "잇몸 아래에서 자라고 있는 영구치까지 보여요."
+**Dịch:** Thấy được cả răng vĩnh viễn đang mọc dưới nướu.
+- **영구치** (永久齒, vĩnh cửu xỉ): răng vĩnh viễn · **N까지**: đến cả N
+
+### **walk you through (차근차근 설명하다)**: "찾은 것을 차근차근 설명드릴게요."
+**Dịch:** Tôi sẽ giải thích từng bước những gì tôi tìm thấy.
+- **차근차근**: từ từ, từng bước · **설명드리다** (說明): giải thích (kính ngữ)
+
+### **midlines don't match (정중선이 안 맞다)**: "위 치아 중심이 오른쪽으로 2밀리미터 가 있어요."
+**Dịch:** Đường giữa răng trên lệch sang phải 2 mm.
+- **정중선** (正中線, chính trung tuyến): đường giữa · **중심** (中心): tâm · **가 있다**: đã dịch sang
+
+### **no jaw surgery needed (턱 수술이 필요 없다)**: "치아만 움직여서 교정할 수 있어요. 양악 수술은 필요 없어요."
+**Dịch:** Chỉ cần di chuyển răng là chỉnh được. Không cần phẫu thuật hai hàm.
+- **움직이다**: di chuyển · **교정** (矯正): chỉnh · **양악 수술** (兩顎手術, lưỡng ngạc): phẫu thuật hai hàm
+
+### **the catch is (문제는)**: "문제는 투명 교정은 껴야만 효과가 있다는 거예요."
+**Dịch:** Vấn đề là chỉnh nha trong suốt chỉ có tác dụng khi đeo.
+- **-아/어야만**: chỉ khi… mới · **효과** (效果): tác dụng · **-다는 거예요**: là chuyện…
+
+### **extraction vs. non-extraction (발치 대 비발치)**: "비발치로 해 볼 수도 있지만 덜 안정적일 수 있어요."
+**Dịch:** Có thể thử không nhổ răng, nhưng có thể kém ổn định hơn.
+- **발치** (拔齒, bạt xỉ): nhổ răng · **비발치** (非-): không nhổ · **덜**: kém, ít hơn · **안정적** (安定的): ổn định
+
+### **a guide, not a promise (약속이 아니라 참고)**: "20개월은 약속이 아니라 참고예요."
+**Dịch:** 20 tháng là con số tham khảo, không phải lời hứa.
+- **참고** (參考, tham khảo)
+
+### **interest-free monthly payments (무이자 월 분할)**: "선금을 내시고 20개월 무이자로 나눠 내세요."
+**Dịch:** Trả trước một khoản rồi chia ra trả 20 tháng không lãi.
+- **무이자** (無利子, vô lợi tử): không lãi · **분할** (分割): chia · **선금** (先金, tiên kim): tiền trả trước
+
+### **decalcification (white marks) (탈회, 하얀 자국)**: "브라켓 주변에 치태가 쌓이면 하얀 자국이 생길 수 있어요."
+**Dịch:** Mảng bám tích tụ quanh mắc cài thì có thể xuất hiện vết trắng.
+- **탈회** (脫灰, thoát hôi): mất khoáng · **자국**: vết · **치태** (齒苔, xỉ đài): mảng bám · **쌓이다**: tích tụ
+
+### **root resorption (치근 흡수)**: "치근이 조금 짧아질 수 있어서 엑스레이로 확인해요."
+**Dịch:** Chân răng có thể ngắn đi một chút nên chúng tôi kiểm tra bằng X-quang.
+- **치근** (齒根, xỉ căn): chân răng · **흡수** (吸收, hấp thu): tiêu · **짧아지다**: ngắn đi
+
+### **retainers for life (평생 유지 장치)**: "유지 장치는 평생, 적어도 밤에는 껴야 해요."
+**Dịch:** Hàm duy trì phải đeo suốt đời, ít nhất là ban đêm.
+- **평생** (平生, bình sinh): suốt đời · **적어도**: ít nhất
+
+### **separators / spacers (세퍼레이터)**: "세퍼레이터가 밴드 들어갈 공간을 조금 만들어 줘요."
+**Dịch:** Thun tách kẽ tạo một chút khoảng trống để đặt khâu.
+- **세퍼레이터**: thun tách kẽ · **밴드**: khâu (band) · **들어가다**: vào
+
+### **bond the brackets (브라켓을 붙이다)**: "오늘 브라켓을 붙여요. 주사는 없어요."
+**Dịch:** Hôm nay gắn mắc cài. Không chích gì cả.
+- **붙이다**: dán, gắn · **주사** (注射): tiêm
+
+### **a cheek retractor (볼 견인기)**: "견인기로 치아를 마르게 유지해요."
+**Dịch:** Dùng banh má để giữ răng khô.
+- **견인기** (牽引器, khiên dẫn khí): banh, dụng cụ kéo · **마르다**: khô · **유지** (維持): duy trì
+
+### **set the glue with a light (빛으로 접착제를 굳히다)**: "파란 빛으로 접착제를 굳혀요."
+**Dịch:** Dùng ánh sáng xanh làm cứng keo.
+- **접착제** (接着劑, tiếp trước tễ): keo dán · **굳히다**: làm đông cứng
+
+### **elastic ties / coloured modules (결찰 고무 / 색깔 고무링)**: "색깔 있는 걸로 할래, 투명한 걸로 할래?"
+**Dịch:** Con muốn chọn loại có màu, hay loại trong suốt?
+- **결찰** (結紮, kết trát): buộc · **고무링**: vòng thun · **-(으)ㄹ래?**: muốn… không? (nói trống)
+
+### **feel tight / sore (꽉 끼다 / 뻐근하다)**: "며칠 동안 이가 꽉 끼는 느낌이 들 거예요."
+**Dịch:** Vài ngày tới răng sẽ có cảm giác bó chặt.
+- **꽉 끼다**: bó chặt · **느낌이 들다**: có cảm giác
+
+### **orthodontic wax (교정용 왁스)**: "왁스를 작게 굴려서 브라켓에 눌러 붙이세요."
+**Dịch:** Vê sáp thành viên nhỏ rồi ấn dính lên mắc cài.
+- **교정용** (矯正用): dùng cho chỉnh nha · **굴리다**: vê, lăn · **눌러 붙이다**: ấn dính
+
+### **toughen up (적응하다, 단단해지다)**: "일주일쯤 지나면 볼 안쪽이 적응해요."
+**Dịch:** Khoảng một tuần sau mặt trong má sẽ quen.
+- **적응** (適應, thích ứng) · **단단해지다**: cứng cáp lên · **볼 안쪽**: mặt trong má
+
+### **interdental brushes (치간 칫솔)**: "작은 솔로 브라켓 사이를 닦으세요."
+**Dịch:** Dùng bàn chải nhỏ chải giữa các mắc cài.
+- **치간** (齒間, xỉ gian): kẽ răng · **솔**: bàn chải nhỏ
+
+### **a care kit (관리 키트)**: "이건 관리 키트예요."
+**Dịch:** Đây là bộ dụng cụ chăm sóc.
+- **관리** (管理, quản lý): chăm sóc
+
+### **nothing hard, nothing sticky (딱딱한 것, 끈적한 것 금지)**: "규칙은 아주 딱딱한 것, 아주 끈적한 것 안 되는 거예요."
+**Dịch:** Quy tắc là: không ăn đồ rất cứng, đồ rất dính.
+- **금지** (禁止, cấm chỉ): cấm · **규칙** (規則, quy tắc) · **끈적하다**: dính
+
+### **knock a bracket off (브라켓을 떨어뜨리다)**: "사과를 그대로 베어 물면 브라켓이 떨어질 수 있어요."
+**Dịch:** Cắn nguyên quả táo thì mắc cài có thể bị bong.
+- **그대로**: nguyên như thế · **베어 물다**: cắn ngập · **떨어지다**: bong, rơi
+
+### **slice / cut up (썰다 / 자르다)**: "사과는 썰고 피자는 잘라서 드세요."
+**Dịch:** Táo thì thái lát, pizza thì cắt nhỏ rồi ăn.
+- **썰다**: thái · **자르다**: cắt · **드시다**: ăn (kính ngữ)
+
+### **sip all afternoon (오후 내내 홀짝이다)**: "단 음료를 오후 내내 홀짝이면 더 안 좋아요."
+**Dịch:** Nhấp đồ uống ngọt suốt buổi chiều thì càng hại.
+- **내내**: suốt · **홀짝이다**: nhấp từng ngụm · **음료** (飮料): đồ uống
+
+### **angle the brush (칫솔을 비스듬히 대다)**: "칫솔을 잇몸 선에 비스듬히 대세요."
+**Dịch:** Đặt bàn chải nghiêng vào đường viền nướu.
+- **비스듬히**: nghiêng · **대다**: áp vào · **잇몸 선**: viền nướu
+
+### **floss threaders / a water flosser (치실 끼우개 / 구강 세정기)**: "치실 끼우개나 구강 세정기를 쓰세요."
+**Dịch:** Dùng dụng cụ luồn chỉ hoặc máy tăm nước.
+- **끼우개**: dụng cụ luồn · **세정기** (洗淨器): máy rửa
+
+### **disclosing tablets (치태 착색제)**: "치태 착색제가 치태를 분홍색으로 물들여요."
+**Dịch:** Thuốc nhuộm mảng bám nhuộm mảng bám thành màu hồng.
+- **착색제** (着色劑, trước sắc tễ): chất nhuộm · **물들이다**: nhuộm
+
+### **a mouthguard for braces (교정용 마우스가드)**: "교정 장치 위에 끼는 마우스가드를 하세요."
+**Dịch:** Đeo máng bảo vệ lắp lên trên khí cụ chỉnh nha.
+- **마우스가드**: máng bảo vệ miệng · **위에 끼다**: lắp lên trên
+
+### **ease off (누그러지다)**: "뻐근함은 하루이틀이면 누그러져요."
+**Dịch:** Ê mỏi một hai ngày là dịu đi.
+- **누그러지다**: dịu đi
+
+### **warm salt water rinse (따뜻한 소금물 헹굼)**: "하루 두 번 따뜻한 소금물로 헹구세요."
+**Dịch:** Mỗi ngày súc bằng nước muối ấm hai lần.
+- **소금물**: nước muối · **헹구다**: súc
