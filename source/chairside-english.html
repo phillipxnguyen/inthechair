@@ -1,7 +1,7 @@
 <title>In the Chair</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;600&family=Noto+Serif+KR:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&family=Noto+Serif+SC:wght@400;600&family=Noto+Serif+KR:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: a cloth-bound clinical textbook on a desk. The Book view paginates every chapter into real pages and turns them in 3D; the other views are the study tools around it. */
 :root{
@@ -13,8 +13,8 @@
   --pg-dentist:#0E5F64; --pg-patient:#9C3047; --pg-staff:#7A5A12;
   --cloth:#123F45; --cloth-dk:#0A2A2F; --gold:#C9A65C; --gold-hi:#EBD49A;
   --display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
-  --book:"Raleway", "Avenir Next", "Segoe UI", sans-serif;
-  --read:"Work Sans", "Helvetica Neue", Arial, sans-serif;
+  --book:"Lora", Georgia, "Times New Roman", serif;
+  --read:"Nunito Sans", "Helvetica Neue", Arial, sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
   --cjk:"Noto Serif SC","Noto Serif KR","Songti SC","AppleMyungjo","PingFang SC","Apple SD Gothic Neo",serif;
 }
@@ -1151,7 +1151,8 @@ const Book = (() => {
         }
       }
     }
-    let cs = "";
+    let cs = "", pre = false;
+    out.forEach(b => { if (b.head) pre = true; else if (b.stage) pre = false; b.pre = pre; });
     out.forEach(b => { if (b.head) cs = ""; if (b.stage) cs = b.stage; b.stg = cs; const m = cs.match(/^Stage\s+(\d+)/i); b.sn = b.sec === "D" && m ? +m[1] : 0; b.tid = t.id; });
     return { blocks: out, translated: !!tu, wanted: !!ed.lang, tu, mode, lang };
   }
@@ -1223,7 +1224,7 @@ const Book = (() => {
     let guard = 0;
     while (queue.length && guard++ < 200000){
       const b = queue.shift();
-      if (b.brk && curB.length && (!b.soft || curB.some(x => x.stage))){ pagesOut.push(curB); curB = []; mPin.innerHTML = ""; }
+      if (b.brk && curB.length && (!b.soft || curB.some(x => !x.pre))){ pagesOut.push(curB); curB = []; mPin.innerHTML = ""; }
       const node = put(b.html);
       if (fits()){ curB.push(b); continue; }
       mPin.removeChild(node);
@@ -1360,7 +1361,7 @@ const Book = (() => {
       R(`<b>CC-CEDICT</b> Chinese–English dictionary. MDBG and contributors. Licensed under Creative Commons Attribution-ShareAlike 4.0. Used for the Chinese word list in the study notes.`),
       R(`<b>Kengdic</b> Korean–English dictionary. Compiled by Joe Speigle and contributors; maintained at github.com/garfieldnate/kengdic. Mozilla Public License 2.0. Used for the Korean word list in the study notes.`),
       H("Typefaces"),
-      R(`Raleway (Matt McInerney, Pablo Impallari and Rodrigo Fuenzalida), Work Sans (Wei Huang), Noto Serif SC and Noto Serif KR (Google and Adobe), Bricolage Grotesque (Mathieu Triay) and IBM Plex Mono (Mike Abbink and Bold Monday for IBM). All under the SIL Open Font License 1.1, served by Google Fonts.`),
+      R(`Lora (Cyreal), Nunito Sans (Vernon Adams, Jacques Le Bailly and Manvel Shmavonyan), Noto Serif SC and Noto Serif KR (Google and Adobe), Bricolage Grotesque (Mathieu Triay) and IBM Plex Mono (Mike Abbink and Bold Monday for IBM). All under the SIL Open Font License 1.1, served by Google Fonts.`),
       H("This book"),
       R(`Conversations, cases, Chinese and Korean translations, Vietnamese sentence explanations and line illustrations were written and drawn for this book. Clinical details are for communication training and follow common practice; they are not treatment advice for a particular patient.`)
     ];
