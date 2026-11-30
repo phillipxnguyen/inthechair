@@ -9332,3 +9332,119 @@
 ### "울면서도 용감할 수 있어요."
 **Dịch:** Vừa khóc vẫn có thể dũng cảm.
 - **-(으)면서도**: vừa… mà vẫn · **용감하다** (勇敢): dũng cảm
+
+## Chương 1 · Đau răng · C. Bối cảnh lâm sàng
+
+### **해당 치아:** 오른쪽 아래 첫 번째 어금니(FDI 46)
+**Dịch:** Răng liên quan: răng hàm lớn thứ nhất dưới bên phải (FDI 46).
+- **해당** (該當, cai đương): liên quan · **치아** (齒牙): răng
+
+### **증상 경과:**
+**Dịch:** Diễn biến triệu chứng.
+- **증상** (症狀, chứng trạng): triệu chứng · **경과** (經過, kinh quá): diễn biến
+
+### 약 3주 전: 찬 음료를 마시면 짧고 날카롭게 시리다가 몇 초 만에 사라짐.
+**Dịch:** Khoảng 3 tuần trước: uống đồ lạnh thì ê buốt nhói ngắn rồi vài giây là hết.
+- **-다가**: … rồi · **N 만에**: sau N · **사라지다**: biến mất · **-(으)ㅁ**: (đuôi văn ghi chép)
+
+### 약 1주 전: 찬 것에 대한 통증이 더 오래가기 시작함.
+**Dịch:** Khoảng 1 tuần trước: cơn đau với đồ lạnh bắt đầu kéo dài hơn.
+
+### 최근 2–3일: 저절로 욱신거리는 통증, 누우면 더 심하고 밤에 통증 때문에 깸. 뜨거운 것은 훨씬 심해지고, 찬 것은 오히려 가끔 통증을 덜어 줌.
+**Dịch:** 2–3 ngày gần đây: đau giật tự phát, nằm xuống thì nặng hơn, đêm đau tỉnh giấc. Đồ nóng làm đau hơn nhiều, đồ lạnh đôi khi ngược lại làm đỡ đau.
+- **최근** (最近): gần đây · **N 때문에**: vì N · **깨다** → **깸**: tỉnh · **덜다**: làm vơi bớt
+
+### 어제부터: 씹을 때 아픔.
+**Dịch:** Từ hôm qua: nhai thì đau.
+
+### 얼굴 부기 없음, 열 없음, 삼키기 어려움 없음.
+**Dịch:** Không sưng mặt, không sốt, không khó nuốt.
+- **N 없음**: không có N (văn ghi chép)
+
+### **검사 소견:**
+**Dịch:** Kết quả khám.
+- **소견** (所見): điều quan sát được
+
+### 구강 외: 부기 없음, 림프절 압통이나 비대 없음.
+**Dịch:** Ngoài miệng: không sưng, hạch bạch huyết không đau khi ấn hay to ra.
+- **림프절** (-節): hạch bạch huyết · **압통** (壓痛, áp thống): đau khi ấn · **비대** (肥大, phì đại): to ra
+
+### 46번 치아: 크고 오래된 아말감 충전물, 뒤쪽(원심) 가장자리에 충치.
+**Dịch:** Răng 46: miếng trám amalgam lớn và cũ, bờ phía sau (phía xa) có sâu.
+- **충전물** (充塡物): vật trám · **원심** (遠心, viễn tâm): phía xa · **가장자리**: bờ, mép
+
+### 냉 검사: 극심한 통증이 약 40초간 지속. 반대쪽 대조 치아는 정상 반응.
+**Dịch:** Thử lạnh: đau dữ dội kéo dài khoảng 40 giây. Răng đối chứng bên kia phản ứng bình thường.
+- **냉** (冷, lãnh): lạnh · **극심하다** (極甚): dữ dội · **지속** (持續): kéo dài · **대조** (對照): đối chứng
+
+### 타진(가볍게 두드림): 통증 있음.
+**Dịch:** Gõ (gõ nhẹ): có đau.
+- **타진** (打診, đả chẩn): gõ chẩn · **두드리다**: gõ
+
+### 교두별 교합 검사: 전체적으로 뻐근함, 금을 시사하는 날카로운 통증은 없음.
+**Dịch:** Thử cắn từng múi: ê nhức toàn bộ, không có đau nhói gợi ý nứt.
+- **교두** (咬頭, giảo đầu): múi răng · **-별** (別): theo từng · **시사하다** (示唆): gợi ý
+
+### 치주낭 깊이: 정상(3mm 이하). 동요도 없음.
+**Dịch:** Độ sâu túi nha chu: bình thường (3 mm trở xuống). Không lung lay.
+- **이하** (以下): trở xuống · **동요도** (動搖度, động dao độ): độ lung lay
+
+### 오른쪽 위 치아들: 정상 반응, 위턱에서 오는 연관통일 가능성은 낮음.
+**Dịch:** Các răng trên bên phải: phản ứng bình thường, ít khả năng là đau quy chiếu từ hàm trên.
+- **연관통** (聯關痛, liên quan thống): đau quy chiếu
+
+### 오른쪽 아래 두 번째 어금니(47): 작은 초기 충치, 현재 통증과는 무관.
+**Dịch:** Răng hàm lớn thứ hai dưới phải (47): sâu nhỏ giai đoạn đầu, không liên quan cơn đau hiện tại.
+- **무관** (無關, vô quan): không liên quan
+
+### **X선(치근단 방사선 사진):** 충전물 원심 가장자리 아래 깊은 이차 충치, 치수와 매우 가까움. 치근단 주변 치주인대 공간이 약간 넓어짐. 치근단에 뚜렷한 농양 소견은 없음.
+**Dịch:** X-quang (phim quanh chóp): dưới bờ xa miếng trám có sâu thứ phát sâu, rất gần tủy. Khoảng dây chằng nha chu quanh chóp hơi giãn rộng. Ở chóp không có dấu hiệu áp xe rõ.
+- **치근단** (齒根端, xỉ căn đoan): chóp chân răng · **이차 충치** (二次): sâu thứ phát · **치수** (齒髓, xỉ tủy): tủy
+- **치주인대** (齒周靭帶): dây chằng nha chu · **넓어지다**: giãn rộng · **뚜렷하다**: rõ ràng
+
+### **잠정 진단:** 46번 치아의 증상성 비가역적 치수염 및 증상성 치근단 치주염.
+**Dịch:** Chẩn đoán tạm thời: viêm tủy không hồi phục có triệu chứng và viêm quanh chóp có triệu chứng ở răng 46.
+- **잠정** (暫定, tạm định): tạm thời · **진단** (診斷): chẩn đoán · **비가역적** (非可逆的): không hồi phục
+- **치수염** (齒髓炎): viêm tủy · **치주염** (齒周炎): viêm nha chu · **및** (及): và
+
+### **감별 진단:**
+**Dịch:** Chẩn đoán phân biệt.
+- **감별** (鑑別, giám biệt): phân biệt
+
+### 치아 균열 증후군
+**Dịch:** Hội chứng nứt răng.
+- **균열** (龜裂, quy liệt): nứt · **증후군** (症候群, chứng hậu quần): hội chứng
+
+### 치주(잇몸) 농양
+**Dịch:** Áp xe nha chu (nướu).
+
+### 위쪽 치아에서 오는 연관통
+**Dịch:** Đau quy chiếu từ răng trên.
+
+### 가역적 치수염: 통증이 오래가고 저절로 생기므로 가능성 낮음
+**Dịch:** Viêm tủy có hồi phục: ít khả năng vì đau kéo dài và tự phát.
+- **가역적** (可逆的): có hồi phục · **-(으)므로**: vì (văn viết)
+
+### 신경 치료(근관 치료) 후 크라운
+**Dịch:** Chữa tủy (điều trị ống tủy) rồi làm mão.
+- **근관** (根管, căn quản): ống tủy
+
+### 발치, 이후 선택적으로 수복(임플란트, 브리지, 또는 빈자리 그대로 두기)
+**Dịch:** Nhổ răng, sau đó tùy chọn phục hình (implant, cầu răng, hoặc để trống).
+- **선택적** (選擇的): tùy chọn · **수복** (修復, tu phục): phục hồi · **브리지**: cầu răng
+
+### 오늘 신경 치료의 응급 첫 단계만 진행하고, 전체 결정은 나중에
+**Dịch:** Hôm nay chỉ làm bước cấp cứu đầu tiên của chữa tủy, quyết định toàn bộ để sau.
+- **진행** (進行): tiến hành · **전체** (全體): toàn bộ
+
+### 치료하지 않거나 미루기, 위험성 설명
+**Dịch:** Không điều trị hoặc hoãn lại, có giải thích rủi ro.
+- **미루다**: hoãn · **위험성** (危險性): rủi ro
+
+### **참고 비용(교육용):**
+**Dịch:** Chi phí tham khảo (dùng cho học tập).
+- **교육용** (敎育用): dùng cho giáo dục
+
+### **항생제:** 감염이 퍼지거나 전신 증상이 없는 치수염에는 필요하지 않음.
+**Dịch:** Kháng sinh: không cần cho viêm tủy khi không có nhiễm trùng lan rộng hay triệu chứng toàn thân.
+- **전신** (全身): toàn thân
