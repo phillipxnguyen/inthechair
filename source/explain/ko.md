@@ -7380,3 +7380,197 @@
 
 #### Nên nhớ
 - **기록에 뭐라고 적혀 있든 환자분이 겪으신 일은 중요해요.** — công nhận trải nghiệm của bệnh nhân.
+
+## Chương 2 · Chảy máu nướu · I. Tái khám và biến chứng
+
+### 안녕하세요, 한나예요. 왼쪽 아래 어금니 근처 잇몸이 부었어요. 아프고 이상한 맛이 나요.
+**Dịch:** Chào bác sĩ, tôi là Hannah. Nướu gần răng hàm dưới bên trái bị sưng. Đau và có vị lạ.
+- **어금니**: răng hàm · **근처** (近處, cận xứ): gần · **잇몸**: nướu · **붓다** → **부었어요**: sưng
+- **이상한 맛이 나다** (異常): có vị lạ
+
+### 전화 주셔서 감사해요. 잇몸만 부었어요, 아니면 얼굴이나 턱도 부었어요?
+**Dịch:** Cảm ơn chị đã gọi. Chỉ nướu sưng thôi, hay mặt hoặc hàm cũng sưng?
+- **N만**: chỉ N · **아니면**: hay là · **N도**: N cũng
+
+#### Nên nhớ
+- **잇몸만 부었어요, 아니면 얼굴이나 턱도 부었어요?** — phân biệt sưng tại chỗ với sưng lan.
+
+### 잇몸만요. 작은 물집 같아요.
+**Dịch:** Chỉ nướu thôi. Giống một cái bọng nước nhỏ.
+- **물집**: bọng nước · **N 같아요**: giống N
+
+### 열이 나거나 삼키기 힘들지는 않으세요?
+**Dịch:** Chị không bị sốt hay khó nuốt chứ ạ?
+- **열이 나다**: sốt · **삼키다**: nuốt · **-기 힘들다**: khó…
+
+### 좋아요. 잇몸 농양 같아요. 감염이 고인 주머니인데, 깊은 치주낭에서 흔하고 특히 깊은 세정 직전이나 직후에 잘 생겨요. 오늘 오실 수 있어요? 고름을 빼고 그 부위를 청소해 드릴게요. 보통 금방 편해지세요.
+**Dịch:** Được. Có vẻ là áp xe nướu. Đó là cái túi đọng nhiễm trùng, hay gặp ở túi nha chu sâu, nhất là hay xảy ra ngay trước hoặc ngay sau làm sạch sâu. Hôm nay chị đến được không? Tôi tháo mủ và làm sạch vùng đó. Thường sẽ dễ chịu ngay.
+- **농양** (膿瘍, nùng dương): áp xe · **고이다**: đọng · **주머니**: túi · **치주낭** (齒周囊, xỉ chu nang): túi nha chu
+- **세정** (洗淨, tẩy tịnh): làm sạch · **직전/직후** (直前/直後): ngay trước/ngay sau · **잘 생기다**: hay xảy ra
+- **부위** (部位, bộ vị): vùng · **금방**: ngay · **편해지다** (便): dễ chịu hơn
+
+#### Nên nhớ
+- **잇몸 농양 같아요. 감염이 고인 주머니인데…** — gọi tên rồi giải thích bằng lời thường.
+
+### 항생제 먹어야 해요?
+**Dịch:** Có phải uống kháng sinh không ạ?
+- **항생제** (抗生劑): kháng sinh · **약을 먹다**: uống thuốc
+
+### 고름이 잘 빠지고 퍼지는 부기나 열이 없으면 보통 필요 없어요. 제가 봤을 때 퍼져 있으면 처방해 드릴게요. 그리고 오시기 전에 얼굴이 붓기 시작하거나 몸이 안 좋으면 응급실로 가세요.
+**Dịch:** Nếu mủ thoát tốt và không có sưng lan hay sốt thì thường không cần. Lúc tôi khám nếu thấy đã lan thì tôi sẽ kê đơn. Và trước khi đến nếu mặt bắt đầu sưng hay người không khỏe thì đi phòng cấp cứu.
+- **빠지다**: thoát ra · **퍼지다**: lan · **부기** (浮氣): sưng · **-아/어 있다**: ở trạng thái đã…
+- **처방** (處方, xử phương): kê đơn · **-기 시작하다**: bắt đầu… · **응급실** (應急室): phòng cấp cứu
+
+#### Nên nhớ
+- **고름이 잘 빠지고… 열이 없으면 보통 필요 없어요.** — vì sao không phải lúc nào cũng cần kháng sinh.
+
+### 두 달이 지났는데 한 군데서 아직 피가 조금 나요. 뭔가 잘못된 건 아닌지 걱정돼요.
+**Dịch:** Đã qua hai tháng mà một chỗ vẫn còn chảy máu chút ít. Tôi lo không biết có gì không ổn.
+- **지나다**: trôi qua · **한 군데**: một chỗ · **피가 나다**: chảy máu
+- **-(으)ㄴ 건 아닌지 걱정되다**: lo không biết có phải là… không
+
+### 아래 앞니 사이요.
+**Dịch:** Giữa hai răng cửa dưới ạ.
+- **앞니**: răng cửa · **사이**: giữa
+
+### 거기가 틈이 아주 좁아서 보통 가장 닦기 어려운 곳이에요. 거기 쓰시는 칫솔 크기를 확인해 봐요. 한 사이즈 작은 걸로 바꾸면 완전히 달라지기도 해요. 몇 주 잘 닦았는데도 피가 나면 자세히 보고, 필요하면 확실히 하기 위해 주치의께 혈액 검사를 부탁드릴게요.
+**Dịch:** Chỗ đó kẽ rất hẹp nên thường là nơi khó chải nhất. Mình kiểm tra cỡ bàn chải chị dùng ở đó. Đổi sang cỡ nhỏ hơn một số có khi khác hẳn. Nếu chải kỹ vài tuần rồi mà vẫn chảy máu, tôi sẽ xem kỹ, và nếu cần thì nhờ bác sĩ gia đình xét nghiệm máu cho chắc.
+- **틈**: kẽ · **좁다**: hẹp · **닦다**: chải, lau · **칫솔**: bàn chải · **N(으)로 바꾸다**: đổi sang N
+- **-기도 하다**: cũng có khi · **-는데도**: mặc dù… vẫn · **-기 위해**: để…
+- **주치의** (主治醫, chủ trị y): bác sĩ điều trị chính, bác sĩ gia đình · **혈액 검사** (血液檢査): xét nghiệm máu
+
+#### Nên nhớ
+- **한 사이즈 작은 걸로 바꾸면 완전히 달라지기도 해요.** — gợi ý chỉnh cỡ bàn chải kẽ.
+
+### 청소하고 나서 앞니가 전보다 더 흔들려요. 이 망가뜨리신 거예요?
+**Dịch:** Làm sạch xong răng cửa lung lay hơn trước. Bác sĩ làm hỏng răng rồi à?
+- **-고 나서**: sau khi · **흔들리다**: lung lay · **망가뜨리다**: làm hỏng
+
+### 그렇게 걱정되시는 거 충분히 이해해요. 사실 꽤 흔한 일이에요. 두꺼운 치석이 이를 묶어 주는 단단한 부목 역할을 하거든요. 그걸 없애면 몇 주 동안은 이가 더 흔들리는 느낌이 날 수 있어요. 잇몸이 나으면서 단단해지면 보통 다시 고정돼요.
+**Dịch:** Tôi hoàn toàn hiểu vì sao chị lo vậy. Thật ra khá thường gặp. Vì lớp vôi răng dày đóng vai trò như cái nẹp cứng buộc các răng lại. Lấy nó đi thì vài tuần răng có thể có cảm giác lung lay hơn. Khi nướu lành và săn chắc lại thì thường răng sẽ cố định trở lại.
+- **충분히** (充分): hoàn toàn · **치석** (齒石, xỉ thạch): vôi răng · **묶다**: buộc · **부목** (副木): nẹp
+- **N 역할을 하다** (役割): đóng vai trò N · **없애다**: loại bỏ · **낫다** → **나으면서**: vừa lành
+- **고정** (固定, cố định)
+
+#### Nên nhớ
+- **두꺼운 치석이… 단단한 부목 역할을 하거든요.** — so sánh dễ hiểu vì sao răng lỏng sau cạo vôi.
+
+### 6–8주 지나도 안정되지 않거나 드실 때 불편하시면, 이 뒤쪽에 얇은 와이어로 옆 이에 살짝 붙여 드릴 수 있어요. 간단하고 다시 뗄 수도 있어요.
+**Dịch:** Nếu sau 6–8 tuần vẫn chưa ổn định hoặc khi ăn thấy khó chịu, tôi có thể dùng dây mảnh ở mặt sau răng dán nhẹ vào răng bên cạnh. Đơn giản và cũng có thể gỡ ra.
+- **안정** (安定, an định): ổn định · **드시다**: ăn (kính ngữ) · **불편하다** (不便): khó chịu
+- **얇다**: mỏng · **와이어**: dây (wire) · **붙이다**: dán · **떼다**: gỡ
+
+### 안녕하세요, 베버 님. 링구아 치과 아이샤예요. 지난 두 번의 유지 관리 예약에 안 오셔서 밀러 선생님이 괜찮으신지 여쭤봐 달라고 하셨어요.
+**Dịch:** Chào chị Weber. Tôi là Aisha ở nha khoa Lingua. Hai lần hẹn duy trì vừa rồi chị không đến nên bác sĩ Miller nhờ tôi hỏi thăm chị có ổn không.
+- **유지 관리** (維持管理): duy trì · **예약** (豫約): lịch hẹn · **-는지 여쭤보다**: hỏi xem…
+- **-아/어 달라고 하다**: nhờ (ai) làm giúp
+
+#### Nên nhớ
+- **밀러 선생님이 괜찮으신지 여쭤봐 달라고 하셨어요.** — gọi nhắc lịch mà không trách.
+
+### 알아요. 출장 중이었어요. 솔직히 지금 잇몸이 괜찮은 것 같아요.
+**Dịch:** Tôi biết. Tôi đang đi công tác. Nói thật giờ tôi thấy nướu ổn rồi.
+- **출장** (出張, xuất trương): công tác · **N 중**: đang N · **솔직히** (率直): thành thật mà nói
+
+### 다행이에요. 밀러 선생님이 꼭 전해 달라고 하셨는데, 잇몸병은 다시 나빠지는 동안에도 괜찮게 느껴지는 경우가 많대요. 그래서 3개월마다 오시는 게 중요하고요. 몇 주 안에 시간 잡을 수 있을까요?
+**Dịch:** May quá. Bác sĩ Miller dặn tôi nhất định nhắn lại là bệnh nướu nhiều khi ngay cả lúc đang xấu đi vẫn thấy ổn. Vì vậy đến khám mỗi 3 tháng là quan trọng. Mình đặt một buổi trong vài tuần tới được không ạ?
+- **다행** (多幸): may mắn · **전하다** (傳): chuyển lời · **나빠지다**: xấu đi · **-는 동안에도**: ngay cả trong lúc
+- **-대요** (= -다고 해요): nghe nói là · **N마다**: mỗi N · **시간(을) 잡다**: đặt giờ
+
+#### Nên nhớ
+- **잇몸병은 다시 나빠지는 동안에도 괜찮게 느껴지는 경우가 많대요.** — lý do giữ lịch duy trì.
+
+### 좋아요. 근데 이른 아침으로요.
+**Dịch:** Được. Nhưng sáng sớm nhé.
+- **이르다** → **이른**: sớm · **N(으)로요**: (chọn) N ạ
+
+### 늘 그렇듯 목요일 7시 45분이요?
+**Dịch:** Như mọi khi, thứ Năm 7 giờ 45 ạ?
+- **늘 그렇듯**: như mọi khi · **목요일**: thứ Năm
+
+### 저를 잘 아시네요.
+**Dịch:** Cô hiểu tôi ghê.
+- **-네요**: (cảm thán)
+
+### 치주과 전문의 모랄레스 선생님께 의뢰서를 보냈어요. 치료 전후 차트랑 X선도 같이요. 깊은 두 부위를 봐 주실 거예요.
+**Dịch:** Tôi đã gửi giấy chuyển cho bác sĩ chuyên khoa nha chu Morales. Kèm cả hồ sơ trước và sau điều trị với phim X-quang. Bác sĩ ấy sẽ xem hai vùng sâu.
+- **치주과** (齒周科): khoa nha chu · **의뢰서** (依賴書): giấy chuyển tuyến · **전후** (前後): trước sau
+- **같이**: cùng · **봐 주시다**: xem giúp (kính ngữ)
+
+#### Nên nhớ
+- **…선생님께 의뢰서를 보냈어요.** — báo hồ sơ chuyển tuyến đã gửi.
+
+### 뭘 하시는데요?
+**Dịch:** Bác sĩ ấy sẽ làm gì ạ?
+- **-는데요?**: (hỏi tiếp, muốn biết thêm)
+
+### 먼저 직접 평가하실 거예요. 왼쪽 아래 어금니는 잇몸을 살짝 젖혀서 뿌리를 직접 청소하는 시술을 권하실 수도 있고, 그 결손 부위에 뼈가 다시 자라도록 돕는 재료를 쓰실 수도 있어요. 한나 님 경우의 성공률을 설명해 주실 텐데, 결손 모양에 따라 많이 달라요.
+**Dịch:** Trước tiên bác sĩ ấy sẽ tự đánh giá. Với răng hàm dưới bên trái, có thể khuyên thủ thuật lật nhẹ nướu để làm sạch trực tiếp chân răng, cũng có thể dùng vật liệu giúp xương mọc lại ở chỗ khuyết. Bác sĩ sẽ giải thích tỉ lệ thành công trong trường hợp của chị, nó phụ thuộc nhiều vào hình dạng chỗ khuyết.
+
+#### 1. 직접 평가하실 거예요 — sẽ tự đánh giá
+- **직접** (直接, trực tiếp) · **평가** (評價, bình giá): đánh giá
+
+#### 2. 잇몸을 살짝 젖혀서 — lật nhẹ nướu
+- **젖히다**: lật ra · **뿌리**: chân răng · **시술** (施術, thi thuật): thủ thuật · **권하다** (勸): khuyên
+
+#### 3. 뼈가 다시 자라도록 돕는 재료 — vật liệu giúp xương mọc lại
+- **결손** (缺損, khuyết tổn): chỗ khuyết · **자라다**: mọc · **-도록**: để cho · **재료** (材料, tài liệu): vật liệu
+
+#### 4. 결손 모양에 따라 많이 달라요 — tùy hình dạng chỗ khuyết
+- **-(으)ㄹ 텐데**: chắc sẽ… (và) · **모양** (模樣): hình dạng · **N에 따라 다르다**: khác nhau tùy N
+
+#### Nên nhớ
+- **결손 모양에 따라 많이 달라요.** — tiên lượng tùy ca.
+
+### 안 한다고 하면요?
+**Dịch:** Nếu tôi nói là không làm thì sao?
+- **-ㄴ다고 하면요?**: nếu (tôi) nói là… thì sao?
+
+### 그럼 3개월마다 청소하면서 그 이를 잘 지켜볼 거예요. 몇 년간 안정적일 수도 있고 나빠질 수도 있어요. 한나 님이 결정하시는 거고, 둘 다 합리적이에요.
+**Dịch:** Thì mình làm sạch mỗi 3 tháng và theo dõi kỹ cái răng đó. Có thể ổn định mấy năm, cũng có thể xấu đi. Chị Hannah quyết định, cả hai đều hợp lý.
+- **-(으)면서**: vừa… vừa · **지켜보다**: theo dõi · **-(으)ㄹ 수도 있다**: cũng có thể
+- **결정** (決定, quyết định) · **합리적** (合理的, hợp lý đích): hợp lý
+
+#### Nên nhớ
+- **한나 님이 결정하시는 거고, 둘 다 합리적이에요.** — tôn trọng lựa chọn của bệnh nhân.
+
+### 유지 관리 청소에 64달러가 청구됐어요. 보장된다고 하셨잖아요.
+**Dịch:** Buổi làm sạch duy trì bị tính 64 đô. Cô đã nói là được bảo hiểm chi trả mà.
+- **청구** (請求, thỉnh cầu): tính tiền · **보장** (保障, bảo chướng): (bảo hiểm) chi trả · **-다고 하셨잖아요**: chẳng phải đã nói là… sao
+
+### 죄송해요. 확인해 볼게요. 문제를 찾았어요. 보험사에서 '치주 유지 관리'를 일반 스케일링 100%가 아니라 잇몸 치료 60%로 분류했네요.
+**Dịch:** Xin lỗi chị. Để tôi kiểm tra. Tôi tìm ra vấn đề rồi. Công ty bảo hiểm đã xếp "duy trì nha chu" vào điều trị nướu 60%, chứ không phải cạo vôi thông thường 100%.
+- **보험사** (保險社): công ty bảo hiểm · **일반** (一般): thông thường · **스케일링**: cạo vôi
+- **A가 아니라 B로 분류하다** (分類): xếp vào B chứ không phải A
+
+#### Nên nhớ
+- **문제를 찾았어요.** — xác nhận đã tìm ra lỗi.
+
+### 밀러 선생님은 예방 진료일 거라고 하셨어요.
+**Dịch:** Bác sĩ Miller đã nói chắc là khám dự phòng.
+- **예방** (豫防, dự phòng) · **진료** (診療): khám chữa · **-(으)ㄹ 거라고 하다**: nói là chắc sẽ…
+
+### 네. 기록에 선생님이 예방 진료일 거라 보신다고, 제가 서면으로 확인하겠다고 적혀 있어요. 제가 방문 전에 확인서를 보내 드리지 않았어요. 제 실수예요. 죄송합니다.
+**Dịch:** Vâng. Trong hồ sơ có ghi bác sĩ cho là khám dự phòng, và tôi sẽ xác nhận bằng văn bản. Tôi đã không gửi giấy xác nhận trước buổi khám. Là lỗi của tôi. Tôi xin lỗi.
+- **기록** (記錄, ký lục): hồ sơ · **-다고 적혀 있다**: có ghi là… · **서면** (書面): văn bản
+- **확인서** (確認書): giấy xác nhận · **방문** (訪問): đến khám · **실수** (失手, thất thủ): sơ suất
+
+#### Nên nhớ
+- **제 실수예요. 죄송합니다.** — nhận lỗi rõ ràng.
+
+### 그럼 어떻게 돼요?
+**Dịch:** Vậy giờ thế nào ạ?
+- **어떻게 되다**: sẽ ra sao
+
+### 오늘 청구 금액은 실장님께 검토를 요청하고, 밀러 선생님 기록을 첨부해서 보험사에 재심사를 요청할게요. 앞으로는 방문 전에 정확한 금액을 서면으로 보내 드릴게요. 금요일까지 연락드릴게요.
+**Dịch:** Khoản tính hôm nay tôi sẽ nhờ quản lý xem xét, rồi kèm ghi chú của bác sĩ Miller để đề nghị bảo hiểm thẩm định lại. Từ nay trước mỗi lần đến tôi sẽ gửi chị số tiền chính xác bằng văn bản. Đến thứ Sáu tôi sẽ liên lạc lại.
+- **금액** (金額, kim ngạch): số tiền · **검토를 요청하다** (檢討, 要請): đề nghị xem xét · **첨부** (添附, thiêm phụ): đính kèm
+- **재심사** (再審査, tái thẩm tra): thẩm định lại · **앞으로는**: từ nay về sau · **정확하다** (正確): chính xác
+- **N까지**: trước/đến N
+
+#### Nên nhớ
+- **앞으로는 방문 전에 정확한 금액을 서면으로 보내 드릴게요.** — hứa cách để không lặp lại lỗi.
+
+### 알겠어요. 잘못을 인정해 주셔서 고마워요.
+**Dịch:** Tôi hiểu rồi. Cảm ơn cô đã nhận lỗi.
+- **잘못**: lỗi · **인정하다** (認定): thừa nhận
