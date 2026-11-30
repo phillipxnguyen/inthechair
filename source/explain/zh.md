@@ -5,11 +5,11 @@
 
 ## Chương Chỉnh nha · A. Hỏi thông tin lần đầu
 
-### 下午好，海景正畸诊所，我是艾莎。请问有什么可以帮您？
-**Pinyin:** Xiàwǔ hǎo, Hǎijǐng zhèngjī zhěnsuǒ, wǒ shì Àishā. Qǐngwèn yǒu shénme kěyǐ bāng nín?
-**Dịch:** Chào buổi chiều, phòng khám chỉnh nha Hải Cảnh (Harbourview), tôi là Aisha. Tôi có thể giúp gì cho anh/chị ạ?
+### 下午好，Lingua正畸诊所，我是艾莎。请问有什么可以帮您？
+**Pinyin:** Xiàwǔ hǎo, Lingua zhèngjī zhěnsuǒ, wǒ shì Àishā. Qǐngwèn yǒu shénme kěyǐ bāng nín?
+**Dịch:** Chào buổi chiều, phòng khám chỉnh nha Lingua, tôi là Aisha. Tôi có thể giúp gì cho anh/chị ạ?
 
-#### 1. 海景正畸诊所 — phòng khám chỉnh nha Hải Cảnh
+#### 1. Lingua正畸诊所 — phòng khám chỉnh nha Lingua
 - **正畸** (zhèngjī): chỉnh nha · **诊所** (zhěnsuǒ): phòng khám
 - Nghe máy: *tên phòng khám + 我是 + tên mình* là cách mở đầu chuẩn.
 
@@ -7220,9 +7220,9 @@
 **Pinyin:** Tā de shōufèi chàbuduō, dàn zuò rènhé shì zhīqián tā dōu huì gěi nǐ zhǔnquè de bàojià. Nǐ suíshí dōu kěyǐ juédìng bú zuò.
 **Dịch:** Phí của bà gần như nhau, nhưng trước khi làm gì bà cũng đưa em báo giá chính xác. Em có thể quyết định không làm bất cứ lúc nào.
 
-### *（电话）* 你好，志浩，我是海景口腔的艾莎。你约了两天后的复查，但我们没见到你。一切都好吗？
-**Pinyin:** (Diànhuà) Nǐ hǎo, Zhìhào, wǒ shì Hǎijǐng kǒuqiāng de Àishā. Nǐ yuē le liǎng tiān hòu de fùchá, dàn wǒmen méi jiàn dào nǐ. Yíqiè dōu hǎo ma?
-**Dịch:** (Điện thoại) Chào Jiho, tôi là Aisha ở nha khoa Hải Cảnh. Anh có hẹn tái khám sau hai ngày, nhưng chúng tôi không thấy anh đến. Mọi việc đều ổn chứ?
+### *（电话）* 你好，志浩，我是Lingua口腔的艾莎。你约了两天后的复查，但我们没见到你。一切都好吗？
+**Pinyin:** (Diànhuà) Nǐ hǎo, Zhìhào, wǒ shì Lingua kǒuqiāng de Àishā. Nǐ yuē le liǎng tiān hòu de fùchá, dàn wǒmen méi jiàn dào nǐ. Yíqiè dōu hǎo ma?
+**Dịch:** (Điện thoại) Chào Jiho, tôi là Aisha ở nha khoa Lingua. Anh có hẹn tái khám sau hai ngày, nhưng chúng tôi không thấy anh đến. Mọi việc đều ổn chứ?
 - **一切都好吗？**: mọi việc ổn chứ? — gọi khi bệnh nhân lỡ hẹn
 
 ### 对不起，对不起。好多了，我就觉得不用去了。

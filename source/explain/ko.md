@@ -4,8 +4,8 @@
 
 ## Chương Chỉnh nha · A. Hỏi thông tin lần đầu
 
-### 안녕하세요, 하버뷰 교정 치과 아이샤입니다. 무엇을 도와드릴까요?
-**Dịch:** Xin chào, phòng khám chỉnh nha Harbourview, tôi là Aisha. Tôi có thể giúp gì ạ?
+### 안녕하세요, 링구아 교정 치과 아이샤입니다. 무엇을 도와드릴까요?
+**Dịch:** Xin chào, phòng khám chỉnh nha Lingua, tôi là Aisha. Tôi có thể giúp gì ạ?
 - **교정** (矯正, hiệu chính): chỉnh nha · **치과** (齒科, xỉ khoa): nha khoa
 - **N + 입니다**: là N (trang trọng) — nghe máy: *tên phòng khám + tên mình + 입니다*
 - **도와드리다**: giúp (kính ngữ của 돕다 + 드리다) · **-(으)ㄹ까요?**: … nhé? / có nên… không? (đề nghị)
@@ -1674,8 +1674,8 @@
 
 ## Chương 1 · Đau răng · Giai đoạn 1–5
 
-### 안녕하세요, 하버뷰 국제치과 아이샤입니다. 무엇을 도와드릴까요?
-**Dịch:** Xin chào, nha khoa quốc tế Harbourview, tôi là Aisha. Tôi có thể giúp gì ạ?
+### 안녕하세요, 링구아 치과 아이샤입니다. 무엇을 도와드릴까요?
+**Dịch:** Xin chào, nha khoa Lingua, tôi là Aisha. Tôi có thể giúp gì ạ?
 - **국제** (國際, quốc tế) · **치과** (齒科, xỉ khoa): nha khoa
 
 ### 안녕하세요, 저… 이가 너무 아파서요. 혹시 오늘 진료 볼 수 있을까요?
@@ -5174,8 +5174,8 @@
 **Dịch:** Chi phí tương tự, và làm gì thì trước đó ông ấy cũng báo giá chính xác. Anh có thể quyết định không làm bất cứ lúc nào.
 - **견적** (見積, kiến tích): báo giá · **-기로 결정하다**: quyết định…
 
-### *(전화로)* 안녕하세요, 지호 님. 하버뷰 치과 아이샤예요. 이틀 뒤 재진이 잡혀 있었는데 안 오셔서요. 괜찮으세요?
-**Dịch:** (Qua điện thoại) Chào anh Jiho. Tôi là Aisha ở nha khoa Harbourview. Anh có lịch tái khám sau hai ngày mà không đến. Anh ổn chứ?
+### *(전화로)* 안녕하세요, 지호 님. 링구아 치과 아이샤예요. 이틀 뒤 재진이 잡혀 있었는데 안 오셔서요. 괜찮으세요?
+**Dịch:** (Qua điện thoại) Chào anh Jiho. Tôi là Aisha ở nha khoa Lingua. Anh có lịch tái khám sau hai ngày mà không đến. Anh ổn chứ?
 - **재진** (再診, tái chẩn): tái khám · **잡히다**: được đặt (lịch)
 
 ### 죄송해요, 죄송해요. 나아져서 안 가도 되는 줄 알았어요.
@@ -5202,8 +5202,8 @@
 
 ## Chương 4 · Gãy răng cửa · Giai đoạn 1–7
 
-### 하버뷰 국제치과 아이샤입니다.
-**Dịch:** Nha khoa quốc tế Harbourview, Aisha xin nghe.
+### 링구아 치과 아이샤입니다.
+**Dịch:** Nha khoa Lingua, Aisha xin nghe.
 - **-입니다**: đuôi trang trọng, dùng khi nhấc máy
 
 ### 안녕하세요, 죄송해요, 방금 자전거에서 넘어져서 앞니가 부러졌어요. 반이 없어졌어요. 진료 볼 수 있을까요?

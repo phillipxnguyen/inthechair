@@ -4,7 +4,7 @@
 
 ### A1. "How Much Are Braces?"
 
-**Receptionist:** Good afternoon, Harbourview Orthodontics, this is Aisha. How can I help?
+**Receptionist:** Good afternoon, Lingua Orthodontics, this is Aisha. How can I help?
 
 **Patient:** Hi. I just wanted to ask how much braces cost.
 
@@ -48,7 +48,7 @@
 
 ### A3. An Enquiry by Email or Website Form
 
-**Receptionist:** *(reading)* "Hi, I'm 16 and I want braces but my parents say it's too expensive. Is there a payment plan? Also do they hurt?" ... *(calling back)* Hi, is that Mai? It's Aisha from Harbourview Orthodontics. You sent us a message.
+**Receptionist:** *(reading)* "Hi, I'm 16 and I want braces but my parents say it's too expensive. Is there a payment plan? Also do they hurt?" ... *(calling back)* Hi, is that Mai? It's Aisha from Lingua Orthodontics. You sent us a message.
 
 **Daughter:** Oh, yes! Hi.
 

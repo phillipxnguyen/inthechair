@@ -71,7 +71,7 @@
 
 ### Stage 1: Appointment Booking (Phone Call)
 
-**Receptionist:** Harbourview International Dental, this is Aisha.
+**Receptionist:** Lingua Dental, this is Aisha.
 
 **Patient:** Hello. Um, sorry. My English on the phone is not so good. I have a pain at the back of my mouth.
 
@@ -749,7 +749,7 @@
 
 ### G5. The Patient Who Disappears After the Emergency Visit
 
-**Receptionist:** *(by phone)* Hi, Ji-ho, it's Aisha from Harbourview. You were booked for a two-day check, but we didn't see you. Is everything okay?
+**Receptionist:** *(by phone)* Hi, Ji-ho, it's Aisha from Lingua Dental. You were booked for a two-day check, but we didn't see you. Is everything okay?
 
 **Patient:** Sorry, sorry. It got better, so I thought I don't need to come.
 

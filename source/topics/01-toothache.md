@@ -72,7 +72,7 @@
 
 ### Stage 1: Appointment Booking (Phone Call)
 
-**Receptionist:** Good morning, Harbourview International Dental, Aisha speaking. How can I help you?
+**Receptionist:** Good morning, Lingua Dental, Aisha speaking. How can I help you?
 
 **Patient:** Hi, yes, um… I have a really bad toothache. I was hoping someone could see me today?
 

@@ -69,7 +69,7 @@
 
 ### Stage 1: Appointment Booking (Phone Call)
 
-**Receptionist:** Harbourview International Dental, Aisha speaking.
+**Receptionist:** Lingua Dental, Aisha speaking.
 
 **Patient:** Hi, sorry, I've just come off my bike and I've broken my front tooth. Like, half of it's gone. Can someone see me?
 

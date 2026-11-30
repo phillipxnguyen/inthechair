@@ -67,7 +67,7 @@
 
 ### Stage 1: Appointment Booking (Online Request and Phone Call)
 
-**Receptionist:** Hello, Harbourview International Dental, Aisha speaking.
+**Receptionist:** Hello, Lingua Dental, Aisha speaking.
 
 **Patient:** Hi, Hannah Weber. I sent a booking request through your website yesterday, but nobody has confirmed it.
 
@@ -917,7 +917,7 @@
 
 ### I4. Missed Maintenance Visits
 
-**Receptionist:** Hi, Ms. Weber, it's Aisha from Harbourview Dental. You've missed your last two maintenance appointments. Dr. Patel asked me to call and see if everything's okay.
+**Receptionist:** Hi, Ms. Weber, it's Aisha from Lingua Dental. You've missed your last two maintenance appointments. Dr. Patel asked me to call and see if everything's okay.
 
 **Patient:** I know. I've been traveling. And honestly, my gums feel fine now.
 

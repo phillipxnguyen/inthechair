@@ -67,7 +67,7 @@
 
 ### Stage 1: Appointment Booking (Phone Call)
 
-**Receptionist:** Harbourview International Dental, Aisha speaking.
+**Receptionist:** Lingua Dental, Aisha speaking.
 
 **Patient's mother:** Good morning. I would like to make an appointment for my son. He is six. He has pain in his tooth when he eats candy.
 
@@ -419,7 +419,7 @@
 
 ### Stage 15: Handling a Complaint (One Week After the Crown, by Phone)
 
-**Receptionist:** Harbourview International Dental, Aisha speaking.
+**Receptionist:** Lingua Dental, Aisha speaking.
 
 **Patient's father:** Hello. My name is Minh Nguyen. I am Bao's father. I am calling from Singapore. I am not happy. My mother-in-law called me very upset. She says the dentist put metal in my son's mouth and did not even clean the decay first.
 
@@ -764,7 +764,7 @@
 
 ### I6. A Language Barrier on the Phone
 
-**Receptionist:** Hello, Harbourview Dental.
+**Receptionist:** Hello, Lingua Dental.
 
 **Patient's grandmother:** *(in Vietnamese, then)* Bao… tooth… pain.
 
