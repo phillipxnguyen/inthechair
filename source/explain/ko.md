@@ -7897,3 +7897,124 @@
 
 #### Nên nhớ
 - **딱 해야 할 일을 하신 거예요.** — trấn an cha mẹ trước khi dạy cho lần sau.
+
+## Chương 5 · Trẻ em điều trị lần đầu · I. Tái khám và biến chứng
+
+### 안녕하세요, 바오가 캐러멜을 먹다가 은색 관이 빠졌어요. 봉지에 넣어 뒀어요.
+**Dịch:** Chào bác sĩ, Bảo đang ăn kẹo caramel thì cái mão bạc bị rơi. Tôi đã cho vào túi rồi.
+- **-다가**: đang… thì · **은색** (銀色): màu bạc · **관** (冠, quan): mão · **봉지**: túi · **넣어 두다**: cho vào sẵn
+
+### 잘 보관해 주셔서 감사해요. 바오가 아파해요?
+**Dịch:** Cảm ơn chị đã giữ cẩn thận. Bảo có kêu đau không?
+- **보관** (保管, bảo quản) · **아파하다**: (người khác) thấy đau
+
+### 아니요. 그냥 속상해해요.
+**Dịch:** Không ạ. Cháu chỉ buồn thôi.
+- **속상해하다**: (người khác) buồn bực
+
+### 그럼 응급은 아니지만 하루 이틀 안에 데려와 주세요. 보통 관과 이를 깨끗이 하고 다시 붙여요. 그리고 로봇 이에는 이제 캐러멜은 그만 줘야겠어요.
+**Dịch:** Vậy không phải cấp cứu, nhưng trong một hai ngày chị đưa cháu đến nhé. Thường thì làm sạch mão và răng rồi gắn lại. Và từ giờ chắc phải thôi cho răng rô-bốt ăn caramel rồi.
+- **하루 이틀 안에**: trong một hai ngày · **데려오다**: dẫn đến · **붙이다**: gắn
+- **로봇 이**: "răng rô-bốt" (mão thép) · **그만 -다**: thôi không… nữa · **-아/어야겠어요**: chắc phải…
+
+#### Nên nhớ
+- **응급은 아니지만 하루 이틀 안에 데려와 주세요.** — phân loại mức gấp qua điện thoại.
+
+### 바오 은색 관 옆 잇몸에 작은 혹이 났어요. 많이 아프진 않대요.
+**Dịch:** Trên nướu cạnh mão bạc của Bảo nổi một cục nhỏ. Cháu bảo không đau lắm.
+- **혹이 나다**: nổi cục · **-대요**: (cháu) nói là
+
+### 전화 주셔서 감사해요. 잇몸의 혹은 아프지 않더라도 뿌리 감염의 신호일 수 있어요. 얼굴이 붓거나 열이 나요?
+**Dịch:** Cảm ơn chị đã gọi. Cục trên nướu, dù không đau, cũng có thể là dấu hiệu nhiễm trùng chân răng. Cháu có sưng mặt hay sốt không?
+- **-더라도**: dù cho · **뿌리 감염** (感染): nhiễm trùng chân răng · **신호** (信號): dấu hiệu
+
+#### Nên nhớ
+- **아프지 않더라도 뿌리 감염의 신호일 수 있어요.** — không đau không có nghĩa là không sao.
+
+### 좋아요. 이번 주에 데려와 주세요. X선을 찍어 볼게요. 신경이 감염됐다면 이를 빼야 할 수도 있고, 그럼 공간 유지 장치를 상의할게요. 얼굴이 붓기 시작하거나 열이 나면 바로 전화 주세요.
+**Dịch:** Được. Tuần này chị đưa cháu đến nhé. Tôi sẽ chụp X-quang. Nếu tủy đã nhiễm trùng thì có thể phải nhổ răng, khi đó mình bàn về khí cụ giữ khoảng. Nếu cháu bắt đầu sưng mặt hay sốt thì gọi ngay nhé.
+- **-았/었다면**: nếu đã… · **빼다**: nhổ · **공간 유지 장치** (空間維持裝置): khí cụ giữ khoảng · **상의** (相議, tương nghị): bàn bạc
+
+### 란 님, 오늘 X선에서 작은 구멍 하나가 6개월 전보다 조금 커졌어요. 다른 하나는 그대로예요.
+**Dịch:** Chị Lan, trên X-quang hôm nay một lỗ nhỏ to hơn 6 tháng trước một chút. Lỗ kia thì vẫn như cũ.
+- **구멍**: lỗ (sâu) · **N보다**: so với N · **커지다**: to ra · **그대로**: y nguyên
+
+### 매일 밤 치실 했는데요!
+**Dịch:** Tối nào chúng tôi cũng dùng chỉ nha khoa mà!
+- **치실** (齒-): chỉ nha khoa · **-는데요!**: (phản bác nhẹ)
+
+### 효과가 보여요. 다른 하나는 완전히 멈췄고, 잇몸도 훨씬 건강해졌어요. 이 사이 충치는 완전히 멈추기가 어려워요. 커진 건 작게 때우거나 은 디아민 불화물을 쓰는 걸 권해요. 두 가지를 같이 살펴봐요.
+**Dịch:** Hiệu quả thấy rõ. Lỗ kia đã dừng hẳn, nướu cũng khỏe hơn nhiều. Sâu ở kẽ răng khó mà chặn hoàn toàn. Lỗ to ra thì tôi khuyên trám nhỏ hoặc dùng bạc diamine fluoride. Mình cùng xem hai cách.
+- **효과** (效果): hiệu quả · **멈추다**: dừng · **훨씬**: hơn nhiều · **충치** (蟲齒, trùng xỉ): sâu răng
+- **때우다**: trám · **은 디아민 불화물** (銀-弗化物): bạc diamine fluoride · **권하다** (勸): khuyên · **살펴보다**: xem xét
+
+#### Nên nhớ
+- **효과가 보여요.** — ghi nhận công sức gia đình trước khi nói tin xấu.
+
+### 엄마가 여름에 또 오셨어요. 자기 전에 사탕을 줘요. 엄마랑 싸우고 싶지 않아요.
+**Dịch:** Mẹ tôi mùa hè lại sang. Bà cho cháu kẹo trước khi ngủ. Tôi không muốn cãi nhau với mẹ.
+- **자기 전에**: trước khi ngủ · **사탕**: kẹo · **싸우다**: cãi nhau
+
+### 조심스러운 상황이네요. 사탕은 자기 전이 아니라 저녁 먹고 주는 게 왜 좋은지 설명하는 짧은 '의사 쪽지'를 할머니께 써 드리면 도움이 될까요? 딸보다 치과 의사가 하는 말이 받아들이기 쉬울 때가 있거든요.
+**Dịch:** Tình huống khá tế nhị nhỉ. Nếu tôi viết cho bà một "mảnh giấy của bác sĩ" ngắn giải thích vì sao nên cho kẹo sau bữa tối chứ không phải trước khi ngủ, liệu có giúp được không? Vì có khi lời nha sĩ nói dễ được tiếp nhận hơn lời con gái.
+- **조심스럽다**: tế nhị, cần thận trọng · **A이/가 아니라 B**: B chứ không phải A · **쪽지**: mảnh giấy
+- **써 드리다**: viết cho (kính ngữ) · **-(으)면 도움이 될까요?**: nếu… thì có giúp không? · **받아들이다**: tiếp nhận
+
+#### Nên nhớ
+- **딸보다 치과 의사가 하는 말이 받아들이기 쉬울 때가 있거든요.** — giúp tránh va chạm thế hệ.
+
+### 네. 엄마는 의사 말을 잘 들으세요. 부탁드려요.
+**Dịch:** Vâng. Mẹ tôi rất nghe lời bác sĩ. Nhờ bác sĩ nhé.
+- **말을 잘 듣다**: nghe lời · **부탁드리다**: nhờ (kính ngữ)
+
+### 바오야, 로봇 이 어때?
+**Dịch:** Bảo ơi, răng rô-bốt thế nào?
+- **-야**: (gọi tên thân mật) · **어때?**: thế nào? (nói trống)
+
+### 좋아요. 이제 내 친구도 하나 있어요!
+**Dịch:** Tốt ạ. Giờ bạn con cũng có một cái!
+
+### 유행을 만들었구나. 어머님, 다 안정적이에요. 관도 건강하고, 실런트도 그대로 있고, 작은 구멍 하나는 완전히 멈췄어요. 3개월마다 불소 바니시는 계속할게요.
+**Dịch:** Con tạo ra mốt rồi đấy. Thưa chị, mọi thứ đều ổn định. Mão khỏe, chất trám bít vẫn còn nguyên, một lỗ nhỏ đã dừng hẳn. Mình tiếp tục bôi vecni fluor mỗi 3 tháng.
+- **유행** (流行, lưu hành): mốt · **-구나**: … đấy (cảm thán, nói trống) · **어머님**: chị (mẹ của bệnh nhi, kính ngữ)
+- **안정적** (安定的): ổn định · **실런트**: chất trám bít hố rãnh · **불소 바니시** (弗素): vecni fluor
+
+#### Nên nhớ
+- **다 안정적이에요.** — báo kết quả tái khám tốt ngắn gọn.
+
+### 감사해요. 저도 이제 치과가 덜 무서워요.
+**Dịch:** Cảm ơn bác sĩ. Giờ tôi cũng bớt sợ nha khoa rồi.
+- **덜**: bớt · **무섭다**: sợ
+
+### 그게 제가 제일 좋아하는 결과일지도 몰라요.
+**Dịch:** Đó có lẽ là kết quả tôi thích nhất.
+- **-(으)ㄹ지도 몰라요**: có lẽ là…
+
+### 안녕하세요, 링구아 치과입니다.
+**Dịch:** Xin chào, nha khoa Lingua đây ạ.
+
+### 바오… 이… 아파.
+**Dịch:** Bảo… răng… đau.
+
+### 안녕하세요. 바오 할머니세요? 서로 알아들을 수 있게 전화 통역사를 연결할게요. 끊지 말고 기다려 주세요.
+**Dịch:** Chào bà. Bà là bà của Bảo phải không ạ? Tôi nối máy với phiên dịch viên để mình hiểu được nhau. Bà đừng cúp máy, đợi một chút nhé.
+- **서로**: lẫn nhau · **알아듣다**: nghe hiểu · **-게**: để… · **통역사** (通譯士): phiên dịch viên · **연결** (連結): nối
+- **끊다**: cúp máy · **-지 말고**: đừng… mà
+
+#### Nên nhớ
+- **전화 통역사를 연결할게요. 끊지 말고 기다려 주세요.** — xử lý khi người gọi không nói được tiếng.
+
+### 바오가 은색 이가 아프대요. 엄마는 일하러 갔어요.
+**Dịch:** Bảo nói cái răng bạc đau. Mẹ cháu đi làm rồi.
+- **-대요**: (cháu) nói là · **-(으)러 가다**: đi để…
+
+### 감사합니다. 얼굴이 부었나요? 열이 나요?
+**Dịch:** Cảm ơn bà. Mặt cháu có sưng không ạ? Có sốt không?
+
+### 안 부었어요. 열도 없어요. 딱딱한 사탕을 먹었어요.
+**Dịch:** Không sưng. Cũng không sốt. Cháu ăn kẹo cứng.
+- **딱딱하다**: cứng
+
+### 알겠습니다. 오늘은 딱딱한 사탕을 주지 말아 주세요. 지금 어머님께 전화해서 내일 진료를 잡을게요. 얼굴이 부으면 저희한테 전화하시거나 응급실로 가세요.
+**Dịch:** Vâng ạ. Hôm nay xin bà đừng cho cháu kẹo cứng nữa. Tôi gọi ngay cho mẹ cháu để đặt lịch khám ngày mai. Nếu mặt cháu sưng thì gọi cho chúng tôi hoặc đến phòng cấp cứu.
+- **-지 말아 주세요**: xin đừng… · **진료를 잡다**: đặt lịch khám · **저희한테**: cho chúng tôi
