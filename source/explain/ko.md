@@ -9209,3 +9209,126 @@
 ### "그렇게 되더라도 방법은 있어요."
 **Dịch:** Dù có như vậy thì vẫn có cách.
 - **-더라도**: dù cho
+
+## Chương 5 · Trẻ em điều trị lần đầu · H. Cụm từ hay dùng
+
+### **open wide / as wide as a T-rex (크게 벌리다 / 티라노만큼)**: "티라노처럼 입을 크게 벌릴 수 있어?"
+**Dịch:** Con há miệng to như khủng long T-rex được không?
+- **티라노**: khủng long T-rex · **벌리다**: há · **-(으)ㄹ 수 있어?**: được không? (nói trống)
+
+### **count your teeth (이를 세다)**: "선생님이 네 이를 세어 볼게."
+**Dịch:** Chú sẽ đếm răng của con nhé.
+- **세다**: đếm · **선생님이**: (bác sĩ tự xưng với trẻ)
+
+### **hold still / be a statue (가만히 있다 / 얼음)**: "동상처럼 가만히 있을 수 있어?"
+**Dịch:** Con đứng yên như tượng được không?
+- **얼음**: "đóng băng" (trò chơi) · **동상** (銅像): tượng
+
+### **put your hand up to stop (멈추려면 손 들기)**: "멈추고 싶으면 손을 들어."
+**Dịch:** Muốn dừng thì giơ tay lên nhé.
+
+### **you're the boss (네가 대장이야)**: "네 입은 네가 대장이야."
+**Dịch:** Miệng của con, con là chỉ huy.
+- **대장** (大將): đội trưởng, chỉ huy
+
+### **tell-show-do (말하고, 보여 주고, 하기)**: "먼저 말해 주고, 보여 주고, 그다음에 할게."
+**Dịch:** Chú nói cho con trước, cho con xem, rồi mới làm.
+
+#### Nên nhớ
+- Kỹ thuật "nói – cho xem – làm" với trẻ em.
+
+### **sugar bugs (설탕 벌레)**: "설탕 벌레가 구멍을 냈어."
+**Dịch:** Con sâu đường đục một cái lỗ.
+- **벌레**: sâu, bọ · **구멍을 내다**: đục lỗ
+
+### **tooth pictures (이 사진)**: "이 사진 좀 찍어 보자."
+**Dịch:** Mình chụp ảnh răng nhé.
+- **-자**: mình cùng… (rủ, nói trống)
+
+### **the wind tickler / the air blower (바람 간지럼 막대)**: "이에 바람을 살짝 불어 줄게."
+**Dịch:** Chú thổi chút gió lên răng con nhé.
+- **간지럼**: cảm giác nhột · **막대**: que · **불다**: thổi
+
+### **a raincoat for your teeth (이 우비)**: "실런트는 이에 입히는 우비 같은 거야."
+**Dịch:** Chất trám bít giống như áo mưa mặc cho răng.
+- **우비** (雨備): áo mưa · **입히다**: mặc cho
+
+### **a squeezy feeling (꽉 조이는 느낌)**: "잠깐 꽉 조이는 느낌이 들 수 있어."
+**Dịch:** Có thể có cảm giác bóp chặt một chút.
+- **조이다**: siết
+
+### **a robot tooth (로봇 이)**: "반짝반짝한 로봇 이가 생길 거야."
+**Dịch:** Con sẽ có một chiếc răng rô-bốt sáng lấp lánh.
+- **반짝반짝**: lấp lánh
+
+### **baby tooth / primary tooth (유치)**: "이 유치는 열두 살쯤까지 있어요."
+**Dịch:** Răng sữa này sẽ ở đến khoảng 12 tuổi.
+- **유치** (乳齒, nhũ xỉ): răng sữa · **N쯤**: khoảng N
+
+### **hold the space (자리를 지키다)**: "유치가 어른 이의 자리를 지켜 줘요."
+**Dịch:** Răng sữa giữ chỗ cho răng người lớn.
+
+### **early decay / an early cavity (초기 충치)**: "초기 충치라서 멈추게 할 수 있을지도 몰라요."
+**Dịch:** Vì là sâu răng giai đoạn đầu nên có thể làm nó ngừng lại.
+- **초기** (初期): giai đoạn đầu · **-게 하다**: làm cho · **-(으)ㄹ지도 몰라요**: có lẽ
+
+### **seal the decay in (충치를 안에 가두다)**: "관이 충치를 가둬서 더 자라지 않아요."
+**Dịch:** Mão nhốt chỗ sâu ở trong nên nó không lan thêm.
+- **가두다**: nhốt
+
+### **six-year-old molars (여섯 살 어금니)**: "여섯 살 어금니가 나오고 있어요."
+**Dịch:** Răng hàm 6 tuổi đang mọc.
+
+### **spit, don't rinse (뱉고, 헹구지 않기)**: "양치 후 뱉기만 하고 헹구지는 마세요."
+**Dịch:** Đánh răng xong chỉ nhổ ra, đừng súc lại.
+- **뱉다**: nhổ · **-기만 하다**: chỉ…
+
+### **a pea-sized amount (완두콩만큼)**: "치약은 완두콩만큼 쓰세요."
+**Dịch:** Dùng kem đánh răng lượng bằng hạt đậu.
+- **완두콩** (豌豆-): đậu Hà Lan · **N만큼**: bằng N
+
+### **check his brushing (양치 확인하기)**: "여덟 살쯤까지는 양치를 확인해 주세요."
+**Dịch:** Cho đến khoảng 8 tuổi, xin kiểm tra cháu đánh răng.
+
+### **sugar at mealtimes only (단 것은 식사 때만)**: "단 것은 식사 때만 주세요."
+**Dịch:** Đồ ngọt chỉ cho ăn trong bữa ăn.
+- **식사** (食事): bữa ăn
+
+### **fluoride varnish (불소 바니시)**: "3개월마다 불소 바니시를 발라 드릴게요."
+**Dịch:** Mỗi 3 tháng chúng tôi sẽ bôi vecni fluor.
+
+### **fissure sealants (실런트)**: "실런트가 새 어금니의 홈을 보호해 줘요."
+**Dịch:** Chất trám bít bảo vệ rãnh của răng hàm mới.
+- **홈**: rãnh · **보호** (保護): bảo vệ
+
+### **one parent can consent (부모 한 분이 동의할 수 있다)**: "일반 치료는 부모님 한 분이 동의하시면 돼요."
+**Dịch:** Điều trị thông thường thì một phụ huynh đồng ý là được.
+- **동의** (同意): đồng ý · **일반** (一般): thông thường
+
+### **take time to decide (시간을 두고 결정하다)**: "시간을 두고 결정하셔도 돼요."
+**Dịch:** Chị cứ từ từ rồi quyết định.
+
+### **include the other parent (다른 부모님도 함께하게 하다)**: "아버님도 통화에 함께하시게 할 수 있어요."
+**Dịch:** Có thể mời cả bố cháu cùng tham gia cuộc gọi.
+- **통화** (通話): cuộc gọi · **함께하다**: cùng tham gia
+
+### **ask the child's agreement (아이의 동의를 구하다)**: "바오야, 괜찮아?"
+**Dịch:** Bảo ơi, con thấy ổn không?
+- **동의를 구하다**: xin sự đồng ý
+
+### "아이들에게 가장 흔한 병이에요."
+**Dịch:** Đây là bệnh phổ biến nhất ở trẻ em.
+
+### "알아채고 데려오셨잖아요. 딱 맞는 일이에요."
+**Dịch:** Chị đã nhận ra và đưa cháu đến mà. Đó là việc làm hoàn toàn đúng.
+
+#### Nên nhớ
+- Khen cha mẹ trước để giảm cảm giác có lỗi.
+
+### "아이들은 우리 감정을 따라 해요. 천천히 숨 쉬시면 아이도 그래요."
+**Dịch:** Trẻ con bắt chước cảm xúc của người lớn. Chị thở chậm thì cháu cũng sẽ vậy.
+- **감정** (感情): cảm xúc · **따라 하다**: làm theo
+
+### "울면서도 용감할 수 있어요."
+**Dịch:** Vừa khóc vẫn có thể dũng cảm.
+- **-(으)면서도**: vừa… mà vẫn · **용감하다** (勇敢): dũng cảm
