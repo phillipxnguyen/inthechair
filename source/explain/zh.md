@@ -12640,3 +12640,127 @@
 **Pinyin:** Kàngshēngsù: yìbān bù xūyào. Duìyú jìnzhǎn xùnsù de bìnglì, yǒu shí kě zuòwéi fǔzhù yòngyào kǎolǜ, dàn bù néng dàitì qīngjié. Shùkǒushuǐ yǒu yìdiǎn bāngzhù, dàn bù néng dàitì qīngjié yáfèng.
 **Dịch:** Kháng sinh: thường không cần. Với ca tiến triển nhanh, đôi khi có thể cân nhắc dùng hỗ trợ, nhưng không thay được làm sạch. Nước súc miệng có ích chút ít, nhưng không thay được làm sạch kẽ răng.
 - **迅速** (xùnsù): nhanh chóng · **作为** (zuòwéi): làm, như là · **辅助** (fǔzhù): hỗ trợ · **代替** (dàitì): thay thế · **漱口水** (shùkǒushuǐ): nước súc miệng
+
+## Chương 3 · Răng khôn · C. Bối cảnh lâm sàng
+
+### **主诉：** 右下最后一颗牙后面疼痛肿胀3天，现在张口困难，嘴里有怪味。
+**Pinyin:** Zhǔsù: yòu xià zuìhòu yì kē yá hòumian téngtòng zhǒngzhàng sān tiān, xiànzài zhāngkǒu kùnnan, zuǐ lǐ yǒu guàiwèi.
+**Dịch:** Lý do khám: đau sưng phía sau răng cuối cùng dưới phải 3 ngày, giờ há miệng khó, miệng có vị lạ.
+- **张口困难** (zhāngkǒu kùnnan): khó há miệng
+
+### 大约一年内第三次发作，这次最严重。
+**Pinyin:** Dàyuē yì nián nèi dì sān cì fāzuò, zhè cì zuì yánzhòng.
+**Dịch:** Lần phát thứ ba trong khoảng một năm, lần này nặng nhất.
+
+### 3天前开始疼，现在是跳痛，放射到右耳和喉咙。
+**Pinyin:** Sān tiān qián kāishǐ téng, xiànzài shì tiàotòng, fàngshè dào yòu ěr hé hóulong.
+**Dịch:** Bắt đầu đau từ 3 ngày trước, giờ là đau giật, lan lên tai phải và họng.
+
+### 右侧吞咽时疼。只吃软的东西。
+**Pinyin:** Yòucè tūnyàn shí téng. Zhǐ chī ruǎn de dōngxi.
+**Dịch:** Nuốt bên phải thì đau. Chỉ ăn đồ mềm.
+- **右侧** (yòucè): bên phải
+
+### 后面嘴里有怪味和异味。
+**Pinyin:** Hòumian zuǐ lǐ yǒu guàiwèi hé yìwèi.
+**Dịch:** Phía sau miệng có vị lạ và mùi hôi.
+- **异味** (yìwèi): mùi lạ, mùi hôi
+
+### 没量过体温，但昨晚觉得"有点发热"。
+**Pinyin:** Méi liáng guo tǐwēn, dàn zuówǎn juéde "yǒudiǎn fārè".
+**Dịch:** Chưa đo nhiệt độ, nhưng tối qua thấy "hơi sốt".
+- **发热** (fārè): sốt, phát nhiệt
+
+### 昨天吃了两次布洛芬400毫克，稍微有点用。
+**Pinyin:** Zuótiān chī le liǎng cì bùluòfēn sìbǎi háokè, shāowēi yǒudiǎn yòng.
+**Dịch:** Hôm qua uống ibuprofen 400 mg hai lần, đỡ được chút ít.
+- **布洛芬** (bùluòfēn): ibuprofen · **毫克** (háokè): mg
+
+### 口外：右侧下颌角轻度肿胀。右下颌下有一个淋巴结压痛、轻度肿大。肿胀没有扩散到颈部或舌下。体温37.6 °C。
+**Pinyin:** Kǒuwài: yòucè xiàhéjiǎo qīngdù zhǒngzhàng. Yòu xiàhé xià yǒu yí ge línbājié yātòng, qīngdù zhǒngdà. Zhǒngzhàng méiyǒu kuòsàn dào jǐngbù huò shéxià. Tǐwēn sānshíqī diǎn liù dù.
+**Dịch:** Ngoài miệng: góc hàm phải sưng nhẹ. Dưới hàm phải có một hạch đau khi ấn, to nhẹ. Sưng không lan xuống cổ hay dưới lưỡi. Nhiệt độ 37,6 °C.
+- **下颌角** (xiàhéjiǎo): góc hàm dưới · **颈部** (jǐngbù): vùng cổ
+
+### 张口度：约28毫米（正常约40–50毫米）。吞咽和呼吸正常，说话正常。
+**Pinyin:** Zhāngkǒudù: yuē èrshíbā háomǐ (zhèngcháng yuē sìshí dào wǔshí háomǐ). Tūnyàn hé hūxī zhèngcháng, shuōhuà zhèngcháng.
+**Dịch:** Độ há miệng: khoảng 28 mm (bình thường 40–50 mm). Nuốt và thở bình thường, nói bình thường.
+
+### 右下智齿（48）：只露出部分牙冠。覆盖在上面的牙龈瓣（龈瓣）发红、肿胀、压痛明显，下面有少量脓液。右上智齿（18）咬在肿胀的龈瓣上。
+**Pinyin:** Yòu xià zhìchǐ (sìshíbā): zhǐ lù chū bùfen yáguān. Fùgài zài shàngmian de yáyínbàn (yínbàn) fāhóng, zhǒngzhàng, yātòng míngxiǎn, xiàmian yǒu shǎoliàng nóngyè. Yòu shàng zhìchǐ (shíbā) yǎo zài zhǒngzhàng de yínbàn shang.
+**Dịch:** Răng khôn dưới phải (48): chỉ lộ một phần thân răng. Vạt nướu phủ bên trên đỏ, sưng, ấn đau rõ, bên dưới có ít mủ. Răng khôn trên phải (18) cắn vào vạt nướu đang sưng.
+- **覆盖** (fùgài): phủ · **脓液** (nóngyè): mủ · **少量** (shǎoliàng): ít
+
+### 右下第二磨牙（47）：远中面有一块暗影，怀疑是食物卡在智齿旁边造成的龋坏。
+**Pinyin:** Yòu xià dì èr móyá (sìshíqī): yuǎnzhōngmiàn yǒu yí kuài ànyǐng, huáiyí shì shíwù qiǎ zài zhìchǐ pángbiān zàochéng de qǔhuài.
+**Dịch:** Răng hàm lớn thứ hai dưới phải (47): mặt xa có một vùng tối, nghi là sâu do thức ăn mắc cạnh răng khôn.
+- **怀疑** (huáiyí): nghi ngờ · **造成** (zàochéng): gây ra
+
+### 左下智齿（38）：部分萌出，目前牙龈健康。
+**Pinyin:** Zuǒ xià zhìchǐ (sānshíbā): bùfen méngchū, mùqián yáyín jiànkāng.
+**Dịch:** Răng khôn dưới trái (38): mọc một phần, hiện nướu khỏe.
+- **萌出** (méngchū): mọc
+
+### 48：向前倾斜，顶着47（近中阻生）。牙根与下颌神经管影像重叠，牙根越过神经管处颜色变暗，提示神经可能很近。
+**Pinyin:** Sìshíbā: xiàng qián qīngxié, dǐng zhe sìshíqī (jìnzhōng zǔshēng). Yágēn yǔ xiàhé shénjīngguǎn yǐngxiàng chóngdié, yágēn yuèguò shénjīngguǎn chù yánsè biàn àn, tíshì shénjīng kěnéng hěn jìn.
+**Dịch:** 48: nghiêng về phía trước, tì vào 47 (mọc kẹt nghiêng gần). Hình ảnh chân răng chồng lên ống thần kinh hàm dưới, chỗ chân răng vắt qua ống thần kinh bị tối màu, gợi ý dây thần kinh có thể rất gần.
+- **顶着** (dǐng zhe): tì vào · **近中阻生** (jìnzhōng zǔshēng): mọc kẹt nghiêng gần · **神经管** (shénjīngguǎn): ống thần kinh
+- **影像重叠** (yǐngxiàng chóngdié): hình ảnh chồng lên · **越过** (yuèguò): vắt qua
+
+### 47：远中面龋坏，靠近与48接触的地方。
+**Pinyin:** Sìshíqī: yuǎnzhōngmiàn qǔhuài, kàojìn yǔ sìshíbā jiēchù de dìfang.
+**Dịch:** 47: sâu mặt xa, gần chỗ tiếp xúc với 48.
+- **接触** (jiēchù): tiếp xúc
+
+### 38：也向前倾斜，牙根离神经管较远。
+**Pinyin:** Sānshíbā: yě xiàng qián qīngxié, yágēn lí shénjīngguǎn jiào yuǎn.
+**Dịch:** 38: cũng nghiêng về trước, chân răng khá xa ống thần kinh.
+
+### **诊断：** 右下智齿（48）急性冠周炎，反复发作（第三次），伴有阻生的48导致47早期龋坏。
+**Pinyin:** Zhěnduàn: yòu xià zhìchǐ (sìshíbā) jíxìng guānzhōuyán, fǎnfù fāzuò (dì sān cì), bàn yǒu zǔshēng de sìshíbā dǎozhì sìshíqī zǎoqī qǔhuài.
+**Dịch:** Chẩn đoán: viêm quanh thân răng cấp ở răng khôn dưới phải (48), tái phát (lần thứ ba), kèm sâu sớm ở 47 do 48 mọc kẹt gây ra.
+- **冠周炎** (guānzhōuyán): viêm quanh thân răng · **反复** (fǎnfù): tái đi tái lại · **导致** (dǎozhì): dẫn đến
+
+### 扩散性牙源性感染（蜂窝织炎）：口底和颈部无肿胀，吞咽和呼吸正常，只有低烧。需要密切观察。
+**Pinyin:** Kuòsànxìng yáyuánxìng gǎnrǎn (fēngwōzhīyán): kǒudǐ hé jǐngbù wú zhǒngzhàng, tūnyàn hé hūxī zhèngcháng, zhǐyǒu dīshāo. Xūyào mìqiè guānchá.
+**Dịch:** Nhiễm trùng lan rộng do răng (viêm mô tế bào): sàn miệng và cổ không sưng, nuốt và thở bình thường, chỉ sốt nhẹ. Cần theo dõi sát.
+- **牙源性** (yáyuánxìng): nguồn gốc từ răng · **蜂窝织炎** (fēngwōzhīyán): viêm mô tế bào · **口底** (kǒudǐ): sàn miệng
+
+### 第二磨牙（47）引起的脓肿：龋坏还没深到能解释现在的情况，肿胀以龈瓣为中心。
+**Pinyin:** Dì èr móyá (sìshíqī) yǐnqǐ de nóngzhǒng: qǔhuài hái méi shēn dào néng jiěshì xiànzài de qíngkuàng, zhǒngzhàng yǐ yínbàn wéi zhōngxīn.
+**Dịch:** Áp xe do răng hàm thứ hai (47): lỗ sâu chưa sâu đến mức giải thích được tình trạng hiện tại, chỗ sưng lấy vạt nướu làm trung tâm.
+- **以……为中心** (yǐ … wéi zhōngxīn): lấy… làm trung tâm
+
+### 扁桃体炎或咽喉感染：喉咙痛只在一侧，来自牙后面的区域。
+**Pinyin:** Biǎntáotǐyán huò yānhóu gǎnrǎn: hóulong tòng zhǐ zài yí cè, láizì yá hòumian de qūyù.
+**Dịch:** Viêm amidan hoặc nhiễm trùng họng: đau họng chỉ ở một bên, đến từ vùng sau răng.
+- **扁桃体炎** (biǎntáotǐyán): viêm amidan · **咽喉** (yānhóu): họng
+
+### 颞下颌关节问题：张口受限可以用感染附近咀嚼肌的肿胀来解释。
+**Pinyin:** Niè xiàhé guānjié wèntí: zhāngkǒu shòuxiàn kěyǐ yòng gǎnrǎn fùjìn jǔjuéjī de zhǒngzhàng lái jiěshì.
+**Dịch:** Vấn đề khớp thái dương hàm: hạn chế há miệng có thể giải thích bằng sưng cơ nhai gần ổ nhiễm trùng.
+- **颞下颌关节** (niè xiàhé guānjié): khớp thái dương hàm · **附近** (fùjìn): gần
+
+### **今天：** 用生理盐水冲洗龈瓣下方，清除卡住的食物和碎屑，把上面智齿（18）的牙尖磨平一点，让它不再咬到龈瓣。温盐水漱口，止痛。因为有低烧、淋巴结肿大和张口受限（说明感染不只局限在局部），这次才用抗生素。48小时后复查。
+**Pinyin:** Jīntiān: yòng shēnglǐ yánshuǐ chōngxǐ yínbàn xiàfāng, qīngchú qiǎ zhù de shíwù hé suìxiè, bǎ shàngmian zhìchǐ (shíbā) de yájiān mó píng yìdiǎn, ràng tā bú zài yǎo dào yínbàn. Wēn yánshuǐ shùkǒu, zhǐtòng. Yīnwèi yǒu dīshāo, línbājié zhǒngdà hé zhāngkǒu shòuxiàn (shuōmíng gǎnrǎn bù zhǐ júxiàn zài júbù), zhè cì cái yòng kàngshēngsù. Sìshíbā xiǎoshí hòu fùchá.
+**Dịch:** Hôm nay: dùng nước muối sinh lý bơm rửa dưới vạt nướu, lấy sạch thức ăn và mảnh vụn bị mắc, mài phẳng chút múi răng khôn trên (18) để nó không cắn vào vạt nướu nữa. Súc nước muối ấm, giảm đau. Vì có sốt nhẹ, hạch to và hạn chế há miệng (cho thấy nhiễm trùng không chỉ khu trú tại chỗ), nên lần này mới dùng kháng sinh. Tái khám sau 48 giờ.
+- **生理盐水** (shēnglǐ yánshuǐ): nước muối sinh lý · **清除** (qīngchú): loại bỏ · **碎屑** (suìxiè): mảnh vụn
+- **局限** (júxiàn): khu trú · **局部** (júbù): tại chỗ · **才** (cái): mới (nhấn điều kiện)
+
+### **感染消退后（约2–3周）：** 拔除48，因为这是第三次发作，而且它在损害47。由于牙根看起来离神经很近，建议先做3D扫描（CBCT）。
+**Pinyin:** Gǎnrǎn xiāotuì hòu (yuē liǎng dào sān zhōu): báchú sìshíbā, yīnwèi zhè shì dì sān cì fāzuò, érqiě tā zài sǔnhài sìshíqī. Yóuyú yágēn kàn qǐlai lí shénjīng hěn jìn, jiànyì xiān zuò sān D sǎomiáo (CBCT).
+**Dịch:** Sau khi hết nhiễm trùng (khoảng 2–3 tuần): nhổ 48, vì đây là lần phát thứ ba, và nó đang làm hại 47. Do chân răng có vẻ rất gần thần kinh, nên chụp 3D (CBCT) trước.
+- **拔除** (báchú): nhổ bỏ · **由于** (yóuyú): do
+
+### **48的选择：** 完整的外科拔除；如果神经非常近，做冠切术（去掉牙冠、保留牙根）；或者保留，发作时再处理（因为47的问题，不推荐）。
+**Pinyin:** Sìshíbā de xuǎnzé: wánzhěng de wàikē báchú; rúguǒ shénjīng fēicháng jìn, zuò guānqiēshù (qù diào yáguān, bǎoliú yágēn); huòzhě bǎoliú, fāzuò shí zài chǔlǐ (yīnwèi sìshíqī de wèntí, bù tuījiàn).
+**Dịch:** Lựa chọn cho 48: nhổ phẫu thuật toàn bộ; nếu thần kinh rất gần thì cắt thân răng (bỏ thân, giữ chân); hoặc giữ lại, khi phát thì xử lý (không khuyến nghị vì vấn đề của 47).
+- **外科拔除** (wàikē báchú): nhổ phẫu thuật · **推荐** (tuījiàn): khuyến nghị
+
+### **38：** 目前健康。拔不拔可以自选，不是必须的。
+**Pinyin:** Sānshíbā: mùqián jiànkāng. Bá bu bá kěyǐ zìxuǎn, bú shì bìxū de.
+**Dịch:** 38: hiện khỏe. Nhổ hay không có thể tự chọn, không bắt buộc.
+- **自选** (zìxuǎn): tự chọn
+
+### **47：** 拔除48后补牙。
+**Pinyin:** Sìshíqī: báchú sìshíbā hòu bǔyá.
+**Dịch:** 47: trám răng sau khi nhổ 48.
