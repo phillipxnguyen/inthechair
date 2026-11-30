@@ -11632,3 +11632,229 @@
 ### “我不能保证……，但我可以保证……”
 **Pinyin:** Wǒ bù néng bǎozhèng ……, dàn wǒ kěyǐ bǎozhèng……
 **Dịch:** Tôi không thể đảm bảo…, nhưng tôi có thể đảm bảo…
+
+## Chương 2 · Chảy máu nướu · H. Cụm từ hay dùng
+
+### **bleed when you brush（刷牙时出血）**：“刷牙的时候牙龈会出血吗？”
+**Pinyin:** Shuāyá de shíhou yáyín huì chūxiě ma?
+**Dịch:** Khi đánh răng nướu có chảy máu không?
+
+### **bleed by itself（自己出血）**：“不碰的时候，它会自己出血吗？”
+**Pinyin:** Bú pèng de shíhou, tā huì zìjǐ chūxiě ma?
+**Dịch:** Lúc không chạm vào, nó có tự chảy máu không?
+- **碰** (pèng): chạm
+
+### **puffy / swollen / tender gums（牙龈肿胀／红肿／发软触痛）**：“牙龈感觉肿或者一碰就疼吗？”
+**Pinyin:** Yáyín gǎnjué zhǒng huòzhě yí pèng jiù téng ma?
+**Dịch:** Nướu có thấy sưng hoặc hễ chạm là đau không?
+- **肿胀** (zhǒngzhàng): sưng · **红肿** (hóngzhǒng): sưng đỏ · **触痛** (chùtòng): đau khi chạm
+
+### **a bad taste in the mouth（嘴里有怪味）**：“早上会觉得嘴里有怪味吗？”
+**Pinyin:** Zǎoshang huì juéde zuǐ lǐ yǒu guàiwèi ma?
+**Dịch:** Buổi sáng có thấy miệng có vị lạ không?
+
+### **a loose / wobbly tooth（松动的牙）**：“有没有哪颗牙开始感觉松了？”
+**Pinyin:** Yǒu méiyǒu nǎ kē yá kāishǐ gǎnjué sōng le?
+**Dịch:** Có răng nào bắt đầu thấy lung lay không?
+- **松动** (sōngdòng): lung lay
+
+### **teeth have moved / drifted（牙齿移位）**：“有没有发现牙齿位置变了？”
+**Pinyin:** Yǒu méiyǒu fāxiàn yáchǐ wèizhi biàn le?
+**Dịch:** Có thấy vị trí răng thay đổi không?
+- **移位** (yíwèi): di lệch · **位置** (wèizhi): vị trí
+
+### **gaps appearing between the teeth（牙缝变大）**：“牙齿之间有没有出现缝隙？”
+**Pinyin:** Yáchǐ zhījiān yǒu méiyǒu chūxiàn fèngxì?
+**Dịch:** Giữa các răng có xuất hiện khe hở không?
+
+### **run in the family（有家族倾向）**：“您家里有人有牙周病吗？”
+**Pinyin:** Nín jiā lǐ yǒu rén yǒu yázhōubìng ma?
+**Dịch:** Nhà chị có ai bị bệnh nha chu không?
+- **家族倾向** (jiāzú qīngxiàng): tính gia đình · **牙周病** (yázhōubìng): bệnh nha chu
+
+### **the gum pulls away from the tooth（牙龈从牙齿上分离）**：“牙龈从牙齿上分离，形成了一个袋。”
+**Pinyin:** Yáyín cóng yáchǐ shang fēnlí, xíngchéng le yí ge dài.
+**Dịch:** Nướu tách khỏi răng, tạo thành một cái túi.
+- **分离** (fēnlí): tách ra · **形成** (xíngchéng): hình thành · **袋** (dài): túi
+
+### **tartar builds up below the gumline（牙石堆积在龈下）**：“牙石堆积在牙龈下面，您够不着。”
+**Pinyin:** Yáshí duījī zài yáyín xiàmian, nín gòu bu zháo.
+**Dịch:** Vôi răng tích tụ dưới nướu, chị không với tới được.
+- **堆积** (duījī): tích tụ · **龈下** (yínxià): dưới nướu · **够不着** (gòu bu zháo): với không tới
+
+### **lose bone around the teeth（牙齿周围骨吸收）**：“这几颗牙周围的骨头已经流失了一些。”
+**Pinyin:** Zhè jǐ kē yá zhōuwéi de gǔtou yǐjīng liúshī le yìxiē.
+**Dịch:** Xương quanh mấy răng này đã mất đi một ít.
+- **骨吸收** (gǔ xīshōu): tiêu xương · **流失** (liúshī): mất đi
+
+### **a warning sign（警示信号）**：“出血往往是第一个警示信号。”
+**Pinyin:** Chūxiě wǎngwǎng shì dì yī ge jǐngshì xìnhào.
+**Dịch:** Chảy máu thường là tín hiệu cảnh báo đầu tiên.
+- **警示** (jǐngshì): cảnh báo
+
+### **progresses quietly（悄悄进展）**：“牙周病通常悄悄进展，不会疼。”
+**Pinyin:** Yázhōubìng tōngcháng qiāoqiāo jìnzhǎn, bú huì téng.
+**Dịch:** Bệnh nha chu thường tiến triển âm thầm, không đau.
+- **悄悄** (qiāoqiāo): lặng lẽ · **进展** (jìnzhǎn): tiến triển
+
+### **a long-term condition（长期病症）**：“这是一种长期病症，有点像糖尿病。”
+**Pinyin:** Zhè shì yì zhǒng chángqī bìngzhèng, yǒudiǎn xiàng tángniàobìng.
+**Dịch:** Đây là một bệnh lâu dài, hơi giống tiểu đường.
+- **病症** (bìngzhèng): bệnh · **糖尿病** (tángniàobìng): tiểu đường
+
+### **control, not cure（控制而非治愈）**：“我们可以把它控制得很好，但需要长期护理。”
+**Pinyin:** Wǒmen kěyǐ bǎ tā kòngzhì de hěn hǎo, dàn xūyào chángqī hùlǐ.
+**Dịch:** Chúng ta có thể kiểm soát nó rất tốt, nhưng cần chăm sóc lâu dài.
+- **控制** (kòngzhì): kiểm soát · **而非** (ér fēi): chứ không phải · **治愈** (zhìyù): chữa khỏi · **护理** (hùlǐ): chăm sóc
+
+#### Nên nhớ
+- **控制而非治愈** — cách nói thật về bệnh nha chu.
+
+### **take measurements / chart the gums（测量／做牙周检查记录）**：“我来给您做一个牙周检查记录。”
+**Pinyin:** Wǒ lái gěi nín zuò yí ge yázhōu jiǎnchá jìlù.
+**Dịch:** Để tôi làm bảng ghi khám nha chu cho chị.
+- **测量** (cèliáng): đo · **记录** (jìlù): ghi chép
+
+### **a pocket depth of… millimeters（……毫米的牙周袋深度）**：“这个牙周袋有7毫米深。”
+**Pinyin:** Zhège yázhōudài yǒu qī háomǐ shēn.
+**Dịch:** Túi nha chu này sâu 7 mm.
+- **深度** (shēndù): độ sâu · **有……深**: sâu…
+
+### **bleeding at… percent of sites（……%的位点出血）**：“您的牙龈约有60%的位点出血。”
+**Pinyin:** Nín de yáyín yuē yǒu bǎi fēn zhī liùshí de wèidiǎn chūxiě.
+**Dịch:** Nướu của chị có khoảng 60% vị trí chảy máu.
+- **位点** (wèidiǎn): vị trí đo · **约** (yuē): khoảng
+
+### **compare with the baseline（与基线对比）**：“我们会和今天的基线数据对比。”
+**Pinyin:** Wǒmen huì hé jīntiān de jīxiàn shùjù duìbǐ.
+**Dịch:** Chúng ta sẽ so với số liệu nền hôm nay.
+- **基线** (jīxiàn): mốc nền · **数据** (shùjù): số liệu
+
+### **pockets have shallowed / reduced（牙周袋变浅了）**：“大部分牙周袋已经降到了3到4毫米。”
+**Pinyin:** Dà bùfen yázhōudài yǐjīng jiàng dào le sān dào sì háomǐ.
+**Dịch:** Phần lớn túi nha chu đã giảm xuống 3 đến 4 mm.
+- **变浅** (biàn qiǎn): nông đi · **降到** (jiàng dào): giảm xuống
+
+### **a risk factor（危险因素）**：“吸烟是最大的危险因素之一。”
+**Pinyin:** Xīyān shì zuì dà de wēixiǎn yīnsù zhī yī.
+**Dịch:** Hút thuốc là một trong những yếu tố nguy cơ lớn nhất.
+- **因素** (yīnsù): yếu tố · **……之一** (zhī yī): một trong…
+
+### **slow down healing（减慢愈合）**：“吸烟会减慢愈合。”
+**Pinyin:** Xīyān huì jiǎnmàn yùhé.
+**Dịch:** Hút thuốc làm chậm lành thương.
+- **减慢** (jiǎnmàn): làm chậm · **愈合** (yùhé): lành
+
+### **blood sugar control（血糖控制）**：“血糖控制得好，牙龈更容易恢复。”
+**Pinyin:** Xuètáng kòngzhì de hǎo, yáyín gèng róngyì huīfù.
+**Dịch:** Kiểm soát đường huyết tốt thì nướu dễ hồi phục hơn.
+- **血糖** (xuètáng): đường huyết
+
+### **it works both ways（双向影响）**：“糖尿病会影响牙龈，而且是双向的。”
+**Pinyin:** Tángniàobìng huì yǐngxiǎng yáyín, érqiě shì shuāngxiàng de.
+**Dịch:** Tiểu đường ảnh hưởng nướu, và ảnh hưởng là hai chiều.
+- **双向** (shuāngxiàng): hai chiều
+
+### **cut down / stop smoking（少抽／戒烟）**：“哪怕只少抽一周，也会有帮助。”
+**Pinyin:** Nǎpà zhǐ shǎo chōu yì zhōu, yě huì yǒu bāngzhù.
+**Dịch:** Dù chỉ hút ít đi một tuần cũng có ích.
+- **戒烟** (jièyān): bỏ thuốc · **少抽** (shǎo chōu): hút ít đi · **哪怕……也**: dù… cũng
+
+### **deep cleaning / clean below the gumline（深度清洁／龈下清洁）**：“下一步是做龈下深度清洁。”
+**Pinyin:** Xià yí bù shì zuò yínxià shēndù qīngjié.
+**Dịch:** Bước tiếp theo là làm sạch sâu dưới nướu.
+
+### **numb the area（局部麻醉）**：“我先把这里麻醉，这样会舒服些。”
+**Pinyin:** Wǒ xiān bǎ zhèlǐ mázuì, zhèyàng huì shūfu xiē.
+**Dịch:** Tôi gây tê chỗ này trước, như vậy sẽ dễ chịu hơn.
+- **局部麻醉** (júbù mázuì): gây tê tại chỗ
+
+### **one side at a time（一次做一边）**：“我们一次做一边。”
+**Pinyin:** Wǒmen yí cì zuò yì biān.
+**Dịch:** Mỗi lần mình làm một bên.
+
+### **re-measure / re-evaluate（重新测量／再评估）**：“大约十周后我们重新测量。”
+**Pinyin:** Dàyuē shí zhōu hòu wǒmen chóngxīn cèliáng.
+**Dịch:** Khoảng mười tuần sau mình đo lại.
+- **再评估** (zài pínggū): đánh giá lại
+
+### **refer you to a gum specialist（转诊给牙周专科医生）**：“比较深的牙周袋，我会把您转给牙周专科医生。”
+**Pinyin:** Bǐjiào shēn de yázhōudài, wǒ huì bǎ nín zhuǎn gěi yázhōu zhuānkē yīshēng.
+**Dịch:** Với các túi khá sâu, tôi sẽ chuyển chị đến bác sĩ chuyên khoa nha chu.
+
+### **maintenance visits every three months（每三个月维护一次）**：“之后需要每三个月来维护一次。”
+**Pinyin:** Zhīhòu xūyào měi sān ge yuè lái wéihù yí cì.
+**Dịch:** Sau đó cần đến duy trì ba tháng một lần.
+- **维护** (wéihù): duy trì
+
+### **teeth may look longer（牙齿可能看起来变长）**：“牙龈收紧以后，牙齿可能看起来长一点。”
+**Pinyin:** Yáyín shōujǐn yǐhòu, yáchǐ kěnéng kàn qǐlai cháng yìdiǎn.
+**Dịch:** Sau khi nướu săn lại, răng có thể trông dài hơn một chút.
+- **收紧** (shōujǐn): săn lại
+
+### **sensitive to cold（对冷敏感）**：“几周内可能对冷敏感。”
+**Pinyin:** Jǐ zhōu nèi kěnéng duì lěng mǐngǎn.
+**Dịch:** Trong vài tuần có thể ê buốt với lạnh.
+- **敏感** (mǐngǎn): nhạy cảm, ê buốt
+
+### **gaps may become more noticeable（缝隙可能更明显）**：“小缝可能会变得更明显。”
+**Pinyin:** Xiǎo fèng kěnéng huì biàn de gèng míngxiǎn.
+**Dịch:** Khe nhỏ có thể trở nên rõ hơn.
+- **明显** (míngxiǎn): rõ rệt · **变得** (biàn de): trở nên
+
+### **the swelling was hiding it（之前被肿胀掩盖了）**：“之前的肿胀掩盖了一部分骨吸收。”
+**Pinyin:** Zhīqián de zhǒngzhàng yǎngài le yí bùfen gǔ xīshōu.
+**Dịch:** Chỗ sưng trước đây đã che lấp một phần tiêu xương.
+- **掩盖** (yǎngài): che lấp
+
+### **firm up（变稳固）**：“炎症消退后，松动的牙往往会变稳。”
+**Pinyin:** Yánzhèng xiāotuì hòu, sōngdòng de yá wǎngwǎng huì biàn wěn.
+**Dịch:** Khi hết viêm, răng lung lay thường sẽ chắc lại.
+- **稳固** (wěngù): vững chắc · **消退** (xiāotuì): rút đi
+
+### **clean between your teeth（清洁牙缝）**：“清洁牙缝是最重要的部分。”
+**Pinyin:** Qīngjié yáfèng shì zuì zhòngyào de bùfen.
+**Dịch:** Làm sạch kẽ răng là phần quan trọng nhất.
+
+### **interdental brushes（牙间隙刷）**：“这些牙间隙刷有不同的尺寸。”
+**Pinyin:** Zhèxiē yájiànxìshuā yǒu bùtóng de chǐcùn.
+**Dịch:** Những bàn chải kẽ này có các cỡ khác nhau.
+- **尺寸** (chǐcùn): kích cỡ
+
+### **brush gently / don't scrub（轻轻刷／别用力擦）**：“轻轻刷，别使劲来回擦。”
+**Pinyin:** Qīngqīng shuā, bié shǐjìn láihuí cā.
+**Dịch:** Chải nhẹ, đừng chà mạnh qua lại.
+- **使劲** (shǐjìn): dùng sức · **来回** (láihuí): qua lại · **擦** (cā): chà
+
+### **a pressure sensor（压力感应）**：“如果您刷得用力，带压力感应的电动牙刷会有帮助。”
+**Pinyin:** Rúguǒ nín shuā de yònglì, dài yālì gǎnyìng de diàndòng yáshuā huì yǒu bāngzhù.
+**Dịch:** Nếu chị chải mạnh tay, bàn chải điện có cảm biến lực sẽ có ích.
+- **感应** (gǎnyìng): cảm biến · **电动牙刷** (diàndòng yáshuā): bàn chải điện
+
+### **leave toothpaste on overnight（牙膏留着过夜）**：“抹一点抗敏感牙膏，留着过夜。”
+**Pinyin:** Mǒ yìdiǎn kàng mǐngǎn yágāo, liú zhe guòyè.
+**Dịch:** Bôi một chút kem đánh răng chống ê buốt, để qua đêm.
+- **抹** (mǒ): bôi · **抗敏感** (kàng mǐngǎn): chống ê buốt · **过夜** (guòyè): qua đêm
+
+### “这不是在评判您。”
+**Pinyin:** Zhè bú shì zài píngpàn nín.
+**Dịch:** Đây không phải là phán xét chị.
+- **评判** (píngpàn): phán xét
+
+### “几乎每个人都会忽略牙龈出血。”
+**Pinyin:** Jīhū měi ge rén dōu huì hūlüè yáyín chūxiě.
+**Dịch:** Hầu như ai cũng bỏ qua chuyện chảy máu nướu.
+- **几乎** (jīhū): hầu như · **忽略** (hūlüè): bỏ qua
+
+### “这由您决定。”
+**Pinyin:** Zhè yóu nín juédìng.
+**Dịch:** Việc này do chị quyết định.
+
+### “我不是要您保证什么。”
+**Pinyin:** Wǒ bú shì yào nín bǎozhèng shénme.
+**Dịch:** Tôi không bắt chị phải hứa gì cả.
+
+### “我们一起来找原因。”
+**Pinyin:** Wǒmen yìqǐ lái zhǎo yuányīn.
+**Dịch:** Mình cùng nhau tìm nguyên nhân.
+- **原因** (yuányīn): nguyên nhân
