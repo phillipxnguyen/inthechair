@@ -9534,3 +9534,104 @@
 ### **항생제:** 일반적으로 필요 없음. 진행이 빠른 일부 경우에 보조적으로 고려할 수 있지만 세정을 대신하지는 못함. 가글은 약간 도움이 되지만 치아 사이 청소를 대신하지 못함.
 **Dịch:** Kháng sinh: thường không cần. Ở một số ca tiến triển nhanh có thể cân nhắc dùng hỗ trợ, nhưng không thay được làm sạch. Nước súc miệng giúp chút ít nhưng không thay được làm sạch kẽ răng.
 - **보조적** (補助的): hỗ trợ · **대신하다** (代身): thay thế
+
+## Chương 3 · Răng khôn · C. Bối cảnh lâm sàng
+
+### **주 호소:** 3일 전부터 오른쪽 아래 맨 안쪽 이 뒤가 아프고 부었으며, 지금은 입을 벌리기 힘들고 불쾌한 맛이 남.
+**Dịch:** Lý do khám: từ 3 ngày trước, phía sau răng trong cùng dưới phải đau và sưng, giờ khó há miệng và có vị khó chịu.
+- **맨 안쪽**: trong cùng · **-(으)며**: và (văn viết)
+
+### **병력:**
+**Dịch:** Bệnh sử.
+- **병력** (病歷, bệnh lịch): bệnh sử
+
+### 약 1년 동안 세 번째, 이번이 가장 심함.
+**Dịch:** Lần thứ ba trong khoảng 1 năm, lần này nặng nhất.
+
+### 3일 전 시작, 지금은 욱신거리며 오른쪽 귀와 목까지 퍼짐.
+**Dịch:** Bắt đầu 3 ngày trước, giờ đau giật và lan đến tai phải và họng.
+
+### 오른쪽으로 삼킬 때 아픔. 부드러운 음식만 먹음.
+**Dịch:** Nuốt bên phải thì đau. Chỉ ăn đồ mềm.
+
+### 입안 깊은 곳에서 불쾌한 맛과 냄새.
+**Dịch:** Sâu trong miệng có vị và mùi khó chịu.
+- **냄새**: mùi
+
+### 체온은 안 쟀지만 어젯밤 "좀 열이 나는 느낌".
+**Dịch:** Chưa đo nhiệt độ nhưng tối qua có "cảm giác hơi sốt".
+- **체온** (體溫): nhiệt độ cơ thể
+
+### 어제 이부프로펜 400mg을 두 번 먹었고 약간 도움이 됨.
+**Dịch:** Hôm qua uống ibuprofen 400 mg hai lần, đỡ được chút.
+
+### 구강 외: 오른쪽 턱 모서리 경미한 부기. 오른쪽 턱 밑에 압통 있는 약간 커진 림프절 하나. 목이나 혀 밑으로 퍼지는 부기는 없음. 체온 37.6 °C.
+**Dịch:** Ngoài miệng: sưng nhẹ góc hàm phải. Dưới hàm phải có một hạch hơi to, ấn đau. Không có sưng lan xuống cổ hay dưới lưỡi. Nhiệt độ 37,6 °C.
+- **턱 모서리**: góc hàm · **커지다**: to ra
+
+### 개구량: 약 28mm로 제한(정상은 약 40–50mm). 삼킴과 호흡 정상. 말하는 데 문제없음.
+**Dịch:** Độ há miệng: bị hạn chế ở khoảng 28 mm (bình thường 40–50 mm). Nuốt và thở bình thường. Nói không có vấn đề.
+- **개구량** (開口量): độ há miệng · **호흡** (呼吸): thở · **-는 데**: trong việc…
+
+### 오른쪽 아래 사랑니(48): 치관 일부만 보임. 그 위를 덮은 잇몸 덮개(치은판)가 빨갛게 붓고 누르면 매우 아프며, 아래에 고름이 약간 있음. 오른쪽 위 사랑니(18)가 부은 덮개를 깨묾.
+**Dịch:** Răng khôn dưới phải (48): chỉ thấy một phần thân răng. Vạt nướu phủ bên trên sưng đỏ, ấn rất đau, bên dưới có ít mủ. Răng khôn trên phải (18) cắn vào vạt đang sưng.
+- **덮다**: phủ · **치은판** (齒齦瓣): vạt nướu · **깨물다**: cắn
+
+### 오른쪽 아래 두 번째 어금니(47): 뒷면에 어두운 그림자, 사랑니 옆에 음식이 끼어 생긴 충치로 의심.
+**Dịch:** Răng hàm thứ hai dưới phải (47): mặt sau có bóng tối, nghi sâu do thức ăn mắc cạnh răng khôn.
+- **그림자**: bóng · **의심** (疑心): nghi ngờ
+
+### 왼쪽 아래 사랑니(38): 일부만 나옴, 현재 잇몸은 건강함.
+**Dịch:** Răng khôn dưới trái (38): mọc một phần, hiện nướu khỏe.
+
+### 48: 앞으로 기울어 47에 기대어 있음(근심 경사 매복). 뿌리가 아래턱 신경관과 겹치고, 신경관을 지나는 부분에서 뿌리가 어둡게 보여 신경과 가까울 가능성을 시사함.
+**Dịch:** 48: nghiêng về trước, tựa vào 47 (mọc kẹt nghiêng gần). Chân răng chồng lên ống thần kinh hàm dưới, đoạn đi qua ống thần kinh chân răng trông tối hơn, gợi ý có thể gần thần kinh.
+- **근심** (近心): phía gần · **경사** (傾斜): nghiêng · **신경관** (神經管): ống thần kinh · **겹치다**: chồng lên
+
+### 47: 48과 맞닿는 부위 근처 뒷면에 충치.
+**Dịch:** 47: sâu ở mặt sau, gần chỗ tiếp giáp với 48.
+- **맞닿다**: tiếp giáp
+
+### 38: 역시 앞으로 기울었지만 뿌리는 신경관과 떨어져 있음.
+**Dịch:** 38: cũng nghiêng về trước nhưng chân răng cách xa ống thần kinh.
+- **역시** (亦是): cũng · **떨어지다**: cách xa
+
+### **진단:** 오른쪽 아래 사랑니(48) 주변의 급성 치관주위염, 재발성(세 번째), 매복된 48로 인한 47의 초기 충치.
+**Dịch:** Chẩn đoán: viêm quanh thân răng cấp quanh răng khôn dưới phải (48), tái phát (lần thứ ba), sâu sớm ở 47 do 48 mọc kẹt.
+- **치관주위염** (齒冠周圍炎): viêm quanh thân răng · **재발성** (再發性): tái phát
+
+### 퍼지는 치성 감염(봉와직염): 입바닥이나 목에 부기가 없고, 삼킴과 호흡이 정상이며 미열만 있음. 지켜봐야 함.
+**Dịch:** Nhiễm trùng do răng lan rộng (viêm mô tế bào): sàn miệng và cổ không sưng, nuốt thở bình thường, chỉ sốt nhẹ. Cần theo dõi.
+- **치성** (齒性): do răng · **봉와직염** (蜂窩織炎): viêm mô tế bào · **입바닥**: sàn miệng
+
+### 두 번째 어금니(47)에서 생긴 농양: 충치가 아직 이 상태를 설명할 만큼 깊지 않고, 부기는 잇몸 덮개를 중심으로 있음.
+**Dịch:** Áp xe từ răng hàm thứ hai (47): lỗ sâu chưa đủ sâu để giải thích tình trạng này, và chỗ sưng tập trung quanh vạt nướu.
+- **-(으)ㄹ 만큼**: đến mức · **N을/를 중심으로**: lấy N làm trung tâm
+
+### 편도염이나 목 감염: 목 통증이 한쪽에만 있고 이 뒤쪽에서 옴.
+**Dịch:** Viêm amidan hoặc nhiễm trùng họng: đau họng chỉ một bên và đến từ phía sau răng.
+- **편도염** (扁桃炎): viêm amidan
+
+### 턱관절 문제: 개구 제한은 감염 근처 씹는 근육의 부기로 설명됨.
+**Dịch:** Vấn đề khớp hàm: hạn chế há miệng được giải thích bằng sưng cơ nhai gần ổ nhiễm trùng.
+- **턱관절** (-關節): khớp hàm
+
+### **오늘:** 잇몸 덮개 아래를 식염수로 세척(irrigation)하고, 낀 음식과 찌꺼기를 제거하며, 위 사랑니(18)의 교두를 다듬어 덮개를 더 이상 깨물지 않게 함. 따뜻한 소금물 가글과 진통제. 미열, 림프절 부기, 개구 제한(감염이 국소에만 머물지 않는다는 신호) 때문에 이번에는 항생제 처방. 48시간 후 재진.
+**Dịch:** Hôm nay: rửa dưới vạt nướu bằng nước muối sinh lý, lấy thức ăn và cặn bị mắc, mài múi răng khôn trên (18) để nó không cắn vào vạt nữa. Súc nước muối ấm và thuốc giảm đau. Vì sốt nhẹ, hạch sưng và hạn chế há miệng (dấu hiệu nhiễm trùng không chỉ tại chỗ) nên lần này kê kháng sinh. Tái khám sau 48 giờ.
+- **식염수** (食鹽水): nước muối sinh lý · **세척** (洗滌): rửa · **찌꺼기**: cặn · **제거** (除去): loại bỏ
+- **더 이상**: không… nữa · **국소** (局所): tại chỗ · **머물다**: ở lại · **처방** (處方): kê đơn · **재진** (再診): tái khám
+
+### **감염이 가라앉은 후(약 2–3주):** 세 번째 발생이고 47을 손상시키고 있으므로 48 발치. 뿌리가 신경과 가까워 보여 먼저 3D 촬영(CBCT)을 권함.
+**Dịch:** Sau khi nhiễm trùng lắng (khoảng 2–3 tuần): nhổ 48 vì đây là lần thứ ba và nó đang làm hại 47. Chân răng trông gần thần kinh nên khuyên chụp 3D (CBCT) trước.
+- **발생** (發生): xảy ra
+
+### **48의 선택지:** 완전한 외과적 발치, 신경이 매우 가까우면 치관절제술(치관을 제거하고 뿌리는 남김), 또는 그대로 두고 염증이 생길 때마다 관리(47 때문에 권하지 않음).
+**Dịch:** Lựa chọn cho 48: nhổ phẫu thuật toàn bộ; nếu thần kinh rất gần thì cắt thân răng (bỏ thân, để lại chân); hoặc để nguyên và xử lý mỗi khi viêm (không khuyên vì 47).
+- **외과적** (外科的): phẫu thuật · **-(으)ㄹ 때마다**: mỗi khi
+
+### **38:** 현재 건강함. 발치는 선택 사항이지 필수는 아님.
+**Dịch:** 38: hiện khỏe. Nhổ là tùy chọn chứ không bắt buộc.
+- **선택 사항** (選擇事項): mục tùy chọn · **필수** (必須): bắt buộc · **-이지**: là… chứ (không phải)
+
+### **47:** 48 발치 후 충치 치료.
+**Dịch:** 47: chữa sâu sau khi nhổ 48.
