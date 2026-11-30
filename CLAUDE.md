@@ -1,6 +1,6 @@
 # In the Chair
 
-The site, *In the Chair*, publishes the book *What Patients Need*. It is `index.html` plus `data.js` (chapters and translations) and `claude-local.js` (browser storage, read-aloud, speech input, downloads). The user runs it from GitHub Pages, built from `main`. `README.md` documents what users see.
+The site, *In the Chair*, publishes the book *What Patients Need*. It is `index.html` plus `data.js` (chapters and translations) and `claude-local.js` (browser storage, read-aloud, downloads). The user runs it from GitHub Pages, built from `main`. `README.md` documents what users see.
 
 The master copy of the chapters lives in the user's In the Chair library artifact on claude.ai (https://claude.ai/artifact/LRfA43QR6SsS86ga2kAWg6). This repo is a published snapshot.
 

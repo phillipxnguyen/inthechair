@@ -1,4 +1,3 @@
-// Keeps the book readable offline. Online, the newest files are always fetched first.
 const CACHE = "inthechair-20261129021514";
 const CORE = ["./", "index.html", "data.js", "vocab.js", "explain.js", "claude-local.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });

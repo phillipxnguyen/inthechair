@@ -1,25 +1,9 @@
-/*
- * In the Chair — local runtime.
- *
- * On claude.ai the page gets its database, read-aloud, speech input and downloads
- * from the Artifact runtime through window.claude.use(name). This file provides the
- * same calls offline, so the page code runs unchanged:
- *
- *   db         chapters and translations from data.js, with your own changes
- *              (status, imports, book details) saved in this browser's localStorage
- *   tts        the computer's built-in voices (Web Speech API)
- *   dictation  the browser's speech recognition (Chrome / Edge, needs localhost)
- *   downloads  saves a file through a normal browser download
- *   user       you are always the owner locally
- *   sample     not available offline (Claude drafts translations only on claude.ai)
- */
 (function () {
   "use strict";
   const DATA = window.CHAIRSIDE_DATA || { topics: [], translations: [], meta: {} };
   const KEY = "chairside.local.changes.v1";
 
-  /* ---------- database ---------- */
-  let changes = {};
+    let changes = {};
   try { changes = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { changes = {}; }
   const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(changes)); } catch (e) { console.warn("Could not save local changes", e); } };
   const base = {
@@ -64,14 +48,7 @@
     }
   };
 
-  /* ---------- read aloud ----------
-   * Same voice choice as wikiPhidia: skip the novelty voices (Albert, Bad News, Zarvox…), and prefer
-   * "Natural"/"Neural" voices (Edge's Microsoft … Online (Natural)), then "Online", then Google, then
-   * Premium/Enhanced, in the exact language first. A voice that hasn't started after 3 s is cancelled
-   * and the line is spoken again with a voice installed on the computer. Long lines are spoken one
-   * sentence at a time, because Chrome cuts off long utterances. Each role gets its own voice when the
-   * computer has more than one good voice: the dentist the best one, the patient and staff the next. */
-  let tts = null;
+    let tts = null;
   if ("speechSynthesis" in window) {
     const ODD = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Organ|Pipe Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Junior|Ralph|Fred|Kathy|Princess|Agnes|Bruce|Vicki|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
     const LANG = { en: "en-US", zh: "zh-CN", ko: "ko-KR", vi: "vi-VN" };
@@ -167,43 +144,7 @@
     };
   }
 
-  /* ---------- speech input ---------- */
-  let dictation = null;
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (SR && location.protocol !== "file:") {
-    let onP = null, onF = null, onS = null, rec = null;
-    dictation = {
-      onPartial(fn) { onP = fn; return () => {}; },
-      onFinal(fn) { onF = fn; return () => {}; },
-      onState(fn) { onS = fn; return () => {}; },
-      active() { return !!rec; },
-      start(o) {
-        return new Promise((resolve, reject) => {
-          try {
-            rec = new SR();
-            rec.lang = (o && o.language) === "en" ? "en-GB" : ((o && o.language) || "en-GB");
-            rec.interimResults = true; rec.continuous = true;
-            rec.onstart = () => { if (onS) onS({ state: "listening" }); resolve(); };
-            rec.onresult = e => {
-              let interim = "";
-              for (let i = e.resultIndex; i < e.results.length; i++) {
-                const t = e.results[i][0].transcript;
-                if (e.results[i].isFinal) { if (onF) onF({ text: t }); } else interim += t;
-              }
-              if (interim && onP) onP({ text: interim });
-            };
-            rec.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed") reject({ code: "not_granted", message: "Microphone blocked" }); };
-            rec.onend = () => { rec = null; if (onS) onS({ state: "idle", reason: "stopped" }); };
-            rec.start();
-          } catch (err) { rec = null; reject({ code: "unavailable", message: String(err) }); }
-        });
-      },
-      stop() { if (rec) rec.stop(); return Promise.resolve(); }
-    };
-  }
-
-  /* ---------- downloads ---------- */
-  const downloads = {
+    const downloads = {
     async save({ filename, data }) {
       const blob = data instanceof Blob ? data : new Blob([data], { type: /\.html$/.test(filename) ? "text/html" : "text/plain;charset=utf-8" });
       const a = document.createElement("a");
@@ -214,21 +155,19 @@
     }
   };
 
-  /* ---------- user ---------- */
-  const user = {
+    const user = {
     async isOwner() { return true; }, async canEdit() { return true; }, async can() { return true; },
     async id() { return "local-owner"; }, async me() { return { id: "local-owner", name: "You", isMe: true }; },
     async profiles() { return {}; }
   };
 
-  /* ---------- backup helpers (open the browser console to use) ---------- */
-  window.chairsideBackup = function () {
+    window.chairsideBackup = function () {
     const blob = new Blob([JSON.stringify(changes, null, 2)], { type: "application/json" });
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "chairside-local-changes.json"; a.click();
   };
   window.chairsideRestore = function (json) { changes = typeof json === "string" ? JSON.parse(json) : json; persist(); location.reload(); };
   window.chairsideReset = function () { localStorage.removeItem(KEY); location.reload(); };
 
-  const services = { db, tts, dictation, downloads, user, sample: null };
+  const services = { db, tts, downloads, user, sample: null };
   window.claude = { use: name => Promise.resolve(Object.prototype.hasOwnProperty.call(services, name) ? services[name] : null) };
 })();

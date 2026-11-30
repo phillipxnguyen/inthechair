@@ -56,7 +56,7 @@ A reference part, "When the patient says…", is planned next.
 | Manuscript | Chapter status (draft, reviewed, book-ready), which chapters go in the book, title and author, and export of the whole manuscript as Markdown or print-ready HTML, in English or English with a translation. |
 | Import | Paste a chapter written by another AI (copy the format instructions from the page first). It is checked and tidied, then bound into the book. |
 
-Changes you make (status, imported chapters, book details) are saved in your own browser. Speech input needs Chrome or Edge.
+Changes you make (status, imported chapters, book details) are saved in your own browser.
 
 ## Source
 
@@ -65,7 +65,7 @@ Changes you make (status, imported chapters, book details) are saved in your own
 
 - `index.html`: the app.
 - `data.js`: the chapters and translations.
-- `claude-local.js`: storage, read-aloud, speech input and downloads in the browser.
+- `claude-local.js`: storage, read-aloud and downloads in the browser.
 - `source/topics/`: each chapter as Markdown.
 - `source/topics/tr/`: the Chinese and Korean translations, the speaker labels, and `assemble.js`, which checks that every translated line sits under its English line.
 - `source/make_web.py`: rebuilds this site from an export of the chapter library.
