@@ -6453,3 +6453,359 @@
 
 ### 이 하나에 신경 가까이 큰 구멍이 있는데 신경은 아직 괜찮아요. 이 두 개에 작은 구멍이 있어요. 그건 드릴 없이 멈출 수도 있어요.
 **Dịch:** Một răng có lỗ lớn gần tủy nhưng tủy vẫn ổn. Hai răng có lỗ nhỏ. Có thể làm ngừng mà không cần khoan.
+
+## Chương 5 · Nha khoa trẻ em · Giai đoạn 8–15
+
+### 큰 구멍의 의학적인 이름은 '가역적 치수염'을 동반한 깊은 충치예요. 신경이 자극을 받았지만 이를 막아 주면 회복할 수 있다는 뜻이에요. 신경이 심하게 상했다면 보통 밤에 아프거나, 붓거나, X선에서 뿌리 주변에 변화가 보여요. 바오는 그런 게 하나도 없어요.
+**Dịch:** Tên y khoa của lỗ lớn là sâu răng sâu kèm "viêm tủy có hồi phục". Nghĩa là tủy bị kích thích nhưng nếu bịt kín răng thì có thể hồi phục. Nếu tủy tổn thương nặng thì thường đau về đêm, sưng, hoặc phim X-quang thấy thay đổi quanh chân răng. Bảo không có dấu hiệu nào như vậy.
+- **가역적 치수염** (可逆的齒髓炎, khả nghịch đích xỉ tủy viêm): viêm tủy có hồi phục · **동반하다** (同伴): kèm theo
+
+### 새로 나오는 어른 이 때문에 아픈 건 아닐까요?
+**Dịch:** Có phải đau vì răng người lớn đang mọc không?
+
+### 좋은 질문이에요. 새 어금니가 나오면 잇몸이 아플 수 있어요. 그런데 바오는 단 것에 아프고 구멍도 유치에 있어서, 원인은 그거라고 확신해요. 새 이도 같이 지켜볼게요.
+**Dịch:** Câu hỏi hay. Răng hàm mới mọc có thể làm đau nướu. Nhưng Bảo đau với đồ ngọt và lỗ nằm ở răng sữa, nên tôi chắc chắn nguyên nhân là nó. Răng mới tôi cũng sẽ theo dõi.
+- **확신** (確信, xác tín): chắc chắn
+
+### 근데… 저희 엄마가 유치는 어차피 빠진다고 하세요. 왜 치료해야 해요?
+**Dịch:** Nhưng… mẹ tôi bảo răng sữa đằng nào cũng rụng. Sao phải chữa?
+
+### 대부분 그렇게 생각하시고, 정말 중요한 질문이에요. 이 이는 바오가 열한두 살은 돼야 빠져요. 앞으로 5–6년이요. 구멍을 그냥 두면 감염돼서 아프고 부을 수 있고, 가끔은 아래에서 자라는 어른 이까지 상할 수 있어요. 유치는 어른 이 자리도 지켜 줘요. 이 이가 일찍 빠지면 옆 이들이 움직여서 어른 이가 나올 자리가 없을 수도 있어요.
+**Dịch:** Phần lớn người ta nghĩ vậy, và đây là câu hỏi rất quan trọng. Răng này phải đến khi Bảo mười một, mười hai tuổi mới rụng. Còn 5–6 năm nữa. Để nguyên lỗ thì có thể nhiễm trùng gây đau và sưng, đôi khi còn làm hại răng người lớn đang lớn bên dưới. Răng sữa còn giữ chỗ cho răng người lớn. Nếu rụng sớm, các răng bên cạnh dịch chuyển và răng người lớn có thể không còn chỗ mọc.
+- **-아야 빠지다**: phải… mới rụng · **자리를 지키다**: giữ chỗ
+
+#### Nên nhớ
+- **유치는 어른 이 자리도 지켜 줘요.**
+
+### 아직 5년이나요. 그렇게 오래 있는 줄 몰랐어요.
+**Dịch:** Còn tận 5 năm. Tôi không biết nó ở lâu vậy.
+- **-는 줄 몰랐어요**: không biết là…
+
+### 아는 분이 거의 없어요. 할머니들께 꼭 알려 드리면 좋은 얘기예요.
+**Dịch:** Hầu như không ai biết. Đây là chuyện rất nên kể cho các bà.
+
+### 큰 이는 방법이 몇 가지 있어요. 바오에게 권해 드리는 건 작은 금속관, 은색 모자 같은 걸 홀 테크닉이라는 방법으로 씌우는 거예요.
+**Dịch:** Răng lớn có vài cách. Cách tôi khuyên cho Bảo là chụp một mão kim loại nhỏ, như cái mũ bạc, bằng phương pháp gọi là kỹ thuật Hall.
+- **금속관** (金屬冠, kim thuộc quan): mão kim loại
+
+### 금속관이요? 아이한테요?
+**Dịch:** Mão kim loại? Cho trẻ con á?
+
+### 유치 어금니에는 아주 흔하게 써요. 좋은 점은 주사도 드릴도 없다는 거예요. 이를 깨끗이 하고, 관에 특수 접착제를 채워서 눌러 씌워요. 설탕 벌레를 안에 가둬서 굶게 하니까 충치가 멈춰요. 연구에서도 유치 어금니에서는 이 관이 충전보다 오래간다고 나와요.
+**Dịch:** Với răng hàm sữa rất hay dùng. Ưu điểm là không tiêm, không khoan. Làm sạch răng, đổ đầy keo đặc biệt vào mão rồi ấn chụp xuống. Nhốt sâu đường bên trong cho chúng đói nên sâu răng ngừng lại. Nghiên cứu cũng cho thấy ở răng hàm sữa, mão này bền hơn trám.
+- **가두다**: nhốt · **굶다**: nhịn đói · **충전** (充塡, sung điền): trám
+
+### 근데 썩은 걸 안 빼요?
+**Dịch:** Nhưng không lấy phần sâu ra à?
+- **썩다**: mục, sâu
+
+### 이 방법으로는 안 빼요. 완전히 막아 버리면 더 자라지 않거든요. 이상하게 들리는 거 알아요. 그래도 근거가 탄탄한 방법이에요.
+**Dịch:** Với cách này thì không lấy. Bịt kín hoàn toàn thì nó không phát triển thêm. Tôi biết nghe lạ. Nhưng đây là phương pháp có cơ sở vững chắc.
+- **근거** (根據, căn cứ) · **탄탄하다**: vững chắc
+
+#### Nên nhớ
+- **이상하게 들리는 거 알아요. 그래도 근거가 탄탄한 방법이에요.**
+
+### 다른 방법은 뭐예요?
+**Dịch:** Còn cách khác là gì?
+
+### 두 번째는 일반적인 하얀 충전이에요. 그러려면 바오가 작은 주사로 마취를 하고, 제가 드릴로 충치를 제거해야 해요. 보기에는 더 좋지만 시간이 더 걸리고, 겁 많은 여섯 살 아이한테는 더 힘들어요. 유치 어금니의 충전은 실패도 더 잦아요.
+**Dịch:** Cách thứ hai là trám trắng thông thường. Muốn vậy Bảo phải tiêm tê một mũi nhỏ, và tôi phải khoan lấy phần sâu. Trông đẹp hơn nhưng lâu hơn, và khó hơn với đứa trẻ sáu tuổi nhát. Trám ở răng hàm sữa cũng hay hỏng hơn.
+- **겁 많다** (怯): nhát · **잦다**: thường xuyên
+
+### 세 번째는요?
+**Dịch:** Còn cách thứ ba?
+
+### 이를 빼는 거예요. 살릴 수 있는 이라서 권하지 않고, 빼면 5년 동안 빈자리를 지킬 작은 철사 장치, 공간 유지 장치가 필요해요. 마지막은 당분간 아무것도 안 하는 건데, 권하지 않아요. 충치가 신경까지 갈 가능성이 아주 커요.
+**Dịch:** Là nhổ răng. Răng này cứu được nên tôi không khuyên, và nhổ thì cần khí cụ dây nhỏ giữ chỗ trống trong 5 năm, gọi là khí cụ giữ khoảng. Cuối cùng là tạm thời không làm gì, tôi không khuyên. Khả năng sâu lan đến tủy rất cao.
+- **철사** (鐵絲, thiết ti): dây thép · **공간 유지 장치** (空間維持裝置): khí cụ giữ khoảng · **당분간** (當分間): tạm thời
+
+### 작은 구멍들은요?
+**Dịch:** Còn các lỗ nhỏ?
+
+### 그건 예방부터 시작하면 좋겠어요. 3개월마다 강한 불소 바니시를 바르고, 매일 밤 그 틈을 치실로 닦고, 단 간식을 줄이는 거요. 6–12개월 뒤에 X선으로 확인할 거예요. 커지면 그때 때워요.
+**Dịch:** Những cái đó nên bắt đầu bằng phòng ngừa: 3 tháng một lần bôi vecni fluor nồng độ cao, mỗi tối dùng chỉ nha khoa làm sạch kẽ đó, và giảm đồ ăn vặt ngọt. 6–12 tháng sau kiểm tra bằng X-quang. To ra thì lúc đó trám.
+- **예방** (豫防, dự phòng) · **불소** (弗素, phất tố): fluor · **틈**: kẽ · **치실** (齒-): chỉ nha khoa · **때우다**: trám
+
+### 로봇처럼 은색이에요?
+**Dịch:** Màu bạc như rô-bốt ạ?
+
+### 조금 로봇 이 같지, 맞아. 맨 뒤쪽이라서 네가 입을 엄청 크게 벌려서 보여 주지 않으면 잘 안 보여.
+**Dịch:** Hơi giống răng rô-bốt, đúng rồi. Nó ở trong cùng nên trừ khi con há thật to cho người ta xem thì khó thấy lắm.
+- **맨 뒤쪽**: trong cùng · **-지 않으면**: nếu không…
+
+### 보여 주고 싶어요.
+**Dịch:** Con muốn khoe.
+
+### 관에도 위험이 있어요?
+**Dịch:** Mão cũng có rủi ro à?
+
+### 몇 가지 있는데 위험한 건 없어요. 1–2주 동안은 관이 살짝 높게 올라와 있어서 물 때 높게 느껴질 거예요. 이가 적응하면서 저절로 괜찮아져요. 며칠 잇몸이 좀 아플 수 있고요. 드물게 관이 빠져서 다시 붙여야 할 때가 있어요. 그리고 적은 경우지만 나중에 신경이 감염되면 그 이를 치료하거나 빼야 해요.
+**Dịch:** Có vài điều nhưng không có gì nguy hiểm. Trong 1–2 tuần mão hơi cao nên khi cắn sẽ thấy cộm. Răng thích nghi rồi tự ổn. Vài ngày nướu có thể hơi đau. Hiếm khi mão bị rơi phải gắn lại. Và ít trường hợp sau này tủy nhiễm trùng thì phải chữa hoặc nhổ răng đó.
+- **적응** (適應, thích ứng)
+
+### 어떻게 씌워요? 주사가 없다고 하셨잖아요.
+**Dịch:** Chụp thế nào? Bác sĩ bảo không tiêm mà.
+
+### 오늘은 이 사이에 아주 작은 고무링을 끼울 거예요. 틈을 조금 만들어서 관이 쉽게 들어가게 해 줘요. 며칠 동안 음식이 낀 것처럼 좀 눌리는 느낌이 있을 거예요. 다음 주에 다시 오면 관 씌우는 건 10분 정도 걸려요.
+**Dịch:** Hôm nay tôi đặt vòng cao su rất nhỏ vào kẽ răng. Nó tạo khe nhỏ để mão vào dễ. Vài ngày sẽ có cảm giác hơi ép như bị giắt thức ăn. Tuần sau đến lại thì chụp mão mất khoảng 10 phút.
+- **고무링**: vòng cao su tách kẽ · **눌리다**: bị ép
+
+### 비용은요?
+**Dịch:** Chi phí thì sao?
+
+### 오늘 검진과 X선은 보험으로 보장돼요. 고무링은 30달러, 관은 220달러예요. 보험에서 크라운은 60% 보장되니까 관은 90달러 정도 내시면 돼요. 불소 바니시는 예방 진료라서 보장될 거예요. 아이샤가 확인해 드릴게요.
+**Dịch:** Khám và X-quang hôm nay bảo hiểm trả. Vòng cao su 30 đô, mão 220 đô. Bảo hiểm trả 60% mão nên chị trả khoảng 90 đô cho mão. Vecni fluor là chăm sóc phòng ngừa nên sẽ được trả. Aisha sẽ xác nhận.
+
+### 하얀 충전은요?
+**Dịch:** Còn trám trắng?
+
+### 160달러 정도인데, 보험에서 충전은 80% 보장돼서 사실 충전이 비용은 덜 들어요. 그건 솔직하게 말씀드리고 싶어요. 그래도 더 확실하고 바오한테 더 쉬워서 이 이에는 관을 권해 드려요. 다만 선택은 어머님이 하세요.
+**Dịch:** Khoảng 160 đô, bảo hiểm trả 80% trám nên thật ra trám tốn ít hơn. Điều đó tôi muốn nói thật. Dù vậy, mão chắc chắn hơn và dễ hơn cho Bảo nên với răng này tôi khuyên mão. Có điều chị là người chọn.
+
+#### Nên nhớ
+- **사실 충전이 비용은 덜 들어요. 그건 솔직하게 말씀드리고 싶어요.**
+
+### 말씀해 주셔서 감사해요. 비싼 것만 권하는 곳이 많거든요.
+**Dịch:** Cảm ơn bác sĩ đã nói. Nhiều nơi chỉ khuyên cái đắt.
+
+### 네. 관으로 할게요. 그런데 아빠한테 전화해도 될까요? 왜 금속이냐고 물어볼 거예요.
+**Dịch:** Vâng. Tôi chọn mão. Nhưng tôi gọi cho bố cháu được không? Anh ấy sẽ hỏi sao lại là kim loại.
+- **-냐고 묻다**: hỏi là…
+
+### 그럼요. 제가 같이 말씀드릴까요?
+**Dịch:** Được chứ. Tôi nói cùng nhé?
+
+### *(몇 분간 영상 통화 후)* 선생님이 그게 제일 좋다고 하시면 괜찮대요. 유치랑 같이 빠지냐고 물어보네요.
+**Dịch:** (Sau vài phút gọi video) Anh ấy bảo nếu bác sĩ nói đó là tốt nhất thì được. Anh ấy hỏi nó có rụng cùng răng sữa không.
+
+### 네, 열한두 살쯤 어른 이가 유치를 밀어낼 때 유치랑 같이 빠져요. 따로 뺄 건 없어요.
+**Dịch:** Vâng, khoảng mười một, mười hai tuổi khi răng người lớn đẩy răng sữa ra thì nó rụng cùng răng sữa. Không cần lấy riêng.
+
+### 좋아요. 서명할게요.
+**Dịch:** Được. Tôi ký.
+
+### 서명하시기 전에, 저희가 뭘 하는지 어머님 말로 말씀해 주시겠어요?
+**Dịch:** Trước khi ký, chị nói bằng lời của mình chúng tôi sẽ làm gì được không?
+
+### 오늘은 이 사이에 작은 고무링. 다음 주에 주사도 드릴도 없이 은색 관. 1–2주는 물 때 높게 느껴져요. 작은 구멍 두 개는 불소 바르고 치실 하고, 나중에 확인해요.
+**Dịch:** Hôm nay đặt vòng cao su nhỏ vào kẽ răng. Tuần sau chụp mão bạc, không tiêm không khoan. 1–2 tuần cắn sẽ thấy cộm. Hai lỗ nhỏ thì bôi fluor, dùng chỉ nha khoa, rồi kiểm tra sau.
+
+### 정확해요. 바오야, 너한테도 물어봐도 될까? 다음 주에 심술쟁이 이에 로봇 이를 씌워도 괜찮아?
+**Dịch:** Chính xác. Bảo à, cô hỏi con nữa được không? Tuần sau cô chụp răng rô-bốt lên cái răng hay quấy được không?
+
+#### Nên nhớ
+- Hỏi cả sự đồng ý của trẻ (assent), không chỉ phụ huynh.
+
+### 찡해요?
+**Dịch:** Có nhói không ạ?
+
+### 선생님이 꾹 누를 때 잠깐 꽉 조이는 느낌이 들 수 있어. 그다음엔 찡하지 않을 거야. 멈추고 싶으면 이렇게 손을 들어. 그럼 선생님이 멈출게. 약속?
+**Dịch:** Lúc cô ấn mạnh có thể thấy chặt một lúc. Sau đó sẽ không nhói nữa. Muốn dừng thì giơ tay thế này. Cô sẽ dừng. Hứa nhé?
+- **조이다**: siết chặt
+
+### 약속.
+**Dịch:** Hứa.
+
+### 바오! 고무링 어땠어?
+**Dịch:** Bảo! Vòng cao su thế nào?
+
+### 팝콘 낀 것 같았어요. 근데 나 용감해요.
+**Dịch:** Như bị giắt bỏng ngô. Nhưng con dũng cảm.
+- **용감하다** (勇敢)
+
+### 정말 용감해. 오늘은 로봇 이 날이야. 먼저 작은 고리로 고무링을 뺄게. 준비됐어? 하나… 둘. 끝.
+**Dịch:** Dũng cảm thật. Hôm nay là ngày răng rô-bốt. Đầu tiên cô lấy vòng cao su ra bằng cái móc nhỏ. Sẵn sàng chưa? Một… hai. Xong.
+- **고리**: móc
+
+### 쉽네요.
+**Dịch:** Dễ ghê.
+
+### 이제 신발 신어 보듯이 관을 몇 개 끼워 보면서 맞는 걸 찾을 거야. 선생님이 미는 느낌이 들 거야. 그게 다야.
+**Dịch:** Giờ cô thử vài cái mão như thử giày để tìm cái vừa. Con sẽ thấy cô đẩy. Chỉ vậy thôi.
+- **-듯이**: như thể
+
+### 이건 너무 크고. 이건… 딱 맞네. 신데렐라처럼. 이제 바람 간지럼 막대로 이를 말리고 관에 특별한 풀을 채울게.
+**Dịch:** Cái này to quá. Cái này… vừa khít. Như Lọ Lem. Giờ cô dùng que thổi gió làm khô răng và đổ keo đặc biệt vào mão.
+- **풀**: keo, hồ dán
+
+### *(작게)* 정말 주사 안 해요?
+**Dịch:** (Nói nhỏ) Thật là không tiêm ạ?
+
+### 주사 안 해요. 바오야, 이제 꽉 조이는 부분이야. 관을 씌우면 이 솜을 티라노사우루스가 저녁 먹듯이 세게 꽉 물어. 준비됐어?
+**Dịch:** Không tiêm. Bảo à, giờ đến phần siết chặt. Cô chụp mão xong con cắn thật mạnh miếng bông này như khủng long ăn tối. Sẵn sàng chưa?
+
+### 준비됐어요.
+**Dịch:** Con sẵn sàng rồi.
+
+### 꽉, 꽉, 꽉! 힘센 티라노! 열 셀 때까지 계속 물고 있어. 하나, 둘, 셋…
+**Dịch:** Chặt, chặt, chặt! Khủng long khỏe ghê! Cắn cho đến khi đếm tới mười nhé. Một, hai, ba…
+- **힘세다**: khỏe
+
+### *(물고 있으며 눈물이 그렁그렁)* 음!
+**Dịch:** (Vừa cắn vừa rưng rưng nước mắt) Ừm!
+- **그렁그렁**: rưng rưng
+
+### …아홉, 열. 대단해. 이제 입 벌려도 돼. 느낌이 어때?
+**Dịch:** …chín, mười. Giỏi quá. Giờ con há miệng được rồi. Thấy thế nào?
+
+### 꽉 조여요. 그리고 높아요.
+**Dịch:** Chặt ạ. Và cộm.
+
+### 딱 맞아. 지금은 조금 높게 올라와 있어서 높게 느껴지는 거야. 1–2주 지나면 이가 자리를 잡아서 괜찮아질 거야. 남은 풀을 닦고 주변을 치실로 정리할게. 끝!
+**Dịch:** Đúng vậy. Giờ nó hơi cao nên con thấy cộm. 1–2 tuần nữa răng vào đúng chỗ sẽ ổn. Cô lau keo thừa và dùng chỉ làm sạch xung quanh. Xong!
+- **자리를 잡다**: ổn định vị trí
+
+### 봐도 돼요?
+**Dịch:** Con xem được không?
+
+### 여기 거울. 크게 벌려 봐.
+**Dịch:** Gương đây. Há to ra.
+
+### 반짝반짝해요! 엄마, 봐요, 나 로봇 이 생겼어요!
+**Dịch:** Lấp lánh quá! Mẹ ơi, xem này, con có răng rô-bốt rồi!
+- **반짝반짝**: lấp lánh
+
+### 오늘 마지막으로 할 거야. 네 이 전체에 특별한 이 비타민을 바를 거야. 노란색이고 맛이 좀 바나나 같아. 작은 구멍을 튼튼하게 해 줘.
+**Dịch:** Đây là việc cuối hôm nay. Cô bôi vitamin răng đặc biệt lên toàn bộ răng con. Màu vàng và vị hơi giống chuối. Nó làm mấy lỗ nhỏ chắc lại.
+
+### 바나나요?
+**Dịch:** Chuối ạ?
+
+### 바나나 비슷해. 맞는지 네가 말해 줘.
+**Dịch:** Giống chuối. Con nói cô xem có đúng không nhé.
+
+### 어머님, 몇 가지 말씀드릴게요. 바오는 30분 뒤부터 먹어도 되지만, 오늘은 캐러멜이나 젤리처럼 아주 끈적한 건 피해 주세요. 그리고 바니시가 잘 작용하도록 오늘 밤엔 양치하지 마세요. 내일부터 평소처럼 하시면 돼요.
+**Dịch:** Thưa chị, tôi dặn vài điều. Bảo ăn được sau 30 phút, nhưng hôm nay tránh đồ rất dính như caramel hay kẹo dẻo. Và để vecni phát huy tác dụng, tối nay đừng đánh răng. Từ mai làm như bình thường.
+- **끈적하다**: dính · **작용** (作用, tác dụng)
+
+### 1–2주는 물 때 높게 느껴질 거예요. 턱이 좀 피곤하다고 할 수도 있고요. 정상이에요. 점점 더 아프다고 하거나, 붓거나, 관이 빠지면 전화 주세요.
+**Dịch:** 1–2 tuần cắn sẽ thấy cộm. Cháu có thể kêu mỏi hàm. Đó là bình thường. Nếu cháu kêu đau ngày càng nhiều, sưng, hoặc mão rơi thì gọi tôi.
+
+### 빠지면 어떻게 해요?
+**Dịch:** Rơi thì làm sao?
+
+### 잘 보관하셨다가 가져오세요. 보통 다시 붙일 수 있어요.
+**Dịch:** Giữ cẩn thận rồi mang đến. Thường gắn lại được.
+
+### 집에서 세 가지만 해 주세요. 첫째, 여덟 살쯤까지는 매일 밤 어머님이 양치해 주시거나 적어도 확인해 주세요. 불소 1450ppm 치약을 완두콩만큼 쓰세요. 양치하고 뱉기는 하되 물로 헹구지 않게 해 주세요. 불소가 이에 남도록요.
+**Dịch:** Ở nhà chỉ cần làm ba việc. Thứ nhất, đến khoảng tám tuổi, mỗi tối chị đánh răng cho cháu hoặc ít nhất kiểm tra lại. Dùng kem có fluor 1450 ppm, lượng bằng hạt đậu. Đánh xong thì nhổ ra nhưng đừng súc bằng nước, để fluor còn lại trên răng.
+- **완두콩** (豌豆-): hạt đậu Hà Lan · **뱉다**: nhổ · **-되**: …nhưng · **-도록**: để…
+
+#### Nên nhớ
+- **뱉기는 하되 물로 헹구지 않게** — "nhổ, đừng súc".
+
+### 안 헹궈요? 베트남에서는 늘 헹구는데요.
+**Dịch:** Không súc à? Ở Việt Nam lúc nào cũng súc mà.
+
+### 많은 분들이 그래요. 헹구지 않고 뱉기만 하면 이에 불소가 더 많이 남아요. 실제로 차이가 커요. 둘째, 매일 밤 뒤쪽 이 사이를 치실로 닦아 주세요. 작은 구멍 두 개가 바로 거기 있어요.
+**Dịch:** Nhiều người như vậy. Không súc mà chỉ nhổ thì fluor ở lại trên răng nhiều hơn. Thực tế khác biệt lớn. Thứ hai, mỗi tối dùng chỉ nha khoa làm sạch kẽ răng phía trong. Hai lỗ nhỏ nằm đúng ở đó.
+
+### 셋째는요?
+**Dịch:** Còn thứ ba?
+
+### 단 것이요. 아예 안 먹는 게 문제가 아니라 얼마나 자주 먹느냐가 문제예요. 단 걸 식사 때 먹는 게 하루 종일 조금씩 먹는 것보다 훨씬 나아요. 설탕 공격 사이에 이가 회복할 시간이 생기거든요. 가능하면 학교에서 주스 대신 물을 마시게 해 주세요.
+**Dịch:** Đồ ngọt. Vấn đề không phải là kiêng hẳn mà là ăn thường xuyên đến đâu. Ăn đồ ngọt trong bữa tốt hơn nhiều so với ăn lai rai cả ngày. Vì giữa các đợt tấn công của đường, răng có thời gian hồi phục. Nếu được, cho cháu uống nước thay nước ép ở trường.
+- **아예**: hẳn · **-느냐가 문제예요**: vấn đề là có… hay không · **공격** (攻擊, công kích): tấn công
+
+#### Nên nhớ
+- **얼마나 자주 먹느냐가 문제예요.** — tần suất quan trọng hơn lượng đường.
+
+### 그럼 저희 엄마는요?
+**Dịch:** Vậy còn mẹ tôi?
+
+### 할머니께 저녁 식사 후 특별한 '간식 시간'을 맡겨 드리면 어떨까요? 할머니가 바오에게 사탕을 주시는 시간이요. 할머니는 여전히 손주를 예뻐해 주실 수 있고, 바오의 이는 나머지 시간 동안 쉴 수 있어요. 할머니들은 보통 중요한 역할 맡는 걸 좋아하세요.
+**Dịch:** Giao cho bà "giờ ăn vặt" đặc biệt sau bữa tối thì sao? Là lúc bà cho Bảo kẹo. Bà vẫn cưng cháu được, còn răng Bảo được nghỉ ngơi thời gian còn lại. Các bà thường thích được giao vai trò quan trọng.
+- **손주**: cháu (nội/ngoại) · **역할** (役割, dịch cát): vai trò
+
+### *(웃으며)* 좋은 생각이에요. 엄마는 주도하는 걸 좋아하세요.
+**Dịch:** (Cười) Ý hay đấy. Mẹ tôi thích làm chủ.
+- **주도** (主導, chủ đạo): dẫn dắt
+
+### 바오야, 로봇 이 어때?
+**Dịch:** Bảo à, răng rô-bốt thế nào?
+
+### 이제 괜찮아요. 더 이상 찡하지 않아요. 그리고 우리 반 애들한테 다 보여 줬어요.
+**Dịch:** Giờ ổn rồi ạ. Không nhói nữa. Và con khoe hết với các bạn trong lớp.
+
+### 다들 감탄했으면 좋겠다. 어머님, 물 때 높은 느낌은 어땠어요?
+**Dịch:** Mong là ai cũng trầm trồ. Thưa chị, cảm giác cộm khi cắn thì sao?
+- **감탄** (感歎, cảm thán): trầm trồ
+
+### 일주일 정도 높다고 했어요. 그러다 잊어버렸어요.
+**Dịch:** Cháu kêu cộm khoảng một tuần. Rồi quên luôn.
+
+### 보통 그래요. 한번 볼게요. 관이 잘 맞아 있고, 잇몸도 건강해 보이고, 무는 것도 자리 잡았어요. 치실은 어떻게 하고 계세요?
+**Dịch:** Thường là vậy. Để tôi xem. Mão khớp tốt, nướu trông khỏe, khớp cắn cũng ổn định. Dùng chỉ nha khoa thế nào rồi?
+
+### 매일 밤 해요. 싫어하지만 해요. 그리고 엄마도 이제 저녁 먹고 간식 시간을 해요.
+**Dịch:** Tối nào cũng làm. Cháu ghét nhưng vẫn làm. Và mẹ tôi giờ cũng làm giờ ăn vặt sau bữa tối.
+
+### 정말 잘하셨어요. 치태가 훨씬 줄었어요. 오늘은 저희 치과위생사 톰이 바오의 새 어른 어금니에 실런트를 해 줄 거예요. 바오야, 이에 우비를 입혀 주는 거야. 설탕 벌레가 홈 안으로 못 들어가게.
+**Dịch:** Làm tốt lắm. Mảng bám giảm nhiều. Hôm nay chuyên viên vệ sinh răng Tom sẽ trám bít hố rãnh cho răng hàm người lớn mới của Bảo. Bảo à, là mặc áo mưa cho răng đó. Để sâu đường không chui vào rãnh được.
+- **치태** (齒苔, xỉ đài): mảng bám · **치과위생사** (齒科衛生士): chuyên viên vệ sinh răng · **실런트**: trám bít hố rãnh · **우비** (雨備): áo mưa · **홈**: rãnh
+
+### 안녕, 바오. 나는 톰이야. 날 도와줄래? 우비를 딱딱하게 만드는 파란 불빛을 네가 들고 있어도 돼.
+**Dịch:** Chào Bảo. Chú là Tom. Con giúp chú nhé? Con có thể cầm đèn xanh làm cứng áo mưa.
+
+### 먼저 이 작은 솔로 이를 닦을 거야. 윙윙 소리가 나. 이제 우비를 바를게… 네가 불빛을 비춰 줘. 나랑 같이 스물까지 세자.
+**Dịch:** Trước tiên chú chải răng bằng bàn chải nhỏ này. Có tiếng vù vù. Giờ chú bôi áo mưa… con chiếu đèn nhé. Cùng chú đếm đến hai mươi.
+- **솔**: bàn chải · **비추다**: chiếu
+
+### 하나, 둘, 셋… 스물!
+**Dịch:** Một, hai, ba… hai mươi!
+
+### 최고야. 이제 네 이는 공식적으로 방수야.
+**Dịch:** Tuyệt nhất. Giờ răng con chính thức chống thấm nước rồi.
+- **공식적** (公式的): chính thức · **방수** (防水, phòng thủy): chống thấm
+
+### 어머님, 3개월 뒤에 다시 불소 바니시를 바르러 오시고, 작은 구멍은 6개월 뒤에 X선으로 확인할게요.
+**Dịch:** Thưa chị, 3 tháng nữa đến bôi lại vecni fluor, còn lỗ nhỏ thì 6 tháng nữa kiểm tra bằng X-quang.
+- **-러 오다**: đến để…
+
+### 안녕하세요. 민 응우옌이라고 합니다. 바오 아빠예요. 싱가포르에서 전화드려요. 마음이 좋지 않아요. 장모님이 많이 속상해하시면서 전화하셨어요. 치과에서 아들 입에 금속을 넣었는데 썩은 것도 먼저 안 치웠다고 하세요.
+**Dịch:** Xin chào. Tôi là Minh Nguyễn, bố của Bảo. Tôi gọi từ Singapore. Tôi không vui. Mẹ vợ tôi gọi điện, rất bực bội. Bà nói nha khoa cho kim loại vào miệng con tôi mà không lấy phần sâu ra trước.
+- **장모님** (丈母-): mẹ vợ · **치우다**: dọn đi
+
+### 전화 주셔서 감사합니다, 응우옌 님. 가족분들이 속상하셨다니 죄송해요. 파텔 선생님과 통화하실 수 있게 해 드릴게요. 지금 시간이 되세요.
+**Dịch:** Cảm ơn anh Nguyễn đã gọi. Rất tiếc gia đình anh đã buồn lòng. Tôi sẽ nối máy để anh nói chuyện với bác sĩ Patel. Bác sĩ đang rảnh.
+- **-다니**: nghe nói… (nên)
+
+### 응우옌 님, 안녕하세요. 파텔이에요. 바오 외할머니께서 걱정하시고, 아버님도 걱정되신다는 거 알아요. 저희가 무엇을 했고 왜 그랬는지 설명드려도 될까요?
+**Dịch:** Chào anh Nguyễn. Tôi là Patel. Tôi biết bà ngoại Bảo lo lắng, anh cũng lo. Tôi giải thích chúng tôi đã làm gì và vì sao được không?
+- **외할머니** (外-): bà ngoại · **아버님**: bố (của bệnh nhi, kính ngữ)
+
+### 네. 근데 왜 썩은 걸 안에 남겨 두는지 이해하고 싶어요. 베트남에서는 치과에서 항상 그걸 빼거든요.
+**Dịch:** Vâng. Nhưng tôi muốn hiểu vì sao để phần sâu lại bên trong. Ở Việt Nam nha sĩ luôn lấy ra.
+
+### 정말 합리적인 질문이에요. 이 방법은 관이 이를 완전히 막아요. 안에 있는 세균이 설탕을 못 받으니까 자라지 못하고, 충치가 멈춰요. 홀 테크닉이라고 하고, 아이들 어금니에 널리 쓰여요. 오랜 연구에서 드릴로 갈고 충전하는 것만큼, 대개는 그보다 더 잘 된다고 나와요.
+**Dịch:** Câu hỏi rất hợp lý. Với cách này mão bịt kín hoàn toàn răng. Vi khuẩn bên trong không nhận được đường nên không phát triển, sâu răng ngừng lại. Gọi là kỹ thuật Hall, dùng rộng rãi cho răng hàm trẻ em. Nghiên cứu lâu năm cho thấy nó hiệu quả bằng khoan rồi trám, thường còn tốt hơn.
+- **널리**: rộng rãi · **갈다**: mài · **대개** (大槪): thường
+
+### 금속은요? 안전해요?
+**Dịch:** Còn kim loại? An toàn không?
+
+### 네. 스테인리스강이라서 많은 의료 기구에 쓰는 재료예요. 어른 이가 나올 때 유치와 같이 빠져요.
+**Dịch:** Vâng. Đó là thép không gỉ, vật liệu dùng cho nhiều dụng cụ y tế. Khi răng người lớn mọc, nó rụng cùng răng sữa.
+- **스테인리스강** (-鋼): thép không gỉ · **의료 기구** (醫療器具)
+
+### 아내가 일부 얘기해 줬어요. 그래도 선생님한테 직접 들은 건 아니었어요.
+**Dịch:** Vợ tôi có kể một phần. Nhưng đó không phải là nghe trực tiếp từ bác sĩ.
+
+### 맞는 말씀이에요. 치료 전에 직접 말씀 나누지 못해서 죄송해요. 첫 진료 때 란 님이 전화하시긴 했지만, 아버님도 저한테 직접 질문하실 기회가 있었어야 했어요. 원하시면 연구 자료 링크를 넣은 짧은 설명서를 보내 드릴게요. 외할머니께도 보여 드리실 수 있게요.
+**Dịch:** Anh nói đúng. Xin lỗi vì không nói chuyện trực tiếp với anh trước khi điều trị. Lần khám đầu chị Lan có gọi cho anh, nhưng lẽ ra anh cũng phải có cơ hội hỏi trực tiếp tôi. Nếu anh muốn, tôi gửi bản giải thích ngắn kèm đường link tài liệu nghiên cứu, để anh đưa bà ngoại xem nữa.
+- **기회** (機會, cơ hội) · **-았어야 했어요**: lẽ ra phải…
+
+#### Nên nhớ
+- **아버님도 저한테 직접 질문하실 기회가 있었어야 했어요.** — nhận phần thiếu sót của mình.
+
+### 네. 보내 주세요. 장모님은 인쇄된 종이를 믿으세요.
+**Dịch:** Vâng. Gửi giúp tôi. Mẹ vợ tôi tin giấy in.
+- **인쇄** (印刷, ấn loát): in
+
+### 오늘 영어로 보내 드릴게요. 도움이 된다면 베트남어 번역도 준비해 드릴 수 있어요. 그리고 응우옌 님, 바오가 정말 용감했어요. 로봇 이를 아주 자랑스러워해요.
+**Dịch:** Hôm nay tôi gửi bản tiếng Anh. Nếu có ích, tôi cũng có thể chuẩn bị bản dịch tiếng Việt. Và anh Nguyễn ơi, Bảo thật sự rất dũng cảm. Cháu rất tự hào về chiếc răng rô-bốt.
+- **번역** (飜譯, phiên dịch) · **자랑스러워하다**: tự hào
+
+### *(웃으며)* 네. 영상 통화로 보여 줬어요. 다섯 번이나요.
+**Dịch:** (Cười) Vâng. Cháu khoe qua video. Những năm lần.
