@@ -745,32 +745,17 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .bk .dlg>.avt{margin-top:-.27em}
 .gd .spec .avt-w{margin-top:-.3em}
 
-.bk [data-sp="-2"]{margin-top:-.8em!important}.bk [data-sp="-1"]{margin-top:-.4em!important}.bk [data-sp="1"]{margin-top:1em!important}.bk [data-sp="2"]{margin-top:2em!important}.bk [data-sp="3"]{margin-top:3em!important}.bk [data-sp="4"]{margin-top:4em!important}.bk [data-sp="5"]{margin-top:5em!important}.bk [data-sp="6"]{margin-top:6em!important}.bk [data-sp="7"]{margin-top:7em!important}.bk [data-sp="8"]{margin-top:8em!important}
-.edbar{display:none}
-.editing .pin [data-a]{position:relative}
-.editing .pin [data-a]:hover{outline:1px dashed #0E5F64;outline-offset:2px}
-.editing .pin [data-a]:hover>.edbar{display:flex}
-.edbar{position:absolute;right:0;top:-1.55em;z-index:5;gap:1px;background:#0E5F64;border-radius:4px;padding:1px;font:600 11px/1 system-ui,sans-serif;white-space:nowrap}
-.edbar button{all:unset;cursor:pointer;color:#fff;padding:3px 5px;border-radius:3px}
-.edbar button:hover{background:rgba(255,255,255,.2)}
-.editing .pin [contenteditable="true"]{cursor:text;border-radius:2px}
-.editing .pin [contenteditable="true"]:hover{background:rgba(13,102,108,.07)}
-.editing .pin [contenteditable="true"]:focus{outline:2px solid #0E5F64;outline-offset:1px;background:#fff}
-.editing .pin [data-hid]{opacity:.35;text-decoration:line-through}
-.editing .pin .ed-brk{border-top:2px dashed #B0651A;padding-top:.3em}
-#bbEdit[aria-pressed="true"]{background:#0E5F64;color:#fff;border-color:#0E5F64}
-@media print{.edbar{display:none!important}}
-@media print{#printBook [data-hid]{display:none!important}#printBook .ed-brk{border:0;padding-top:0}}
 
-.bb .edonly{display:none}
-.bb.editing-bar .edonly{display:inline-grid}
-.bb .edcancel{font:600 13px var(--display);padding:0 12px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--bad);cursor:pointer;place-items:center}
-.editing .pin [data-fx]{cursor:text;border-radius:2px}
-.editing .pin [data-fx]:hover{background:rgba(13,102,108,.07)}
-.editing .pin [data-fx]:focus{outline:2px solid #0E5F64;outline-offset:1px;background:#fff}
 .bk h3.sub .stg{display:inline-block;margin:0 .55em .2em 0;vertical-align:.18em}
 .rh{font-size:calc(var(--fs) * .72)}
 .k-front .fp-ch b.spt{font-size:2.4em;margin-top:.3em}
+
+.bookbar{padding:10px 20px 18px}
+.bb{gap:14px;padding:10px 16px;border-radius:18px;max-width:min(100%,1200px)}
+.bb .nav{gap:8px}
+.bb .where{padding:0 8px;gap:4px}
+.bb .listen{padding:4px}
+.notes .nh button svg{width:15px;height:15px;display:block}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -974,7 +959,7 @@ function renderBlocks(blocks, ctx){
     if (b.t === "dlg" && !castDone){
       castDone = true; const seen = new Map();
       for (let j = bi; j < blocks.length && blocks[j].t !== "h3" && blocks[j].t !== "h4"; j++){ const d = blocks[j]; if (d.t === "dlg" && !seen.has(d.who)) seen.set(d.who, d); }
-      h += `<div class="cast-in">${[...seen.values()].map(d => { const w = ctx.tr && ctx.tr[d.u]; const nm = ctx.mode === "tr" && w ? esc(w) : esc(d.who) + (ctx.mode === "bi" && w ? `<span class="tr">${esc(w)}</span>` : ""); return `<span class="cm ${d.role}${/^patient['’]s\b/i.test(d.who) ? " fam" : ""}">${ctx.topic ? avatar(castOf(ctx.topic, d.who), "hd") : ""}<span class="cn">${nm}</span></span>`; }).join("")}</div>`;
+      h += `<div class="cast-in"${ctx.practice ? ` data-seq="${seq + 1}"` : ""}>${[...seen.values()].map(d => { const w = ctx.tr && ctx.tr[d.u]; const nm = ctx.mode === "tr" && w ? esc(w) : esc(d.who) + (ctx.mode === "bi" && w ? `<span class="tr">${esc(w)}</span>` : ""); return `<span class="cm ${d.role}${/^patient['’]s\b/i.test(d.who) ? " fam" : ""}">${ctx.topic ? avatar(castOf(ctx.topic, d.who), "hd") : ""}<span class="cn">${nm}</span></span>`; }).join("")}</div>`;
     }
     if (b.t === "h3" || b.t === "h4"){ castDone = false; h += `<h3 id="s-${hIdx++}"${S_()}>${T(ctx, b.u, b.text)}</h3>`; }
     else if (b.t === "p") h += `<p${S_()}>${T(ctx, b.u, b.text)}</p>`;
@@ -984,7 +969,7 @@ function renderBlocks(blocks, ctx){
       seq++;
       const key = ctx.keyBase + ":" + seq;
       const trWho = ctx.tr && ctx.tr[b.u], trSay = ctx.tr && ctx.tr[b.u + 1];
-      const hid = ctx.practice && P.hide.includes(b.role) && !S.reveal.has(key);
+      const hid = false;
       const whoHtml = ctx.mode === "tr" && trWho ? esc(trWho) : esc(b.who) + (ctx.mode === "bi" && trWho ? `<span class="tr">${esc(trWho)}</span>` : "");
       let body;
       if (hid){
@@ -1052,7 +1037,7 @@ const Book = (() => {
   const edition = () => { const e = P.ed || "en"; if (e === "en") return { lang: "", mode: "en" }; const [m, l] = e.split("-"); return LANGS[l] ? { lang: l, mode: m === "tr" ? "tr" : "bi" } : { lang: "", mode: "en" }; };
 
   function mount(container){
-    container.innerHTML = `<div class="desk" id="desk"><aside class="notes" id="bbNotes" aria-label="Study notes" hidden></aside><div class="bwrap" id="bwrap"><div class="bscale" id="bscale"><div class="book closed" id="theBook" aria-label="Book">
+    container.innerHTML = `<div class="desk" id="desk"><aside class="notes" id="bbNotes" aria-label="Notes" hidden></aside><div class="bwrap" id="bwrap"><div class="bscale" id="bscale"><div class="book closed" id="theBook" aria-label="Book">
         <div class="stack l"></div><div class="stack r"></div>
         <div class="page pl" id="pL"></div><div class="page pr" id="pR"></div>
         <div class="leaf" id="leaf" hidden><div class="face ff" id="fF"></div><div class="face fb" id="fB"></div></div>
@@ -1074,9 +1059,7 @@ const Book = (() => {
         </div>
         <select id="bbEd" aria-label="Edition">${EDITIONS().map(([k, n]) => `<option value="${k}"${P.ed === k ? " selected" : ""}>${esc(n)}</option>`).join("")}</select>
         <div class="zoom"><button id="bbZout" class="ic" title="Zoom out (Ctrl −)" aria-label="Zoom out">−</button><button id="bbZfit" class="zpct" title="Fit the page to the window (Ctrl 0)">100%</button><button id="bbZin" class="ic" title="Zoom in (Ctrl +)" aria-label="Zoom in">+</button></div>
-        <button id="bbNotesBtn" class="ic" aria-pressed="false" title="Study notes: words and grammar (N)" aria-label="Study notes"><b style="font:700 14px var(--book)">Aa</b></button>
-        <button id="bbEdit" hidden class="ic" aria-pressed="false" title="Edit the book: change text, move, delete, add space or a page break" aria-label="Edit the book"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 13l.6-2.6L10.8 3.2a1.4 1.4 0 0 1 2 2L5.6 12.4z"/><path d="M9.6 4.4l2 2"/></svg></button>
-        <button id="bbUndo" hidden class="ic edonly" title="Undo (Ctrl/⌘ Z)" aria-label="Undo">↶</button><button id="bbRedo" hidden class="ic edonly" title="Redo (Ctrl/⌘ Shift Z)" aria-label="Redo">↷</button><button id="bbCancel" hidden class="edonly edcancel" title="Drop every change made since you pressed the pencil">Cancel</button>
+        <button id="bbNotesBtn" class="ic" aria-pressed="false" title="Notes: words and explanations (N)" aria-label="Notes"><b style="font:700 14px var(--book)">Aa</b></button>
         <button id="bbMark" class="ic" aria-pressed="false" title="Bookmark this page (B)" aria-label="Bookmark">${ICON.mark}</button>
         <div class="more"><button id="bbMore" class="ic" aria-haspopup="true" aria-expanded="false" aria-label="More">${ICON.dots}</button>
           <div class="menu" id="bbMenu" hidden>
@@ -1111,7 +1094,7 @@ const Book = (() => {
     const hdr = document.querySelector("header.bar").offsetHeight;
     const barH = (bar && bar.parentElement ? bar.parentElement.offsetHeight : 66), W = Math.max(280, document.documentElement.clientWidth - 24), H = Math.max(360, window.innerHeight - hdr - barH - 20);
     const pw = 480, ph = 686, fs = 10.5;
-    if (P.notesOpen === undefined) P.notesOpen = document.documentElement.clientWidth >= 900;
+    if (P.notesOpen === undefined) P.notesOpen = false;
     const dockOn = P.notesOpen && (P.notesMode || "dock") === "dock";
     dockSide = !dockOn ? "" : W >= 900 ? "right" : "bottom";
     NW = dockSide === "right" ? Math.round(Math.max(300, Math.min(400, W * 0.28))) : 0;
@@ -1141,7 +1124,7 @@ const Book = (() => {
   }
   function applyClasses(){
     const ed = edition();
-    desk.classList.toggle("ed-bi", ed.mode === "bi"); desk.classList.toggle("ed-tr", ed.mode === "tr"); desk.classList.toggle("editing", editing()); if (bar) bar.classList.toggle("editing-bar", editing());
+    desk.classList.toggle("ed-bi", ed.mode === "bi"); desk.classList.toggle("ed-tr", ed.mode === "tr");
     for (const r of ["dentist","patient","staff"]) desk.classList.toggle("wb-" + r, P.wb === r);
   }
 
@@ -1156,47 +1139,9 @@ const Book = (() => {
   const EW = (h, u, l) => u == null || u < 0 ? h : `<span class="ed-t" data-u="${u}" data-l="${l}">${h}</span>`;
   function X(tu, mode, lang, u, en){ const t = tu && tu[u]; if (mode === "tr" && t) return { main: EW(inline(t), u, lang), sub: "" }; if (mode === "bi" && t) return { main: EW(inline(en), u, "en"), sub: `<span class="tr" lang="${lang}" data-u="${u}" data-l="${lang}">${inline(t)}</span>` }; return { main: EW(inline(en), u, "en"), sub: "" }; }
   const EDK = "chairside.edits";
-  const edits = () => ({ text: {}, blocks: {}, order: {}, fx: {} });
   const storedEdits = () => { try { const e = JSON.parse(localStorage.getItem(EDK) || "{}"); e.text = e.text || {}; e.blocks = e.blocks || {}; e.order = e.order || {}; e.fx = e.fx || {}; return e; } catch(err){ return { text: {}, blocks: {}, order: {}, fx: {} }; } };
-  const rawEdits = () => { try { return localStorage.getItem(EDK) || "{}"; } catch(err){ return "{}"; } };
-  const saveEdits = e => { try { localStorage.setItem(EDK, typeof e === "string" ? e : JSON.stringify(e)); } catch(err){ toast("Your browser would not save the edit."); } };
-  const EH = { undo: [], redo: [], start: null };
-  const commitEdits = e => { const before = rawEdits(), after = JSON.stringify(e); if (before === after) return false; EH.undo.push(before); if (EH.undo.length > 200) EH.undo.shift(); EH.redo = []; saveEdits(after); return true; };
-  const FX_SKIP = "svg,.edbar,[data-u],.avt,script,style";
-  function fxNodes(root){
-    const out = [];
-    const walk = el => { for (const c of el.children){ if (c.matches(FX_SKIP)) continue; if (c.querySelector("[data-u]")) { walk(c); continue; } const direct = [...c.childNodes].some(n => n.nodeType === 3 && n.nodeValue.trim()); if (direct) out.push(c); else walk(c); } };
-    walk(root); return out;
-  }
-  const fxClean = h => h.replace(/<(?!\/?(b|i|em|strong|br|span)\b)[^>]*>/gi, "").replace(/<(span|b|i|em|strong)\s[^>]*>/gi, "<$1>").replace(/&nbsp;/g, " ").trim();
-  function applyFx(html, pk, E){
-    if (!E || !Object.keys(E.fx).length) return html;
-    const tp = document.createElement("template"); tp.innerHTML = html; const root = tp.content; let hit = false;
-    root.querySelectorAll("[data-a]").forEach(bk => { fxNodes(bk).forEach((el, n) => { const v = E.fx[bk.dataset.a + "#" + n]; if (v != null){ el.innerHTML = v; hit = true; } }); });
-    const wrap = document.createElement("div"); wrap.append(...root.childNodes);
-    fxNodes(wrap).filter(el => !el.closest("[data-a]")).forEach((el, n) => { const v = E.fx["pg:" + pk + "#" + n]; if (v != null){ el.innerHTML = v; hit = true; } });
-    return hit ? wrap.innerHTML : html;
-  }
-  const pageKey = (p, i) => (p.anchors && p.anchors[0]) || (p.kind + ":" + i);
-  const editing = () => false;
-  function editedBuild(t, E){
-    const B0 = build(t), en = u => E.text[t.id + "|en|" + u];
-    if (!Object.keys(E.text).some(k => k.startsWith(t.id + "|en|"))) return B0;
-    const B = JSON.parse(JSON.stringify(B0));
-    for (const s of B.secs){
-      if (en(s.u) != null) s.title = en(s.u);
-      for (const b of s.blocks){
-        if ((b.t === "h3" || b.t === "h4" || b.t === "p") && en(b.u) != null) b.text = en(b.u);
-        else if (b.t === "ul" || b.t === "ol") b.items = b.items.map((x, i) => en(b.u + i) != null ? en(b.u + i) : x);
-        else if (b.t === "dlg"){ if (en(b.u) != null) b.who = en(b.u); if (en(b.u + 1) != null) b.say = en(b.u + 1); }
-        else if (b.t === "table"){ b.rows = b.rows.map((r, ri) => r.map((c, ci) => { const u = b.cells[ri] && b.cells[ri][ci]; return u != null && u >= 0 && en(u) != null ? en(u) : c; })); }
-      }
-    }
-    return B;
-  }
   function chapterBlocks(t){
-    const E = edits(), B = editedBuild(t, E), ed = edition(), trr = trFor(t, ed.lang), tu0 = trr && !trr.stale ? trr.units : null, mode = tu0 ? ed.mode : "en", lang = ed.lang;
-    let tu = tu0; if (tu0 && ed.lang){ const pre = t.id + "|" + ed.lang + "|"; const ks = Object.keys(E.text).filter(k => k.startsWith(pre)); if (ks.length){ tu = Array.isArray(tu0) ? tu0.slice() : Object.assign({}, tu0); ks.forEach(k => { tu[+k.slice(pre.length)] = E.text[k]; }); } }
+    const B = build(t), ed = edition(), trr = trFor(t, ed.lang), tu = trr && !trr.stale ? trr.units : null, mode = tu ? ed.mode : "en", lang = ed.lang;
     const out = [];
     for (const s of B.secs){
       const st = X(tu, mode, lang, s.u, s.title);
@@ -1241,22 +1186,6 @@ const Book = (() => {
         }
       }
     }
-    const tagA = (h, a) => h.replace(/^(\s*)<([a-z0-9]+)/i, `$1<$2 data-a="${a}"`);
-    const edOn = editing();
-    for (const b of out){ if (!b.anchor) continue; const be = E.blocks[b.anchor] || {}; const extra = (be.sp ? ` data-sp="${be.sp}"` : "") + (be.hide ? ` data-hid="1"` : "");
-      const tg = h => tagA(h, b.anchor).replace(/^(\s*<[a-z0-9]+)/i, `$1${extra}`);
-      b.html = tg(b.html); if (b.split){ const mk = b.split.mk, n = b.split.n; b.split = { n, mk: (x, y, f) => f ? tg(mk(x, y, f)) : mk(x, y, f) }; }
-      if (be.brk) b.brk = true; if (be.hide) b.hid = true; }
-    const secKeys = [...new Set(out.map(b => b.sec))];
-    let out2 = [];
-    for (const k of secKeys){ const seg = out.filter(b => b.sec === k); const ord = E.order[t.id + ":" + k];
-      if (ord && ord.length){ const pos = new Map(ord.map((a, i) => [a, i])); const head = seg.filter(b => b.head); const rest = seg.filter(b => !b.head);
-        const groups = []; let pend = []; rest.forEach(b => { if (!b.anchor) pend.push(b); else { groups.push(pend.concat(b)); pend = []; } }); if (pend.length){ if (groups.length) groups[groups.length - 1].push(...pend); else groups.push(pend); }
-        const keyOf = g => { const a = (g.find(b => b.anchor) || {}).anchor; return pos.has(a) ? pos.get(a) : 1e6; };
-        const idx = groups.map((g, i) => [g, i]); idx.sort((A, Bq) => (keyOf(A[0]) - keyOf(Bq[0])) || (A[1] - Bq[1]));
-        out2 = out2.concat(head, ...idx.map(x => x[0])); }
-      else out2 = out2.concat(seg); }
-    out.length = 0; out2.forEach(b => { if (b.hid && !edOn) return; out.push(b); });
     let cs = "", pre = false;
     out.forEach(b => { if (b.head) pre = true; else if (b.stage) pre = false; b.pre = pre; });
     out.forEach(b => { if (b.head) cs = ""; if (b.stage) cs = b.stage; b.stg = cs; const m = cs.match(/^Stage\s+(\d+)/i); b.sn = b.sec === "D" && m ? +m[1] : 0; b.tid = t.id; });
@@ -1334,7 +1263,7 @@ const Book = (() => {
       const node = put(b.html);
       if (fits()){ curB.push(b); continue; }
       mPin.removeChild(node);
-      const sp = editing() ? null : b.split, lo = b.lo || 0;
+      const sp = b.split, lo = b.lo || 0;
       if (sp && sp.n - lo > 1){
         let j = 0;
         for (let k = sp.n - 1; k > lo; k--){ const nd = put(sp.mk(lo, k, !lo)); const ok = fits(); mPin.removeChild(nd); if (ok){ j = k; break; } }
@@ -1566,7 +1495,6 @@ const Book = (() => {
     metasG = metas;
     fitPages();
     pages.forEach(pg => { if (pg.html && pg.html.includes("@@")) pg.html = pg.html.replace(/@@A:([\w:.-]+)@@/g, (x, a) => String(findAnchor(a))).replace(/@@P:([\w:.-]+)@@/g, (x, a) => { const i = findAnchor(a); return pages[i] ? pages[i].folio : "–"; }); });
-    { const E = edits(); if (Object.keys(E.fx).length) pages.forEach((pg, i) => { if (pg.html) pg.html = applyFx(pg.html, pageKey(pg, i), E); }); }
   }
 
   /* ---- painting ---- */
@@ -1590,49 +1518,12 @@ const Book = (() => {
     const fo = p.folio ? `<div class="fo">${esc(p.folio)}</div>` : "";
     return `<div class="sheet ${side} k-${p.kind}">${head}<div class="pin bk"${p.fit && p.fit < 1 ? ` style="font-size:${(L.fs * p.fit).toFixed(2)}px"` : ""}>${p.html || ""}</div>${fo}</div>`;
   }
-  function edAction(btn){
-    const blk = btn.closest("[data-a]"); if (!blk) return; const a = blk.dataset.a; const E = edits(); const be = E.blocks[a] = E.blocks[a] || {};
-    const act = btn.dataset.ed, parts = a.split(":"), tid = parts[0], sec = parts[1];
-    if (act === "del"){ be.hide = be.hide ? 0 : 1; }
-    else if (act === "brk"){ be.brk = be.brk ? 0 : 1; }
-    else if (act === "sp+" || act === "sp-"){ be.sp = Math.max(-2, Math.min(8, (be.sp || 0) + (act === "sp+" ? 1 : -1))); }
-    else if (act === "reset"){ delete E.blocks[a]; Object.keys(E.fx).forEach(k => { if (k.startsWith(a + "#")) delete E.fx[k]; }); }
-    else if (act === "up" || act === "down"){
-      const t = S.topics.find(x => x.id === tid); if (!t) return;
-      const key = tid + ":" + sec; const cur = chapterBlocks(t).blocks.filter(b => b.sec === sec && b.anchor && !b.head).map(b => b.anchor);
-      const i = cur.indexOf(a), j = act === "up" ? i - 1 : i + 1; if (i < 0 || j < 0 || j >= cur.length) return;
-      [cur[i], cur[j]] = [cur[j], cur[i]]; E.order[key] = cur;
-    }
-    if (E.blocks[a] && !Object.values(E.blocks[a]).some(Boolean)) delete E.blocks[a];
-    if (commitEdits(E)) refresh(true);
-  }
-  function edSaveText(x){
-    const E = edits();
-    if (x.dataset.fx && !x.dataset.u){ const h = fxClean(x.innerHTML); if (h === x.dataset.origH) return; E.fx[x.dataset.fx] = h; if (commitEdits(E)) refresh(true); return; }
-    const blk = x.closest("[data-a]"); if (!blk) return; const tid = blk.dataset.a.split(":")[0];
-    const v = x.innerText.replace(/\s+/g, " ").trim(); if (v === x.dataset.orig) return;
-    let val = v;
-    if (x.dataset.pre) val = x.dataset.pre + v;
-    if (x.dataset.vp){ const other = blk.querySelector(`[data-vp="${x.dataset.vp === "term" ? "ex" : "term"}"][data-u="${x.dataset.u}"]`); const ot = other ? other.innerText.replace(/\s+/g, " ").trim() : ""; const term = x.dataset.vp === "term" ? v : ot, ex = x.dataset.vp === "term" ? ot : v; val = `**${term}**: ${ex}`; }
-    const k = tid + "|" + x.dataset.l + "|" + x.dataset.u;
-    if (v) E.text[k] = val; else delete E.text[k];
-    if (commitEdits(E)) refresh(true);
-  }
-  function edUndo(){ if (!EH.undo.length){ toast("Nothing to undo."); return; } EH.redo.push(rawEdits()); saveEdits(EH.undo.pop()); refresh(true); }
-  function edRedo(){ if (!EH.redo.length){ toast("Nothing to redo."); return; } EH.undo.push(rawEdits()); saveEdits(EH.redo.pop()); refresh(true); }
-  function edStart(){ EH.start = rawEdits(); EH.undo = []; EH.redo = []; }
-  function edCancel(){ if (EH.start != null) saveEdits(EH.start); EH.undo = []; EH.redo = []; P.edit = false; saveP(); bar.querySelector("#bbEdit").setAttribute("aria-pressed", "false"); toast("Editing cancelled. The book is as it was before you started."); refresh(true); }
   function exportEdits(){
     const E = storedEdits(); const n = Object.keys(E.text).length + Object.keys(E.blocks).length + Object.keys(E.order).length;
     if (!n){ toast("You have not changed anything yet."); return; }
     const blob = new Blob([JSON.stringify(Object.assign({ book: S.meta.title, exported: new Date().toISOString() }, E), null, 2)], { type: "application/json" });
     const aEl = document.createElement("a"); aEl.href = URL.createObjectURL(blob); aEl.download = "in-the-chair-edits.json"; document.body.appendChild(aEl); aEl.click(); setTimeout(() => { URL.revokeObjectURL(aEl.href); aEl.remove(); }, 1000);
     toast("Edits saved as in-the-chair-edits.json. Send this file to Claude to make them permanent.");
-  }
-  function importEdits(){
-    const inp = document.createElement("input"); inp.type = "file"; inp.accept = "application/json,.json";
-    inp.onchange = () => { const f = inp.files && inp.files[0]; if (!f) return; f.text().then(txt => { try { const j = JSON.parse(txt); saveEdits({ text: j.text || {}, blocks: j.blocks || {}, order: j.order || {} }); toast("Edits loaded."); refresh(true); } catch(err){ toast("That file is not an edits file."); } }); };
-    inp.click();
   }
   function printBook(){
     if (!pages.length) return;
@@ -1649,11 +1540,8 @@ const Book = (() => {
     toast("In the print window choose “Save as PDF”, or your printer. Page size 7 × 10 in; set margins to None.");
     (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(() => window.print(), 300));
   }
-  const EDBAR = `<span class="edbar" contenteditable="false"><button data-ed="up" title="Move up">↑</button><button data-ed="down" title="Move down">↓</button><button data-ed="sp-" title="Less space above">−</button><button data-ed="sp+" title="More space above">＋</button><button data-ed="brk" title="Start a new page here">⤒</button><button data-ed="del" title="Delete (hide)">✕</button><button data-ed="reset" title="Undo my changes to this block">↺</button></span>`;
   function paint(el, i, side){
     el.innerHTML = sheetHTML(i, side) + `<div class="fx"></div>`; el.dataset.i = i;
-    if (editing()){ const pin0 = el.querySelector(".pin"); if (pin0 && pages[i]){ pin0.querySelectorAll("[data-a]").forEach(bk => fxNodes(bk).forEach((x, n) => { x.dataset.fx = bk.dataset.a + "#" + n; })); fxNodes(pin0).filter(x => !x.closest("[data-a]")).forEach((x, n) => { x.dataset.fx = "pg:" + pageKey(pages[i], i) + "#" + n; }); pin0.querySelectorAll("[data-fx]").forEach(x => { x.contentEditable = "true"; x.spellcheck = false; }); }
-      el.querySelectorAll(".pin [data-a]").forEach(b => { b.insertAdjacentHTML("beforeend", EDBAR); const be = edits().blocks[b.dataset.a] || {}; if (be.brk) b.classList.add("ed-brk"); }); el.querySelectorAll(".pin [data-u][data-l]").forEach(x => { x.contentEditable = "true"; x.spellcheck = false; }); }
     const pin = el.querySelector(".pin"); if (pin && pin.scrollHeight > pin.clientHeight + 1){ let f = parseFloat(getComputedStyle(pin).fontSize) || L.fs; for (let k = 0; k < 14 && pin.scrollHeight > pin.clientHeight + 1; k++){ f *= 0.97; pin.style.fontSize = f.toFixed(2) + "px"; } }
     el.querySelectorAll(".dlg[data-k]").forEach(d => { if (S.reveal.has(d.dataset.k)) d.classList.add("rv"); });
   }
@@ -1925,14 +1813,13 @@ const Book = (() => {
     const ne = desk && desk.querySelector("#bbNotes"); if (!ne || ne.hidden) return;
     const b = bar && bar.querySelector("#bbNotesBtn"); if (b) b.setAttribute("aria-pressed", String(!ne.hidden));
     const ed = edition();
-    if (!opened){ ne.innerHTML = `<div class="nh"><b>Study notes</b><button data-nx aria-label="Close">×</button></div><p class="nhint">Open the book. Words, phrases and grammar on each page appear here.</p>`; return; }
+    if (!opened){ ne.innerHTML = `<div class="nh"><b>Notes</b><button data-nx aria-label="Close">×</button></div><p class="nhint">Open the book. Words, phrases and grammar on each page appear here.</p>`; return; }
     const line = notesLine && notesLine.isConnected ? notesLine : null;
     const text = line ? englishOf(line) : pageLines().map(englishOf).join(" ");
     const A = analyse(text); notesHits = [];
     const f = single ? [pages[cur]] : [pages[cur], pages[cur + 1]]; const fol = f.filter(x => x && x.folio).map(x => x.folio).join("–");
-    let h = `<div class="nh"><b>Study notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-ndock title="${dockSide ? "Float the panel (or drag it)" : "Dock beside the book"}" aria-label="${dockSide ? "Float" : "Dock"}">${dockSide ? "⧉" : "⇥"}</button><button data-nx aria-label="Close">×</button></div>`;
+    let h = `<div class="nh"><b>Notes</b><span>${line ? "this line" : fol ? "p. " + esc(fol) : ""}</span><button data-ndock title="${dockSide ? "Float the panel (or drag it)" : "Dock beside the book"}" aria-label="${dockSide ? "Float" : "Dock"}">${dockSide ? `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><rect x="2" y="5" width="9" height="8" rx="1.4"/><path d="M6 5V3.4C6 2.6 6.6 2 7.4 2h5.2c.8 0 1.4.6 1.4 1.4v5.2c0 .8-.6 1.4-1.4 1.4H11"/></svg>` : `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><rect x="2" y="3" width="12" height="10" rx="1.6"/><path d="M10 3v10"/></svg>`}</button><button data-nx aria-label="Close">×</button></div>`;
     h += `<!--sheet-->`;
-    if (!line && ed.lang){ const n = pageLines().filter(el => explainFor(ed.lang, trTextOf([el], ed))).length; if (n) h += `<p class="nhint nexhint">${n} line${n > 1 ? "s" : ""} on this page ${n > 1 ? "have" : "has"} a full explanation. Click a line to read it.</p>`; }
     if (line){ const trEl = line.querySelector(".tr") || (line.closest(".dlg") && line.closest(".dlg").querySelector(".tr")); const who = line.closest(".dlg") ? line.closest(".dlg").querySelector(".who") : null;
       h += `<div class="nline">${who ? `<div class="nwho">${esc(englishOf(who.cloneNode(true)) || who.childNodes[0].textContent)}</div>` : ""}<p>${esc(text)}</p>${trEl ? `<p class="ntr">${esc(trEl.textContent)}</p>` : ""}<button data-nback>← Whole page</button></div>`;
       const exText = ed.lang ? trTextOf([line], ed) : ""; const ex = ed.lang ? explainFor(ed.lang, exText) : "";
@@ -1943,19 +1830,14 @@ const Book = (() => {
     const nHid = vl2.filter(v => !v.mine && hid.has(v.w)).length, shown = vl2.filter(v => v.mine || showHidden || !hid.has(v.w));
     if (vl2.length){
       h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${shown.length - (showHidden ? nHid : 0)}</i>${nHid ? `<button class="nshow" data-vshow>${showHidden ? "Hide known" : `+${nHid} known`}</button>` : ""}</h4><div class="nvoc" lang="${esc(ed.lang)}">` + shown.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); const E = (vEdits()[ed.lang] || {})[v.w] || {}; const rr = E.r != null ? E.r : String(v.r || "").trim(), mm = E.m != null ? E.m : v.m, nn = E.n || ""; const isOpen = openWord === v.w || nn;
-      return `<div class="nv${hid.has(v.w) ? " known" : ""}${isOpen ? " open" : ""}" data-hit="${notesHits.length - 1}" data-w="${esc(v.w)}"><button class="vx" data-vx="${esc(v.w)}" title="${hid.has(v.w) ? "Put back in the list (Delete)" : "I know this word: remove it (or point at it and press Delete)"}" aria-label="${hid.has(v.w) ? "Put back" : "Remove"}">${hid.has(v.w) ? "↺" : "×"}</button><span class="vw">${esc(v.w)}</span><span class="vr" contenteditable="plaintext-only" data-ve="r" spellcheck="false">${ed.lang === "zh" && rr && E.r == null ? pyHTML(rr) : esc(rr)}</span><span class="vm" contenteditable="plaintext-only" data-ve="m" spellcheck="false">${esc(mm)}</span><span class="vn" contenteditable="plaintext-only" data-ve="n" data-ph="Add your note…" spellcheck="false">${esc(nn)}</span></div>`; }).join("") + `</div>`;
+      return `<div class="nv${hid.has(v.w) ? " known" : ""}${isOpen ? " open" : ""}" data-hit="${notesHits.length - 1}" data-w="${esc(v.w)}"><button class="vx" data-vx="${esc(v.w)}" title="${hid.has(v.w) ? "Put back in the list (Delete)" : "I know this word: remove it (or point at it and press Delete)"}" aria-label="${hid.has(v.w) ? "Put back" : "Remove"}">${hid.has(v.w) ? "↺" : "×"}</button><span class="vw">${esc(v.w)}</span><span class="vr" contenteditable="plaintext-only" data-ve="r" spellcheck="false">${ed.lang === "zh" && rr && E.r == null ? pyHTML(rr) : esc(rr)}</span><span class="vm" contenteditable="plaintext-only" data-ve="m" spellcheck="false">${esc(mm)}</span><span class="vn" contenteditable="plaintext-only" data-ve="n" data-ph="" spellcheck="false">${esc(nn)}</span></div>`; }).join("") + `</div>`;
     }
-    h += `<h4>Key phrases <i>${A.words.length}</i></h4>`;
-    if (A.words.length) h += A.words.map(w => { notesHits.push(w.re); return `<div class="nw" data-hit="${notesHits.length - 1}"><b>${esc(w.g.term)}</b>${w.g.mean ? `<span class="nm" lang="${esc(ed.lang)}">${esc(w.g.mean)}</span>` : ""}<i>${esc(w.g.ex)}</i></div>`; }).join("");
-    else h += `<p class="nnone">No key phrases on this ${line ? "line" : "page"}.</p>`;
-    if (!ed.lang && A.words.length) h += `<p class="nnone">Choose English · 中文 or English · 한국어 below the book to see meanings.</p>`;
     const nk = noteKey(); const mine = nk ? (myNotes()[nk] || "") : "";
     const mineHTML = /<[a-z][\s\S]*>/i.test(mine) ? cleanHTML(mine) : esc(mine).replace(/\n/g, "<br>");
-    h = h.replace(`<!--sheet-->`, `<div class="nbig-back" data-nbigback hidden></div><div class="nmine" contenteditable="true" role="textbox" aria-multiline="true" data-nk="${esc(nk)}" data-ph="My notes for this page. Ctrl/⌘ B I U · Ctrl/⌘ Shift 8 bullets · Ctrl/⌘ Shift 7 numbers, or start a line with - or 1." aria-label="My notes for this page" spellcheck="false">${mineHTML}</div>`);
-    if (vl.length) h += `<p class="nfoot">${ed.lang === "zh" ? "Chinese words: CC-CEDICT (MDBG), CC BY-SA 4.0." : "Korean words: Kengdic, MPL 2.0."} Dental terms added for this book.</p>`;
+    h = h.replace(`<!--sheet-->`, `<div class="nbig-back" data-nbigback hidden></div><div class="nmine" contenteditable="true" role="textbox" aria-multiline="true" data-nk="${esc(nk)}" data-ph="" aria-label="My notes for this page" spellcheck="false">${mineHTML}</div>`);
     ne.innerHTML = h;
   }
-  function focusLine(el){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = el; el.classList.add("nfocus"); if (!P.notesOpen){ P.notesOpen = true; saveP(); layout(); const k = el.dataset.k; paintAll(); const again = k ? desk.querySelector(`.dlg[data-k="${k}"]`) : null; if (again){ notesLine = again; again.classList.add("nfocus"); } } renderNotes(); }
+  function focusLine(el){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = el; el.classList.add("nfocus"); if (!P.notesOpen){ P.notesOpen = true; saveP(); layout(); const dl = el.closest(".dlg"), k = dl && dl.dataset.k, sub = dl && dl !== el, txt = el.textContent; paintAll(); let again = k ? desk.querySelector(`#pL .dlg[data-k="${k}"], #pR .dlg[data-k="${k}"]`) : null; if (again && sub) again = [...again.querySelectorAll("p.main")].find(x => x.textContent === txt) || again; if (!again) again = [...desk.querySelectorAll("#pL .pin p.main, #pR .pin p.main, #pL .pin .voc, #pR .pin .voc, #pL .pin .li, #pR .pin .li, #pL .pin .row2, #pR .pin .row2, #pL .pin h3.sub, #pR .pin h3.sub")].find(x => x.textContent === txt) || null; if (again){ notesLine = again; again.classList.add("nfocus"); } } renderNotes(); }
   function toggleNotes(force){
     P.notesOpen = force != null ? force : !P.notesOpen; saveP();
     const ne = desk.querySelector("#bbNotes"); layout(); if (opened) paintAll(); else renderNotes();
@@ -2188,27 +2070,23 @@ const Book = (() => {
       }
       if (Math.abs(e.clientX - d.x) > 6) return;
       const t = e.target;
-      if (editing() && t.closest("[contenteditable='true'],.edbar,[data-a],.pin")) return;
       const dl = t.closest(".dlg[data-k]");
       const blank = dl && P.wb && dl.classList.contains(P.wb) && !dl.classList.contains("rv");
       if (dl && !blank && t.closest(".who,.avt") && opened){ if (dl.classList.contains("speaking")) stopSpeaking(); else readSpread(dl.classList.contains("cont") ? dl : dl, true); return; }
       if (blank){ dl.classList.add("rv"); S.reveal.add(dl.dataset.k); return; }
       if (String(getSelection() || "").trim()) return;
-      if (d.onText){ const ln = t.closest(".dlg, p.main, .voc, .li, .row2, h3.sub"); if (ln){ focusLine(ln); } return; }
+      if (d.onText){ const ln = t.closest(".dlg, p.main, .voc, .li, .row2, h3.sub"); if (ln){ focusLine(ln); return; } }
+      if (P.notesOpen && opened){ notesLine = null; toggleNotes(false); return; }
+      if (d.onText) return;
       if (!opened){ open(); return; }
       if (Z > 1.01) return;
       const w = L.pw;
       if (single){ if (d.relX > w * 0.62) next(); else if (d.relX < w * 0.28) prev(); }
       else { if (d.side === "r" && d.relX > w * 0.6) next(); else if (d.side === "l" && d.relX < w * 0.4) prev(); }
     };
-    const edEl = t => t && t.closest ? t.closest("[data-u][data-l],[data-fx]") : null;
-    bookEl.addEventListener("focusin", e => { const x = edEl(e.target); if (x && editing()){ x.dataset.orig = x.innerText.replace(/\s+/g, " ").trim(); x.dataset.origH = fxClean(x.innerHTML); x.dataset.origRaw = x.innerHTML; } });
-    bookEl.addEventListener("focusout", e => { const x = edEl(e.target); if (x && editing()) edSaveText(x); });
-    bookEl.addEventListener("keydown", e => { const x = edEl(e.target); if (!x || !editing()) return; if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); x.blur(); } else if (e.key === "Escape"){ x.innerHTML = x.dataset.origRaw || x.innerHTML; x.blur(); } e.stopPropagation(); });
+    desk.addEventListener("click", e => { if (!P.notesOpen || !opened) return; if (e.target.closest("#theBook,#bbNotes,.drawer,button,a,input,select")) return; notesLine = null; toggleNotes(false); });
     bookEl.addEventListener("pointerup", up); bookEl.addEventListener("pointercancel", e => { if (ds && ds.drag && flip){ const f = flip; run(f, 0, 300, () => cancel(f)); } ds = null; });
     bookEl.addEventListener("click", e => {
-      const eb = e.target.closest("[data-ed]"); if (eb){ e.preventDefault(); e.stopPropagation(); edAction(eb); return; }
-      if (editing() && e.target.closest("[contenteditable='true']")) return;
       const g = e.target.closest("[data-goto]"); if (g){ e.preventDefault(); turnTo(+g.dataset.goto, true); return; }
       const pr = e.target.closest("[data-practice]"); if (pr){ go("practice", pr.dataset.practice, "D"); return; }
       const cv = e.target.closest("[data-cover]"); if (cv){ if (cv.dataset.cover === "last"){ open(findAnchor(P.last)); } else open(); }
@@ -2228,13 +2106,7 @@ const Book = (() => {
         case "bbNext": next(); break;
         case "bbClose": close(); break;
         case "bbPdf": printBook(); break;
-        case "bbEdit": P.edit = !P.edit; saveP(); b.setAttribute("aria-pressed", String(P.edit)); if (P.edit) edStart(); toast(P.edit ? "Editing: click any text to change it; point at a block for ↑ ↓ − ＋ ⤒ ✕ ↺. ↶ undo, ↷ redo, Cancel drops this session's changes, the pencil keeps them." : "Changes kept. Reading mode."); refresh(true); break;
-        case "bbUndo": edUndo(); break;
-        case "bbRedo": edRedo(); break;
-        case "bbCancel": edCancel(); break;
         case "bbEdExp": exportEdits(); break;
-        case "bbEdImp": importEdits(); break;
-        case "bbEdClr": if (confirm("Undo all your edits to the book?")){ commitEdits({ text: {}, blocks: {}, order: {}, fx: {} }); refresh(true); toast("All edits undone. ↶ brings them back while editing."); } break;
         case "bbSound": P.sound = !P.sound; saveP(); updateUI(); if (P.sound) sound(); break;
         case "bbRead": toggleRead(); break;
         case "bbFwd": stepLine(1); break;
@@ -2297,7 +2169,6 @@ const Book = (() => {
   }
   document.addEventListener("keydown", e => {
     if (S.view !== "book" || !isMounted() || e.target.closest("input,textarea,select,[contenteditable='true']")) return;
-    if (editing() && (e.ctrlKey || e.metaKey) && (e.key === "z" || e.key === "Z" || e.key === "y")){ e.preventDefault(); if (e.shiftKey || e.key === "y") edRedo(); else edUndo(); return; }
     if ((e.ctrlKey || e.metaKey) && ["=", "+", "-", "0"].includes(e.key)){ e.preventDefault(); if (e.key === "0") zoomTo(1); else zoomTo(zStep(e.key === "-" ? -1 : 1)); return; }
     if (["ArrowRight","PageDown"].includes(e.key) || (e.key === " " && !e.target.closest("button"))){ e.preventDefault(); next(); }
     else if (["ArrowLeft","PageUp"].includes(e.key)){ e.preventDefault(); prev(); }
@@ -2347,7 +2218,7 @@ function viewReader(practice){
   let h = `<div class="reader"><nav class="rail" aria-label="Case sections">${rail}</nav><article class="doc">
     <div class="doc-head"><p class="eyebrow">Chapter ${pad(t.number)} · Role-play studio</p><h1 style="font:600 clamp(28px,4vw,40px)/1.1 var(--book)">${esc(t.title)}</h1>
     <div class="row"><span class="pill ${esc(t.status || "draft")}">${esc(STATUS[t.status] || "Draft")}</span><span class="eyebrow">${s.turns} turns · ${s.words.toLocaleString()} words</span>${langBadges(t)}<button class="btn small" data-go="book">Back to the book</button></div></div>`;
-  h += `<div class="langbar"><span class="eyebrow">Cue language</span><div class="seg" role="group" aria-label="Translation language"><button data-lang="" aria-pressed="${!lang}">English only</button>${Object.entries(LANGS).map(([k, Lg]) => `<button data-lang="${k}" aria-pressed="${lang === k}" style="font-family:var(--cjk)">${Lg.name}</button>`).join("")}</div></div>`;
+  h += `<div class="langbar"><span class="eyebrow">Translation</span><div class="seg" role="group" aria-label="Translation language"><button data-lang="" aria-pressed="${!lang}">English only</button>${Object.entries(LANGS).map(([k, Lg]) => `<button data-lang="${k}" aria-pressed="${lang === k}" style="font-family:var(--cjk)">${Lg.name}</button>`).join("")}</div></div>`;
   if (lang) h += trPanel(t, lang, tr);
   if (practice) h += practiceBar(tr && !tr.stale);
   if (stageChips) h += `<div class="stages" aria-label="Jump to part">${stageChips}</div>`;
@@ -2368,14 +2239,10 @@ function trPanel(t, lang, tr){
   return `<div class="trnote"><span>${done ? `<b style="font-family:var(--cjk)">${esc(Lg.name)}</b> is ${Math.round(100 * done / total)}% done.` : `No <b style="font-family:var(--cjk)">${esc(Lg.name)}</b> version of this chapter yet.`} A draft translation by Claude takes about ${Math.max(2, Math.round(total / 120))} minutes and is saved for everyone.</span>${err}<button class="btn small primary" id="trStart"${can ? "" : " disabled"}>${done ? "Continue translating" : "Draft a translation"}</button>${why ? `<span class="hint">${why}</span>` : ""}</div>`;
 }
 function practiceBar(hasTr){
-  const roleBtn = r => `<button data-hide="${r}" aria-pressed="${P.hide.includes(r)}">${ROLE_NAME[r]}</button>`;
-  const hintBtn = (k, label, dis) => `<button data-hint="${k}" aria-pressed="${P.hint === k}"${dis ? " disabled" : ""}>${label}</button>`;
-  return `<div class="practice-bar">
-    <div class="row"><span class="lbl">Hide lines of</span><div class="seg" role="group" aria-label="Speakers to hide">${roleBtn("dentist")}${roleBtn("patient")}${roleBtn("staff")}</div><span class="hint">You speak the hidden lines. Pick one side, or both to test yourself on everything.</span></div>
-    <div class="row"><span class="lbl">Hidden lines show</span><div class="seg" role="group" aria-label="Hint">${hintBtn("blur", "Blurred")}${hintBtn("letters", "First letters")}${hintBtn("cue", "Translation cue", !hasTr)}</div>${hasTr ? "" : `<span class="hint">Pick a cue language above to use it as a prompt.</span>`}</div>
-    <div class="row"><span class="lbl">Mode</span><div class="seg" role="group" aria-label="Mode"><button data-step="0" aria-pressed="${!P.step}">Whole scene</button><button data-step="1" aria-pressed="${P.step}">Line by line</button></div>
-      ${tts ? `<label class="hint" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="autoplay"${P.autoplay ? " checked" : ""}> Read the other lines aloud</label>` : ""}
-      <span style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap"><button class="btn small" id="revealAll">Show all</button><button class="btn small" id="hideAll">Hide again</button>${tts && !P.step ? `<button class="btn small${S.scene ? " on" : ""}" id="playScene">${S.scene ? STOP_ICON + "Stop" : SAY_ICON + "Play scene"}</button>` : ""}</span></div>
+  const rates = [0.8, 1, 1.2];
+  return `<div class="practice-bar rp">
+    <div class="row"><span class="hint">Press <b>Next</b> (or → / Space) and the next line appears and is read aloud. <b>Play</b> keeps going on its own.</span>
+      <span style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center">${tts ? `<button class="btn small primary" data-rp="auto">${P.rpAuto ? STOP_ICON + "Pause" : SAY_ICON + "Play"}</button><span class="seg" role="group" aria-label="Speed">${rates.map(r => `<button data-rp="rate" data-r="${r}" aria-pressed="${(P.rate || 1) === r}">${r}×</button>`).join("")}</span>` : `<span class="hint">Reading aloud isn't available in this browser.</span>`}<button class="btn small" data-rp="restart">Start over</button></span></div>
   </div>`;
 }
 function phrasesAll(){
@@ -2538,7 +2405,7 @@ function render(){
   }
   app.className = "wrap";
   app.innerHTML = v === "practice" ? viewReader(true) : v === "phrases" ? viewPhrases() : v === "manuscript" ? viewManuscript() : viewImport();
-  if (v === "practice" && P.step) applyStep(false);
+  if (v === "practice") applyStep(false);
 }
 function rerenderKeepFocus(){
   if (S.view === "book"){ render(); return; }
@@ -2548,6 +2415,7 @@ function rerenderKeepFocus(){
 }
 
 /* ---------- line-by-line role-play ---------- */
+let rpT = null;
 function applyStep(advance){
   const lines = [...app.querySelectorAll(".md .dlg[data-seq]")]; const total = lines.length; if (!total) return;
   if (!stepIdx) stepIdx = 1;
@@ -2557,15 +2425,15 @@ function applyStep(advance){
   const cur = lines[stepIdx - 1]; const mine = cur.classList.contains("hidden");
   const bar = document.getElementById("stepbar"); bar.hidden = false;
   document.getElementById("stepCount").textContent = `Line ${stepIdx} of ${total}`;
-  document.getElementById("stepHint").textContent = mine ? "Your line. Say it, type it, or tap Show." : "Listen or read, then go on.";
+  document.getElementById("stepHint").textContent = stepIdx >= total ? "End of this part." : "";
   document.getElementById("stepNext").disabled = stepIdx >= total;
   document.getElementById("stepBack").disabled = stepIdx <= 1;
-  if (advance){ cur.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); if (!mine && tts && P.autoplay) speak([{ text: spoken(cur.dataset.en), role: cur.dataset.role, el: cur }]); }
+  if (advance){ cur.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); if (tts) speak([{ text: spoken(cur.dataset.en), role: cur.dataset.role, el: cur }], null, stopped => { if (!stopped && P.rpAuto && S.view === "practice" && stepIdx < total){ rpT = setTimeout(() => { stepIdx++; applyStep(true); }, 450); } else if (P.rpAuto && stepIdx >= total){ P.rpAuto = false; saveP(); render(); } }); }
 }
 document.getElementById("stepNext").addEventListener("click", () => { stepIdx++; applyStep(true); });
 document.getElementById("stepBack").addEventListener("click", () => { stepIdx--; applyStep(true); });
 document.addEventListener("keydown", e => {
-  if (S.view !== "practice" || !P.step || document.getElementById("stepbar").hidden) return;
+  if (S.view !== "practice" || document.getElementById("stepbar").hidden) return;
   if (e.target.closest("input,textarea,select,button")) return;
   if (e.key === " " || e.key === "ArrowRight"){ e.preventDefault(); stepIdx++; applyStep(true); }
   if (e.key === "ArrowLeft"){ e.preventDefault(); stepIdx--; applyStep(true); }
@@ -2629,6 +2497,11 @@ app.addEventListener("click", async e => {
   const d = el.dataset;
   if (d.go){ go(d.go); return; }
   if (d.sec){ S.sec = d.sec; stepIdx = 0; render(); window.scrollTo(0, 0); return; }
+  if (d.rp){
+    if (d.rp === "auto"){ P.rpAuto = !P.rpAuto; saveP(); clearTimeout(rpT); if (!P.rpAuto){ stopSpeaking(); render(); return; } render(); applyStep(true); return; }
+    if (d.rp === "rate"){ P.rate = +d.r; saveP(); render(); return; }
+    if (d.rp === "restart"){ clearTimeout(rpT); stopSpeaking(); P.rpAuto = false; saveP(); stepIdx = 1; render(); window.scrollTo(0, 0); return; }
+  }
   if (d.jump){ const t = document.getElementById(d.jump); if (t){ if (S.view === "practice" && P.step && t.dataset.seq){ stepIdx = Math.max(stepIdx, +t.dataset.seq); applyStep(false); } t.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" }); } return; }
   if (d.lang !== undefined){ P.lang = d.lang; saveP(); render(); return; }
   if (d.hide){ P.hide = P.hide.includes(d.hide) ? P.hide.filter(r => r !== d.hide) : [...P.hide, d.hide]; saveP(); S.reveal.clear(); render(); return; }
