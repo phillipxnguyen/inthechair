@@ -9724,3 +9724,77 @@
 ### 2주, 6–8주, 3개월, 6개월, 1년에 냉 검사와 X선으로 추적 검사.
 **Dịch:** Theo dõi bằng thử lạnh và X-quang lúc 2 tuần, 6–8 tuần, 3 tháng, 6 tháng, 1 năm.
 - **추적 검사** (追跡檢査): khám theo dõi
+
+## Chương 5 · Trẻ em điều trị lần đầu · C. Bối cảnh lâm sàng
+
+### **주 호소:** 약 2주 전부터 단 것을 먹으면 왼쪽 아래 어금니가 아픔. 어머니가 이에 '까만 구멍'을 발견함.
+**Dịch:** Lý do khám: khoảng 2 tuần nay ăn đồ ngọt thì răng hàm dưới trái đau. Mẹ phát hiện "lỗ đen" trên răng.
+- **까맣다** → **까만**: đen · **발견** (發見): phát hiện
+
+### 단 것이나 찬 음료에 짧고 날카롭게 아프다가 몇 초 만에 사라짐.
+**Dịch:** Gặp đồ ngọt hay đồ uống lạnh thì đau nhói ngắn rồi vài giây là hết.
+
+### 통증 때문에 밤에 깬 적 없음. 저절로 아픈 적 없음.
+**Dịch:** Chưa từng đau tỉnh giấc ban đêm. Chưa từng tự đau.
+- **-(으)ㄴ 적 없음**: chưa từng…
+
+### 붓기, 불쾌한 맛, 열 없음.
+**Dịch:** Không sưng, không vị khó chịu, không sốt.
+
+### 음식이 이에 낌.
+**Dịch:** Thức ăn mắc vào răng.
+
+### 얼굴과 목: 정상, 붓기나 림프절 압통 없음.
+**Dịch:** Mặt và cổ: bình thường, không sưng hay hạch đau khi ấn.
+
+### 왼쪽 아래 둘째 유구치(75): 씹는 면과 옆면에 큰 충치, 무르고 검은 충치, 잇몸 붓기 없음, 농양 없음, 흔들림 없음.
+**Dịch:** Răng hàm sữa thứ hai dưới trái (75): lỗ sâu lớn ở mặt nhai và mặt bên, mô sâu mềm và đen, nướu không sưng, không áp xe, không lung lay.
+- **유구치** (乳臼齒, nhũ cữu xỉ): răng hàm sữa · **씹는 면** (-面): mặt nhai · **무르다**: mềm
+
+### 양쪽 아래 유구치 사이(74, 84)에 작은 초기 충치, X선에서 그림자로 보임.
+**Dịch:** Giữa các răng hàm sữa dưới hai bên (74, 84) có sâu sớm nhỏ, trên X-quang trông như bóng mờ.
+
+### 첫째 큰어금니: 위쪽은 나왔고, 아래쪽(36, 46)은 일부만 나왔으며 홈이 깊음.
+**Dịch:** Răng hàm lớn thứ nhất: hàm trên đã mọc, hàm dưới (36, 46) mới mọc một phần, rãnh sâu.
+- **큰어금니**: răng hàm lớn (vĩnh viễn) · **홈**: rãnh
+
+### 아래 어금니 잇몸 경계를 따라 치태.
+**Dịch:** Có mảng bám dọc viền nướu răng hàm dưới.
+
+### **X선(작은 교익 사진 2장):** 75에 치수 가까이까지 깊은 충치가 있지만 상아질층이 남아 있음. 뿌리 사이 골소실 없음. 74와 84에 법랑질–상아질 작은 충치.
+**Dịch:** X-quang (2 phim cắn cánh nhỏ): 75 có lỗ sâu sâu gần tới tủy nhưng còn lớp ngà. Giữa các chân răng không mất xương. 74 và 84 có sâu nhỏ ở men–ngà.
+- **-층** (層): lớp · **남아 있다**: còn lại
+
+### 75: 가역적 치수염을 동반한 깊은 충치(단 것이나 찬 것에만 짧게 아픔, 밤 통증 없음, 농양 없음).
+**Dịch:** 75: sâu sâu kèm viêm tủy có hồi phục (chỉ đau ngắn với đồ ngọt hoặc lạnh, không đau đêm, không áp xe).
+- **동반하다** (同伴): kèm theo
+
+### 74와 84: 초기 충치.
+**Dịch:** 74 và 84: sâu răng giai đoạn đầu.
+
+### 충치 위험 높음: 잦은 당분 섭취, 보호자 없이 하는 양치.
+**Dịch:** Nguy cơ sâu răng cao: hay ăn đường, đánh răng không có người lớn giám sát.
+- **잦다**: thường xuyên · **당분** (糖分): đường · **섭취** (攝取): nạp vào · **보호자** (保護者): người giám hộ
+
+### 75의 비가역적 치수염 또는 치수 괴사: 밤 통증, 붓기, X선상 뿌리 사이 변화가 없어 가능성 낮음. 신경이 침범된 것으로 확인되면 치수 절단술이나 발치가 대신 필요함.
+**Dịch:** Viêm tủy không hồi phục hoặc hoại tử tủy ở 75: ít khả năng vì không đau đêm, không sưng, X-quang giữa các chân răng không thay đổi. Nếu xác nhận tủy đã bị ảnh hưởng thì cần lấy tủy buồng hoặc nhổ thay thế.
+- **괴사** (壞死): hoại tử · **침범되다** (侵犯): bị xâm phạm · **대신** (代身): thay vào đó
+
+### 뒤에서 나오고 있는 큰어금니로 인한 통증: 잇몸 덮개가 아플 수는 있지만, 통증이 분명히 75에서 단 것으로 유발됨.
+**Dịch:** Đau do răng hàm lớn đang mọc phía sau: vạt nướu có thể đau, nhưng cơn đau rõ ràng là do đồ ngọt gây ra ở 75.
+- **분명히** (分明): rõ ràng · **유발** (誘發): gây ra
+
+### 75: 며칠간 교정용 분리 고무를 끼운 뒤 홀 테크닉(Hall technique)으로 기성 금속관 장착(마취도 드릴도 없이, 관을 이 위에 접착해서 충치를 안에 봉함). 대안: 국소 마취 후 충전 치료, 또는 발치와 공간 유지 장치.
+**Dịch:** 75: đặt thun tách kẽ chỉnh nha vài ngày rồi gắn mão kim loại làm sẵn bằng kỹ thuật Hall (không tê, không khoan, gắn mão lên răng và bịt chỗ sâu bên trong). Phương án khác: gây tê rồi trám, hoặc nhổ và dùng khí cụ giữ khoảng.
+- **분리** (分離): tách · **기성** (旣成): làm sẵn · **장착** (裝着): lắp · **접착** (接着): dán · **봉하다** (封): bịt · **대안** (代案): phương án thay thế
+
+### 74와 84: 3개월마다 불소 바니시, 보호자가 치실 사용, 식습관 조절. 6–12개월 후 X선으로 재평가. 대안: 은 디아민 불화물(SDF), 충치 진행은 멈추지만 충치 부위가 검게 변함.
+**Dịch:** 74 và 84: vecni fluor mỗi 3 tháng, phụ huynh dùng chỉ nha khoa, điều chỉnh thói quen ăn. Đánh giá lại bằng X-quang sau 6–12 tháng. Phương án khác: bạc diamine fluoride (SDF), dừng được sâu nhưng vùng sâu chuyển màu đen.
+- **식습관** (食習慣): thói quen ăn uống · **변하다** (變): đổi
+
+### 첫째 큰어금니가 다 나오면 바로 실런트.
+**Dịch:** Răng hàm lớn thứ nhất mọc hết là trám bít hố rãnh ngay.
+
+### 예방: 8세 무렵까지 보호자가 양치해 주거나 확인, 1450ppm 불소 치약, 뱉되 헹구지 않기, 단 것은 식사 때만, 주스 대신 물.
+**Dịch:** Phòng ngừa: đến khoảng 8 tuổi người lớn chải giúp hoặc kiểm tra, kem 1450 ppm fluor, nhổ ra nhưng không súc, đồ ngọt chỉ trong bữa ăn, nước lọc thay nước ép.
+- **무렵**: khoảng (thời điểm) · **-되**: nhưng · **N 대신**: thay cho N
