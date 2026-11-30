@@ -778,6 +778,20 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .bb .where{padding:0 8px;gap:4px}
 .bb .listen{padding:4px}
 .notes .nh button svg{width:15px;height:15px;display:block}
+
+.ced{display:flex;flex-direction:column;align-items:center;gap:.5em;line-height:1.3}
+.ced .langs,.tp .vol.langs{display:flex;gap:1.4em;justify-content:center;flex-wrap:nowrap;white-space:nowrap}
+.ced .langs span{font-family:var(--cjk);letter-spacing:.12em}
+.ced .langs span.en{font-family:var(--read);letter-spacing:.22em}
+.tp .vol.langs span{font-family:var(--cjk);letter-spacing:.12em}
+.tp .vol.langs span.en{font-family:var(--read);letter-spacing:.3em}
+.tp .vol+.vol{margin-top:-.2em}
+.coverart .frame{padding:8% 7%}
+.ct{font-size:calc(var(--fs) * 2.5);max-width:100%}
+.cs{max-width:100%}
+
+.coverart{--fs:15px}
+.k-title .pin.bk{font-size:calc(var(--fs) * 1.45)}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1039,7 +1053,7 @@ function langBadges(t){ return `<div class="lang-badges">${Object.entries(LANGS)
    ===================================================================== */
 const Book = (() => {
   let desk, bookEl, pL, pR, leaf, fF, fB, cover, cF, cB, ribbon, mPin, mSheetWrap, bar;
-  let wasOpen = false, fontHook = false;
+  let wasOpen = false, fontHook = false, mountedOnce = false;
   let NW = 0, NH = 0, dockSide = "", K = 1, fitK = 1, Z = 1, docked = false, notesSheet = false, notesLine = null, metasG = [], unitsG = [], drawerOpen = false, pages = [], cur = 0, opened = false, busy = false, single = false, L = {}, pending = null, refreshT = null, flip = null, actx = null, chapters = [];
   const ICON = {
     toc: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 4h10M3 8h10M3 12h7"/></svg>',
@@ -1105,7 +1119,7 @@ const Book = (() => {
     applyClasses();
     layout(); paginate(); paintCover(); paintAll();
     if (pending) refresh(true);
-    else if (wasOpen){ const i = findAnchor(P.last); openInstant(i >= 0 ? i : 0); }
+    else if (wasOpen || (P.last && findAnchor(P.last) > 2)){ const i = findAnchor(P.last); openInstant(i >= 0 ? i : 0); }
     if (document.fonts && document.fonts.status !== "loaded"){ document.fonts.ready.then(() => { if (isMounted()) refresh(true); }); }
     if (document.fonts && !fontHook){ fontHook = true; let ft = null; const onDone = ev => { const fams = (ev && ev.fontfaces ? [...ev.fontfaces] : []).map(f => f.family.replace(/["']/g, "")); if (fams.length && !fams.some(f => /Lora|Nunito/.test(f))) return; clearTimeout(ft); ft = setTimeout(() => { if (isMounted()) refresh(true); }, 300); }; document.fonts.addEventListener("loadingdone", onDone); setTimeout(() => document.fonts.removeEventListener("loadingdone", onDone), 20000); }
   }
@@ -1116,7 +1130,7 @@ const Book = (() => {
     const hdr = document.querySelector("header.bar").offsetHeight;
     const barH = (bar && bar.parentElement ? bar.parentElement.offsetHeight : 66), W = Math.max(280, document.documentElement.clientWidth - 24), H = Math.max(360, window.innerHeight - hdr - barH - 20);
     const pw = 480, ph = 686, fs = 10.5;
-    if (P.notesOpen === undefined) P.notesOpen = false;
+    if (P.notesOpen === undefined || !mountedOnce){ P.notesOpen = false; mountedOnce = true; }
     const dockOn = P.notesOpen && (P.notesMode || "dock") === "dock";
     dockSide = !dockOn ? "" : W >= 900 ? "right" : "bottom";
     NW = dockSide === "right" ? Math.round(Math.max(300, Math.min(400, W * 0.28))) : 0;
@@ -1320,7 +1334,7 @@ const Book = (() => {
   /* ---- front matter ---- */
   function titleHTML(){
     const m = S.meta; const langs = availableLangs();
-    return `<div class="tp"><div class="emb" style="color:var(--pg-gold)">${TOOTH}</div><h1>${esc(m.title)}</h1><div class="dia">◆</div><div class="st">${esc(m.subtitle)}</div><div class="lineup">${["Dentist", "Receptionist", "Hygienist", "Surgeon"].map(k => avatar(castOf(null, k))).join("")}</div><div class="vol">Volume I · ${new Date().getFullYear()}${langs.length ? " · English" + langs.map(l => " · " + LANGS[l].name).join("") : ""}</div>${m.author ? `<div class="au">${esc(m.author)}</div>` : ""}<div class="press">In the Chair</div></div>`;
+    return `<div class="tp"><div class="emb" style="color:var(--pg-gold)">${TOOTH}</div><h1>${esc(m.title)}</h1><div class="dia">◆</div><div class="st">${esc(m.subtitle)}</div><div class="lineup">${["Dentist", "Receptionist", "Hygienist", "Surgeon"].map(k => avatar(castOf(null, k))).join("")}</div><div class="vol">Volume I</div>${langs.length ? `<div class="vol">Bilingual edition</div><div class="vol langs"><span class="en">English</span>${langs.map(l => `<span>${esc(LANGS[l].name)}</span>`).join("")}</div>` : ""}${m.author ? `<div class="au">${esc(m.author)}</div>` : ""}<div class="press">In the Chair</div></div>`;
   }
   function availableLangs(){ return Object.keys(LANGS).filter(k => sorted().some(t => { const r = trFor(t, k); return r && r.complete; })); }
   function aboutHTML(){
@@ -1577,7 +1591,7 @@ const Book = (() => {
   function paintCover(){
     const m = S.meta; const last = P.last ? findAnchor(P.last) : -1; const langs = availableLangs();
     cF.innerHTML = `<div class="coverart"><div class="frame"><div class="emblem">${TOOTH}</div><div class="ct">${esc(m.title)}</div><div class="crule"></div><div class="cs">${esc(m.subtitle)}</div>
-      <div class="ced">${langs.length ? `Bilingual edition · English${langs.map(l => ` · <span>${esc(LANGS[l].name)}</span>`).join("")}` : "English edition"}</div>
+      <div class="ced">${langs.length ? `<div>Bilingual edition</div><div class="langs"><span class="en">English</span>${langs.map(l => `<span>${esc(LANGS[l].name)}</span>`).join("")}</div>` : "English edition"}</div>
       <div class="cbtns">${S.loaded ? `<button class="cbtn" data-cover="open">Open the book</button>${last > 3 ? `<button class="cbtn" data-cover="last">Continue at p. ${esc(pages[last] ? pages[last].folio : "")}</button>` : ""}` : `<span class="cloading">Binding the chapters…</span>`}</div></div>
       <div class="cpub">${esc(m.author || "In the Chair")}</div></div><div class="fx"></div>`;
     cB.innerHTML = `<div class="sheet l k-endpaper"></div><div class="fx"></div>`;
@@ -2212,7 +2226,7 @@ const Book = (() => {
       if (busy){ refreshT = setTimeout(go_, 200); return; }
       const anchor = opened ? anchorOf(cur) : null;
       applyClasses(); layout(); paginate();
-      if (pending && findAnchor(pending) >= 0){ const i = findAnchor(pending); pending = null; if (!opened){ paintCover(); paintAll(); open(i); return; } cur = spreadOf(i); }
+      if (pending && findAnchor(pending) >= 0){ const i = findAnchor(pending); pending = null; if (!opened){ paintCover(); openInstant(i); return; } cur = spreadOf(i); }
       else if (anchor){ const i = findAnchor(anchor); cur = i >= 0 ? spreadOf(i) : Math.min(cur, lastSpread()); }
       if (single && cur < 1 && opened) cur = 1;
       const keep = notesLine && notesLine.isConnected ? { k: notesLine.dataset.k || "", t: notesLine.textContent } : null;
