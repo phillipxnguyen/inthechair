@@ -11341,3 +11341,294 @@
 **Pinyin:** Wǒ kěyǐ bāng nín bǎ fèiyòng fēn liǎng ge yuè fù.
 **Dịch:** Tôi có thể giúp anh/chị chia khoản phí ra trả trong hai tháng.
 - **分期付款** (fēnqī fùkuǎn): trả góp · **分……付**: chia ra… để trả
+
+## Chương 1 · Đau răng · H. Cụm từ hay dùng
+
+### **sharp / dull / throbbing / constant / intermittent pain（锐痛／钝痛／跳痛／持续痛／间歇痛）**：“是刺痛，还是更像隐隐作痛？”
+**Pinyin:** Shì cìtòng, háishi gèng xiàng yǐnyǐn zuòtòng?
+**Dịch:** Là đau nhói, hay giống đau âm ỉ hơn?
+- **锐痛** (ruìtòng): đau nhói · **钝痛** (dùntòng): đau âm · **跳痛** (tiàotòng): đau giật · **持续痛** (chíxùtòng): đau liên tục · **间歇痛** (jiànxiētòng): đau từng cơn
+- **刺痛** (cìtòng): đau như kim châm · **隐隐作痛** (yǐnyǐn zuòtòng): đau âm ỉ
+
+### **pain that lingers（疼痛持续不散）**：“喝了冷的以后，疼会持续一阵吗？”
+**Pinyin:** Hē le lěng de yǐhòu, téng huì chíxù yí zhèn ma?
+**Dịch:** Uống đồ lạnh xong, cơn đau có kéo dài một lúc không?
+- **持续不散** (chíxù bú sàn): kéo dài không tan · **一阵** (yí zhèn): một hồi
+
+### **wake someone up at night（夜里把人疼醒）**：“它会让您夜里疼醒吗？”
+**Pinyin:** Tā huì ràng nín yèlǐ téng xǐng ma?
+**Dịch:** Nó có làm anh đau tỉnh giấc ban đêm không?
+- **疼醒** (téng xǐng): đau đến tỉnh giấc
+
+### **come on by itself（自己发作）**：“它会不会自己突然疼起来？”
+**Pinyin:** Tā huì bu huì zìjǐ tūrán téng qǐlai?
+**Dịch:** Nó có tự nhiên đột ngột đau lên không?
+- **发作** (fāzuò): phát cơn · **V起来**: bắt đầu…
+
+### **radiate / spread to（放射到／扩散到）**：“疼痛会扩散到耳朵或太阳穴吗？”
+**Pinyin:** Téngtòng huì kuòsàn dào ěrduo huò tàiyángxué ma?
+**Dịch:** Cơn đau có lan lên tai hay thái dương không?
+- **放射** (fàngshè): lan tỏa · **太阳穴** (tàiyángxué): thái dương
+
+### **tender to bite on（一咬就疼）**：“咬下去的时候疼吗？”
+**Pinyin:** Yǎo xiaqu de shíhou téng ma?
+**Dịch:** Khi cắn xuống có đau không?
+- **一……就……**: hễ… là…
+
+### **pinpoint the tooth（准确指出是哪颗牙）**：“您能准确指出是哪一颗吗？”
+**Pinyin:** Nín néng zhǔnquè zhǐ chū shì nǎ yì kē ma?
+**Dịch:** Anh chỉ chính xác được là răng nào không?
+- **准确** (zhǔnquè): chính xác · **指出** (zhǐ chū): chỉ ra
+
+### **on a scale of zero to ten（用0到10分来打分）**：“从0到10分，有多疼？”
+**Pinyin:** Cóng líng dào shí fēn, yǒu duō téng?
+**Dịch:** Từ 0 đến 10 điểm, đau mức nào?
+- **打分** (dǎfēn): cho điểm · **有多 + adj?**: … đến mức nào?
+
+### **put someone off their food（让人没胃口）**：“它影响您吃东西吗？”
+**Pinyin:** Tā yǐngxiǎng nín chī dōngxi ma?
+**Dịch:** Nó có ảnh hưởng việc ăn uống của anh không?
+- **没胃口** (méi wèikǒu): chán ăn · **影响** (yǐngxiǎng): ảnh hưởng
+
+### **decay has crept in under the filling（龋坏从补牙底下蛀进去了）**：“龋坏已经从旧补牙底下蛀进去了。”
+**Pinyin:** Qǔhuài yǐjīng cóng jiù bǔyá dǐxia zhù jìnqu le.
+**Dịch:** Sâu đã ăn vào từ bên dưới miếng trám cũ.
+- **龋坏** (qǔhuài): sâu răng · **底下** (dǐxia): bên dưới · **蛀** (zhù): (sâu) đục, ăn mòn
+
+### **close to the nerve（离神经很近）**：“龋坏离神经非常近。”
+**Pinyin:** Qǔhuài lí shénjīng fēicháng jìn.
+**Dịch:** Lỗ sâu rất gần dây thần kinh.
+- **A离B近**: A gần B
+
+### **inflamed beyond the point of healing（炎症已无法自愈）**：“神经的炎症已经到了没法自己恢复的程度。”
+**Pinyin:** Shénjīng de yánzhèng yǐjīng dào le méi fǎ zìjǐ huīfù de chéngdù.
+**Dịch:** Tình trạng viêm của tủy đã đến mức không thể tự hồi phục.
+- **炎症** (yánzhèng): viêm · **自愈** (zìyù): tự lành · **到了……的程度**: đến mức…
+
+### **no sign of an abscess（没有脓肿的迹象）**：“没有脓肿的迹象，这是好消息。”
+**Pinyin:** Méiyǒu nóngzhǒng de jìxiàng, zhè shì hǎo xiāoxi.
+**Dịch:** Không có dấu hiệu áp xe, đó là tin tốt.
+- **脓肿** (nóngzhǒng): áp xe · **迹象** (jìxiàng): dấu hiệu
+
+### **the X-ray shows / suggests（X光显示／提示）**：“X光提示牙根周围的组织受到了刺激。”
+**Pinyin:** X guāng tíshì yágēn zhōuwéi de zǔzhī shòudào le cìjī.
+**Dịch:** X-quang gợi ý mô quanh chân răng bị kích thích.
+- **显示** (xiǎnshì): cho thấy · **提示** (tíshì): gợi ý · **组织** (zǔzhī): mô
+
+### **rule out a crack（排除裂纹）**：“现在我还不能排除裂纹。”
+**Pinyin:** Xiànzài wǒ hái bù néng páichú lièwén.
+**Dịch:** Hiện tôi chưa thể loại trừ vết nứt.
+- **排除** (páichú): loại trừ · **裂纹** (lièwén): vết nứt
+
+### **fit with / point to（符合／指向）**：“所有迹象都指向神经发炎。”
+**Pinyin:** Suǒyǒu jìxiàng dōu zhǐxiàng shénjīng fāyán.
+**Dịch:** Mọi dấu hiệu đều hướng tới viêm tủy.
+- **符合** (fúhé): phù hợp với · **指向** (zhǐxiàng): chỉ về
+
+### “在……之前，我没法百分之百确定。”
+**Pinyin:** Zài …… zhīqián, wǒ méi fǎ bǎi fēn zhī bǎi quèdìng.
+**Dịch:** Trước khi…, tôi không thể chắc chắn trăm phần trăm.
+- **没法** (méi fǎ): không có cách · **确定** (quèdìng): chắc chắn
+
+### “最可能的解释是……”
+**Pinyin:** Zuì kěnéng de jiěshì shì……
+**Dịch:** Giải thích có khả năng nhất là…
+
+### “我宁愿您现在从我这里听到，也不想以后措手不及。”
+**Pinyin:** Wǒ nìngyuàn nín xiànzài cóng wǒ zhèlǐ tīng dào, yě bù xiǎng yǐhòu cuòshǒu bù jí.
+**Dịch:** Tôi thà để anh nghe từ tôi ngay bây giờ, còn hơn sau này bị bất ngờ trở tay không kịp.
+- **宁愿A，也不B**: thà A chứ không B · **措手不及** (cuòshǒu bù jí): trở tay không kịp
+
+### “如果我发现……，计划就要改了。”
+**Pinyin:** Rúguǒ wǒ fāxiàn ……, jìhuà jiù yào gǎi le.
+**Dịch:** Nếu tôi phát hiện…, thì kế hoạch sẽ phải thay đổi.
+- **就要……了**: sắp sẽ phải…
+
+### “大多数情况下……，但不是每次都这样。”
+**Pinyin:** Dàduōshù qíngkuàng xià ……, dàn bú shì měi cì dōu zhèyàng.
+**Dịch:** Phần lớn trường hợp…, nhưng không phải lần nào cũng vậy.
+
+### **save the tooth（保住牙齿）**：“第一个方案是把牙保住。”
+**Pinyin:** Dì yī ge fāng'àn shì bǎ yá bǎo zhù.
+**Dịch:** Phương án thứ nhất là giữ lại răng.
+- **保住** (bǎo zhù): giữ được
+
+### **take the tooth out（把牙拔掉）**：“第二个方案是把牙拔掉。”
+**Pinyin:** Dì èr ge fāng'àn shì bǎ yá bá diào.
+**Dịch:** Phương án thứ hai là nhổ răng.
+
+### **fill the gap（把空位补上）**：“以后想补上空位的话，有几种办法。”
+**Pinyin:** Yǐhòu xiǎng bǔ shang kòngwèi de huà, yǒu jǐ zhǒng bànfǎ.
+**Dịch:** Sau này nếu muốn làm răng vào chỗ trống, có vài cách.
+- **空位** (kòngwèi): chỗ trống · **……的话**: nếu…
+
+### **buy some time（争取时间）**：“这样能给您争取一些时间来决定。”
+**Pinyin:** Zhèyàng néng gěi nín zhēngqǔ yìxiē shíjiān lái juédìng.
+**Dịch:** Như vậy có thể giúp anh có thêm thời gian để quyết định.
+- **争取** (zhēngqǔ): tranh thủ, giành lấy
+
+### **a long-term trade-off（长期的取舍）**：“这是一个长期的取舍，不只是便宜一点。”
+**Pinyin:** Zhè shì yí ge chángqī de qǔshě, bù zhǐ shì piányi yìdiǎn.
+**Dịch:** Đây là sự đánh đổi lâu dài, không chỉ là rẻ hơn chút.
+- **取舍** (qǔshě): lấy bỏ, đánh đổi · **不只是** (bù zhǐ shì): không chỉ là
+
+### **weigh up the options（权衡各个方案）**：“慢慢权衡一下各个方案。”
+**Pinyin:** Mànmàn quánhéng yíxià gège fāng'àn.
+**Dịch:** Từ từ cân nhắc các phương án.
+- **权衡** (quánhéng): cân nhắc
+
+### **it's entirely your choice（完全由您决定）**：“不管您怎么选，完全由您决定。”
+**Pinyin:** Bùguǎn nín zěnme xuǎn, wánquán yóu nín juédìng.
+**Dịch:** Dù anh chọn thế nào, hoàn toàn do anh quyết định.
+
+### **a small chance of（有小概率……）**：“有小概率出现较长时间的麻木。”
+**Pinyin:** Yǒu xiǎo gàilǜ chūxiàn jiào cháng shíjiān de mámù.
+**Dịch:** Có xác suất nhỏ bị tê kéo dài.
+- **概率** (gàilǜ): xác suất · **较长** (jiào cháng): khá dài · **麻木** (mámù): tê
+
+### **a flare-up（急性发作）**：“治疗后偶尔会出现急性发作。”
+**Pinyin:** Zhìliáo hòu ǒu'ěr huì chūxiàn jíxìng fāzuò.
+**Dịch:** Sau điều trị đôi khi có đợt bùng phát cấp.
+- **偶尔** (ǒu'ěr): thỉnh thoảng
+
+### **refer someone to a specialist（转诊给专科医生）**：“我可能需要把您转给专科医生。”
+**Pinyin:** Wǒ kěnéng xūyào bǎ nín zhuǎn gěi zhuānkē yīshēng.
+**Dịch:** Có thể tôi cần chuyển anh đến bác sĩ chuyên khoa.
+- **转诊** (zhuǎnzhěn): chuyển tuyến
+
+### **a written estimate（书面报价）**：“开始之前您会拿到书面报价。”
+**Pinyin:** Kāishǐ zhīqián nín huì ná dào shūmiàn bàojià.
+**Dịch:** Trước khi bắt đầu anh sẽ nhận được báo giá bằng văn bản.
+- **拿到** (ná dào): nhận được
+
+### **spread the cost（分摊费用）**：“费用可以分几个月付。”
+**Pinyin:** Fèiyòng kěyǐ fēn jǐ ge yuè fù.
+**Dịch:** Chi phí có thể chia ra trả trong vài tháng.
+
+### **set up a payment plan（安排分期付款）**：“我们的经理可以帮您安排分期付款。”
+**Pinyin:** Wǒmen de jīnglǐ kěyǐ bāng nín ānpái fēnqī fùkuǎn.
+**Dịch:** Quản lý của chúng tôi có thể giúp anh sắp xếp trả góp.
+
+### **pre-approval from your insurer（保险公司的预先审批）**：“有些治疗需要保险公司预先审批。”
+**Pinyin:** Yǒuxiē zhìliáo xūyào bǎoxiǎn gōngsī yùxiān shěnpī.
+**Dịch:** Một số điều trị cần công ty bảo hiểm duyệt trước.
+- **预先** (yùxiān): trước · **审批** (shěnpī): xét duyệt
+
+### “您能用自己的话说说我们今天要做什么吗？”
+**Pinyin:** Nín néng yòng zìjǐ de huà shuōshuo wǒmen jīntiān yào zuò shénme ma?
+**Dịch:** Anh có thể dùng lời của mình nói lại hôm nay mình sẽ làm gì không?
+- **用自己的话** (yòng zìjǐ de huà): bằng lời của mình (teach-back)
+
+#### Nên nhớ
+- Câu kiểm tra hiểu biết trước khi ký đồng ý.
+
+### “您任何时候都可以改变主意。”
+**Pinyin:** Nín rènhé shíhou dōu kěyǐ gǎibiàn zhǔyi.
+**Dịch:** Bất cứ lúc nào anh cũng có thể đổi ý.
+- **改变主意** (gǎibiàn zhǔyi): đổi ý
+
+### “有没有哪里还不太清楚？”
+**Pinyin:** Yǒu méiyǒu nǎlǐ hái bú tài qīngchu?
+**Dịch:** Có chỗ nào còn chưa rõ lắm không?
+
+### “我会记录下来，我们讨论过……”
+**Pinyin:** Wǒ huì jìlù xialai, wǒmen tǎolùn guo……
+**Dịch:** Tôi sẽ ghi lại rằng chúng ta đã thảo luận về…
+- **记录下来** (jìlù xialai): ghi lại · **讨论过**: đã bàn
+
+### “举手我就停。”
+**Pinyin:** Jǔ shǒu wǒ jiù tíng.
+**Dịch:** Anh giơ tay là tôi dừng.
+- **举手** (jǔ shǒu): giơ tay · **A我就B**: hễ A là tôi B
+
+### “做任何事之前我都会先告诉您。”
+**Pinyin:** Zuò rènhé shì zhīqián wǒ dōu huì xiān gàosu nín.
+**Dịch:** Trước khi làm bất cứ việc gì tôi đều sẽ báo anh trước.
+
+### “用鼻子慢慢吸一口气。”
+**Pinyin:** Yòng bízi mànmàn xī yì kǒu qì.
+**Dịch:** Hít một hơi chậm bằng mũi.
+- **吸一口气** (xī yì kǒu qì): hít một hơi
+
+### “您做得非常好。”
+**Pinyin:** Nín zuò de fēicháng hǎo.
+**Dịch:** Anh làm rất tốt.
+
+### “我们按您的节奏来。”
+**Pinyin:** Wǒmen àn nín de jiézòu lái.
+**Dịch:** Mình làm theo nhịp của anh.
+- **按……来** (àn … lái): làm theo… · **节奏** (jiézòu): nhịp độ
+
+### **numb the tooth / top up the anesthetic（麻醉牙齿／补打麻药）**：“我再给您补打一点麻药。”
+**Pinyin:** Wǒ zài gěi nín bǔ dǎ yìdiǎn máyào.
+**Dịch:** Tôi chích thêm cho anh một chút thuốc tê.
+- **麻醉** (mázuì): gây tê · **补打** (bǔ dǎ): chích bổ sung
+
+### **pressure, not pain（是压力，不是疼）**：“您会感觉到压力，但不会疼。”
+**Pinyin:** Nín huì gǎnjué dào yālì, dàn bú huì téng.
+**Dịch:** Anh sẽ cảm thấy áp lực, nhưng sẽ không đau.
+- **压力** (yālì): áp lực, cảm giác đè
+
+### **keep your head still（头保持不动）**：“这一步请头保持不动。”
+**Pinyin:** Zhè yí bù qǐng tóu bǎochí bú dòng.
+**Dịch:** Bước này xin giữ yên đầu.
+
+### **bite down gently（轻轻咬合）**：“请轻轻咬一下。”
+**Pinyin:** Qǐng qīngqīng yǎo yíxià.
+**Dịch:** Xin cắn nhẹ một cái.
+
+### **feel high（感觉咬合高）**：“补的地方感觉高吗？”
+**Pinyin:** Bǔ de dìfang gǎnjué gāo ma?
+**Dịch:** Chỗ trám có thấy cộm cao không?
+- **补的地方**: chỗ trám
+
+### **avoid chewing on that side（避免用那一侧咀嚼）**：“牙冠做好之前，别用那一侧嚼东西。”
+**Pinyin:** Yáguān zuò hǎo zhīqián, bié yòng nà yí cè jiáo dōngxi.
+**Dịch:** Trước khi làm xong mão, đừng nhai bên đó.
+- **避免** (bìmiǎn): tránh · **一侧** (yí cè): một bên · **咀嚼** (jǔjué): nhai
+
+### **until the numbness wears off（直到麻药消退）**：“麻药过去之前别吃东西。”
+**Pinyin:** Máyào guòqu zhīqián bié chī dōngxi.
+**Dịch:** Trước khi hết thuốc tê thì đừng ăn gì.
+- **消退** (xiāotuì): tan, hết · **过去** (guòqu): qua đi
+
+### **at regular intervals（按时、定时）**：“对乙酰氨基酚要按时吃。”
+**Pinyin:** Duì yǐxiān'ānjīfēn yào ànshí chī.
+**Dịch:** Paracetamol phải uống đúng giờ.
+- **按时** (ànshí): đúng giờ · **对乙酰氨基酚** (duì yǐxiān'ānjīfēn): paracetamol
+
+### **don't exceed the maximum dose（不要超过最大剂量）**：“不要超过说明书上的最大剂量。”
+**Pinyin:** Bú yào chāoguò shuōmíngshū shang de zuìdà jìliàng.
+**Dịch:** Đừng vượt quá liều tối đa ghi trên tờ hướng dẫn.
+- **超过** (chāoguò): vượt quá · **剂量** (jìliàng): liều · **说明书** (shuōmíngshū): tờ hướng dẫn
+
+### **call us straight away if…（如果……请马上打电话）**：“如果发现肿了，请马上给我们打电话。”
+**Pinyin:** Rúguǒ fāxiàn zhǒng le, qǐng mǎshàng gěi wǒmen dǎ diànhuà.
+**Dịch:** Nếu thấy sưng, xin gọi cho chúng tôi ngay.
+
+### **a bit tender for a few days（会酸疼几天）**：“接下来几天有点酸疼是正常的。”
+**Pinyin:** Jiēxiàlai jǐ tiān yǒudiǎn suānténg shì zhèngcháng de.
+**Dịch:** Mấy ngày tới hơi ê nhức là bình thường.
+
+### “您说得完全有道理。”
+**Pinyin:** Nín shuō de wánquán yǒu dàolǐ.
+**Dịch:** Anh nói hoàn toàn có lý.
+- **有道理** (yǒu dàolǐ): có lý
+
+### “很抱歉，这本不该发生。”
+**Pinyin:** Hěn bàoqiàn, zhè běn bù gāi fāshēng.
+**Dịch:** Rất xin lỗi, việc này lẽ ra không nên xảy ra.
+- **本不该** (běn bù gāi): vốn không nên
+
+### “这是我们的问题。”
+**Pinyin:** Zhè shì wǒmen de wèntí.
+**Dịch:** Đây là lỗi của chúng tôi.
+
+### “我去查一下，在……之前给您答复。”
+**Pinyin:** Wǒ qù chá yíxià, zài …… zhīqián gěi nín dáfù.
+**Dịch:** Tôi đi kiểm tra, trước… sẽ trả lời anh.
+- **答复** (dáfù): trả lời chính thức
+
+### “我不能保证……，但我可以保证……”
+**Pinyin:** Wǒ bù néng bǎozhèng ……, dàn wǒ kěyǐ bǎozhèng……
+**Dịch:** Tôi không thể đảm bảo…, nhưng tôi có thể đảm bảo…
