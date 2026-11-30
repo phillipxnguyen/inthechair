@@ -12053,3 +12053,190 @@
 ### “你想两边一起做，只恢复一次吗？”
 **Pinyin:** Nǐ xiǎng liǎng biān yìqǐ zuò, zhǐ huīfù yí cì ma?
 **Dịch:** Em có muốn làm cả hai bên cùng lúc, chỉ phải hồi phục một lần không?
+
+## Chương 4 · Gãy răng cửa · H. Cụm từ hay dùng
+
+### **come off your bike / fall off（从自行车上摔下来）**：“我刚从自行车上摔下来。”
+**Pinyin:** Wǒ gāng cóng zìxíngchē shang shuāi xialai.
+**Dịch:** Tôi vừa ngã xe đạp.
+- **刚** (gāng): vừa mới · **摔下来** (shuāi xialai): ngã xuống
+
+### **black out / lose consciousness（晕过去／失去意识）**：“你有没有晕过去，哪怕一秒钟？”
+**Pinyin:** Nǐ yǒu méiyǒu yūn guòqu, nǎpà yì miǎozhōng?
+**Dịch:** Em có bị ngất không, dù chỉ một giây?
+- **晕过去** (yūn guòqu): ngất đi · **哪怕** (nǎpà): dù chỉ
+
+### **feel sick / dizzy（恶心／头晕）**：“摔了以后有没有恶心或头晕？”
+**Pinyin:** Shuāi le yǐhòu yǒu méiyǒu ěxīn huò tóuyūn?
+**Dịch:** Sau khi ngã có buồn nôn hay chóng mặt không?
+
+### **the broken piece / the fragment（断下来的那块／断片）**：“断下来的那块牙还在吗？”
+**Pinyin:** Duàn xialai de nà kuài yá hái zài ma?
+**Dịch:** Mảnh răng gãy ra còn không?
+- **断** (duàn): gãy · **断片** (duànpiàn): mảnh gãy
+
+### **keep it moist / store it in milk（保持湿润／泡在牛奶里）**：“保持湿润，把它放进一点牛奶里。”
+**Pinyin:** Bǎochí shīrùn, bǎ tā fàng jìn yìdiǎn niúnǎi lǐ.
+**Dịch:** Giữ ẩm, cho nó vào một ít sữa.
+- **湿润** (shīrùn): ẩm · **泡** (pào): ngâm
+
+### **hold it by the crown（捏住牙冠）**：“捏住牙冠，不要碰牙根。”
+**Pinyin:** Niē zhù yáguān, bú yào pèng yágēn.
+**Dịch:** Cầm vào thân răng, đừng chạm chân răng.
+- **捏住** (niē zhù): cầm, véo giữ · **牙冠** (yáguān): thân răng
+
+### **push it back into the socket（把它按回牙槽）**：“可以的话，轻轻把它按回牙槽里。”
+**Pinyin:** Kěyǐ de huà, qīngqīng bǎ tā àn huí yácáo lǐ.
+**Dịch:** Nếu được, nhẹ nhàng ấn nó trở lại ổ răng.
+- **按回** (àn huí): ấn trở lại · **牙槽** (yácáo): ổ răng
+
+### **knock out a tooth（把牙磕掉）**：“他把门牙磕掉了。”
+**Pinyin:** Tā bǎ ményá kē diào le.
+**Dịch:** Cháu bị va rụng răng cửa.
+- **磕掉** (kē diào): va làm rụng
+
+### **chip / break a tooth（磕缺／折断牙齿）**：“我把门牙磕缺了。”
+**Pinyin:** Wǒ bǎ ményá kē quē le.
+**Dịch:** Tôi bị va mẻ răng cửa.
+- **磕缺** (kē quē): va mẻ · **折断** (zhéduàn): gãy
+
+### **a graze / a cut（擦伤／伤口）**：“你下巴有擦伤，嘴唇里面有个伤口。”
+**Pinyin:** Nǐ xiàba yǒu cāshāng, zuǐchún lǐmian yǒu ge shāngkǒu.
+**Dịch:** Cằm em bị trầy, bên trong môi có một vết rách.
+- **擦伤** (cāshāng): trầy xước · **伤口** (shāngkǒu): vết thương
+
+### **swollen lip（嘴唇肿）**：“你的上嘴唇肿得挺厉害。”
+**Pinyin:** Nǐ de shàng zuǐchún zhǒng de tǐng lìhai.
+**Dịch:** Môi trên của em sưng khá nặng.
+
+### **loose / wobbly（松动／晃）**：“旁边那颗感觉有点晃。”
+**Pinyin:** Pángbiān nà kē gǎnjué yǒudiǎn huàng.
+**Dịch:** Cái răng bên cạnh thấy hơi lắc.
+- **晃** (huàng): lắc lư
+
+### **pushed out of position（被撞移位）**：“它没有被撞移位。”
+**Pinyin:** Tā méiyǒu bèi zhuàng yíwèi.
+**Dịch:** Nó không bị va lệch khỏi vị trí.
+- **被撞** (bèi zhuàng): bị va · **移位** (yíwèi): lệch chỗ
+
+### **the nerve is exposed / showing（神经露出来了）**：“有一点点神经露出来了。”
+**Pinyin:** Yǒu yìdiǎndiǎn shénjīng lù chūlai le.
+**Dịch:** Có một chút tủy bị lộ ra.
+
+### **no sign of a root fracture（没有根折的迹象）**：“没有根折的迹象。”
+**Pinyin:** Méiyǒu gēnzhé de jìxiàng.
+**Dịch:** Không có dấu hiệu gãy chân răng.
+- **根折** (gēnzhé): gãy chân răng
+
+### **the tooth is stunned（牙齿被"震晕"了）**：“牙齿可能被震晕了，一段时间内反应会比较弱。”
+**Pinyin:** Yáchǐ kěnéng bèi zhèn yūn le, yí duàn shíjiān nèi fǎnyìng huì bǐjiào ruò.
+**Dịch:** Răng có thể bị "choáng", trong một thời gian phản ứng sẽ khá yếu.
+- **震晕** (zhèn yūn): bị chấn động đến choáng · **反应** (fǎnyìng): phản ứng · **弱** (ruò): yếu
+
+### **fits well / fits perfectly（吻合／完全吻合）**：“你那块完全对得上。”
+**Pinyin:** Nǐ nà kuài wánquán duì de shàng.
+**Dịch:** Mảnh của em khớp hoàn toàn.
+- **吻合** (wěnhé): khớp · **对得上** (duì de shàng): ráp khớp được
+
+### **rehydrate the fragment（给断片补水）**：“我们在泡着那块牙给它补水。”
+**Pinyin:** Wǒmen zài pào zhe nà kuài yá gěi tā bǔshuǐ.
+**Dịch:** Chúng tôi đang ngâm mảnh răng để bù nước cho nó.
+- **补水** (bǔshuǐ): bù nước
+
+### **keep the nerve alive（保住神经活力）**：“目的是保住神经。”
+**Pinyin:** Mùdì shì bǎo zhù shénjīng.
+**Dịch:** Mục đích là giữ được tủy.
+- **活力** (huólì): sức sống · **目的** (mùdì): mục đích
+
+### **seal the nerve（封闭神经）**：“我会用一种帮助愈合的材料把神经封起来。”
+**Pinyin:** Wǒ huì yòng yì zhǒng bāngzhù yùhé de cáiliào bǎ shénjīng fēng qǐlai.
+**Dịch:** Tôi sẽ dùng một loại vật liệu giúp lành để bịt tủy lại.
+- **封闭** (fēngbì): bịt kín · **封起来** (fēng qǐlai): bịt lại
+
+### **bond / stick the piece back on（把断片粘回去）**：“我可以把你那块粘回去。”
+**Pinyin:** Wǒ kěyǐ bǎ nǐ nà kuài zhān huiqu.
+**Dịch:** Tôi có thể dán mảnh của em trở lại.
+
+### **rebuild the corner（把缺角补起来）**：“如果对不上，我就把那个角补起来。”
+**Pinyin:** Rúguǒ duì bu shàng, wǒ jiù bǎ nàge jiǎo bǔ qǐlai.
+**Dịch:** Nếu không khớp, tôi sẽ đắp lại góc đó.
+- **缺角** (quē jiǎo): góc bị mẻ · **补起来** (bǔ qǐlai): đắp lại
+
+### **a flexible splint（弹性夹板）**：“一根细的弹性夹板可以固定松动的牙。”
+**Pinyin:** Yì gēn xì de tánxìng jiābǎn kěyǐ gùdìng sōngdòng de yá.
+**Dịch:** Một thanh nẹp mảnh đàn hồi có thể cố định răng lung lay.
+- **弹性** (tánxìng): đàn hồi · **夹板** (jiābǎn): nẹp
+
+### **let things settle（等情况稳定）**：“先等情况稳定下来，再考虑贴面。”
+**Pinyin:** Xiān děng qíngkuàng wěndìng xialai, zài kǎolǜ tiēmiàn.
+**Dịch:** Đợi tình hình ổn định trước, rồi mới tính veneer.
+
+### **soft diet / soft food only（软食／只吃软的）**：“两周内只吃软的。”
+**Pinyin:** Liǎng zhōu nèi zhǐ chī ruǎn de.
+**Dịch:** Trong hai tuần chỉ ăn đồ mềm.
+- **软食** (ruǎnshí): đồ ăn mềm
+
+### **don't bite into anything（不要用门牙咬东西）**：“不要用门牙咬任何东西。”
+**Pinyin:** Bú yào yòng ményá yǎo rènhé dōngxi.
+**Dịch:** Đừng dùng răng cửa cắn bất cứ thứ gì.
+
+### **a tetanus booster（破伤风加强针）**：“请找医生补打破伤风加强针。”
+**Pinyin:** Qǐng zhǎo yīshēng bǔ dǎ pòshāngfēng jiāqiángzhēn.
+**Dịch:** Hãy đến bác sĩ tiêm nhắc lại uốn ván.
+- **破伤风** (pòshāngfēng): uốn ván · **加强针** (jiāqiángzhēn): mũi nhắc lại
+
+### **turn darker / discolour（变暗／变色）**：“如果牙齿开始变暗，请给我们打电话。”
+**Pinyin:** Rúguǒ yáchǐ kāishǐ biàn àn, qǐng gěi wǒmen dǎ diànhuà.
+**Dịch:** Nếu răng bắt đầu sẫm màu, xin gọi cho chúng tôi.
+- **变暗** (biàn àn): sẫm đi
+
+### **keep an eye on it（密切观察）**：“我们会观察这两颗牙一年。”
+**Pinyin:** Wǒmen huì guānchá zhè liǎng kē yá yì nián.
+**Dịch:** Chúng tôi sẽ theo dõi hai răng này một năm.
+
+### “看起来比实际严重。”
+**Pinyin:** Kàn qǐlai bǐ shíjì yánzhòng.
+**Dịch:** Trông nặng hơn thực tế.
+- **实际** (shíjì): thực tế
+
+#### Nên nhớ
+- Câu trấn an đầu tiên khi bệnh nhân chấn thương hoảng sợ.
+
+### “你放心交给我们。”
+**Pinyin:** Nǐ fàngxīn jiāo gěi wǒmen.
+**Dịch:** Em cứ yên tâm giao cho chúng tôi.
+- **交给** (jiāo gěi): giao cho
+
+### “这不是虚荣，这是很重要的日子。”
+**Pinyin:** Zhè bú shì xūróng, zhè shì hěn zhòngyào de rìzi.
+**Dịch:** Đây không phải là sĩ diện, đây là một ngày rất quan trọng.
+- **虚荣** (xūróng): hư vinh, sĩ diện
+
+### “我们别把力气花在追究责任上。”
+**Pinyin:** Wǒmen bié bǎ lìqi huā zài zhuījiū zérèn shang.
+**Dịch:** Mình đừng tốn sức vào việc truy xem lỗi của ai.
+- **力气** (lìqi): sức lực · **追究责任** (zhuījiū zérèn): truy cứu trách nhiệm
+
+### “大多数人根本看不出来。”
+**Pinyin:** Dàduōshù rén gēnběn kàn bu chūlai.
+**Dịch:** Hầu hết mọi người hoàn toàn không nhận ra.
+- **根本** (gēnběn): hoàn toàn (nhấn phủ định) · **看不出来**: không nhìn ra
+
+### “外伤有时候会过一段时间才表现出来。”
+**Pinyin:** Wàishāng yǒu shíhou huì guò yí duàn shíjiān cái biǎoxiàn chūlai.
+**Dịch:** Chấn thương đôi khi phải một thời gian sau mới lộ ra.
+- **外伤** (wàishāng): chấn thương · **表现出来** (biǎoxiàn chūlai): biểu hiện ra
+
+### “我没法保证会往哪个方向发展。”
+**Pinyin:** Wǒ méi fǎ bǎozhèng huì wǎng nǎge fāngxiàng fāzhǎn.
+**Dịch:** Tôi không thể đảm bảo nó sẽ tiến triển theo hướng nào.
+- **发展** (fāzhǎn): phát triển
+
+### “大多数牙齿恢复得很好，但不是全部。”
+**Pinyin:** Dàduōshù yáchǐ huīfù de hěn hǎo, dàn bú shì quánbù.
+**Dịch:** Phần lớn răng hồi phục tốt, nhưng không phải tất cả.
+
+### “即使那样，我们还有办法。”
+**Pinyin:** Jíshǐ nàyàng, wǒmen hái yǒu bànfǎ.
+**Dịch:** Dù có như vậy, mình vẫn còn cách.
+- **即使** (jíshǐ): dù cho
