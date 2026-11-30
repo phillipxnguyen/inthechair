@@ -11040,3 +11040,304 @@
 **Pinyin:** Měitiān yòng wēn yánshuǐ shùkǒu liǎng cì.
 **Dịch:** Mỗi ngày súc miệng nước muối ấm hai lần.
 - **温盐水** (wēn yánshuǐ): nước muối ấm · **漱口** (shùkǒu): súc miệng
+
+## Chương Chỉnh nha · Key phrases G–L
+
+### **change to a thicker wire（换粗一点的弓丝）**：“今天给你换一根粗一点的弓丝。”
+**Pinyin:** Jīntiān gěi nǐ huàn yì gēn cū yìdiǎn de gōngsī.
+**Dịch:** Hôm nay thay cho em một sợi dây cung dày hơn.
+- **弓丝** (gōngsī): dây cung · **粗** (cū): dày, to · **根** (gēn): lượng từ cho vật dài
+
+### **halfway through（走了一半）**：“好消息是你已经走了一半了。”
+**Pinyin:** Hǎo xiāoxi shì nǐ yǐjīng zǒu le yíbàn le.
+**Dịch:** Tin vui là em đã đi được nửa chặng rồi.
+- **好消息** (hǎo xiāoxi): tin vui · **一半** (yíbàn): một nửa
+
+### **elastics / rubber bands（橡皮筋、牵引圈）**：“橡皮筋从上面的小钩挂到下面的小钩。”
+**Pinyin:** Xiàngpíjīn cóng shàngmian de xiǎo gōu guà dào xiàmian de xiǎo gōu.
+**Dịch:** Thun móc từ móc nhỏ phía trên xuống móc nhỏ phía dưới.
+- **橡皮筋** (xiàngpíjīn): dây thun · **牵引圈** (qiānyǐnquān): thun kéo · **钩** (gōu): móc · **从A挂到B**: móc từ A đến B
+
+### **fix the bite（纠正咬合）**：“托槽负责排齐牙齿，橡皮筋负责纠正咬合。”
+**Pinyin:** Tuōcáo fùzé páiqí yáchǐ, xiàngpíjīn fùzé jiūzhèng yǎohé.
+**Dịch:** Mắc cài lo xếp thẳng răng, thun lo chỉnh khớp cắn.
+- **负责** (fùzé): phụ trách · **排齐** (páiqí): xếp đều · **纠正** (jiūzhèng): sửa, chỉnh
+
+### **lose their stretch（失去弹性）**：“一天换三次，因为戴久了就没弹性了。”
+**Pinyin:** Yì tiān huàn sān cì, yīnwèi dài jiǔ le jiù méi tánxìng le.
+**Dịch:** Một ngày thay ba lần, vì đeo lâu là mất độ đàn hồi.
+- **弹性** (tánxìng): độ đàn hồi · **戴久了** (dài jiǔ le): đeo lâu rồi
+
+### **undo progress（抵消进展）**：“停一天可能会把几天的进展抵消掉。”
+**Pinyin:** Tíng yì tiān kěnéng huì bǎ jǐ tiān de jìnzhǎn dǐxiāo diào.
+**Dịch:** Ngừng một ngày có thể xóa mất tiến triển của mấy ngày.
+- **进展** (jìnzhǎn): tiến triển · **抵消** (dǐxiāo): triệt tiêu
+
+### **thanks for being honest（谢谢你说实话）**：“谢谢你说实话。是什么让你很难坚持？”
+**Pinyin:** Xièxie nǐ shuō shíhuà. Shì shénme ràng nǐ hěn nán jiānchí?
+**Dịch:** Cảm ơn em đã nói thật. Điều gì làm em khó duy trì?
+- **说实话** (shuō shíhuà): nói thật · **坚持** (jiānchí): kiên trì, duy trì
+
+### **a power chain（链状圈）**：“链状圈把牙齿拉到一起，关闭缝隙。”
+**Pinyin:** Liànzhuàngquān bǎ yáchǐ lā dào yìqǐ, guānbì fèngxì.
+**Dịch:** Thun chuỗi kéo các răng lại gần nhau, đóng khe hở.
+- **链状圈** (liànzhuàngquān): thun chuỗi · **拉到一起**: kéo lại với nhau · **关闭缝隙** (guānbì fèngxì): đóng khe
+
+### **close the gaps（关闭间隙）**：“接下来几次复诊，缝隙会慢慢关上。”
+**Pinyin:** Jiēxiàlai jǐ cì fùzhěn, fèngxì huì mànmàn guān shang.
+**Dịch:** Vài lần tái khám tới, khe hở sẽ dần khép lại.
+- **间隙** (jiànxì): khoảng hở · **关上** (guān shang): khép lại
+
+### **a routine progress X-ray（常规进度X光片）**：“这是常规检查，检查总比猜测好。”
+**Pinyin:** Zhè shì chángguī jiǎnchá, jiǎnchá zǒng bǐ cāicè hǎo.
+**Dịch:** Đây là kiểm tra thường quy, kiểm tra bao giờ cũng tốt hơn đoán.
+- **常规** (chángguī): thường quy · **进度** (jìndù): tiến độ · **总比……好**: bao giờ cũng hơn… · **猜测** (cāicè): đoán
+
+### **attachments（附件）**：“附件就像把手，让牙套能抓住牙齿。”
+**Pinyin:** Fùjiàn jiù xiàng bǎshou, ràng yátào néng zhuā zhù yáchǐ.
+**Dịch:** Attachment giống như tay nắm, giúp khay bám được vào răng.
+- **附件** (fùjiàn): nút bám (attachment) · **把手** (bǎshou): tay nắm · **抓住** (zhuā zhù): nắm chặt
+
+### **IPR / interproximal reduction（邻面去釉、片切）**：“在牙齿之间做出一点点空间，大概一张纸那么厚。”
+**Pinyin:** Zài yáchǐ zhījiān zuò chū yìdiǎndiǎn kōngjiān, dàgài yì zhāng zhǐ nàme hòu.
+**Dịch:** Tạo ra một chút khoảng trống giữa các răng, dày cỡ một tờ giấy.
+- **邻面去釉** (línmiàn qù yòu): mài kẽ (IPR) · **片切** (piànqiē): mài kẽ · **那么厚** (nàme hòu): dày cỡ
+
+### **ease them off（轻轻撬下来）**：“从后面开始，轻轻撬下来。”
+**Pinyin:** Cóng hòumian kāishǐ, qīngqīng qiào xialai.
+**Dịch:** Bắt đầu từ phía sau, nhẹ nhàng cạy ra.
+- **撬** (qiào): cạy · **从……开始**: bắt đầu từ…
+
+### **twenty-two hours a day（每天二十二小时）**：“每天要戴二十二个小时。”
+**Pinyin:** Měitiān yào dài èrshí'èr ge xiǎoshí.
+**Dịch:** Mỗi ngày phải đeo 22 tiếng.
+
+### **warp the plastic（使塑料变形）**：“热饮会让塑料变形。”
+**Pinyin:** Rèyǐn huì ràng sùliào biànxíng.
+**Dịch:** Đồ uống nóng làm nhựa biến dạng.
+- **热饮** (rèyǐn): đồ uống nóng · **塑料** (sùliào): nhựa · **变形** (biànxíng): biến dạng
+
+### **change trays（换牙套）**：“每十天换下一副。”
+**Pinyin:** Měi shí tiān huàn xià yí fù.
+**Dịch:** Cứ mười ngày đổi sang bộ tiếp theo.
+- **副** (fù): bộ, cặp (lượng từ cho khay) · **下一副**: bộ kế tiếp
+
+### **chewies（咬胶）**：“换新牙套以后咬一咬咬胶。”
+**Pinyin:** Huàn xīn yátào yǐhòu yǎo yi yǎo yǎojiāo.
+**Dịch:** Sau khi thay khay mới thì cắn thử que cắn.
+- **咬胶** (yǎojiāo): que cắn (chewie) · **咬一咬**: cắn cắn (V一V: làm thử, nhẹ)
+
+### **behind schedule（进度落后）**：“这颗牙进度落后了。”
+**Pinyin:** Zhè kē yá jìndù luòhòu le.
+**Dịch:** Răng này chậm tiến độ rồi.
+- **落后** (luòhòu): tụt lại
+
+### **it adds up（累积起来）**：“每天少戴一个小时，累积起来也不少。”
+**Pinyin:** Měitiān shǎo dài yí ge xiǎoshí, lěijī qǐlai yě bù shǎo.
+**Dịch:** Mỗi ngày đeo thiếu một tiếng, cộng dồn lại cũng không ít.
+- **少戴** (shǎo dài): đeo ít đi · **累积起来** (lěijī qǐlai): cộng dồn lại
+
+### **a refinement（精调）**：“大多数隐形矫正到最后都需要精调。”
+**Pinyin:** Dàduōshù yǐnxíng jiǎozhèng dào zuìhòu dōu xūyào jīngtiáo.
+**Dịch:** Phần lớn ca niềng trong suốt đến cuối đều cần tinh chỉnh.
+- **精调** (jīngtiáo): tinh chỉnh (refinement) · **到最后** (dào zuìhòu): đến cuối cùng
+
+### **a growth seam（生长缝）**：“上颌中间有一条生长缝，我们可以轻轻撑开。”
+**Pinyin:** Shànghé zhōngjiān yǒu yì tiáo shēngzhǎngfèng, wǒmen kěyǐ qīngqīng chēng kāi.
+**Dịch:** Giữa hàm trên có một đường khớp tăng trưởng, chúng tôi có thể nong nhẹ ra.
+- **上颌** (shànghé): hàm trên · **生长缝** (shēngzhǎngfèng): đường khớp (đang tăng trưởng) · **撑开** (chēng kāi): nong ra
+
+### **a jaw shift（下颌偏斜）**：“她的下巴会往一边偏，来让牙齿咬在一起。”
+**Pinyin:** Tā de xiàba huì wǎng yì biān piān, lái ràng yáchǐ yǎo zài yìqǐ.
+**Dịch:** Hàm cháu lệch sang một bên để răng cắn khớp được.
+- **偏斜** (piānxié): lệch · **往一边偏**: lệch sang một bên · **来 + V**: để…
+
+### **phase one / phase two（第一阶段／第二阶段）**：“这一阶段解决反咬合，以后可能还需要第二阶段。”
+**Pinyin:** Zhè yì jiēduàn jiějué fǎnyǎohé, yǐhòu kěnéng hái xūyào dì-èr jiēduàn.
+**Dịch:** Giai đoạn này giải quyết cắn chéo, sau này có thể cần thêm giai đoạn hai.
+- **阶段** (jiēduàn): giai đoạn · **解决** (jiějué): giải quyết
+
+### **an expander（扩弓器）**：“扩弓器固定在上牙上，把上颌扩宽。”
+**Pinyin:** Kuògōngqì gùdìng zài shàng yá shang, bǎ shànghé kuò kuān.
+**Dịch:** Khí cụ nong hàm gắn cố định trên răng trên, nong rộng hàm trên.
+- **扩弓器** (kuògōngqì): khí cụ nong hàm · **扩宽** (kuò kuān): mở rộng
+
+### **turn the key（拧扩弓器）**：“一天拧一次，不要拧两次补回来。”
+**Pinyin:** Yì tiān nǐng yí cì, bú yào nǐng liǎng cì bǔ huilai.
+**Dịch:** Một ngày vặn một lần, đừng vặn hai lần để bù.
+- **拧** (nǐng): vặn · **补回来** (bǔ huilai): bù lại
+
+### **a good sign（好现象）**：“门牙之间出现缝隙是好现象。”
+**Pinyin:** Ményá zhījiān chūxiàn fèngxì shì hǎo xiànxiàng.
+**Dịch:** Giữa hai răng cửa xuất hiện khe là hiện tượng tốt.
+- **现象** (xiànxiàng): hiện tượng
+
+### **an open bite（开咬合）**：“他的门牙咬不到一起，这叫开咬合。”
+**Pinyin:** Tā de ményá yǎo bu dào yìqǐ, zhè jiào kāiyǎohé.
+**Dịch:** Răng cửa của cháu cắn không chạm nhau, đó gọi là cắn hở.
+- **开咬合** (kāiyǎohé): cắn hở · **咬不到一起**: cắn không chạm nhau
+
+### **a habit appliance / reward chart（破除习惯的装置／奖励表）**：“有的小朋友喜欢用奖励表。”
+**Pinyin:** Yǒu de xiǎopéngyou xǐhuan yòng jiǎnglìbiǎo.
+**Dịch:** Có bạn nhỏ thích dùng bảng khen thưởng.
+- **破除习惯** (pòchú xíguàn): bỏ thói quen · **装置** (zhuāngzhì): khí cụ · **奖励表** (jiǎnglìbiǎo): bảng thưởng
+
+### **a wear indicator（佩戴指示点）**：“蓝色小点戴得越多褪色越多，我们能看出有没有在戴。”
+**Pinyin:** Lánsè xiǎo diǎn dài de yuè duō tuìsè yuè duō, wǒmen néng kàn chū yǒu méiyǒu zài dài.
+**Dịch:** Chấm xanh nhỏ càng đeo nhiều càng phai, chúng tôi nhìn ra được có đang đeo hay không.
+- **佩戴** (pèidài): đeo · **指示点** (zhǐshìdiǎn): chấm chỉ thị · **越……越……**: càng… càng… · **褪色** (tuìsè): phai màu
+
+### **meet halfway（各让一步）**：“先戴隐形牙套，如果戴得不够就换成托槽。”
+**Pinyin:** Xiān dài yǐnxíng yátào, rúguǒ dài de bú gòu jiù huàn chéng tuōcáo.
+**Dịch:** Đeo khay trong suốt trước, nếu đeo không đủ thì đổi sang mắc cài.
+- **各让一步** (gè ràng yí bù): mỗi bên nhường một bước · **换成** (huàn chéng): đổi thành
+
+### **stick into / poke（扎到）**：“弓丝扎到我脸颊了。”
+**Pinyin:** Gōngsī zhā dào wǒ liǎnjiá le.
+**Dịch:** Dây cung đâm vào má tôi rồi.
+- **扎** (zhā): đâm, chọc · **脸颊** (liǎnjiá): má
+
+### **push it flat（压平）**：“用勺子背面把它压平。”
+**Pinyin:** Yòng sháozi bèimiàn bǎ tā yā píng.
+**Dịch:** Dùng mặt sau cái thìa ấn nó phẳng xuống.
+- **勺子** (sháozi): thìa · **背面** (bèimiàn): mặt sau · **压平** (yā píng): ấn phẳng
+
+### **trim the wire（剪弓丝）**：“金医生可以把弓丝剪短，几分钟就好。”
+**Pinyin:** Jīn yīshēng kěyǐ bǎ gōngsī jiǎn duǎn, jǐ fēnzhōng jiù hǎo.
+**Dịch:** Bác sĩ Kim có thể cắt ngắn dây cung, vài phút là xong.
+- **剪短** (jiǎn duǎn): cắt ngắn
+
+### **a loose / spinning bracket（松脱／转动的托槽）**：“托槽松了，在弓丝上转。”
+**Pinyin:** Tuōcáo sōng le, zài gōngsī shang zhuàn.
+**Dịch:** Mắc cài bị lỏng, xoay trên dây cung.
+- **松脱** (sōngtuō): lỏng tuột · **转动** (zhuàndòng): xoay
+
+### **it's not urgent（不着急）**：“如果不扎嘴也不疼，就不着急。”
+**Pinyin:** Rúguǒ bù zhā zuǐ yě bù téng, jiù bù zháojí.
+**Dịch:** Nếu không đâm vào miệng và không đau thì không gấp.
+- **不着急** (bù zháojí): không gấp
+
+### **a repair appointment（修理预约）**：“我给他约一个修理的时间。”
+**Pinyin:** Wǒ gěi tā yuē yí ge xiūlǐ de shíjiān.
+**Dịch:** Tôi hẹn cho cháu một buổi sửa.
+- **修理** (xiūlǐ): sửa · **约** (yuē): hẹn
+
+### **go back a tray / move on a tray（退回上一副／换下一副）**：“如果下一副戴不进去，就退回上一副并给我们打电话。”
+**Pinyin:** Rúguǒ xià yí fù dài bu jìnqu, jiù tuì huí shàng yí fù bìng gěi wǒmen dǎ diànhuà.
+**Dịch:** Nếu bộ tiếp theo đeo không vào, thì quay lại bộ trước và gọi cho chúng tôi.
+- **戴不进去** (dài bu jìnqu): đeo không vào · **退回** (tuì huí): lùi về · **并** (bìng): đồng thời
+
+### **clip the wire（剪断弓丝）**：“尽量贴着托槽把松掉的那头剪掉。”
+**Pinyin:** Jǐnliàng tiē zhe tuōcáo bǎ sōng diào de nà tóu jiǎn diào.
+**Dịch:** Cố gắng cắt sát mắc cài phần đầu dây bị lỏng.
+- **尽量** (jǐnliàng): cố hết mức · **贴着** (tiē zhe): sát vào · **那头** (nà tóu): đầu đó · **剪掉** (jiǎn diào): cắt bỏ
+
+### **lose consciousness（失去意识）**：“他有没有失去意识或者呕吐？”
+**Pinyin:** Tā yǒu méiyǒu shīqù yìshí huòzhě ǒutù?
+**Dịch:** Cháu có bị mất ý thức hay nôn không?
+- **失去意识** (shīqù yìshí): mất ý thức · **呕吐** (ǒutù): nôn
+
+### **go to the emergency department（去急诊）**：“如果他变得嗜睡或意识混乱，就去急诊。”
+**Pinyin:** Rúguǒ tā biàn de shìshuì huò yìshí hùnluàn, jiù qù jízhěn.
+**Dịch:** Nếu cháu trở nên lơ mơ buồn ngủ hoặc lú lẫn, thì đi cấp cứu.
+- **嗜睡** (shìshuì): li bì, buồn ngủ bất thường · **意识混乱** (yìshí hùnluàn): lú lẫn
+
+### **take the braces off / debond（拆托槽）**：“今天给你拆托槽。”
+**Pinyin:** Jīntiān gěi nǐ chāi tuōcáo.
+**Dịch:** Hôm nay tháo mắc cài cho em.
+- **拆** (chāi): tháo
+
+### **pop off（弹下来）**：“我夹一下托槽，它就会弹下来。”
+**Pinyin:** Wǒ jiā yíxià tuōcáo, tā jiù huì tán xialai.
+**Dịch:** Tôi kẹp mắc cài một cái là nó bật ra.
+- **夹** (jiā): kẹp · **弹下来** (tán xialai): bật ra
+
+### **polish away the glue（磨掉残胶）**：“我把残留的胶磨掉。”
+**Pinyin:** Wǒ bǎ cánliú de jiāo mó diào.
+**Dịch:** Tôi mài bỏ phần keo còn sót.
+- **残留** (cánliú): còn sót · **磨掉** (mó diào): mài đi
+
+### **a bonded (fixed) retainer（粘接式固定保持器）**：“这根细钢丝粘在门牙后面。”
+**Pinyin:** Zhè gēn xì gāngsī zhān zài ményá hòumian.
+**Dịch:** Sợi dây thép mảnh này dán ở mặt sau răng cửa.
+- **粘接式** (zhānjiēshì): loại dán · **钢丝** (gāngsī): dây thép
+
+### **a removable retainer（活动保持器）**：“这个透明保持器戴在上牙上。”
+**Pinyin:** Zhège tòumíng bǎochíqì dài zài shàng yá shang.
+**Dịch:** Hàm duy trì trong suốt này đeo ở răng trên.
+- **活动** (huódòng): tháo lắp được
+
+### **full-time, then nights（先全天，再夜间）**：“前三个月全天戴，之后每晚戴，一辈子。”
+**Pinyin:** Qián sān ge yuè quántiān dài, zhīhòu měi wǎn dài, yíbèizi.
+**Dịch:** Ba tháng đầu đeo cả ngày, sau đó đeo mỗi tối, suốt đời.
+- **全天** (quántiān): cả ngày · **夜间** (yèjiān): ban đêm
+
+### **feel tight（觉得紧）**：“如果觉得紧，说明牙齿开始移动了。”
+**Pinyin:** Rúguǒ juéde jǐn, shuōmíng yáchǐ kāishǐ yídòng le.
+**Dịch:** Nếu thấy chật, nghĩa là răng đã bắt đầu dịch chuyển.
+- **移动** (yídòng): dịch chuyển
+
+### **keep the result（保住效果）**：“保持器才是保住效果的关键。”
+**Pinyin:** Bǎochíqì cái shì bǎo zhù xiàoguǒ de guānjiàn.
+**Dịch:** Hàm duy trì mới là chìa khóa giữ kết quả.
+- **保住** (bǎo zhù): giữ được · **才是……**: mới chính là…
+
+### **in one piece（完整的一整个）**：“还是完整的一整个吗？”
+**Pinyin:** Háishi wánzhěng de yì zhěng ge ma?
+**Dịch:** Có còn nguyên một khối không?
+- **完整** (wánzhěng): nguyên vẹn
+
+### **the sooner the better（越快越好）**：“尽快来，牙齿几天之内就可能移动。”
+**Pinyin:** Jǐnkuài lái, yáchǐ jǐ tiān zhī nèi jiù kěnéng yídòng.
+**Dịch:** Đến càng sớm càng tốt, răng có thể dịch chuyển chỉ trong vài ngày.
+- **越快越好** (yuè kuài yuè hǎo): càng nhanh càng tốt · **之内** (zhī nèi): trong vòng
+
+### **a biological speed（生理速度）**：“牙齿移动有它的生理速度，用力太大会伤到牙根。”
+**Pinyin:** Yáchǐ yídòng yǒu tā de shēnglǐ sùdù, yònglì tài dà huì shāng dào yágēn.
+**Dịch:** Răng di chuyển có tốc độ sinh lý của nó, dùng lực quá mạnh sẽ hại chân răng.
+- **生理速度** (shēnglǐ sùdù): tốc độ sinh lý · **用力** (yònglì): dùng lực · **伤到** (shāng dào): làm tổn thương
+
+### **a shorter plan / a compromise（短疗程／折中方案）**：“大约六个月的短疗程是现实的，但咬合不会完全纠正。”
+**Pinyin:** Dàyuē liù ge yuè de duǎn liáochéng shì xiànshí de, dàn yǎohé bú huì wánquán jiūzhèng.
+**Dịch:** Liệu trình ngắn khoảng sáu tháng là thực tế, nhưng khớp cắn sẽ không được chỉnh hoàn toàn.
+- **疗程** (liáochéng): liệu trình · **折中** (zhézhōng): dung hòa · **现实** (xiànshí): thực tế
+
+### **I understand your frustration（我理解您的不满）**：“您说得对，我理解您的不满。”
+**Pinyin:** Nín shuō de duì, wǒ lǐjiě nín de bùmǎn.
+**Dịch:** Anh/chị nói đúng, tôi hiểu sự không hài lòng của anh/chị.
+- **不满** (bùmǎn): bất mãn · **说得对**: nói đúng
+
+### **harder to move than expected（比预计更难移动）**：“您的咬合比我预计的更难移动。”
+**Pinyin:** Nín de yǎohé bǐ wǒ yùjì de gèng nán yídòng.
+**Dịch:** Khớp cắn của anh/chị khó di chuyển hơn tôi dự tính.
+- **预计** (yùjì): dự tính
+
+### **accept the bite as it is（接受现在的咬合）**：“我们可以谈谈是不是接受现在的咬合。”
+**Pinyin:** Wǒmen kěyǐ tántan shì bu shì jiēshòu xiànzài de yǎohé.
+**Dịch:** Mình có thể bàn xem có chấp nhận khớp cắn hiện tại không.
+- **接受** (jiēshòu): chấp nhận · **谈谈** (tántan): bàn một chút
+
+### **can and can't do（能做到和做不到的）**：“我实话说说牙套能做到什么、做不到什么。”
+**Pinyin:** Wǒ shíhuà shuōshuo yátào néng zuò dào shénme, zuò bu dào shénme.
+**Dịch:** Tôi nói thật xem niềng răng làm được gì, không làm được gì.
+- **做到** (zuò dào): làm được · **做不到**: không làm được · **实话** (shíhuà): lời thật
+
+### **promise less and give more（少承诺，多给予）**：“我宁愿少承诺一点，多给您一些。”
+**Pinyin:** Wǒ nìngyuàn shǎo chéngnuò yìdiǎn, duō gěi nín yìxiē.
+**Dịch:** Tôi thà hứa ít đi một chút mà làm được cho anh/chị nhiều hơn.
+- **宁愿** (nìngyuàn): thà · **承诺** (chéngnuò): hứa · **给予** (jǐyǔ): trao cho
+
+### **an unexpected bill（意料之外的账单）**：“谁都不喜欢意料之外的账单。”
+**Pinyin:** Shéi dōu bù xǐhuan yìliào zhī wài de zhàngdān.
+**Dịch:** Không ai thích hóa đơn ngoài dự kiến.
+- **意料之外** (yìliào zhī wài): ngoài dự liệu · **账单** (zhàngdān): hóa đơn · **谁都不……**: không ai…
+
+### **listed in the agreement（协议里写明）**：“这在您的矫正协议里有写。”
+**Pinyin:** Zhè zài nín de jiǎozhèng xiéyì lǐ yǒu xiě.
+**Dịch:** Điều này có ghi trong thỏa thuận điều trị của anh/chị.
+- **协议** (xiéyì): thỏa thuận · **写明** (xiěmíng): ghi rõ
+
+### **split the payment（分期付款）**：“我可以帮您把费用分两个月付。”
+**Pinyin:** Wǒ kěyǐ bāng nín bǎ fèiyòng fēn liǎng ge yuè fù.
+**Dịch:** Tôi có thể giúp anh/chị chia khoản phí ra trả trong hai tháng.
+- **分期付款** (fēnqī fùkuǎn): trả góp · **分……付**: chia ra… để trả
