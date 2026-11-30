@@ -5454,3 +5454,351 @@
 ### 뿌리는 괜찮다. 왼쪽 이는 부러졌고 신경이 조금 보인다. 오른쪽 이는 부딪혀서 흔들린다. 그리고 제 조각을 다시 붙일 수도 있다.
 **Dịch:** Chân răng ổn. Răng trái gãy và hơi lộ tủy. Răng phải bị va nên lung lay. Và có thể dán lại mảnh răng của tôi.
 - **-다**: đuôi trần thuật dạng liệt kê
+
+## Chương 4 · Gãy răng cửa · Giai đoạn 8–15
+
+### 치과 용어로는 왼쪽 이가 '복잡 치관 파절'이에요. '복잡'은 신경이 드러났다는 뜻일 뿐이에요. 오른쪽 이는 '아탈구'인데, 충격으로 흔들리긴 하지만 자리에서 벗어나진 않았다는 뜻이에요.
+**Dịch:** Theo thuật ngữ nha khoa, răng trái là "gãy thân răng phức tạp". "Phức tạp" chỉ có nghĩa là tủy bị lộ. Răng phải là "bán trật khớp", nghĩa là lung lay vì va chạm nhưng không bị lệch khỏi chỗ.
+- **복잡 치관 파절** (複雜齒冠破折, phức tạp xỉ quan phá chiết) · **아탈구** (亞脫臼, á thoát cữu): bán trật khớp · **-ㄹ 뿐이에요**: chỉ là…
+
+### 심각하게 들려요. '복잡'이라니.
+**Dịch:** Nghe nghiêm trọng quá. "Phức tạp" cơ à.
+- **-이라니**: (ngạc nhiên) lại là…
+
+### 들리는 것보다 괜찮아요. 노출 부위가 작고, 두 시간밖에 안 됐고, 이가 다 자란 상태예요. 다 신경을 살리는 데 유리한 조건이에요.
+**Dịch:** Ổn hơn nghe vậy. Chỗ lộ nhỏ, mới hai tiếng, và răng đã phát triển hoàn chỉnh. Đều là điều kiện thuận lợi để giữ tủy.
+- **노출** (露出, lộ xuất) · **유리하다** (有利): thuận lợi
+
+### 뿌리에 금이 갔는데 안 보이는 걸 수도 있어요?
+**Dịch:** Có thể chân răng bị nứt mà không thấy không?
+- **금이 가다**: bị nứt
+
+### 좋은 질문이에요. 그래서 여러 각도로 X선을 찍었고, 어디에서도 뿌리 파절은 안 보여요. 오른쪽 이가 밀려났는지도 확인했는데 아니었어요. 다만 외상은 나중에 드러나기도 해서 모든 게 그대로 완벽할 거라고 약속드릴 수는 없어요. 그래서 앞으로 1년 동안 이 이들을 여러 번 확인할 거예요.
+**Dịch:** Câu hỏi hay. Vì vậy tôi chụp nhiều góc, và chỗ nào cũng không thấy gãy chân răng. Tôi cũng kiểm tra răng phải có bị xô lệch không, và không có. Có điều chấn thương đôi khi lộ ra sau này, nên tôi không hứa mọi thứ sẽ hoàn hảo mãi được. Vì vậy trong một năm tới tôi sẽ kiểm tra mấy răng này nhiều lần.
+- **외상** (外傷, ngoại thương): chấn thương
+
+#### Nên nhớ
+- **모든 게 그대로 완벽할 거라고 약속드릴 수는 없어요.**
+
+### 머리는요? 걱정해야 해요?
+**Dịch:** Còn đầu? Tôi có phải lo không?
+
+### 대답해 주신 내용이 안심되고, 헬멧도 쓰셨어요. 다만 하루 이틀 안에 두통, 구토, 이상하게 졸리거나 정신이 혼란스러우면 바로 응급실로 가세요.
+**Dịch:** Câu trả lời của chị làm tôi yên tâm, chị cũng đội mũ bảo hiểm. Có điều trong một hai ngày tới nếu đau đầu, nôn, buồn ngủ bất thường hay lú lẫn thì đi cấp cứu ngay.
+- **구토** (嘔吐, ẩu thổ): nôn · **혼란스럽다** (混亂): lú lẫn
+
+### 왼쪽 이는 신경이 가장 급해요. 부분 치수 절단술을 하고 싶어요. 마취하고, 드러난 신경의 위쪽 2mm만 제거한 다음, 회복을 돕는 특수 재료로 밀봉하는 거예요. 나머지 신경을 살리는 게 목표예요.
+**Dịch:** Răng trái thì tủy là gấp nhất. Tôi muốn làm lấy tủy buồng một phần: gây tê, chỉ lấy 2 mm phía trên của tủy bị lộ, rồi bịt kín bằng vật liệu đặc biệt giúp hồi phục. Mục tiêu là giữ phần tủy còn lại.
+- **부분 치수 절단술** (部分齒髓切斷術): lấy tủy một phần (partial pulpotomy) · **밀봉** (密封, mật phong): bịt kín
+
+### 신경 치료랑은 다른 거예요?
+**Dịch:** Khác với điều trị tủy à?
+
+### 네. 신경 치료는 신경을 전부 제거해요. 에밀리 님처럼 작고 막 생긴 노출은 신경을 살릴 가능성이 꽤 높고, 이도 더 튼튼하게 유지돼요. 신경이 살아남지 못하면 나중에 신경 치료를 해도 돼요.
+**Dịch:** Vâng. Điều trị tủy lấy toàn bộ tủy. Lộ tủy nhỏ và mới như của chị thì khả năng giữ được tủy khá cao, răng cũng giữ được chắc hơn. Nếu tủy không sống được thì sau này điều trị tủy cũng được.
+- **튼튼하다**: chắc khỏe · **살아남다**: sống sót
+
+### 그다음에 조각을 붙이는 거고요?
+**Dịch:** Rồi sau đó dán mảnh răng?
+
+### 밀봉한 뒤에도 잘 맞으면 그 조각을 다시 붙여요. 안 맞으면 치아 색 재료로 모서리를 다시 만들어서 모양을 잡고 광택을 내 맞춰 드릴게요.
+**Dịch:** Bịt xong mà vẫn khớp thì dán lại mảnh đó. Không khớp thì tôi đắp lại góc răng bằng vật liệu màu răng, tạo hình và đánh bóng cho hợp.
+- **광택** (光澤, quang trạch): độ bóng
+
+### 어느 쪽이 더 예뻐요?
+**Dịch:** Cách nào đẹp hơn?
+
+### 보통은 본인 조각이에요. 다만 붙인 자리에 아주 희미한 선이 보일 수 있고, 수분이 완전히 차기 전 며칠은 조각이 조금 더 하얘 보일 수 있어요. 레진으로 만들어도 색을 아주 비슷하게 맞출 수 있어요. 어느 쪽이든 오늘 앞니가 완전한 모양이 될 거예요.
+**Dịch:** Thường là mảnh của chính chị. Có điều chỗ dán có thể thấy một đường rất mờ, và vài ngày trước khi ngấm đủ nước, mảnh có thể trông trắng hơn chút. Làm bằng nhựa composite cũng có thể so màu rất giống. Cách nào thì hôm nay răng cửa cũng sẽ có hình dạng hoàn chỉnh.
+- **희미하다** (稀微): mờ nhạt · **레진**: nhựa composite
+
+### 오늘이요? 결혼식 전에요?
+**Dịch:** Hôm nay ạ? Trước đám cưới?
+
+### 네, 오늘이요. 그리고 오른쪽 이는요?
+**Dịch:** Vâng, hôm nay. Còn răng phải thì sao?
+
+### 네, 그건 어떡해요?
+**Dịch:** Vâng, cái đó thì sao ạ?
+
+### 살짝 흔들리는 정도예요. 이런 경우 대부분 2주쯤 지나면 저절로 단단해져요. 부드러운 음식을 드시고 앞니로 뭘 베어 물지 마세요. 많이 불편하시면 이 뒤쪽에 얇고 유연한 와이어를 2주 동안 붙여서 받쳐 드릴 수 있어요. 아무도 못 봐요.
+**Dịch:** Chỉ hơi lung lay. Trường hợp này phần lớn khoảng 2 tuần là tự chắc lại. Ăn đồ mềm và đừng cắn gì bằng răng cửa. Nếu khó chịu nhiều, tôi có thể gắn dây mảnh, dẻo phía sau răng trong 2 tuần để đỡ. Không ai thấy đâu.
+- **저절로**: tự nhiên, tự nó · **베어 물다**: cắn đứt · **받치다**: đỡ
+
+### 그냥 라미네이트나 크라운을 해서 결혼식 때 완벽하게 할 수는 없어요?
+**Dịch:** Không thể làm mặt dán sứ hay mão răng luôn cho hoàn hảo lúc đám cưới sao?
+- **라미네이트**: mặt dán sứ (veneer)
+
+### 그 마음 이해해요. 그래도 지금은 안 할 거예요. 이가 막 다쳤고, 잇몸에 멍이 들었고, 앞으로 몇 달 안에 신경에 문제가 생기면 영구적인 걸 하기 전에 알고 싶거든요. 상황이 안정되면, 아마 6개월에서 1년 뒤쯤, 수리한 게 마음에 안 드시면 라미네이트는 좋은 선택이에요.
+**Dịch:** Tôi hiểu. Nhưng bây giờ tôi sẽ không làm. Răng vừa bị thương, nướu bị bầm, và nếu vài tháng tới tủy có vấn đề thì tôi muốn biết trước khi làm thứ vĩnh viễn. Khi ổn định, có lẽ sau 6 tháng đến 1 năm, nếu chị không hài lòng chỗ sửa thì mặt dán sứ là lựa chọn tốt.
+- **안정** (安定, an định) · **수리** (修理, tu lý): sửa
+
+#### Nên nhớ
+- **영구적인 걸 하기 전에 알고 싶거든요.**
+
+### 뭐가 잘못될 수 있어요?
+**Dịch:** Có thể có gì không ổn?
+
+### 가장 큰 위험은 두 이 중 어느 쪽 신경이 충격을 이겨 내지 못하는 거예요. 몇 주나 몇 달 뒤에 생길 수도 있어요. 통증, 부기, 아니면 이가 서서히 어두워지는 게 신호예요. 그러면 신경 치료가 필요해요.
+**Dịch:** Rủi ro lớn nhất là tủy của một trong hai răng không vượt qua được va chạm. Có thể xảy ra sau vài tuần hay vài tháng. Dấu hiệu là đau, sưng, hoặc răng sẫm dần. Khi đó cần điều trị tủy.
+- **이겨 내다**: vượt qua · **서서히** (徐徐): từ từ
+
+### 어두워진다고요? 회색처럼요?
+**Dịch:** Sẫm màu á? Như màu xám?
+
+### 그럴 수 있어요. 그래서 변색되지 않는 밀봉 재료를 쓰는 것도 있어요. 이렇게 막 다친 경우엔 대부분 잘 회복되지만, 어느 쪽으로 갈지 약속드릴 수는 없어요. 그래서 추적 검사를 하는 거예요.
+**Dịch:** Có thể. Đó cũng là lý do tôi dùng vật liệu bịt không làm đổi màu. Mới bị thương thế này đa số hồi phục tốt, nhưng tôi không hứa được sẽ theo hướng nào. Vì vậy mới cần tái khám theo dõi.
+- **변색** (變色, biến sắc) · **추적 검사** (追跡檢査): kiểm tra theo dõi
+
+### 또요?
+**Dịch:** Còn gì nữa?
+
+### 붙인 조각은 그 이로 딱딱한 걸 깨물면 다시 떨어질 수 있어요. 그러면 조각을 잘 보관하셨다가 다시 붙이면 돼요. 몇 년 지나면 붙인 경계에 살짝 착색이 생길 수도 있고요. 오른쪽 이도 신경이 죽을 수 있고, 드물게는 나중에 뿌리에 영향이 갈 수도 있어요. X선으로 지켜볼게요.
+**Dịch:** Mảnh dán có thể rơi lại nếu cắn đồ cứng bằng răng đó. Khi ấy giữ mảnh cẩn thận rồi dán lại. Vài năm sau đường dán có thể hơi nhiễm màu. Răng phải cũng có thể chết tủy, hiếm khi sau này ảnh hưởng chân răng. Tôi sẽ theo dõi bằng X-quang.
+- **깨물다**: cắn · **보관** (保管, bảo quản) · **착색** (着色, trước sắc): nhiễm màu
+
+### 비용은요? 죄송한데 여쭤봐야 해요. 결혼식에 돈이 많이 들어서요.
+**Dịch:** Chi phí thì sao? Xin lỗi nhưng tôi phải hỏi. Đám cưới tốn nhiều tiền quá.
+
+### 당연하죠. 오늘 평가와 X선이 180달러 정도, 부분 치수 절단술이 320달러 정도, 조각 붙이는 게 260달러 정도예요. 대신 레진으로 만들어야 하면 280달러 정도고요. 고정 장치가 필요하면 150달러예요. 추적 검사는 회당 90달러 정도고요. 보험에서 사고를 어떻게 보장하는지 아이샤가 확인해 드릴 거예요. 사고는 더 많이 보장해 주는 보험이 많아요.
+**Dịch:** Đương nhiên. Khám đánh giá và X-quang hôm nay khoảng 180 đô, lấy tủy một phần khoảng 320 đô, dán mảnh khoảng 260 đô. Nếu phải đắp composite thay thì khoảng 280 đô. Cần nẹp cố định thì 150 đô. Tái khám mỗi lần khoảng 90 đô. Aisha sẽ kiểm tra bảo hiểm chi trả tai nạn thế nào. Nhiều bảo hiểm trả nhiều hơn cho tai nạn.
+- **평가** (評價, bình giá): đánh giá · **고정 장치** (固定裝置): nẹp · **회당** (回當): mỗi lần
+
+### '아무것도 안 하는' 선택은요?
+**Dịch:** Còn lựa chọn "không làm gì"?
+
+### 신경이 드러난 채로 두면 며칠 안에 감염될 가능성이 아주 높고, 결혼식 전에 신경 치료나 농양까지 갈 수도 있어요. 정말 권하지 않아요.
+**Dịch:** Để tủy lộ như vậy thì khả năng nhiễm trùng trong vài ngày rất cao, và trước đám cưới có thể đến mức phải điều trị tủy hay bị áp xe. Tôi thật sự không khuyên.
+- **농양** (膿瘍, nùng dương): áp xe
+
+### 네. 신경 살리고 제 조각 붙여 주세요. 부탁드려요.
+**Dịch:** Vâng. Bác sĩ giữ tủy và dán mảnh răng của tôi nhé. Nhờ bác sĩ.
+
+### 서명하시기 전에, 무엇을 하는지와 위험이 뭔지 본인 말로 말씀해 주시겠어요?
+**Dịch:** Trước khi ký, chị nói bằng lời của mình là sẽ làm gì và rủi ro là gì được không?
+
+### 마취하고, 신경 위쪽을 조금 떼어 내고, 밀봉하고, 제 조각을 다시 붙여요. 안 맞으면 대신 만들어 주시고요. 두 이 다 나중에 신경이 죽을 수 있고, 그러면 신경 치료가 필요해요. 딱딱한 걸 깨물면 조각이 떨어질 수 있어요.
+**Dịch:** Gây tê, lấy bớt chút tủy phía trên, bịt kín, rồi dán lại mảnh răng của tôi. Không khớp thì làm cái thay thế. Cả hai răng sau này có thể chết tủy, khi đó cần điều trị tủy. Cắn đồ cứng thì mảnh có thể rơi.
+- **떼어 내다**: tách ra
+
+### 완벽해요. 오른쪽 이는요?
+**Dịch:** Hoàn hảo. Còn răng phải?
+
+### 부드러운 음식, 정말 아플 때만 와이어.
+**Dịch:** Đồ mềm, chỉ gắn dây khi thật sự đau.
+
+### 맞아요. 시작하기 전에 물어보고 싶은 거 있으세요?
+**Dịch:** Đúng. Trước khi bắt đầu chị có muốn hỏi gì không?
+
+### 오래 마취돼 있어요? 4시에 드레스 피팅이 있어서요.
+**Dịch:** Tê có lâu không? Vì 4 giờ tôi thử váy cưới.
+
+### 보통 두세 시간이에요. 4시면 괜찮을 텐데, 넘어진 것 때문에 입술은 아직 좀 부어 있을 거예요.
+**Dịch:** Thường hai ba tiếng. 4 giờ chắc ổn, nhưng do ngã nên môi vẫn còn hơi sưng.
+- **-ㄹ 텐데**: chắc là… (nhưng)
+
+### 피팅이지 사진 촬영은 아니니까요. 버틸 수 있어요. 어디에 서명해요?
+**Dịch:** Là thử váy chứ đâu phải chụp ảnh. Tôi chịu được. Ký ở đâu ạ?
+- **N이지 N은 아니다**: là N chứ không phải N · **버티다**: chịu đựng
+
+### 먼저 바르는 마취제를 조금 바르고, 살살 주사할게요. 입술이 이미 아프시니까 천천히 할게요.
+**Dịch:** Trước tiên bôi chút thuốc tê, rồi tiêm nhẹ. Môi chị đã đau sẵn nên tôi làm từ từ.
+
+### 됐어요. 효과가 나게 몇 분만 기다려요. 아직 이에 바람이 느껴지세요?
+**Dịch:** Xong rồi. Chờ vài phút cho thuốc ngấm. Răng còn cảm thấy gió không?
+
+### *(잠시 후)* 아니요. 세상에, 살 것 같아요.
+**Dịch:** (Một lúc sau) Không. Trời ơi, như được sống lại.
+- **살 것 같다**: dễ chịu hẳn, như sống lại
+
+### 좋아요. 이제 이를 깨끗하고 마르게 유지하려고 고무 시트를 끼울게요. 신경을 다룰 때 중요해요.
+**Dịch:** Tốt. Giờ tôi đặt đê cao su để giữ răng sạch và khô. Quan trọng khi làm với tủy.
+- **고무 시트**: đê cao su (rubber dam) · **끼우다**: lắp vào
+
+### 이제 물로 식히는 가는 기구로 드러난 신경의 맨 위만 제거할게요. 윙 소리가 나지만 찌릿하진 않을 거예요.
+**Dịch:** Giờ tôi dùng dụng cụ mảnh có nước làm mát, chỉ lấy phần trên cùng của tủy lộ. Có tiếng vù nhưng sẽ không buốt.
+- **식히다**: làm nguội · **가늘다**: mảnh · **찌릿하다**: buốt, tê giật
+
+### 피가 건강하게 나와요. 좋은 신호예요. 헹구고 작은 솜을 눌러서 지혈할게요… 멎었어요. 이제 신경 위에 회복을 돕는 재료를 올릴게요.
+**Dịch:** Máu ra trông khỏe. Dấu hiệu tốt. Tôi rửa rồi ấn bông nhỏ để cầm máu… cầm rồi. Giờ đặt vật liệu giúp hồi phục lên tủy.
+- **헹구다**: rửa · **솜**: bông · **지혈** (止血, chỉ huyết): cầm máu · **멎다**: ngừng
+
+#### Nên nhớ
+- **피가 건강하게 나와요. 좋은 신호예요.** — trấn an trong khi làm.
+
+### 밀봉됐어요. 이제 조각을 맞춰 볼게요. 간호사가 계속 담가 뒀어요. 맞는지 확인하는 중이에요… 딱 맞아요.
+**Dịch:** Bịt xong. Giờ thử ráp mảnh. Y tá vẫn ngâm nó suốt. Đang kiểm tra có khớp không… khớp hoàn toàn.
+- **딱 맞다**: vừa khít
+
+### 양쪽 표면을 깨끗이 하고 본딩제를 바를게요. 그다음 조각을 제자리에 눌러서 이 파란 빛으로 굳힐 거예요. 가만히 계세요.
+**Dịch:** Tôi làm sạch hai bề mặt và bôi keo dán. Sau đó ấn mảnh vào đúng chỗ rồi chiếu ánh xanh này cho cứng. Chị nằm yên nhé.
+- **본딩제** (-劑): keo dán · **굳히다**: làm cứng · **가만히**: yên
+
+### 붙었어요. 붙인 경계를 따라 남은 재료를 다듬고 광택을 낼게요. 고무 시트 뺄게요. 살짝 물어 보세요. 먼저 닿는 데 있어요?
+**Dịch:** Dính rồi. Tôi mài bớt vật liệu thừa dọc đường dán và đánh bóng. Tháo đê cao su. Chị cắn nhẹ thử. Có chỗ nào chạm trước không?
+
+### 아니요, 평소 같아요.
+**Dịch:** Không, như bình thường.
+
+### 어머. 와. 제 이예요. 거의 티가 안 나요.
+**Dịch:** Ôi. Oa. Là răng của tôi. Gần như không nhận ra.
+- **티가 나다**: lộ ra, dễ nhận ra
+
+### 수분이 차는 동안 하루 이틀은 옆 이보다 살짝 하얘 보일 수 있어요. 보통 금방 맞춰져요. 오른쪽 이를 다시 볼게요… 조금 흔들리지만 안정적이에요. 고정 장치는 필요 없을 것 같아요. 느낌이 어떠세요?
+**Dịch:** Trong lúc ngấm nước, một hai ngày nó có thể trắng hơn răng bên cạnh chút. Thường nhanh chóng đều màu. Tôi xem lại răng phải… hơi lung lay nhưng ổn định. Chắc không cần nẹp. Chị thấy sao?
+
+### 아프긴 한데 괜찮아요. 고정 장치는 안 할래요.
+**Dịch:** Đau thì có đau nhưng ổn. Tôi không làm nẹp đâu.
+- **-긴 한데**: …thì có… nhưng · **-ㄹ래요**: (ý muốn) tôi sẽ…
+
+### 자, 관리 방법이에요. 2주 동안은 부드러운 음식만 드시고 앞니로는 아무것도 베어 물지 마세요. 샌드위치, 사과 다 작게 잘라서 옆니로 씹으세요.
+**Dịch:** Nào, cách chăm sóc. Trong 2 tuần chỉ ăn đồ mềm và không cắn gì bằng răng cửa. Bánh mì kẹp, táo đều cắt nhỏ rồi nhai bằng răng bên.
+- **씹다**: nhai
+
+### 2주요. 결혼식까지 포함되네요.
+**Dịch:** 2 tuần. Tính cả đám cưới nhỉ.
+- **포함** (包含, bao hàm)
+
+### 그렇죠. 웨딩 케이크는 부드러우니까 괜찮아요. 피로연에서 딱딱한 빵만 베어 물지 마세요.
+**Dịch:** Đúng vậy. Bánh cưới mềm nên không sao. Chỉ đừng cắn bánh mì cứng ở tiệc cưới.
+- **피로연** (披露宴, phi lộ yến): tiệc cưới
+
+### *(웃으며)* 명심할게요.
+**Dịch:** (Cười) Tôi sẽ ghi nhớ.
+- **명심** (銘心, minh tâm)
+
+### 부드러운 칫솔로 앞니 주변까지 살살 닦으시고, 드리는 소독 가글을 일주일 동안 하루 두 번 쓰세요. 잇몸이랑 입술이 아무는 데 도움이 돼요.
+**Dịch:** Chải nhẹ cả quanh răng cửa bằng bàn chải mềm, và dùng nước súc miệng sát khuẩn tôi đưa ngày hai lần trong một tuần. Giúp nướu và môi lành lại.
+- **소독** (消毒, tiêu độc): sát khuẩn · **아물다**: lành (vết thương)
+
+### 입술은요? 꿰매야 해요?
+**Dịch:** Còn môi? Có phải khâu không?
+- **꿰매다**: khâu
+
+### 아니요, 작고 깊지 않아요. 깨끗하게만 하시면 일주일쯤이면 아물 거예요. 찰과상이 길바닥에 닿았고 파상풍 주사를 맞은 지 10년이 넘었으니, 오늘이나 내일 병원이나 약국에서 추가 접종에 대해 상담하세요.
+**Dịch:** Không, nhỏ và không sâu. Chỉ cần giữ sạch thì khoảng một tuần là lành. Vết trầy đã chạm mặt đường và chị tiêm uốn ván đã hơn 10 năm, nên hôm nay hoặc mai hãy hỏi bác sĩ hay dược sĩ về mũi nhắc lại.
+- **-ㄴ 지 10년이 넘다**: đã hơn 10 năm kể từ khi… · **추가 접종** (追加接種): tiêm nhắc lại
+
+#### Nên nhớ
+- **파상풍 주사를 맞은 지 10년이 넘었으니 추가 접종에 대해 상담하세요.**
+
+### 네. 통증은요?
+**Dịch:** Vâng. Còn đau thì sao?
+
+### 설명서대로 파라세타몰이나 이부프로펜을 드시면 충분할 거예요. 며칠은 이가 욱신거릴 수 있어요.
+**Dịch:** Uống paracetamol hoặc ibuprofen theo hướng dẫn là đủ. Vài ngày răng có thể nhức.
+- **욱신거리다**: nhức nhối
+
+### 특히 조심해야 할 게 있어요?
+**Dịch:** Có gì đặc biệt phải cẩn thận không?
+
+### 세 가지요. 통증이 점점 심해지거나, 잇몸이 붓거나, 이가 어두워지면 전화 주세요. 그리고 아까 말씀드린 머리 쪽 신호요. 두통, 구토, 이상하게 졸리거나 정신이 혼란스러우면 바로 응급실로 가세요.
+**Dịch:** Ba điều: đau ngày càng nặng, nướu sưng, hoặc răng sẫm màu thì gọi tôi. Và các dấu hiệu về đầu tôi nói lúc nãy: đau đầu, nôn, buồn ngủ bất thường hay lú lẫn thì đi cấp cứu ngay.
+
+### 알겠어요. 격한 운동은요? 하는 건 없지만요.
+**Dịch:** Hiểu rồi. Còn vận động mạnh? Dù tôi cũng chẳng tập gì.
+- **격하다** (激): mạnh, dữ dội
+
+### 그럼 자전거만 남네요. 결혼식장엔 택시 타고 가세요.
+**Dịch:** Vậy chỉ còn xe đạp. Đến lễ cưới thì đi taxi nhé.
+
+### 에밀리 님! 축하드려요. 어땠어요?
+**Dịch:** Chị Emily! Chúc mừng chị. Thế nào rồi?
+
+### 완벽했어요. 정말 아무도 몰랐어요. 엄마한테 사진 보여 드렸는데 어느 이인지도 모르시더라고요.
+**Dịch:** Hoàn hảo. Thật sự không ai biết. Tôi cho mẹ xem ảnh mà mẹ còn không biết là răng nào.
+- **-더라고요**: (kể lại điều đã thấy) …đấy
+
+### 정말 기쁜 소식이네요. 이는 어떠셨어요?
+**Dịch:** Tin vui thật. Răng thế nào?
+
+### 오른쪽 이는 일주일쯤 지나니까 안 흔들렸어요. 왼쪽 이는 며칠 시리다가 지금은 괜찮아요.
+**Dịch:** Răng phải khoảng một tuần là hết lung lay. Răng trái ê vài ngày rồi giờ ổn.
+- **-다가**: …rồi (chuyển trạng thái)
+
+### 확인해 볼게요. 두드려 볼게요… 두 이 차이가 있어요?
+**Dịch:** Tôi kiểm tra nhé. Gõ thử… hai răng có khác nhau không?
+
+### 아니요. 둘 다 괜찮아요.
+**Dịch:** Không. Cả hai đều ổn.
+
+### 냉 검사요. 왼쪽 이는요?
+**Dịch:** Thử lạnh. Răng trái thì sao?
+
+### 네. 지난번보다 더 잘 느껴지는 것 같아요.
+**Dịch:** Có. Hình như cảm thấy rõ hơn lần trước.
+
+### 정말 좋은 신호예요. 신경이 회복되고 있다는 뜻이에요. 잇몸도 다 나았어요. X선도 정상이고요. 붙인 조각의 경계도 여전히 거의 안 보여요.
+**Dịch:** Dấu hiệu rất tốt. Nghĩa là tủy đang hồi phục. Nướu cũng lành hẳn. X-quang bình thường. Đường dán mảnh vẫn gần như không thấy.
+- **여전히** (如前): vẫn như trước
+
+### 그럼 끝난 거예요?
+**Dịch:** Vậy là xong rồi à?
+
+### 아직이요. 8주쯤에 다시 뵙고, 그다음 3개월, 6개월, 1년에 뵐게요. 다친 이는 조용히 변할 수 있어서, 문제를 일찍 찾으면 치료가 훨씬 쉬워요.
+**Dịch:** Chưa. Khoảng tuần thứ 8 gặp lại, sau đó 3 tháng, 6 tháng, 1 năm. Răng bị thương có thể thay đổi âm thầm, phát hiện sớm thì điều trị dễ hơn nhiều.
+
+#### Nên nhớ
+- **다친 이는 조용히 변할 수 있어서** — lý do lịch tái khám.
+
+### 예약이 많네요.
+**Dịch:** Nhiều lịch hẹn nhỉ.
+
+### 다 짧아요, 10분에서 15분이요. 그 대신 앞으로 오랫동안 믿고 쓸 수 있는 앞니가 생기는 거죠.
+**Dịch:** Đều ngắn, 10 đến 15 phút. Đổi lại chị có răng cửa dùng yên tâm được lâu dài.
+- **그 대신**: đổi lại
+
+### 안녕하세요, 에밀리 카터예요. 죄송한데 좀 속상해서요. 어젯밤 저녁 먹다가 조각이 떨어졌어요. 피자 끝부분을 먹고 있었어요. 그리고 방금 보험이 치료비의 절반만 보장했다는 편지를 받았어요. 아이샤 씨는 사고는 더 잘 보장된다고 했잖아요.
+**Dịch:** Xin chào, tôi là Emily Carter. Xin lỗi nhưng tôi hơi bực. Tối qua đang ăn tối thì mảnh răng rơi. Tôi đang ăn phần rìa bánh pizza. Và vừa nhận thư bảo hiểm chỉ trả một nửa chi phí. Chị Aisha bảo tai nạn được trả nhiều hơn mà.
+- **절반** (折半, chiết bán): một nửa · **-다는 편지**: lá thư (nói) rằng…
+
+### 어머, 에밀리 님, 죄송해요. 조각은 갖고 계세요?
+**Dịch:** Ôi chị Emily, xin lỗi chị. Chị còn giữ mảnh không?
+
+### 네, 지난번처럼 우유에 넣어 뒀어요.
+**Dịch:** Có, tôi ngâm vào sữa như lần trước.
+
+### 잘하셨어요. 이는 파텔 선생님께 연결해 드리고, 그다음에 보험 편지를 같이 볼게요.
+**Dịch:** Tốt lắm. Về răng tôi nối máy với bác sĩ Patel, sau đó mình cùng xem thư bảo hiểm.
+
+### 에밀리 님, 안녕하세요. 이런 일이 생겨서 유감이에요. 통증은 있으세요?
+**Dịch:** Chào chị Emily. Tôi rất tiếc chuyện này xảy ra. Chị có đau không?
+- **유감** (遺憾, di hám): tiếc
+
+### 안 아파요. 그냥 보기가 너무 흉해요. 그리고 좀 짜증 나요. 다 고친 줄 알았거든요.
+**Dịch:** Không đau. Chỉ là trông xấu quá. Và hơi bực. Vì tôi tưởng đã sửa xong hết.
+- **흉하다** (凶): xấu xí · **짜증 나다**: bực mình
+
+### 충분히 그러실 만해요. 붙인 조각은 본딩으로 고정된 거라 그 이로 딱딱한 걸 깨물면 떨어질 수 있어요. 저희가 얘기했던 것 중 하나지만, 막상 생기면 속상하죠. 좋은 소식은, 조각이 상하지 않았다면 대부분 다시 붙일 수 있고 전처럼 보기 좋을 거라는 거예요.
+**Dịch:** Chị bực là đương nhiên. Mảnh răng được giữ bằng keo dán nên cắn đồ cứng bằng răng đó thì có thể rơi. Đó là một điều chúng ta đã nói, nhưng khi xảy ra thật thì vẫn buồn. Tin tốt là nếu mảnh không hỏng thì đa số dán lại được và sẽ đẹp như trước.
+- **막상**: khi thật sự · **상하다** (傷): hỏng
+
+### 또 돈을 내야 해요?
+**Dịch:** Lại phải trả tiền à?
+
+### 첫 1년 안에 같은 조각을 다시 붙이는 건 처음 비용에 포함돼 있어요. 안 내셔도 돼요. 조각이 깨져서 새로 만들어야 하면 먼저 상의할게요.
+**Dịch:** Trong năm đầu, dán lại cùng mảnh đó đã bao gồm trong chi phí ban đầu. Chị không phải trả. Nếu mảnh vỡ phải làm mới thì tôi sẽ bàn với chị trước.
+
+### 네. 감사해요. 마음이 좀 놓이네요.
+**Dịch:** Vâng. Cảm ơn. Tôi thấy yên tâm chút.
+
+### 에밀리 님, 지금 화면에 보험 편지가 있어요. 사고 신고서가 30일 기한 이후에 도착해서 일반 비율로 지급했네요. 첫날 드린 서류가 발송되지 않은 것 같아요.
+**Dịch:** Chị Emily, thư bảo hiểm đang trên màn hình. Đơn khai tai nạn đến sau hạn 30 ngày nên họ trả theo tỷ lệ thường. Có vẻ giấy tờ đưa chị hôm đầu chưa được gửi đi.
+- **기한** (期限, kỳ hạn) · **지급** (支給, chi cấp): chi trả · **발송** (發送, phát tống): gửi đi
+
+### 벤이 부치기로 했는데. 어떡해.
+**Dịch:** Ben đã nhận gửi mà. Làm sao giờ.
+- **부치다**: gửi (thư) · **-기로 하다**: đã hẹn/quyết định…
+
+### 흔히 있는 일이에요. 사유가 있으면 늦은 신고도 재검토해 주는 보험사가 많아요. 특히 사고 당일 상황이 담긴 저희 진료 기록이 있으니까요. 오늘 진료 기록과 설명서를 같이 보내 드릴게요. 받아들여질지는 약속드릴 수 없지만 해 볼 만해요.
+**Dịch:** Chuyện thường gặp. Nhiều công ty bảo hiểm xem xét lại khai báo muộn nếu có lý do, nhất là khi có hồ sơ khám của chúng tôi ghi tình trạng ngày tai nạn. Hôm nay tôi gửi kèm hồ sơ khám và thư giải trình. Tôi không hứa được là họ chấp nhận, nhưng đáng thử.
+- **사유** (事由, sự do): lý do · **재검토** (再檢討): xem xét lại · **당일** (當日): ngày hôm đó · **받아들여지다**: được chấp nhận
+
+#### Nên nhớ
+- **받아들여질지는 약속드릴 수 없지만 해 볼 만해요.**
+
+### 부탁드려요. 그리고 이는 오늘 갈 수 있어요?
+**Dịch:** Nhờ chị nhé. Còn răng, hôm nay tôi đến được không?
+
+### 2시 30분에 오세요. 조각은 우유에 담가서 가져오세요.
+**Dịch:** Chị đến lúc 2 giờ 30. Mang mảnh răng ngâm trong sữa theo.
