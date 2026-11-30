@@ -2613,7 +2613,7 @@ function rpPaint(){
     const txt = `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`;
     const vis = rp.done || (listen && i <= rp.pos);
     if (vis) return `<button class="rp-bub ${sd} ${tone}${rp.done && !listen ? " pop" : ""}" style="--d:${rp.done && !listen ? i * 90 : 0}ms" data-rp="line" data-i="${i}" title="Hear this line">${txt}</button>`;
-    return `<div class="rp-bub ${sd} ${tone} ghost" data-i="${i}" aria-hidden="true">${txt}</div>`;
+    return `<button class="rp-bub ${sd} ${tone} ghost" data-rp="line" data-i="${i}" title="Hear this line" tabindex="-1">${txt}</button>`;
   }).join("");
   const onSide = cur ? rpSide(cur) : "";
   const think = rp.wait && cur ? rpSide(cur) : "";
@@ -2646,7 +2646,9 @@ function rpPlay(pos){
   st.classList.add("speaking");
   speak(g.lines.slice(pos, end).map((x, i) => { const T = rpText(x); return { text: T.say, role: x.dataset.role, lang: T.lang, el: els[pos + i] }; }), { rate: P.rate || 1 }, stopped => {
     if (run !== rpRun) return; st.classList.remove("speaking");
-    if (!stopped) rpPlay(end);
+    if (stopped) return;
+    if (rp.skip){ rp.skip = false; rpPaint(); rpBar(); rpAfter(); return; }
+    rpPlay(end);
   });
 }
 function rpContinue(){ if (rp.wait){ rp.wait = false; rpPlay(rp.pos + 1); } }
@@ -2659,16 +2661,29 @@ function rpAfter(){
 function rpGo(){
   clearTimeout(rpT); rpRun++; if (speakingEl || S.scene) stopSpeaking(); else try { if (tts && tts.stop) tts.stop(); } catch(e){}
   stepIdx = Math.max(1, Math.min(rpG.length, stepIdx));
-  rp = { pos: -1, done: false, wait: false };
+  rp = { pos: -1, done: false, wait: false, skip: false };
   const st = document.getElementById("rpStage"); if (st){ const r = st.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight - 70) st.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); }
   rpPlay(0);
 }
 function rpNext(){
   if (!stepIdx){ stepIdx = 1; rpGo(); return; }
   if (rp.wait){ rpContinue(); return; }
-  if (!rp.done){ clearTimeout(rpT); rpRun++; stopSpeaking(); rp.done = true; rpPaint(); rpBar(); return; }
+  if (!rp.done){ clearTimeout(rpT); const st = document.getElementById("rpStage"); if (st && st.classList.contains("speaking")){ rp.done = true; rp.skip = true; rpShow(); } else { rp.done = true; rpPaint(); } rpBar(); return; }
   if (stepIdx < rpG.length){ stepIdx++; rpGo(); }
 }
+function rpShow(){
+  const st = document.getElementById("rpStage"); if (!st) return;
+  st.querySelectorAll(".rp-row").forEach(r => r.classList.remove("think-l", "think-r"));
+  st.querySelectorAll(".rp-bub.ghost").forEach((b, i) => { b.classList.remove("ghost"); b.removeAttribute("tabindex"); if (P.rpRole){ b.style.setProperty("--d", i * 90 + "ms"); b.classList.add("pop"); } });
+}
+function rpReplay(){
+  const g = rpG[stepIdx - 1]; const st = document.getElementById("rpStage"); if (!g || !st) return;
+  if (st.classList.contains("speaking")){ rpRun++; stopSpeaking(); st.classList.remove("speaking"); return; }
+  clearTimeout(rpT); const run = ++rpRun, els = rpBubbles();
+  st.classList.add("speaking");
+  speak(g.lines.map((x, i) => { const T = rpText(x); return { text: T.say, role: x.dataset.role, lang: T.lang, el: els[i] }; }), { rate: P.rate || 1 }, () => { if (run === rpRun) st.classList.remove("speaking"); });
+}
+function rpRate(dir){ const rates = [0.8, 1, 1.2]; const i = rates.indexOf(P.rate || 1); const n = rates[Math.max(0, Math.min(rates.length - 1, (i < 0 ? 1 : i) + dir))]; if (n !== (P.rate || 1)){ P.rate = n; saveP(); rpBar(); toast(`Speed ${n}×`); } }
 function rpBack(){ if (stepIdx > 1){ stepIdx--; rpGo(); } else if (stepIdx === 1) rpGo(); }
 function applyStep(advance){
   const st = document.getElementById("rpStage"); if (!st) return;
@@ -2684,8 +2699,11 @@ document.getElementById("stepNext").addEventListener("click", rpNext);
 document.getElementById("stepBack").addEventListener("click", rpBack);
 document.addEventListener("keydown", e => {
   if (S.view !== "practice" || document.getElementById("stepbar").hidden) return;
-  if (e.target.closest("input,textarea,select,button")) return;
-  if (e.key === " " || e.key === "ArrowRight" || e.key === "Enter"){ e.preventDefault(); rpNext(); }
+  if (e.target.closest("input,textarea,select,[contenteditable]")) return;
+  if (e.target.closest("button") && !e.target.closest("#rpStage,#stepbar")) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === " " || e.key === "ArrowRight" || e.key === "Enter" || e.key === "s" || e.key === "S"){ e.preventDefault(); rpNext(); }
+  if (e.key === "[" || e.key === "]"){ e.preventDefault(); rpRate(e.key === "]" ? 1 : -1); }
   if (e.key === "ArrowLeft"){ e.preventDefault(); rpBack(); }
 });
 
@@ -2693,8 +2711,8 @@ function rpAction(el){
   const d = el.dataset;
   if (d.rp === "auto"){ P.rpAuto = !P.rpAuto; saveP(); clearTimeout(rpT); if (!P.rpAuto){ rpRun++; stopSpeaking(); rpBar(); return; } if (!stepIdx || rp.done){ stepIdx = !stepIdx || stepIdx >= rpG.length ? 1 : stepIdx + 1; rpGo(); } else { rpBar(); if (rp.wait) rpContinue(); } return; }
   if (d.rp === "start"){ stepIdx = 1; rpGo(); return; }
-  if (d.rp === "replay"){ if (!stepIdx){ stepIdx = 1; } rpGo(); return; }
-  if (d.rp === "line"){ const g = rpG[stepIdx - 1]; const x = g && g.lines[+d.i]; if (!x) return; if (el.classList.contains("speaking")){ stopSpeaking(); return; } const T = rpText(x); speak([{ text: T.say, role: x.dataset.role, lang: T.lang, el }], { rate: P.rate || 1 }); return; }
+  if (d.rp === "replay"){ if (!stepIdx){ stepIdx = 1; rpGo(); return; } if (rp.done) rpReplay(); else rpGo(); return; }
+  if (d.rp === "line"){ if (el.classList.contains("ghost")) return; const g = rpG[stepIdx - 1]; const x = g && g.lines[+d.i]; if (!x) return; if (el.classList.contains("speaking")){ stopSpeaking(); return; } const T = rpText(x); speak([{ text: T.say, role: x.dataset.role, lang: T.lang, el }], { rate: P.rate || 1 }); return; }
   if (d.rp === "lang"){ P.lang = d.v; saveP(); rpRun++; stopSpeaking(); render(); return; }
   if (d.rp === "role"){ const first = stepIdx && rpG[stepIdx - 1] ? rpG[stepIdx - 1].lines[0] : null; P.rpRole = d.v; saveP(); rpG = rpGroups(); if (stepIdx){ const gi = rpG.findIndex(g => g.lines.includes(first)); stepIdx = gi >= 0 ? gi + 1 : 1; rpGo(); } else { rpPaint(); rpBar(); } return; }
   if (d.rp === "rate"){ P.rate = +d.r; saveP(); rpBar(); return; }
