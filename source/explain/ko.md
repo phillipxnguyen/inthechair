@@ -5199,3 +5199,258 @@
 
 #### Nên nhớ
 - **어떤 성분인지 먼저 알아야 해요.**
+
+## Chương 4 · Gãy răng cửa · Giai đoạn 1–7
+
+### 하버뷰 국제치과 아이샤입니다.
+**Dịch:** Nha khoa quốc tế Harbourview, Aisha xin nghe.
+- **-입니다**: đuôi trang trọng, dùng khi nhấc máy
+
+### 안녕하세요, 죄송해요, 방금 자전거에서 넘어져서 앞니가 부러졌어요. 반이 없어졌어요. 진료 볼 수 있을까요?
+**Dịch:** Xin chào, xin lỗi, tôi vừa ngã xe đạp và gãy răng cửa. Mất một nửa. Tôi khám được không?
+- **넘어지다**: ngã · **앞니**: răng cửa · **부러지다**: gãy
+
+### 어머, 많이 놀라셨죠. 네, 오늘 봐 드릴게요. 먼저 다른 데 다치신 데는 없으세요? 머리를 부딪치거나 정신을 잃으신 적은요?
+**Dịch:** Ôi, chị hoảng lắm nhỉ. Vâng, hôm nay tôi xếp khám cho chị. Trước hết chị có bị thương chỗ nào khác không? Có đập đầu hay bất tỉnh không?
+- **부딪치다**: đập vào · **정신을 잃다**: bất tỉnh
+
+#### Nên nhớ
+- **머리를 부딪치거나 정신을 잃으신 적은요?** — sàng lọc chấn thương đầu trước.
+
+### 헬멧 쓰고 있었어요. 정신은 안 잃었어요. 입술에서 피가 좀 나고 턱이 까졌어요. 그게 다인 것 같아요.
+**Dịch:** Tôi đội mũ bảo hiểm. Không bất tỉnh. Môi chảy chút máu và cằm bị trầy. Chắc chỉ vậy thôi.
+- **까지다**: trầy da
+
+### 네, 다행이에요. 두통, 메스꺼움, 어지럼증이나 눈이 흐릿한 건요?
+**Dịch:** Vâng, may quá. Còn đau đầu, buồn nôn, chóng mặt hay mắt mờ?
+- **두통** (頭痛, đầu thống) · **메스꺼움**: buồn nôn · **어지럼증** (-症): chóng mặt · **흐릿하다**: mờ
+
+### 없어요. 그냥 떨려요. 그리고 너무 속상해요.
+**Dịch:** Không. Chỉ run thôi. Và buồn lắm.
+- **떨리다**: run · **속상하다**: buồn bực
+
+### 당연히 그러시죠. 부러진 이 조각 갖고 계세요?
+**Dịch:** Đương nhiên rồi. Chị có giữ mảnh răng gãy không?
+
+### 파트너가 길에서 찾았어요. 휴지에 싸 놨어요.
+**Dịch:** Bạn đời tôi tìm thấy trên đường. Đã gói trong khăn giấy.
+- **싸 놓다**: gói sẵn
+
+### 잘됐네요, 가져오세요. 가능하면 우유에 조금 담그시거나 약국에서 식염수를 사서 담가 주세요. 문지르지 마시고, 더 마르지 않게 해 주세요. 10시까지 오실 수 있어요?
+**Dịch:** Tốt quá, chị mang theo nhé. Nếu được, ngâm vào chút sữa, hoặc mua nước muối sinh lý ở hiệu thuốc rồi ngâm. Đừng chà, và đừng để nó khô thêm. Chị đến trước 10 giờ được không?
+- **담그다**: ngâm · **식염수** (食鹽水, thực diêm thủy): nước muối sinh lý · **문지르다**: chà
+
+#### Nên nhớ
+- **우유에 담그시거나 식염수에 담가 주세요. 더 마르지 않게.** — bảo quản mảnh răng.
+
+### 네. 지금 바로 택시 탈게요.
+**Dịch:** Vâng. Tôi bắt taxi ngay.
+
+### 좋아요. 오시는 길에 두통이 생기거나 메스껍거나 어지러우면 대신 응급실로 가시고 저희한테 전화 주세요. 성함이 어떻게 되세요?
+**Dịch:** Tốt. Trên đường đến nếu đau đầu, buồn nôn hay chóng mặt thì đi phòng cấp cứu thay vì đến đây và gọi cho chúng tôi. Chị tên gì ạ?
+- **성함** (姓銜): tên (kính ngữ)
+
+### 감사해요, 에밀리 님. 진정하시고, 입술에서 아직 피가 나면 깨끗한 천으로 눌러 주세요. 10시에 뵐게요.
+**Dịch:** Cảm ơn chị Emily. Chị bình tĩnh, nếu môi còn chảy máu thì ấn bằng khăn sạch. Hẹn gặp lúc 10 giờ.
+- **천**: vải · **누르다**: ấn
+
+### 에밀리 님? 이리 와서 앉으세요. 물 한 잔 드릴까요?
+**Dịch:** Chị Emily? Lại đây ngồi. Chị uống cốc nước không?
+
+### 네, 주세요. 죄송해요, 제가 엉망이에요. 열흘 뒤에 결혼하거든요.
+**Dịch:** Vâng, cho tôi. Xin lỗi, tôi rối tung lên. Mười ngày nữa tôi cưới.
+- **엉망**: lộn xộn · **열흘**: mười ngày
+
+### 아, 에밀리 님. 축하드려요. 하필 지금 이런 일이 생겨서 정말 속상하시겠어요. 파텔 선생님은 앞니 진료를 정말 많이 하세요. 믿고 맡기셔도 돼요.
+**Dịch:** Ôi chị Emily. Chúc mừng chị. Chuyện thế này lại xảy ra đúng lúc này, chắc chị buồn lắm. Bác sĩ Patel chữa răng cửa rất nhiều. Chị cứ yên tâm giao cho bác sĩ.
+- **하필** (何必): sao lại đúng (lúc) · **맡기다**: giao phó
+
+### 여기 이 조각이요. 벤이 택시 안에서 우유에 담갔어요.
+**Dịch:** Mảnh răng đây. Ben đã ngâm vào sữa trên taxi.
+
+### 잘하셨어요. 바로 간호사한테 드릴게요. 간단한 서류 두 장만요. 하나는 병력이고, 이건 사고 경위를 묻는 거예요. 보험용이에요.
+**Dịch:** Làm tốt lắm. Tôi đưa y tá ngay. Chỉ hai tờ giấy đơn giản: một tờ tiền sử bệnh, tờ này hỏi diễn biến tai nạn. Dùng cho bảo hiểm.
+- **경위** (經緯, kinh vĩ): đầu đuôi sự việc · **-용** (用): dùng cho
+
+### 보험사가 왜 어떻게 다쳤는지까지 알아야 해요?
+**Dịch:** Sao công ty bảo hiểm phải biết cả tôi bị thương thế nào?
+
+### 사고는 더 높은 비율로 보장해 주는 보험이 많은데, 사고라는 걸 알고 정해진 기간 안에 신고해야만 그래요. 기억이 생생할 때 지금 써 두시는 게 좋아요.
+**Dịch:** Nhiều bảo hiểm chi trả tỷ lệ cao hơn cho tai nạn, nhưng chỉ khi họ biết là tai nạn và được khai báo trong thời hạn quy định. Nên viết ngay bây giờ khi còn nhớ rõ.
+- **비율** (比率, tỷ suất) · **신고** (申告, thân cáo): khai báo · **생생하다**: sống động, rõ
+
+### 알겠어요. 벤, 보험 부분 좀 써 줄래? 손이 떨려서.
+**Dịch:** Được. Ben, anh viết giùm phần bảo hiểm nhé? Tay em run.
+- **-어 줄래?**: …giùm nhé? (thân mật)
+
+### 에밀리 님, 안녕하세요. 파텔이에요. 아이샤한테 결혼식 얘기 들었어요. 잘 챙겨 드릴게요. 먼저, 이 말고 지금 몸은 좀 어떠세요?
+**Dịch:** Chào chị Emily. Tôi là Patel. Tôi nghe Aisha kể chuyện đám cưới. Tôi sẽ lo chu đáo. Trước hết, ngoài răng ra, người chị giờ thấy sao?
+- **챙기다**: lo liệu, chăm chút
+
+### 떨려요. 입술이 따갑고요. 숨 들이마실 때 이가 아파요.
+**Dịch:** Run. Môi rát. Hít vào thì răng đau.
+
+### 다 정상이에요. 이미 몇 가지는 대답하셨겠지만, 안전 때문에 먼저 몇 가지 여쭤볼게요. 잠깐이라도 정신을 잃으신 적 있어요?
+**Dịch:** Đều bình thường. Chị chắc đã trả lời vài câu rồi, nhưng vì an toàn tôi hỏi lại vài điều. Chị có bất tỉnh dù chỉ một lúc không?
+- **-이라도**: dù chỉ…
+
+### 아니요. 다 기억나요. 트램 선로, 그리고 바닥.
+**Dịch:** Không. Tôi nhớ hết. Đường ray tàu điện, rồi mặt đất.
+- **선로** (線路, tuyến lộ): đường ray
+
+### 그 후로 두통, 메스꺼움, 졸림, 시야 문제, 기억이 끊긴 적은요?
+**Dịch:** Sau đó có đau đầu, buồn nôn, buồn ngủ, vấn đề thị lực hay mất trí nhớ đoạn nào không?
+- **시야** (視野, thị dã): tầm nhìn · **끊기다**: bị đứt
+
+### 앓고 계신 질환이나 드시는 약 있으세요?
+**Dịch:** Chị có bệnh gì hay đang dùng thuốc gì không?
+- **앓다**: mắc (bệnh) · **질환** (疾患, tật hoạn)
+
+### 봄에 꽃가루 알레르기 때문에 항히스타민제 먹는 것뿐이에요. 다른 건 없어요.
+**Dịch:** Chỉ uống thuốc kháng histamin vào mùa xuân vì dị ứng phấn hoa. Không có gì khác.
+- **꽃가루**: phấn hoa · **-는 것뿐이에요**: chỉ là…
+
+### 파상풍 주사는 마지막으로 언제 맞으셨어요?
+**Dịch:** Lần cuối chị tiêm phòng uốn ván là khi nào?
+- **파상풍** (破傷風, phá thương phong): uốn ván · **주사를 맞다**: được tiêm
+
+### 어머. 호주 떠나기 전? 아니, 더 전이요. 11년 전쯤?
+**Dịch:** Ôi. Trước khi rời Úc? Không, trước nữa. Khoảng 11 năm trước?
+
+### 감사해요. 그건 이따 다시 말씀드릴게요. 찰과상이 길바닥에 닿았거든요. 이 앞니들에 전에 문제가 있었던 적은요? 교정, 부상, 신경 치료 같은 거요.
+**Dịch:** Cảm ơn. Chuyện đó lát tôi nói lại. Vì vết trầy đã chạm mặt đường. Mấy răng cửa này trước đây có vấn đề gì không? Như chỉnh nha, chấn thương, điều trị tủy?
+- **이따**: lát nữa · **찰과상** (擦過傷, sát quá thương): vết trầy · **부상** (負傷)
+
+### 열네 살 때 교정했어요. 그 외엔 없어요.
+**Dịch:** Năm 14 tuổi tôi chỉnh nha. Ngoài ra không có.
+
+### 지금 제일 신경 쓰이는 게 뭐예요?
+**Dịch:** Bây giờ điều chị bận tâm nhất là gì?
+- **신경 쓰이다**: bận tâm
+
+### 솔직히요? 결혼식 열흘 전에 해적처럼 보이는 거요. 그리고 바람만 닿아도 너무 아파요.
+**Dịch:** Nói thật à? Là trông như cướp biển mười ngày trước đám cưới. Và chỉ gió chạm thôi cũng đau lắm.
+- **해적** (海賊, hải tặc) · **-만 -아도**: chỉ… thôi cũng
+
+### 둘 다 충분히 이해돼요. 통증부터 해결하고, 결혼식 얘기는 그다음에 제대로 해요.
+**Dịch:** Cả hai tôi đều hiểu. Giải quyết cơn đau trước, chuyện đám cưới sau đó mình bàn cho kỹ.
+
+### 어떻게 된 건지 차근차근 말씀해 주세요.
+**Dịch:** Chị kể từ từ chuyện đã xảy ra thế nào.
+- **차근차근**: từ từ, lần lượt
+
+### 학교에 자전거 타고 가고 있었어요. 앞바퀴가 트램 선로에 끼어서 그대로 앞으로 넘어갔어요. 입이 핸들에 부딪혔어요.
+**Dịch:** Tôi đang đạp xe đến trường. Bánh trước kẹt vào đường ray tàu điện nên tôi ngã nhào về trước. Miệng đập vào ghi đông.
+- **끼다**: kẹt · **그대로**: cứ thế
+
+### 그럼 두 시간 조금 넘었네요. 그 뒤에 흔들리는 이가 있었어요?
+**Dịch:** Vậy là hơn hai tiếng một chút. Sau đó có răng nào lung lay không?
+
+### 부러진 이 옆에 있는 이가 좀 흔들리는 것 같아요. 혀로 건드리면 아파요.
+**Dịch:** Răng cạnh răng gãy hình như hơi lung lay. Lấy lưỡi chạm là đau.
+- **건드리다**: chạm vào
+
+### 이를 다물면 평소처럼 맞물려요, 아니면 어디가 먼저 닿아요?
+**Dịch:** Ngậm răng lại thì khớp như bình thường, hay có chỗ chạm trước?
+- **다물다**: ngậm lại · **맞물리다**: khớp nhau
+
+### 부러진 이는요? 계속 아파요, 아니면 찬 거나 바람에만 아파요?
+**Dịch:** Còn răng gãy? Đau liên tục, hay chỉ đau khi gặp lạnh hoặc gió?
+
+### 주로 바람이랑 찬 거요. 숨 들이마시면 전기 오는 것 같아요.
+**Dịch:** Chủ yếu là gió và đồ lạnh. Hít vào là như bị điện giật.
+
+### 이 자체에서 피가 났어요?
+**Dịch:** Bản thân răng có chảy máu không?
+
+### 조금 난 것 같아요. 피가 여기저기 나서 어디서 난 건지 모르겠어요.
+**Dịch:** Hình như có chút. Máu chảy khắp nơi nên không biết từ đâu.
+
+### 괜찮아요. 그 조각은 택시 타기 전까지 휴지에 싸여 있었고요?
+**Dịch:** Không sao. Mảnh răng thì được gói trong khăn giấy đến trước khi lên taxi?
+
+### 네. 한 시간 반 정도요. 그다음에 우유에 넣었어요.
+**Dịch:** Vâng. Khoảng một tiếng rưỡi. Sau đó mới cho vào sữa.
+
+### 먼저 얼굴을 보고, 그다음 입안을 볼게요. 많이 아픈 데 있으면 말씀해 주세요.
+**Dịch:** Tôi xem mặt trước, rồi đến trong miệng. Chỗ nào đau nhiều thì nói tôi.
+
+### 턱에 찰과상이 있고, 윗입술이 부었고 안쪽에 작은 상처가 있어요. 입술 안에 이 조각이 없는지 살살 만져 볼게요.
+**Dịch:** Cằm có vết trầy, môi trên sưng và bên trong có vết thương nhỏ. Tôi sờ nhẹ xem trong môi có mảnh răng không.
+- **상처** (傷處, thương xứ): vết thương
+
+### 그럴 수도 있어요?
+**Dịch:** Có thể vậy à?
+
+### 가끔 있어서 확인하는 거예요. 아무것도 안 만져지고, 가져오신 조각도 온전해 보여서 없는 것 같아요.
+**Dịch:** Đôi khi có nên tôi kiểm tra. Không sờ thấy gì, mảnh chị mang đến cũng trông nguyên vẹn nên chắc là không có.
+- **만져지다**: sờ thấy · **온전하다** (穩全): nguyên vẹn
+
+### 그렇군요. 생각만 해도 끔찍해요. 그래도 다행이네요.
+**Dịch:** Ra vậy. Chỉ nghĩ thôi đã thấy kinh khủng. Dù sao cũng may.
+- **끔찍하다**: kinh khủng
+
+### 이제 이를 볼게요. 왼쪽 위 앞니가 머리 부분의 3분의 1 정도 없어졌어요. 가운데에 아주 작은 빨간 점이 있죠. 그게 드러난 신경이에요.
+**Dịch:** Giờ xem răng. Răng cửa trên trái mất khoảng một phần ba thân răng. Ở giữa có chấm đỏ rất nhỏ. Đó là tủy bị lộ.
+- **3분의 1**: một phần ba · **드러나다**: lộ ra
+
+### 신경이 나왔다고요?
+**Dịch:** Tủy lộ ra á?
+- **-다고요?**: (ngạc nhiên nhắc lại) …á?
+
+### 아주 조금이요, 1mm 정도. 그래서 바람이 닿으면 그렇게 아픈 거예요. 곧 덮어 드릴게요. 그럼 훨씬 편해지실 거예요.
+**Dịch:** Rất ít thôi, khoảng 1 mm. Vì vậy gió chạm là đau thế. Tôi sẽ che lại ngay. Rồi chị sẽ dễ chịu hơn nhiều.
+
+### 그 옆 오른쪽 이는 안 부러졌어요. 살살 두드려 볼게요. 차이가 있어요?
+**Dịch:** Răng bên phải cạnh đó không gãy. Tôi gõ nhẹ thử. Có khác không?
+- **두드리다**: gõ
+
+### 아야. 네, 거기 아파요.
+**Dịch:** Ui. Vâng, chỗ đó đau.
+
+### 조금 흔들리고 잇몸에서 피가 약간 나요. 그래도 위치가 밀려나진 않았어요. 이를 다물어 보세요. 평소 맞물림 같으세요?
+**Dịch:** Hơi lung lay và nướu chảy chút máu. Nhưng vị trí không bị xô lệch. Chị cắn lại thử. Khớp như bình thường không?
+- **밀려나다**: bị đẩy lệch · **맞물림**: khớp cắn
+
+### 좋아요. 이제 몇 개 이에 냉 검사를 할게요. 차갑고 좀 시릴 수 있어요.
+**Dịch:** Tốt. Giờ tôi thử lạnh vài răng. Sẽ lạnh và có thể hơi ê.
+- **냉 검사** (冷檢査): thử lạnh · **시리다**: ê buốt
+
+### 부러진 이는 느껴져요. 다른 이는, 음, 아주 조금이요.
+**Dịch:** Răng gãy thì thấy. Răng kia thì, ừm, rất ít.
+
+### 부딪친 직후엔 흔한 일이에요. 이가 '기절'한 상태라서 몇 주 동안 반응이 약하다가 회복되기도 해요. 뿌리를 확인하게 여러 각도로 X선을 몇 장 찍을게요.
+**Dịch:** Ngay sau va đập thì thường vậy. Răng đang ở trạng thái "ngất", nên vài tuần phản ứng yếu rồi có khi hồi phục. Tôi chụp vài phim X-quang nhiều góc để kiểm tra chân răng.
+- **기절** (氣絶, khí tuyệt): ngất · **각도** (角度, giác độ): góc
+
+#### Nên nhớ
+- **이가 '기절'한 상태예요.** — giải thích răng chấn động phản ứng yếu.
+
+### X선 보세요. 이게 두 앞니의 뿌리예요. 뿌리를 가로지르는 금이 있는지 보는 건데, 어느 각도에서도 없어요. 정말 좋은 소식이에요.
+**Dịch:** Chị xem phim. Đây là chân hai răng cửa. Tôi tìm xem có đường nứt cắt ngang chân răng không, và ở góc nào cũng không có. Thật là tin tốt.
+- **가로지르다**: cắt ngang · **금**: vết nứt
+
+### 그럼 뿌리는 괜찮은 거예요?
+**Dịch:** Vậy chân răng ổn à?
+
+### 괜찮아 보여요. 주변 뼈도 정상이고요. 그러니까 손상은 보이는 부분인 치아 머리 쪽이랑, 오른쪽 이가 충격을 받은 정도예요.
+**Dịch:** Trông ổn. Xương xung quanh cũng bình thường. Tức là tổn thương chỉ ở phần nhìn thấy là thân răng, và răng phải bị va chạm thôi.
+- **충격** (衝擊, xung kích): va chạm
+
+### 벤이 찾은 조각은요?
+**Dịch:** Còn mảnh Ben tìm thấy?
+
+### 크고 깨끗한 한 조각인데, 정말 잘 맞아요. 에밀리 님 이를 그대로 다시 붙일 수 있을 것 같아요.
+**Dịch:** Là một mảnh lớn và sạch, khớp rất vừa. Có lẽ dán lại được nguyên răng của chị.
+- **붙이다**: dán
+
+### 그게 돼요? 진짜요?
+**Dịch:** Được vậy à? Thật sao?
+
+### 대부분 돼요. 본인 법랑질이라 저희가 만드는 어떤 것보다 자연스러운 경우가 많아요. 한동안 말라 있어서 간호사가 지금 수분을 보충하려고 담가 두고 있어요. 계속하기 전에, 지금까지 이해하신 걸 말씀해 주실 수 있어요?
+**Dịch:** Phần lớn là được. Vì là men răng của chính chị nên thường tự nhiên hơn bất cứ thứ gì chúng tôi làm. Nó đã khô một thời gian nên y tá đang ngâm để bù nước. Trước khi tiếp tục, chị nói lại những gì đã hiểu đến giờ được không?
+- **법랑질** (琺瑯質, pháp lang chất): men răng · **수분** (水分) · **보충** (補充, bổ sung)
+
+### 뿌리는 괜찮다. 왼쪽 이는 부러졌고 신경이 조금 보인다. 오른쪽 이는 부딪혀서 흔들린다. 그리고 제 조각을 다시 붙일 수도 있다.
+**Dịch:** Chân răng ổn. Răng trái gãy và hơi lộ tủy. Răng phải bị va nên lung lay. Và có thể dán lại mảnh răng của tôi.
+- **-다**: đuôi trần thuật dạng liệt kê
