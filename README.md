@@ -52,7 +52,7 @@ A reference part, "When the patient says…", is planned next.
 
 | Tool | What it does |
 | --- | --- |
-| Role-play | One chapter section at a time, as a listening exercise. Press Next (or → / Space) and the next line appears and is read aloud; Play keeps going line after line on its own (Pause stops it), with a choice of 0.8×, 1× or 1.2× speed; Start over goes back to the first line. Each scene names its speakers once; each line shows the speaker's face, its translation under it if one is chosen, and a speaker button to hear it again. |
+| Role-play | One chapter section at a time, as a listening exercise on a single stage: the clinic side (dentist or staff) on the left, the patient side on the right, the current stage named above. Press Next (or → / Space) and the next line is read aloud first, with the bubble on the speaker's side still empty; the words and the chosen translation appear when it has been read (tap the bubble to show them sooner). Tap the speaker's picture to hear the line again. Play keeps going line after line on its own (Pause stops it), with a choice of 0.8×, 1× or 1.2× speed; the stage numbers jump to a stage; Start over goes back to the beginning. |
 | Phrasebook | Every expression from every chapter's section H, searchable, with translations. |
 | Manuscript | Chapter status (draft, reviewed, book-ready), which chapters go in the book, title and author, and export of the whole manuscript as Markdown or print-ready HTML, in English or English with a translation. |
 | Import | Paste a chapter written by another AI (copy the format instructions from the page first). It is checked and tidied, then bound into the book. |

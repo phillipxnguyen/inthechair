@@ -786,6 +786,45 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .bk .cast-in{justify-content:center}
 .md .cast-in{justify-content:center}
 .bk h3.sub .stg{display:inline-flex;align-items:center;justify-content:center;line-height:1;padding:.42em .58em .36em .72em;vertical-align:.12em}
+
+.md.rp-src>:not(h2){display:none}
+.rpst{max-width:820px;margin:0 0 24px;padding:16px 20px 24px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.rpst .dentist{--c:var(--accent);--bs:var(--accent-soft)} .rpst .staff{--c:var(--staff);--bs:var(--staff-soft)} .rpst .patient{--c:var(--gum);--bs:var(--gum-soft)} .rpst .fam{--c:#6B4FA0;--bs:rgba(107,79,160,.14)}
+.rpst .rp-scene{margin:0 0 16px;text-align:center;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.rpst .rp-row{display:grid;grid-template-columns:104px minmax(0,1fr) 104px;gap:16px;align-items:center;min-height:208px}
+.rpst .rp-who{display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 4px;border:0;border-radius:14px;background:none;color:var(--c,var(--ink));font:500 12px/1.3 var(--mono);text-align:center;cursor:pointer;transition:opacity .2s}
+.rpst .rp-who:disabled{cursor:default;opacity:.38}
+.rpst .rp-who .avt{width:72px;height:72px;margin:0;border-radius:50%;box-shadow:0 0 0 3px var(--card),0 0 0 5px var(--line)}
+.rpst .rp-who.on .avt{box-shadow:0 0 0 3px var(--card),0 0 0 5px var(--c)}
+.rpst .rp-who.on:hover .avt{box-shadow:0 0 0 3px var(--card),0 0 0 7px var(--c)}
+.rpst.speaking .rp-who.on .avt{animation:rpPulse 1.2s ease-in-out infinite}
+@keyframes rpPulse{50%{box-shadow:0 0 0 3px var(--card),0 0 0 10px var(--c)}}
+.rpst .rp-who .nm .tr{display:block;font:12px var(--cjk);letter-spacing:0;color:var(--muted)}
+.rpst .rp-who:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.rpst .rp-bub{min-height:64px;padding:14px 18px;border-radius:18px;background:var(--bs);font:18px/1.55 var(--book);color:var(--ink)}
+.rpst .rp-bub.l{border-bottom-left-radius:4px;margin-right:10%}
+.rpst .rp-bub.r{border-bottom-right-radius:4px;margin-left:10%}
+.rpst .rp-bub .say{margin:0}
+.rpst .rp-bub .tr{display:block;margin-top:8px;font:16px/1.5 var(--cjk);color:var(--muted)}
+.rpst .rp-bub.empty{grid-column:2;border:1px dashed var(--line);background:none;color:var(--muted);text-align:center;font:15px var(--display);display:flex;align-items:center;justify-content:center}
+.rpst .rp-bub.wait{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;cursor:pointer;font:15px var(--display);color:var(--c)}
+.rpst .rp-bub.wait:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.rpst .rp-tap{flex-basis:100%;text-align:center;font-size:12px;color:var(--muted)}
+.rpst .rp-wave{display:inline-flex;align-items:center;gap:4px;height:20px}
+.rpst .rp-wave i{display:block;width:4px;height:6px;border-radius:2px;background:var(--c)}
+.rpst.speaking .rp-wave i{animation:rpWave 1s ease-in-out infinite}
+.rpst.speaking .rp-wave i:nth-child(2){animation-delay:.15s} .rpst.speaking .rp-wave i:nth-child(3){animation-delay:.3s} .rpst.speaking .rp-wave i:nth-child(4){animation-delay:.45s} .rpst.speaking .rp-wave i:nth-child(5){animation-delay:.6s}
+@keyframes rpWave{50%{height:20px}}
+@media (prefers-reduced-motion:reduce){.rpst.speaking .rp-who.on .avt,.rpst.speaking .rp-wave i{animation:none}}
+@media (max-width:640px){
+  .rpst{padding:12px 12px 18px}
+  .rpst .rp-row{grid-template-columns:64px minmax(0,1fr) 64px;gap:8px;min-height:180px}
+  .rpst .rp-who{font-size:10px;padding:4px 0}
+  .rpst .rp-who .avt{width:48px;height:48px}
+  .rpst .rp-bub{padding:12px 14px;font-size:16px}
+  .rpst .rp-bub.l{margin-right:0} .rpst .rp-bub.r{margin-left:0}
+  .rpst .rp-bub .tr{font-size:15px}
+}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -2245,7 +2284,7 @@ function viewReader(practice){
   S.sec = sec.key;
   const s = B.stats; const lang = LANGS[P.lang] ? P.lang : ""; const tr = trFor(t, lang);
   const mode = !lang || !tr || tr.stale ? "en" : (practice ? "bi" : P.mode);
-  const ctx = { practice, keyBase: t.id + ":" + sec.key, tr: mode === "en" ? null : tr.units, mode, topic: t };
+  const ctx = { practice, keyBase: t.id + ":" + sec.key, tr: mode === "en" ? null : tr.units, mode, topic: t, listen: !practice };
   let rail = secs.map(x => `<button data-sec="${esc(x.key)}" aria-current="${x === sec}"><b>${esc(x.key)}</b>${esc(x.title)}</button>`).join("");
   rail += `<div class="tools"><span class="eyebrow">Chapter</span><select id="pickTopic" aria-label="Choose chapter">${sorted().map(x => `<option value="${esc(x.id)}"${x.id === t.id ? " selected" : ""}>${pad(x.number)} · ${esc(x.title)}</option>`).join("")}</select></div>`;
   const stageChips = sec.blocks.filter(b => b.t === "h3" || b.t === "h4").map((b, i) => { const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)/i); return `<button data-jump="s-${i}" title="${esc(plain(b.text))}">${esc(m ? m[1].replace(/Stage\s+/i, "") : String(i + 1))}</button>`; }).join("");
@@ -2256,7 +2295,8 @@ function viewReader(practice){
   if (lang) h += trPanel(t, lang, tr);
   if (practice) h += practiceBar(tr && !tr.stale);
   if (stageChips) h += `<div class="stages" aria-label="Jump to part">${stageChips}</div>`;
-  h += `<div class="md${mode === "tr" ? " tr-only" : ""}"><h2>${esc(sec.key)}. ${T(ctx, sec.u, sec.title)}</h2>${renderBlocks(sec.blocks, ctx)}</div>`;
+  h += `<div class="md${mode === "tr" ? " tr-only" : ""}${practice ? " rp-src" : ""}"><h2>${esc(sec.key)}. ${T(ctx, sec.u, sec.title)}</h2>${renderBlocks(sec.blocks, ctx)}</div>`;
+  if (practice) h += `<section class="rpst" id="rpStage" aria-live="polite"></section>`;
   const i = secs.indexOf(sec);
   h += `<div style="display:flex;justify-content:space-between;gap:10px;margin-top:36px;flex-wrap:wrap">${i > 0 ? `<button class="btn" data-sec="${esc(secs[i-1].key)}">← ${esc(secs[i-1].key)}. ${esc(secs[i-1].title)}</button>` : "<span></span>"}${i < secs.length - 1 ? `<button class="btn primary" data-sec="${esc(secs[i+1].key)}">${esc(secs[i+1].key)}. ${esc(secs[i+1].title)} →</button>` : ""}</div>`;
   return h + `</article></div>`;
@@ -2275,7 +2315,7 @@ function trPanel(t, lang, tr){
 function practiceBar(hasTr){
   const rates = [0.8, 1, 1.2];
   return `<div class="practice-bar rp">
-    <div class="row"><span class="hint">Press <b>Next</b> (or → / Space) and the next line appears and is read aloud. <b>Play</b> keeps going on its own.</span>
+    <div class="row"><span class="hint">Press <b>Next</b> (or → / Space) and listen first: the words appear once the line has been read. Tap the speaker to hear it again. <b>Play</b> keeps going on its own.</span>
       <span style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center">${tts ? `<button class="btn small primary" data-rp="auto">${P.rpAuto ? STOP_ICON + "Pause" : SAY_ICON + "Play"}</button><span class="seg" role="group" aria-label="Speed">${rates.map(r => `<button data-rp="rate" data-r="${r}" aria-pressed="${(P.rate || 1) === r}">${r}×</button>`).join("")}</span>` : `<span class="hint">Reading aloud isn't available in this browser.</span>`}<button class="btn small" data-rp="restart">Start over</button></span></div>
   </div>`;
 }
@@ -2448,24 +2488,57 @@ function rerenderKeepFocus(){
 }
 
 let rpT = null;
+const rpSide = el => el.dataset.role === "patient" ? "r" : "l";
+const rpTone = el => el.classList.contains("fam") ? "fam" : el.dataset.role;
+function rpWho(el, side, on){
+  if (!el) return `<span class="rp-who ${side}"></span>`;
+  const av = el.querySelector(".who .avt"); const nm = el.querySelector(".who .nm");
+  return `<button class="rp-who ${side} ${rpTone(el)}${on ? " on" : ""}" data-rp="say"${on ? "" : " disabled"} title="${on ? "Listen again" : ""}" aria-label="${on ? "Listen again: " : ""}${esc(el.querySelector(".who").title)}">${av ? av.outerHTML : ""}<span class="nm">${nm ? nm.innerHTML : ""}</span></button>`;
+}
+function rpReveal(){ const b = document.querySelector("#rpStage .rp-bub.wait"); if (!b) return; b.classList.remove("wait"); b.innerHTML = b.dataset.full ? decodeURIComponent(b.dataset.full) : ""; }
+function rpSpeak(auto){
+  const st = document.getElementById("rpStage"); const lines = [...app.querySelectorAll(".md .dlg[data-seq]")]; const cur = lines[stepIdx - 1];
+  if (!st || !cur) return;
+  if (!tts){ rpReveal(); return; }
+  speak([{ text: spoken(cur.dataset.en), role: cur.dataset.role, el: st }], null, stopped => {
+    rpReveal();
+    if (!auto || stopped || !P.rpAuto || S.view !== "practice") return;
+    if (stepIdx < lines.length) rpT = setTimeout(() => { stepIdx++; applyStep(true); }, 1600);
+    else { P.rpAuto = false; saveP(); render(); }
+  });
+}
 function applyStep(advance){
-  const lines = [...app.querySelectorAll(".md .dlg[data-seq]")]; const total = lines.length; if (!total) return;
-  if (!stepIdx) stepIdx = 1;
-  stepIdx = Math.max(1, Math.min(total, stepIdx));
-  app.querySelectorAll(".md [data-seq]").forEach(el => { el.hidden = +el.dataset.seq > stepIdx; });
-  lines.forEach(el => el.classList.toggle("current", +el.dataset.seq === stepIdx));
-  const cur = lines[stepIdx - 1]; const mine = cur.classList.contains("hidden");
+  const lines = [...app.querySelectorAll(".md .dlg[data-seq]")]; const total = lines.length; const st = document.getElementById("rpStage");
+  if (!total || !st) return;
+  clearTimeout(rpT);
+  stepIdx = Math.max(0, Math.min(total, stepIdx));
   const bar = document.getElementById("stepbar"); bar.hidden = false;
-  document.getElementById("stepCount").textContent = `Line ${stepIdx} of ${total}`;
+  document.getElementById("stepCount").textContent = stepIdx ? `Line ${stepIdx} of ${total}` : `${total} lines`;
   document.getElementById("stepHint").textContent = stepIdx >= total ? "End of this part." : "";
   document.getElementById("stepNext").disabled = stepIdx >= total;
   document.getElementById("stepBack").disabled = stepIdx <= 1;
-  if (advance){ cur.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); if (tts) speak([{ text: spoken(cur.dataset.en), role: cur.dataset.role, el: cur }], null, stopped => { if (!stopped && P.rpAuto && S.view === "practice" && stepIdx < total){ rpT = setTimeout(() => { stepIdx++; applyStep(true); }, 450); } else if (P.rpAuto && stepIdx >= total){ P.rpAuto = false; saveP(); render(); } }); }
+  const cur = lines[stepIdx - 1];
+  const upto = cur ? lines.slice(0, stepIdx) : [];
+  const lastOf = side => [...upto].reverse().find(x => rpSide(x) === side) || lines.find(x => rpSide(x) === side);
+  const L = lastOf("l"), R = lastOf("r");
+  let scene = "";
+  if (cur) app.querySelectorAll(".md h3, .md h4").forEach(h => { if (h.compareDocumentPosition(cur) & Node.DOCUMENT_POSITION_FOLLOWING) scene = [...h.childNodes].map(n => n.textContent.trim()).filter(Boolean).join(" · "); });
+  const side = cur ? rpSide(cur) : "";
+  let bub;
+  if (!cur) bub = `<div class="rp-bub empty">Press <b>Next</b> to hear the first line.</div>`;
+  else {
+    const full = encodeURIComponent(cur.querySelector(".body").innerHTML);
+    const wait = advance && !!tts;
+    bub = `<div class="rp-bub ${side} ${rpTone(cur)}${wait ? " wait" : ""}" data-full="${full}"${wait ? ` role="button" tabindex="0" title="Show the words"` : ""}>${wait ? `<span class="rp-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="rp-lis">Listen…</span><span class="rp-tap">Tap to show the words</span>` : cur.querySelector(".body").innerHTML}</div>`;
+  }
+  st.innerHTML = `<p class="rp-scene">${esc(scene || "\u00a0")}</p><div class="rp-row">${rpWho(L, "l", cur && side === "l")}${bub}${rpWho(R, "r", cur && side === "r")}</div>`;
+  if (advance && cur){ const r = st.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight - 70) st.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); rpSpeak(true); }
 }
 document.getElementById("stepNext").addEventListener("click", () => { stepIdx++; applyStep(true); });
 document.getElementById("stepBack").addEventListener("click", () => { stepIdx--; applyStep(true); });
 document.addEventListener("keydown", e => {
   if (S.view !== "practice" || document.getElementById("stepbar").hidden) return;
+  if (e.target.closest(".rp-bub.wait") && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); rpReveal(); return; }
   if (e.target.closest("input,textarea,select,button")) return;
   if (e.key === " " || e.key === "ArrowRight"){ e.preventDefault(); stepIdx++; applyStep(true); }
   if (e.key === "ArrowLeft"){ e.preventDefault(); stepIdx--; applyStep(true); }
@@ -2473,17 +2546,19 @@ document.addEventListener("keydown", e => {
 
 app.addEventListener("click", async e => {
   if (e.target.closest("#theBook,.bookbar")) return;
+  if (e.target.closest("#rpStage .rp-bub.wait")){ rpReveal(); return; }
   const el = e.target.closest("button");
   if (!el) return;
   const d = el.dataset;
   if (d.go){ go(d.go); return; }
   if (d.sec){ S.sec = d.sec; stepIdx = 0; render(); window.scrollTo(0, 0); return; }
   if (d.rp){
-    if (d.rp === "auto"){ P.rpAuto = !P.rpAuto; saveP(); clearTimeout(rpT); if (!P.rpAuto){ stopSpeaking(); render(); return; } render(); applyStep(true); return; }
+    if (d.rp === "auto"){ P.rpAuto = !P.rpAuto; saveP(); clearTimeout(rpT); if (!P.rpAuto){ stopSpeaking(); render(); return; } render(); if (!stepIdx) stepIdx = 1; applyStep(true); return; }
+    if (d.rp === "say"){ const st = document.getElementById("rpStage"); if (st && st.classList.contains("speaking")){ stopSpeaking(); return; } clearTimeout(rpT); rpSpeak(false); return; }
     if (d.rp === "rate"){ P.rate = +d.r; saveP(); render(); return; }
-    if (d.rp === "restart"){ clearTimeout(rpT); stopSpeaking(); P.rpAuto = false; saveP(); stepIdx = 1; render(); window.scrollTo(0, 0); return; }
+    if (d.rp === "restart"){ clearTimeout(rpT); stopSpeaking(); P.rpAuto = false; saveP(); stepIdx = 0; render(); window.scrollTo(0, 0); return; }
   }
-  if (d.jump){ const t = document.getElementById(d.jump); if (t){ if (S.view === "practice" && t.dataset.seq){ stepIdx = Math.max(stepIdx, +t.dataset.seq); applyStep(false); } t.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" }); } return; }
+  if (d.jump){ const t = document.getElementById(d.jump); if (t){ if (S.view === "practice"){ const n = [...app.querySelectorAll(".md .dlg[data-seq]")].find(x => t.compareDocumentPosition(x) & Node.DOCUMENT_POSITION_FOLLOWING); if (n){ stopSpeaking(); stepIdx = +n.dataset.seq; applyStep(true); } return; } t.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" }); } return; }
   if (d.lang !== undefined){ P.lang = d.lang; saveP(); render(); return; }
   if (d.del){ if (S.armDelete !== d.del){ S.armDelete = d.del; render(); setTimeout(() => { if (S.armDelete === d.del){ S.armDelete = null; if (S.view === "manuscript") render(); } }, 5000); return; } S.armDelete = null; return removeTopic(d.del); }
   if (el.classList.contains("play")){ const dl = el.closest(".dlg"); if (dl.classList.contains("speaking")){ stopSpeaking(); return; } speak([{ text: d.say, role: dl.dataset.role, el: dl }], { rate: P.rate || 1 }); return; }
