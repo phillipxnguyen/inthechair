@@ -4454,3 +4454,340 @@
 
 ### 정확해요. 신경 얘기는 중요해서 잠시 후에 천천히 다시 설명드릴게요.
 **Dịch:** Chính xác. Chuyện thần kinh quan trọng nên lát nữa tôi giải thích lại từ từ.
+
+## Chương 3 · Răng khôn · Giai đoạn 8–15
+
+### 이런 잇몸 감염을 치관주위염이라고 해요. '치관 주위'는 이의 머리 부분 주변이라는 뜻이고, '염'은 염증이에요. 그러니까 일부만 나온 이 주변의 감염이에요.
+**Dịch:** Loại nhiễm trùng nướu này gọi là viêm quanh thân răng. "Quanh thân" nghĩa là quanh phần đầu của răng, "viêm" là viêm. Tức là nhiễm trùng quanh răng mới mọc một phần.
+- **치관주위염** (齒冠周圍炎, xỉ quan chu vi viêm): viêm quanh thân răng — tách từng chữ Hán để giải thích
+- **일부** (一部): một phần
+
+### 치관… 주위… 염.
+**Dịch:** Viêm… quanh… thân răng.
+
+### 완벽해요. 이번이 세 번째고, 지금까지 중에 가장 심해요. 보통은 잇몸에만 머무는데, 미열이 있고 림프절이 붓고 입이 잘 안 벌어지는 걸 보면 주변 부위에도 영향을 주기 시작했어요.
+**Dịch:** Hoàn hảo. Đây là lần thứ ba, và nặng nhất đến giờ. Thường nó chỉ ở nướu, nhưng sốt nhẹ, hạch sưng và há miệng khó cho thấy nó bắt đầu ảnh hưởng vùng xung quanh.
+- **머무르다**: dừng ở · **-는 걸 보면**: xét việc…
+
+### 위험한 거예요?
+**Dịch:** Có nguy hiểm không?
+
+### 지금은 아니에요. 목이나 혀 밑으로 퍼지지 않았고, 숨 쉬고 삼키는 것도 괜찮아요. 그게 제가 가장 주의 깊게 보는 부분이에요. 드물게 이런 감염이 퍼져서 심각해질 수 있어서, 주의해야 할 신호를 아주 분명하게 알려 드릴게요.
+**Dịch:** Hiện tại thì không. Chưa lan xuống cổ hay dưới lưỡi, thở và nuốt đều ổn. Đó là chỗ tôi quan sát kỹ nhất. Hiếm khi nhiễm trùng này lan rộng thành nghiêm trọng, nên tôi sẽ cho anh các dấu hiệu cảnh báo thật rõ.
+- **주의 깊게**: chăm chú · **신호** (信號): dấu hiệu
+
+### 목일 수도 있어요? 편도 같은 거요? 목이 아프거든요.
+**Dịch:** Có thể là họng không? Như amidan? Vì tôi đau họng.
+- **편도** (扁桃): amidan
+
+### 좋은 질문이에요. 저도 생각해 봤어요. 목은 정상으로 보이고, 통증이 오른쪽에만 있고 이 바로 뒤에서 오고 있어요. 이 부위가 부으면 목이나 귀가 아픈 게 아주 흔해요. 충치 있는 앞 이가 원인인지도 확인했는데, 부기가 그 이가 아니라 잇몸 덮개를 중심으로 있어요.
+**Dịch:** Câu hỏi hay. Tôi cũng đã nghĩ. Họng trông bình thường, đau chỉ bên phải và đến từ ngay sau răng. Chỗ này sưng thì đau họng hay đau tai rất thường gặp. Tôi cũng kiểm tra xem răng sâu phía trước có phải nguyên nhân, nhưng chỗ sưng tập trung ở vạt nướu chứ không phải răng đó.
+- **N을 중심으로**: lấy N làm trung tâm
+
+### 치료는 두 부분이에요. 오늘 감염을 가라앉히는 것, 그리고 길게 보고 사랑니를 어떻게 할지요.
+**Dịch:** Điều trị có hai phần: hôm nay làm dịu nhiễm trùng, và về lâu dài sẽ làm gì với răng khôn.
+
+### 오늘 뺄 수 있어요?
+**Dịch:** Hôm nay nhổ được không?
+
+### 오늘은 안 돼요. 이 정도로 염증이 심하고 입도 잘 안 벌어지는데 이런 이를 빼면, 더 어렵고 더 아프고 위험도 커요. 먼저 가라앉히는 게 나아요.
+**Dịch:** Hôm nay không được. Viêm nặng thế này, miệng lại há không được mà nhổ răng kiểu này thì khó hơn, đau hơn, rủi ro cũng lớn hơn. Làm dịu trước thì tốt hơn.
+
+### 네. 그럼 오늘은요?
+**Dịch:** Vâng. Vậy hôm nay làm gì?
+
+### 오늘은 잇몸 덮개 밑을 소금 성분 용액으로 살살 씻어서 낀 음식이랑 세균을 빼낼 거예요. 먼저 마취할게요. 그리고 위쪽 사랑니의 뾰족한 끝을 다듬어서 부은 잇몸을 더 이상 물지 않게 할게요.
+**Dịch:** Hôm nay tôi rửa nhẹ dưới vạt nướu bằng dung dịch muối để đẩy thức ăn và vi khuẩn kẹt ra. Gây tê trước. Rồi mài bớt đầu nhọn răng khôn hàm trên để nó không cắn vào nướu sưng nữa.
+- **용액** (溶液, dung dịch) · **빼내다**: lấy ra · **뾰족하다**: nhọn · **다듬다**: mài gọt
+
+### 다듬어요… 위쪽 이를 깎는 거예요?
+**Dịch:** Mài… là gọt răng trên à?
+- **깎다**: gọt
+
+### 끝을 아주 조금만요. 거친 모서리를 다듬는 정도예요. 때울 필요도 없고 느끼지도 못하실 거예요. 그리고 미열이랑 림프절 부기가 있어서 이번에는 항생제를 처방할게요. 잇몸만의 문제였으면 안 드렸을 거예요.
+**Dịch:** Chỉ một chút ở đầu thôi. Như mài nhẵn cạnh thô. Không cần trám, anh cũng không cảm thấy. Và vì có sốt nhẹ và hạch sưng, lần này tôi kê kháng sinh. Nếu chỉ là vấn đề ở nướu thì tôi đã không kê.
+- **거칠다**: thô · **모서리**: cạnh, góc
+
+#### Nên nhớ
+- **잇몸만의 문제였으면 안 드렸을 거예요.** — nêu rõ chỉ định kháng sinh.
+
+### 감염이 가라앉고 나면, 보통 2–3주 뒤에 오른쪽 아래 사랑니를 빼시는 걸 권해요.
+**Dịch:** Sau khi nhiễm trùng dịu, thường 2–3 tuần sau, tôi khuyên nhổ răng khôn dưới phải.
+
+### 꼭 빼야 해요? 사랑니 그냥 두는 사람도 있잖아요.
+**Dịch:** Có nhất thiết phải nhổ không? Có người cứ để răng khôn mà.
+
+### 그대로 두시는 분 많아요. 저도 사랑니가 있다는 이유만으로 빼진 않아요. 하지만 지호 님은 분명한 이유가 두 가지 있어요. 이번이 세 번째 감염이고 점점 심해지고 있어요. 그리고 앞의 멀쩡한 이에 충치를 만들고 있어요. 그냥 두면 그 이가 결국 신경 치료를 받거나 빠질 수도 있어요.
+**Dịch:** Nhiều người để nguyên. Tôi cũng không nhổ chỉ vì có răng khôn. Nhưng anh có hai lý do rõ ràng. Đây là lần nhiễm trùng thứ ba và ngày càng nặng. Và nó đang làm sâu cái răng lành phía trước. Để nguyên thì răng đó cuối cùng có thể phải điều trị tủy hoặc mất.
+- **-다는 이유만으로**: chỉ vì lý do… · **점점**: dần dần
+
+### 네. 반대쪽은요?
+**Dịch:** Vâng. Còn bên kia?
+
+### 왼쪽 아래도 기울어 있긴 한데, 지금 주변 잇몸이 건강하고 뿌리도 신경에서 멀어요. 빼는 건 선택 사항이에요. 회복을 한 번만 하려고 같이 빼는 분도 있고, 지켜보는 쪽을 택하는 분도 있어요. 저는 어느 쪽이든 괜찮아요.
+**Dịch:** Bên dưới trái cũng nghiêng, nhưng nướu quanh nó hiện khỏe và chân răng xa thần kinh. Nhổ là tùy chọn. Có người nhổ cùng lúc để chỉ hồi phục một lần, có người chọn theo dõi. Cách nào tôi cũng được.
+- **선택 사항** (選擇事項): tùy chọn · **택하다** (擇): chọn
+
+### 그리고 신경 얘기 하셨잖아요.
+**Dịch:** Và bác sĩ có nói về thần kinh mà.
+
+### 네. 이 X선에서 오른쪽 뿌리가 신경과 겹쳐 보여서, 빼기 전에 3D 촬영을 하고 싶어요. 얼마나 가까운지 정확히 보여 주거든요. 아주 가까우면 치관절제술이라는 방법도 있어요. 감염을 일으키는 윗부분만 제거하고, 신경을 건드리지 않게 뿌리는 그대로 두는 거예요.
+**Dịch:** Vâng. Trên phim này chân răng bên phải trông chồng lên thần kinh, nên trước khi nhổ tôi muốn chụp CT 3D. Nó cho thấy chính xác gần đến mức nào. Nếu rất gần thì có cách gọi là cắt thân răng: chỉ lấy phần trên gây nhiễm trùng, để nguyên chân răng để không chạm thần kinh.
+- **촬영** (撮影, toát ảnh): chụp · **치관절제술** (齒冠切除術): cắt thân răng (coronectomy)
+
+### 뿌리가 안에 남아요? 괜찮아요?
+**Dịch:** Chân răng còn lại bên trong? Có sao không?
+
+### 보통은 괜찮아요. 뼈가 그 위로 자라요. 가끔 몇 년에 걸쳐 뿌리가 천천히 올라오고, 아주 드물게 나중에 빼야 할 때가 있는데, 그때는 이미 신경에서 멀어져 있어요. 신경이 가까울 때 쓰는, 충분히 검증된 방법이에요.
+**Dịch:** Thường là ổn. Xương sẽ mọc phủ lên. Đôi khi qua vài năm chân răng từ từ trồi lên, rất hiếm khi sau này phải lấy ra, nhưng lúc đó nó đã cách xa thần kinh. Đây là phương pháp đã được kiểm chứng đầy đủ khi thần kinh ở gần.
+- **검증** (檢證, kiểm chứng)
+
+### 빼면 어떤 위험이 있어요?
+**Dịch:** Nhổ thì có rủi ro gì?
+
+### 흔한 건 며칠 동안의 통증과 부기, 가끔 볼에 멍, 그리고 일주일 정도 턱이 뻣뻣한 거예요. 드라이 소켓이 생길 수도 있어요. 피딱지가 없어져서 사흘째쯤부터 뺀 자리가 많이 아픈 거예요. 치료는 되지만 괴로워요.
+**Dịch:** Thường gặp là đau và sưng vài ngày, đôi khi bầm má, và hàm cứng khoảng một tuần. Có thể bị ổ răng khô: cục máu đông mất đi nên từ khoảng ngày thứ ba chỗ nhổ rất đau. Chữa được nhưng khổ sở.
+- **뻣뻣하다**: cứng
+
+### 그게 정말 잘 아셔야 할 부분이에요. 수술 후에 아랫입술, 턱, 혀 옆쪽이 멍하거나 저릿할 작은 가능성이 있어요. 대부분은 일시적이고 몇 주에서 몇 달에 걸쳐 나아져요. 영구적인 감각 저하는 드물어요. 대부분 연구에서 대략 100명 중 1명 미만이에요. 하지만 뿌리가 신경에 가까우면 위험이 올라가요. 그래서 먼저 촬영하려는 거예요. 일반적인 숫자가 아니라 지호 님 이에 대한 숫자를 드리려고요.
+**Dịch:** Đó là phần anh thật sự cần hiểu. Sau phẫu thuật có khả năng nhỏ môi dưới, cằm, cạnh lưỡi bị tê hoặc tê rần. Phần lớn là tạm thời, đỡ dần trong vài tuần đến vài tháng. Giảm cảm giác vĩnh viễn hiếm: trong đa số nghiên cứu dưới khoảng 1 trên 100 người. Nhưng chân răng càng gần thần kinh rủi ro càng tăng. Vì vậy tôi muốn chụp trước, để cho anh con số của chính răng anh chứ không phải con số chung.
+- **멍하다**: tê dại · **저릿하다**: tê rần · **일시적** (一時的): tạm thời · **미만** (未滿): dưới
+
+#### Nên nhớ
+- **일반적인 숫자가 아니라 지호 님 이에 대한 숫자를 드리려고요.**
+
+### 100명 중 1명… 네.
+**Dịch:** Một trên 100 người… vâng.
+
+### 무섭게 들릴 수 있다는 거 알아요. 하나 여쭤볼게요. 지호 님 말로 '영구적인 감각 저하'가 무슨 뜻이에요?
+**Dịch:** Tôi biết nghe có thể đáng sợ. Tôi hỏi một câu: bằng lời của anh, "giảm cảm giác vĩnh viễn" nghĩa là gì?
+
+### 제 입술이… 느낌이 없는 거요. 평생.
+**Dịch:** Môi tôi… không có cảm giác. Cả đời.
+
+### 네, 아니면 일부만, 혹은 저릿한 느낌이요. 입술이 움직이는 거나 생김새가 바뀌는 게 아니라 느낌이 바뀌는 거예요. 거의 모르고 지내는 분도 있고, 꽤 거슬려하는 분도 있어요. 실제보다 작게 말씀드리지는 않을게요.
+**Dịch:** Đúng, hoặc chỉ một phần, hoặc cảm giác tê rần. Không phải cách môi cử động hay vẻ ngoài thay đổi, mà cảm giác thay đổi. Có người gần như không để ý, có người thấy khá khó chịu. Tôi sẽ không nói nhẹ hơn thực tế.
+- **생김새**: diện mạo · **거슬려하다**: thấy khó chịu
+
+#### Nên nhớ
+- **실제보다 작게 말씀드리지는 않을게요.**
+
+### 솔직하게 말씀해 주셔서 감사해요.
+**Dịch:** Cảm ơn bác sĩ đã nói thật.
+
+### 다른 드문 위험으로는 앞 이 손상, 발치 후 감염, 아주 드물게 턱뼈 골절이 있어요. 치관절제술은 신경 위험이 낮지만, 나중에 뿌리에 감염이 생기거나 빼야 할 작은 가능성이 있어요.
+**Dịch:** Các rủi ro hiếm khác: tổn thương răng phía trước, nhiễm trùng sau nhổ, và rất hiếm là gãy xương hàm. Cắt thân răng có rủi ro thần kinh thấp, nhưng có khả năng nhỏ sau này chân răng nhiễm trùng hoặc phải lấy ra.
+- **골절** (骨折, cốt chiết): gãy xương
+
+### 오늘 진료가 150달러 정도, 거기에 X선 90달러예요. 보험에서 응급 진료는 80% 보장돼요. 3D 촬영은 250달러 정도고요. 발치는 난이도에 따라 480에서 650달러이고, 보험에서 공제액 이후 50% 보장돼요. 정확한 금액은 아이샤가 확인해 드릴 거예요. 주무시면서, 그러니까 '진정' 상태로 하시려면 400달러가 추가되고 보험이 안 돼요.
+**Dịch:** Khám hôm nay khoảng 150 đô, cộng X-quang 90 đô. Bảo hiểm trả 80% khám cấp cứu. CT 3D khoảng 250 đô. Nhổ răng từ 480 đến 650 đô tùy độ khó, bảo hiểm trả 50% sau mức khấu trừ. Số chính xác Aisha sẽ xác nhận. Nếu muốn làm trong lúc ngủ, tức là "an thần", thêm 400 đô và bảo hiểm không trả.
+- **난이도** (難易度): độ khó · **공제액** (控除額, khống trừ ngạch): mức khấu trừ
+
+### 그럼… 왼쪽도 하면 두 배예요?
+**Dịch:** Vậy… làm cả bên trái là gấp đôi à?
+
+### 수술비는 두 배에 가깝지만 촬영이랑 진정은 한 번만 내시면 돼요. 왼쪽이 더 간단해서 아마 낮은 쪽 금액일 거예요.
+**Dịch:** Phí phẫu thuật gần gấp đôi, nhưng chụp và an thần chỉ trả một lần. Bên trái đơn giản hơn nên có lẽ ở mức thấp.
+
+### 안 빼면요? 매번 청소만 하면요?
+**Dịch:** Nếu không nhổ thì sao? Mỗi lần chỉ rửa thôi?
+
+### 그것도 선택지고, 그렇게 하시면 존중할게요. 하지만 계속 재발할 가능성이 아주 높고, 앞 이 충치도 더 심해질 거예요. 제가 가장 권하지 않는 방법이에요.
+**Dịch:** Đó cũng là một lựa chọn, nếu anh chọn vậy tôi tôn trọng. Nhưng khả năng tái phát rất cao, và chỗ sâu ở răng trước cũng nặng thêm. Đây là cách tôi ít khuyên nhất.
+- **재발** (再發, tái phát)
+
+### 오늘은 잇몸 밑 세척, 위쪽 이 다듬기, 항생제 처방에 대해 동의가 필요해요. 발치는 별개의 결정이라 오늘 정하지 않으셔도 돼요.
+**Dịch:** Hôm nay cần anh đồng ý ba việc: rửa dưới nướu, mài răng trên, và kê kháng sinh. Nhổ răng là quyết định riêng, hôm nay không cần quyết.
+- **세척** (洗滌, tẩy địch): rửa · **별개** (別個): riêng biệt
+
+### 지호 님, '네'를 자주 하시는 것 같아요. 아주 예의 바르신 건데, 정말 '네'인지, 예의상 '네'인지 확인하고 싶어요. 오늘 정확히 뭘 하는 거죠?
+**Dịch:** Anh Jiho, hình như anh hay nói "vâng". Rất lễ phép, nhưng tôi muốn chắc đó là "vâng" thật hay "vâng" vì lịch sự. Chính xác hôm nay làm gì?
+- **예의 바르다** (禮儀): lễ phép · **예의상** (禮儀上): vì phép lịch sự
+
+#### Nên nhớ
+- **정말 '네'인지, 예의상 '네'인지 확인하고 싶어요.**
+
+### *(웃으며)* 죄송해요. 한국 사람 습관이에요. 오늘은 마취하고, 잇몸 밑을 씻고, 위쪽 이를 조금 다듬고, 항생제요. 오늘 발치는 안 해요.
+**Dịch:** (Cười) Xin lỗi. Thói quen của người Hàn. Hôm nay gây tê, rửa dưới nướu, mài chút răng trên, và kháng sinh. Hôm nay không nhổ.
+
+### 완벽해요. 확실하지 않은 건 있어요?
+**Dịch:** Hoàn hảo. Có gì chưa chắc không?
+
+### 항생제요. 시험이 있어서요. 졸리게 해요?
+**Dịch:** Kháng sinh. Vì tôi có thi. Có gây buồn ngủ không?
+- **졸리다**: buồn ngủ
+
+### 보통은 아니에요. 처방하는 약이 속을 좀 불편하게 할 수 있으니까 식후에 드세요. 그리고 끝까지 다 드시는 게 중요해요.
+**Dịch:** Thường là không. Thuốc tôi kê có thể làm khó chịu bụng nên uống sau ăn. Và quan trọng là uống hết liệu trình.
+- **속**: bụng, dạ dày · **끝까지**: đến cùng
+
+### 네. 이제 진짜 '네'예요.
+**Dịch:** Vâng. Giờ là "vâng" thật rồi.
+
+### *(웃으며)* 감사해요. 여기 한국어 동의서예요. 읽어 보시고 동의하시면 여기 서명해 주세요.
+**Dịch:** (Cười) Cảm ơn. Đây là bản đồng ý tiếng Hàn. Anh đọc rồi nếu đồng ý thì ký ở đây.
+
+### 먼저 바르는 마취제를 바르고, 잇몸 덮개 근처에 작은 주사를 놓을게요. 입을 크게 못 벌리시니까 천천히 할게요.
+**Dịch:** Trước tiên tôi bôi thuốc tê, rồi chích một mũi nhỏ gần vạt nướu. Vì anh không há to được nên tôi làm từ từ.
+
+### 이제 살짝 따끔해요… 좋아요. 여기 조금 더요. 잘하고 계세요.
+**Dịch:** Giờ hơi nhói… tốt. Chỗ này thêm chút. Anh làm tốt lắm.
+
+### 좋아요. 이제 이 주사기로 덮개 밑을 씻어 낼게요. 바늘은 없고 끝이 뭉툭한 작은 팁만 있어요. 물이 느껴지고 불쾌한 맛이 날 수도 있어요.
+**Dịch:** Tốt. Giờ tôi dùng ống tiêm này rửa dưới vạt nướu. Không có kim, chỉ có đầu nhỏ tù. Anh sẽ thấy nước và có thể có vị khó chịu.
+- **주사기** (注射器): ống tiêm · **바늘**: kim
+
+### 음… 네, 맛이 이상해요.
+**Dịch:** Ừm… vâng, vị lạ quá.
+
+### 안에 끼어 있던 세균이랑 고름이 나오는 거예요. 안에 있는 것보다 나오는 게 낫죠. 맑아질 때까지 계속 씻을게요. 간호사가 다 빨아들일 거예요.
+**Dịch:** Đó là vi khuẩn và mủ kẹt bên trong đang ra. Ra thì tốt hơn ở trong. Tôi rửa cho đến khi nước trong. Y tá sẽ hút hết.
+- **맑아지다**: trong lại · **간호사** (看護師): y tá
+
+### 여기 밑에 음식 조각도 하나 있네요. 덮개를 살짝 들어서 빼낼게요. 아픈 게 아니라 누르는 느낌이죠?
+**Dịch:** Ở dưới đây còn một mẩu thức ăn. Tôi nâng nhẹ vạt để lấy ra. Là cảm giác ép chứ không phải đau đúng không?
+- **조각**: mẩu
+
+### 좋아요. 거의 다 됐어요. 이제 위쪽 이요. 끝을 다듬는 동안 짧게 윙 소리가 날 거예요. 몇 초면 돼요.
+**Dịch:** Tốt. Gần xong rồi. Giờ đến răng trên. Lúc mài đầu răng sẽ có tiếng vù ngắn. Vài giây là xong.
+- **윙**: (tiếng) vù
+
+### 다 됐어요. 살짝 물어 보세요. 위쪽 이가 아직도 부은 잇몸에 닿아요?
+**Dịch:** Xong rồi. Cắn nhẹ thử. Răng trên còn chạm vào nướu sưng không?
+
+### 덜해요. 훨씬 덜해요.
+**Dịch:** Ít hơn. Ít hơn nhiều.
+
+### 그게 가라앉는 데 도움이 될 거예요.
+**Dịch:** Điều đó sẽ giúp nó dịu xuống.
+
+### 앞으로 며칠은 이렇게 하세요. 따뜻한 물 한 컵에 소금 반 티스푼을 넣어서 하루 네다섯 번, 특히 드신 후에 가글하세요. 오른쪽에 1분 정도 머금고 계세요.
+**Dịch:** Vài ngày tới làm thế này: nửa thìa cà phê muối pha một cốc nước ấm, súc miệng bốn năm lần mỗi ngày, nhất là sau khi ăn. Ngậm ở bên phải khoảng một phút.
+- **티스푼**: thìa cà phê · **머금다**: ngậm
+
+### 가글액 말고요?
+**Dịch:** Không phải nước súc miệng à?
+
+### 지금은 소금물이 더 낫고 따갑지도 않아요. 양치는 계속하시고, 안쪽도 작고 부드러운 칫솔로 살살 닦아 주세요. 이가 깨끗해야 빨리 나아요.
+**Dịch:** Bây giờ nước muối tốt hơn và không rát. Vẫn đánh răng, phía trong cũng chải nhẹ bằng bàn chải nhỏ mềm. Răng sạch mới mau lành.
+
+### 통증에는 설명서대로 식후에 이부프로펜을 드시고, 더 필요하면 파라세타몰을 같이 드세요. 이부프로펜 먹고 천식이 심해지면 끊고 파라세타몰만 드세요.
+**Dịch:** Để giảm đau, uống ibuprofen sau ăn theo hướng dẫn, cần thêm thì uống kèm paracetamol. Nếu uống ibuprofen mà hen nặng hơn thì ngưng, chỉ uống paracetamol.
+
+### 항생제는 하루 세 번 한 알씩 식후에, 5일 동안이에요. 여기 처방전이요. 에너지 음료만 드시지 말고 밥 잘 챙겨 드시고 물도 드세요. 그리고 잠도 자려고 해 보세요. 시험 기간이라 어렵다는 거 알아요.
+**Dịch:** Kháng sinh mỗi ngày ba lần, mỗi lần một viên sau ăn, trong 5 ngày. Đây là đơn thuốc. Đừng chỉ uống nước tăng lực, nhớ ăn uống đầy đủ và uống nước. Và cố gắng ngủ. Tôi biết mùa thi thì khó.
+- **처방전** (處方箋): đơn thuốc · **챙겨 먹다**: ăn uống đầy đủ
+
+### *(웃으며)* 노력해 볼게요.
+**Dịch:** (Cười) Tôi sẽ cố.
+
+### 이제 주의해야 할 신호요. 이게 제일 중요해요. 부기가 목이나 혀 밑으로 퍼지거나, 삼키거나 숨쉬기 힘들거나, 입이 아예 안 벌어지거나, 열이 많이 나면 밤낮 상관없이 바로 응급실로 가세요. 다시 말씀해 주실 수 있어요?
+**Dịch:** Giờ là các dấu hiệu cảnh báo. Đây là phần quan trọng nhất. Nếu sưng lan xuống cổ hoặc dưới lưỡi, khó nuốt hoặc khó thở, miệng hoàn toàn không há được, hoặc sốt cao, bất kể ngày đêm hãy đến phòng cấp cứu ngay. Anh nhắc lại được không?
+- **밤낮 상관없이**: bất kể ngày đêm
+
+#### Nên nhớ
+- **다시 말씀해 주실 수 있어요?** — cho bệnh nhân nhắc lại dấu hiệu nguy hiểm.
+
+### 목이 붓거나, 혀 밑이 붓거나, 삼키거나 숨쉬기 힘들거나, 입이 안 벌어지거나, 열이 많이 나면. 응급실 가요.
+**Dịch:** Nếu cổ sưng, dưới lưỡi sưng, khó nuốt hay khó thở, miệng không há được, hoặc sốt cao. Đi cấp cứu.
+
+### 완벽해요. 잘 낫고 있는지 이틀 뒤에 다시 뵙고 싶어요. 아이샤가 2주쯤 뒤로 3D 촬영도 잡아 드릴 거예요.
+**Dịch:** Hoàn hảo. Tôi muốn gặp lại anh sau hai ngày xem có đỡ không. Aisha cũng sẽ hẹn chụp CT 3D khoảng hai tuần sau.
+
+### 지호 님, 좀 어떠세요?
+**Dịch:** Anh Jiho, thấy thế nào rồi?
+
+### 훨씬 나아요. 통증은 10점 중에 3점 정도요. 입도 더 벌어져요.
+**Dịch:** Đỡ nhiều rồi. Đau khoảng 3 trên 10. Miệng cũng há được hơn.
+
+### 보이네요. 재 볼게요. 38mm. 많이 좋아졌어요. 체온 정상이고, 턱 밑 림프절도 훨씬 덜 아프네요. 불쾌한 맛은요?
+**Dịch:** Thấy rõ. Đo thử. 38 mm. Tốt lên nhiều. Nhiệt độ bình thường, hạch dưới cằm cũng ít đau hơn nhiều. Còn vị khó chịu?
+
+### 없어졌어요. 그리고 7시간 잤어요.
+**Dịch:** Hết rồi. Và tôi ngủ được bảy tiếng.
+
+### 그게 항생제만큼 도움이 됐을 거예요.
+**Dịch:** Cái đó chắc cũng giúp ích ngang kháng sinh.
+- **N만큼**: bằng N
+
+### 여기 3D 촬영이에요. 노란색이 신경이고, 이게 뿌리들이에요. 보시면 신경이 뿌리 두 개 사이로 바로 지나가요. 닿아 있어요.
+**Dịch:** Đây là phim CT 3D. Màu vàng là thần kinh, đây là các chân răng. Anh xem, thần kinh chạy ngay giữa hai chân răng. Chạm nhau luôn.
+
+### 그럼 엄청 가깝네요.
+**Dịch:** Vậy là rất gần.
+
+### 아주 가까워요. 이런 경우 통째로 빼면 신경 손상 위험이 평균보다 높아요. 여기서는 영구적인 변화가 100명 중 1명 미만이 아니라 몇 명일 수 있어요. 치관절제술을 하면 그 위험이 훨씬 낮아요. 이 이에는 그걸 권해 드려요.
+**Dịch:** Rất gần. Trường hợp này nhổ nguyên cả răng thì rủi ro tổn thương thần kinh cao hơn trung bình. Ở đây thay đổi vĩnh viễn có thể là vài người trên 100, chứ không phải dưới 1. Cắt thân răng thì rủi ro thấp hơn nhiều. Với răng này tôi khuyên cách đó.
+- **통째로**: nguyên cả
+
+### 그럼 나중에 뿌리를 빼야 할 수도 있어요?
+**Dịch:** Vậy sau này có thể phải lấy chân răng ra?
+
+### 가끔이요. 대부분 연구에서 두 번째 시술이 필요한 경우는 적어요. 그렇게 되더라도 그때쯤이면 뿌리가 보통 신경에서 멀어져 있어서 더 안전해요. 그리고 치관절제술을 많이 하시는 구강외과 전문의 첸 선생님께 의뢰하고 싶어요. 일반 발치는 제가 하지만, 이번 건 전문의가 하시는 게 좋겠어요.
+**Dịch:** Đôi khi. Trong đa số nghiên cứu, ít trường hợp cần thủ thuật lần hai. Kể cả vậy, lúc đó chân răng thường đã cách xa thần kinh nên an toàn hơn. Và tôi muốn chuyển anh đến bác sĩ Chen, chuyên khoa phẫu thuật miệng, người làm nhiều ca cắt thân răng. Nhổ thông thường tôi làm, nhưng ca này nên để chuyên khoa.
+- **구강외과** (口腔外科): phẫu thuật miệng
+
+#### Nên nhớ
+- **일반 발치는 제가 하지만, 이번 건 전문의가 하시는 게 좋겠어요.**
+
+### 왼쪽은 일반 발치면 돼요. 뿌리가 신경에서 멀어요. 원하시면 첸 선생님이 같은 날 둘 다 해 주실 수 있어요.
+**Dịch:** Bên trái nhổ bình thường là được. Chân răng xa thần kinh. Nếu muốn, bác sĩ Chen có thể làm cả hai trong cùng ngày.
+
+### 시험 끝나고요?
+**Dịch:** Sau khi thi xong ạ?
+
+### 당연히 시험 끝나고요. 며칠 부어 있을 거예요. 시험 주간에 그걸 하는 사람은 없어야죠.
+**Dịch:** Đương nhiên sau khi thi. Sẽ sưng vài ngày. Không ai nên làm việc đó trong tuần thi.
+
+### 안녕하세요, 박지호예요. 월요일에 첸 선생님한테 수술받았어요. 정말 불만이에요. 얼굴이 엄청 붓고 멍도 크게 들었고, 오늘은 어제보다 더 아파요. 이럴 거라고 아무도 말 안 해 줬어요. 금요일에 화상 면접이 있어요.
+**Dịch:** Xin chào, tôi là Park Jiho. Thứ Hai tôi phẫu thuật ở chỗ bác sĩ Chen. Tôi thật sự bất mãn. Mặt sưng to, bầm một mảng lớn, hôm nay còn đau hơn hôm qua. Không ai nói với tôi sẽ như vậy. Thứ Sáu tôi có phỏng vấn video.
+- **화상 면접** (畫像面接): phỏng vấn video
+
+### 정말 죄송해요, 지호 님. 많이 힘드시겠어요. 면접까지 있으시니까요. 파텔 선생님 연결해 드릴게요. 첸 선생님은 수술 중이신데, 파텔 선생님이 지호 님 상황을 잘 아세요.
+**Dịch:** Thật xin lỗi anh Jiho. Chắc anh khổ lắm, lại còn có phỏng vấn. Tôi nối máy với bác sĩ Patel. Bác sĩ Chen đang phẫu thuật, nhưng bác sĩ Patel nắm rõ tình hình của anh.
+
+### 지호 님, 안녕하세요. 아이샤 말로는 많이 아프시고 부기 때문에 속상하시다고요. 죄송해요. 무슨 일인지 같이 알아봐요. 먼저, 어느 쪽이 더 심해요?
+**Dịch:** Chào anh Jiho. Aisha nói anh rất đau và buồn vì sưng. Tôi rất tiếc. Mình cùng tìm hiểu chuyện gì nhé. Trước hết, bên nào nặng hơn?
+
+### 왼쪽이요. 일반 발치한 쪽이요. 치관절제술 한 쪽 말고요.
+**Dịch:** Bên trái. Bên nhổ bình thường. Không phải bên cắt thân răng.
+
+### 이틀쯤 나아지다가 오늘부터 다시 심해졌어요?
+**Dịch:** Đỡ được khoảng hai ngày rồi từ hôm nay lại nặng lên?
+
+#### Nên nhớ
+- **나아지다가 다시 심해졌어요?** — câu hỏi then chốt nghi viêm ổ răng khô.
+
+### 네. 어제는 괜찮았어요. 오늘은 너무 아파요, 귀까지요. 그리고 맛이 이상해요.
+**Dịch:** Vâng. Hôm qua còn ổn. Hôm nay đau quá, lan cả lên tai. Và có vị lạ.
+
+### 그 양상이면 왼쪽에 드라이 소켓이 생긴 것 같아요. 알려진 합병증이고 저희가 얘기도 했었는데, 실제로 겪으면 느낌이 완전히 다르다는 거 이해해요. 좋은 소식은 치료가 아주 잘된다는 거예요. 오늘 오실 수 있어요? 뺀 자리를 씻고 진정시키는 드레싱을 넣어 드릴게요. 대부분 몇 시간 안에 훨씬 편해지세요.
+**Dịch:** Diễn biến như vậy thì có vẻ bên trái bị ổ răng khô. Đó là biến chứng đã biết và chúng ta cũng đã nói, nhưng tôi hiểu khi thật sự trải qua thì cảm giác khác hẳn. Tin tốt là chữa rất hiệu quả. Hôm nay anh đến được không? Tôi rửa chỗ nhổ và đặt băng làm dịu. Đa số vài tiếng là dễ chịu hơn nhiều.
+- **양상** (樣相, dạng tướng): diễn biến · **합병증** (合倂症, hợp tính chứng): biến chứng · **겪다**: trải qua
+
+### 네. 근데 부기랑 멍은요? "며칠"이라고 하셨잖아요. 엄청 커요. 첸 선생님 안내문에는 "약간의 부기"라고 적혀 있었어요.
+**Dịch:** Vâng. Nhưng còn sưng và bầm? Bác sĩ nói "vài ngày" mà. Sưng to lắm. Tờ hướng dẫn của bác sĩ Chen ghi là "sưng nhẹ".
+
+### 맞는 말씀이에요. 두 개를 빼고, 특히 치관절제술까지 하면 부기가 예상보다 클 수 있고, 사흘에서 닷새째에 멍이 드는 것도 흔해요. 어떻게 보일 수 있는지 미리 충분히 알려 드리지 못한 것 같네요. 정당한 지적이고, 첸 선생님께도 전달할게요.
+**Dịch:** Anh nói đúng. Nhổ hai răng, nhất là có cả cắt thân răng, thì sưng có thể to hơn dự đoán, bầm vào ngày thứ ba đến thứ năm cũng thường gặp. Có vẻ chúng tôi chưa cho anh biết đủ trước là trông có thể thế nào. Đó là góp ý chính đáng, tôi sẽ chuyển lời cho bác sĩ Chen.
+- **닷새**: năm ngày · **정당한 지적** (正當指摘): góp ý chính đáng
+
+#### Nên nhớ
+- **정당한 지적이고, 첸 선생님께도 전달할게요.**
+
+### 면접이 금요일이에요. 이틀 남았어요.
+**Dịch:** Phỏng vấn vào thứ Sáu. Còn hai ngày.
+
+### 금요일이면 부기는 확실히 줄어 있을 텐데, 완전히 빠진다고 약속드릴 수는 없고, 멍은 노랗게 변하면서 아직 보일 수 있어요. 화상 면접이면 조명을 밝게 하고 카메라에서 조금 떨어져 앉는 게 생각보다 효과가 커요. 원하시면 면접 일정을 바꿔 달라고 하실 때 쓸 수 있게 짧은 진단서를 써 드릴게요.
+**Dịch:** Đến thứ Sáu sưng chắc chắn đã giảm, nhưng tôi không hứa hết hẳn được, vết bầm chuyển vàng có thể vẫn thấy. Phỏng vấn video thì để đèn sáng và ngồi xa camera chút hiệu quả hơn anh nghĩ. Nếu muốn, tôi viết giấy chứng nhận ngắn để anh dùng khi xin đổi lịch phỏng vấn.
+- **조명** (照明, chiếu minh): đèn · **진단서** (診斷書): giấy chứng nhận y tế
+
+### 네, 부탁드려요. 진단서가 있으면 도움이 될 것 같아요.
+**Dịch:** Vâng, nhờ bác sĩ. Có giấy chứng nhận chắc sẽ có ích.
+
+### 오시면 바로 드릴 수 있게 준비해 둘게요. 3시에 오실 수 있어요?
+**Dịch:** Tôi chuẩn bị sẵn để anh đến là đưa luôn. 3 giờ anh đến được không?
+
+### 네. 감사합니다. 벌써 좀 마음이 놓여요.
+**Dịch:** Vâng. Cảm ơn bác sĩ. Tôi đã thấy nhẹ lòng hơn.
+- **마음이 놓이다**: nhẹ lòng
