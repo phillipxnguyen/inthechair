@@ -9,7 +9,7 @@
   --accent:#0D666C; --accent-soft:#DCEDEC; --gum:#A83D52; --gum-soft:#F6E3E7; --staff:#7A5D0E; --staff-soft:#F4ECD6;
   --ok:#2E7D4F; --warn:#A46A00; --bad:#B03A2E;
   --desk-hi:#EEF2F1; --shadow:rgba(20,35,40,.35);
-  --pg-paper:#FBF9F3; --pg-ink:#1C2428; --pg-soft:#5E6664; --pg-rule:#D8D1C2; --pg-gold:#8C6A2A;
+  --pg-paper:#FFFFFF; --pg-ink:#1C2428; --pg-soft:#5E6664; --pg-rule:#DADFDE; --pg-gold:#8C6A2A;
   --pg-dentist:#0E5F64; --pg-patient:#9C3047; --pg-staff:#7A5A12;
   --cloth:#123F45; --cloth-dk:#0A2A2F; --gold:#C9A65C; --gold-hi:#EBD49A;
   --display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
@@ -22,12 +22,12 @@
   --paper:#0E1719; --card:#152126; --ink:#E2EBE9; --muted:#93A5A9; --line:#26363C;
   --accent:#5CC0C3; --accent-soft:#16363A; --gum:#EC8C9E; --gum-soft:#3A1F27; --staff:#D8B65A; --staff-soft:#33291A;
   --ok:#6FCB94; --warn:#E3AE4C; --bad:#F08A7E; --desk-hi:#1B2A2E; --shadow:rgba(0,0,0,.65);
-  --pg-paper:#ECE6D8; --pg-rule:#CFC6B3; color-scheme:dark }}
+  --pg-paper:#FFFFFF; --pg-rule:#DADFDE; color-scheme:dark }}
 :root[data-theme="dark"]{
   --paper:#0E1719; --card:#152126; --ink:#E2EBE9; --muted:#93A5A9; --line:#26363C;
   --accent:#5CC0C3; --accent-soft:#16363A; --gum:#EC8C9E; --gum-soft:#3A1F27; --staff:#D8B65A; --staff-soft:#33291A;
   --ok:#6FCB94; --warn:#E3AE4C; --bad:#F08A7E; --desk-hi:#1B2A2E; --shadow:rgba(0,0,0,.65);
-  --pg-paper:#ECE6D8; --pg-rule:#CFC6B3; color-scheme:dark }
+  --pg-paper:#FFFFFF; --pg-rule:#DADFDE; color-scheme:dark }
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);font-family:var(--read);font-size:17px;line-height:1.6}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
@@ -622,6 +622,39 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .notes .nexp th,.notes .nexp td{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
 .notes .nexp th{background:var(--accent-soft);font-weight:600}
 .notes .nexhint{background:var(--accent-soft);border-radius:8px;padding:6px 10px;color:var(--ink)}
+
+/* white pages, clear sections, cast named once per scene */
+.sheet{background-image:none}
+.sheet.l{box-shadow:inset -22px 0 30px -22px rgba(30,40,45,.18),inset 1px 0 0 rgba(0,0,0,.05)}
+.sheet.r{box-shadow:inset 22px 0 30px -22px rgba(30,40,45,.16),inset -1px 0 0 rgba(0,0,0,.05)}
+.book.single .sheet.r,.book.single .sheet.l{box-shadow:inset 10px 0 18px -14px rgba(30,40,45,.2),inset -1px 0 0 rgba(0,0,0,.05)}
+.stack{background:repeating-linear-gradient(90deg,#dfe3e2 0 1px,#fff 1px 2px)}
+.avt.hd{background:#fff}
+.bk h2.sec{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.7em;margin:0 0 1.1em;padding:.75em .8em .7em;border:0;border-radius:.25em;background:color-mix(in srgb,var(--sc,var(--pg-gold)) 11%,#fff);border-top:3px solid var(--sc,var(--pg-gold));font:600 1.5em/1.15 var(--book)}
+.bk h2.sec .lt{width:1.9em;height:1.9em;border-radius:.25em;font:700 .8em/1 var(--read)}
+.bk h2.sec .kk{font-size:.38em;margin-bottom:.35em}
+.bk h3.sub{margin:1.5em 0 .7em;padding-top:.7em;border-top:1px solid var(--pg-rule)}
+.bk h2.sec+h3.sub,.bk h2.sec+p+h3.sub{border-top:0;padding-top:0;margin-top:.4em}
+.bk .cast-in{display:flex;flex-wrap:wrap;gap:.35em .9em;margin:.1em 0 .8em;padding:.45em .6em;border:1px solid var(--pg-rule);border-radius:.4em;font-size:.82em;line-height:1.25}
+.bk .cast-in .cm{display:inline-flex;align-items:center;gap:.4em;font-weight:600}
+.bk .cast-in .cm .avt{width:1.9em;height:1.9em}
+.bk .cast-in .cm.dentist .cn{color:var(--pg-dentist)} .bk .cast-in .cm.patient .cn{color:var(--pg-patient)} .bk .cast-in .cm.staff .cn{color:var(--pg-staff)}
+.bk .cast-in .trw{display:inline;font:400 .9em var(--cjk);color:var(--pg-soft);margin-left:.35em}
+.bk .dlg{grid-template-columns:2.05em minmax(0,1fr)}
+.bk .dlg .who{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bk .dlg>.avt{grid-row:1;margin-top:-.15em}
+.bk .dlg .say{grid-column:2;grid-row:1}
+.bk .dlg.dentist>.avt{box-shadow:inset 0 0 0 1.5px var(--pg-dentist)} .bk .dlg.patient>.avt{box-shadow:inset 0 0 0 1.5px var(--pg-patient)} .bk .dlg.staff>.avt{box-shadow:inset 0 0 0 1.5px var(--pg-staff)}
+.bk .dlg.cont{margin-top:-.2em}
+.k-front{background:#0E5F64}
+.k-front .fo{color:rgba(255,255,255,.6)}
+.k-front .fp{color:#fff}
+.k-front .fp-ch{display:flex;flex-direction:column;align-items:center;margin-bottom:2.2em}
+.k-front .fp-ch span{font:600 .7em/1 var(--read);letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.k-front .fp-ch b{font:500 4.6em/1 var(--book);margin-top:.15em}
+.k-front .fp .avt{background:#fff;border-radius:50%;border-bottom:0;padding:.3em;max-width:4.6em}
+.k-front .fp figcaption,.k-front .fp-cap{color:rgba(255,255,255,.82)}
+.bk>h3.sub:first-child{border-top:0;padding-top:0;margin-top:0}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -998,10 +1031,17 @@ const Book = (() => {
     const out = [];
     for (const s of B.secs){
       const st = X(tu, mode, lang, s.u, s.title);
-      out.push({ html: `<h2 class="sec" style="--sc:${secColor(s.key)}"><span class="lt">${esc(s.key)}</span><span><span class="kk">${esc(t.kind === "specialty" ? t.title : family(s.key))}</span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true });
-      let n = 0;
-      for (const b of s.blocks){
+      out.push({ html: `<h2 class="sec" style="--sc:${secColor(s.key)}"><span class="lt">${esc(s.key)}</span><span><span class="kk">${esc(t.kind === "specialty" ? t.title : family(s.key))}</span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true, brk: true });
+      let n = 0, castDone = false;
+      for (const [bi, b] of s.blocks.entries()){
         n++; const a = `${t.id}:${s.key}:${n}`;
+        if (b.t === "h3" || b.t === "h4") castDone = false;
+        if (b.t === "dlg" && !castDone){
+          castDone = true; const seen = new Map();
+          for (let j = bi; j < s.blocks.length && s.blocks[j].t !== "h3" && s.blocks[j].t !== "h4"; j++){ const d = s.blocks[j]; if (d.t === "dlg" && !seen.has(d.who)) seen.set(d.who, d); }
+          const nm = d => { const w = tu && tu[d.u]; return mode === "tr" && w ? esc(w) : esc(d.who) + (mode === "bi" && w ? `<span class="trw" lang="${lang}">${esc(w)}</span>` : ""); };
+          out.push({ html: `<div class="cast-in">${[...seen.values()].map(d => `<span class="cm ${d.role}">${avatar(castOf(t, d.who), "hd")}<span class="cn">${nm(d)}</span></span>`).join("")}</div>`, keep: true, sec: s.key, secTitle: s.title, anchor: null });
+        }
         if (b.t === "h3" || b.t === "h4"){
           const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)\s*[:.]\s*(.*)$/i); const x = X(tu, mode, lang, b.u, b.text);
           let html;
@@ -1074,12 +1114,12 @@ const Book = (() => {
       const bl = cbs.get(t.id).blocks; let take = false;
       bl.forEach(b => { if (b.sec !== "H"){ take = false; return; } if (b.head) return; if (b.stage) take = unitOfGroup(b.stage) === u.id; if (take) kp.push(b); });
     });
-    if (kp.length){ out.push({ html: `<h2 class="sec" style="--sc:${u.c}"><span class="lt">★</span><span><span class="kk">Key phrases</span>${esc(un.main)}${un.sub ? `<span class="tr">${esc(un.sub)}</span>` : ""}</span></h2>`, keep: true, head: true, sec: "K", secTitle: "Key phrases", anchor: `u:${u.id}:k` }); kp.forEach(b => out.push(Object.assign({}, b, { sec: "K", secTitle: "Key phrases" }))); }
+    if (kp.length){ out.push({ html: `<h2 class="sec" style="--sc:${u.c}"><span class="lt">★</span><span><span class="kk">Key phrases</span>${esc(un.main)}${un.sub ? `<span class="tr">${esc(un.sub)}</span>` : ""}</span></h2>`, keep: true, head: true, brk: true, sec: "K", secTitle: "Key phrases", anchor: `u:${u.id}:k` }); kp.forEach(b => out.push(Object.assign({}, b, { sec: "K", secTitle: "Key phrases" }))); }
     ts.forEach(t => {
       const bl = cbs.get(t.id).blocks.filter(b => b.sec === "D" && u.stages.includes(b.sn));
       if (!bl.length) return; scenes++;
       const nm = patientName(t);
-      out.push({ html: `<h2 class="sec scene" style="--sc:${u.c}"><span class="lt av">${avatar(castOf(t, "Patient"), "hd")}</span><span><span class="kk">Chapter ${t.number}${nm ? " · " + esc(nm) : ""}</span>${esc(t.title)}</span></h2>`, keep: true, head: true, sec: "S", secTitle: t.title, tid: t.id, anchor: `u:${u.id}:${t.id}` });
+      out.push({ html: `<h2 class="sec scene" style="--sc:${u.c}"><span class="lt av">${avatar(castOf(t, "Patient"), "hd")}</span><span><span class="kk">Chapter ${t.number}${nm ? " · " + esc(nm) : ""}</span>${esc(t.title)}</span></h2>`, keep: true, head: true, brk: true, sec: "S", secTitle: t.title, tid: t.id, anchor: `u:${u.id}:${t.id}` });
       bl.forEach(b => out.push(Object.assign({}, b, { secTitle: t.title })));
     });
     return { blocks: out, scenes, kp: kp.length };
@@ -1104,6 +1144,7 @@ const Book = (() => {
     let guard = 0;
     while (queue.length && guard++ < 200000){
       const b = queue.shift();
+      if (b.brk && curB.length){ pagesOut.push(curB); curB = []; mPin.innerHTML = ""; }
       const node = put(b.html);
       if (fits()){ curB.push(b); continue; }
       mPin.removeChild(node);
@@ -1172,7 +1213,7 @@ const Book = (() => {
     (d ? d.blocks : []).forEach(b => { if (b.t === "dlg"){ const k = b.who.replace(/\s*\(.*\)\s*$/, ""); if (!seen.has(k)) seen.set(k, b.role); } });
     if (!seen.size) return `<div class="orn">❦</div>`;
     const people = [...seen.keys()].slice(0, 5);
-    return `<div class="fp"><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet in chapter ${t.number}</p></div>`;
+    return `<div class="fp"><div class="fp-ch"><span>Chapter</span><b>${pad(t.number)}</b></div><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet in chapter ${t.number}</p></div>`;
   }
   function openerHTML(m){
     const spec = m.t.kind === "specialty";
