@@ -2500,9 +2500,9 @@
 **Dịch:** Không, không sưng. Chỉ đau thôi. Lúc đỡ lúc nặng, nhưng tối qua gần như đau suốt.
 - **时好时坏** (shí hǎo shí huài): lúc tốt lúc xấu · **几乎** (jīhū): gần như · **一直在 + V**: cứ… suốt
 
-### 好，明白了。我们每天都留了几个急诊名额。今天上午11点40分帕特尔医生有空，或者下午4点15分。
-**Pinyin:** Hǎo, míngbai le. Wǒmen měitiān dōu liú le jǐ ge jízhěn míng'é. Jīntiān shàngwǔ shíyī diǎn sìshí fēn Pàtè'ěr yīshēng yǒu kòng, huòzhě xiàwǔ sì diǎn shíwǔ fēn.
-**Dịch:** Vâng, tôi hiểu rồi. Mỗi ngày chúng tôi đều để dành vài suất cấp cứu. Hôm nay bác sĩ Patel rảnh lúc 11 giờ 40 sáng, hoặc 4 giờ 15 chiều.
+### 好，明白了。我们每天都留了几个急诊名额。今天上午11点40分米勒医生有空，或者下午4点15分。
+**Pinyin:** Hǎo, míngbai le. Wǒmen měitiān dōu liú le jǐ ge jízhěn míng'é. Jīntiān shàngwǔ shíyī diǎn sìshí fēn Mǐlè yīshēng yǒu kòng, huòzhě xiàwǔ sì diǎn shíwǔ fēn.
+**Dịch:** Vâng, tôi hiểu rồi. Mỗi ngày chúng tôi đều để dành vài suất cấp cứu. Hôm nay bác sĩ Miller rảnh lúc 11 giờ 40 sáng, hoặc 4 giờ 15 chiều.
 - **留** (liú): để dành · **急诊名额** (jízhěn míng'é): suất khám cấp cứu · **有空** (yǒu kòng): rảnh
 
 ### 11点40。拜托了。我这样根本没法上班。
@@ -2600,14 +2600,14 @@
 - **签个字** (qiān ge zì): ký tên · **表示** (biǎoshì): biểu thị, xác nhận
 - **隐私声明** (yǐnsī shēngmíng): tuyên bố bảo mật · **保管** (bǎoguǎn): lưu giữ · **病历** (bìnglì): bệnh án
 
-### 好的。您先坐一下，帕特尔医生马上来叫您。
-**Pinyin:** Hǎo de. Nín xiān zuò yíxià, Pàtè'ěr yīshēng mǎshàng lái jiào nín.
-**Dịch:** Vâng. Anh ngồi chờ một chút, bác sĩ Patel sẽ ra gọi anh ngay.
+### 好的。您先坐一下，米勒医生马上来叫您。
+**Pinyin:** Hǎo de. Nín xiān zuò yíxià, Mǐlè yīshēng mǎshàng lái jiào nín.
+**Dịch:** Vâng. Anh ngồi chờ một chút, bác sĩ Miller sẽ ra gọi anh ngay.
 - **叫** (jiào): gọi
 
-### 卢卡斯？您好，我是帕特尔医生。请进，请坐。我们先把椅子立着，聊几句。
-**Pinyin:** Lúkǎsī? Nín hǎo, wǒ shì Pàtè'ěr yīshēng. Qǐng jìn, qǐng zuò. Wǒmen xiān bǎ yǐzi lìzhe, liáo jǐ jù.
-**Dịch:** Lucas? Chào anh, tôi là bác sĩ Patel. Mời vào, mời ngồi. Mình để ghế dựng thẳng, nói chuyện vài câu trước đã.
+### 卢卡斯？您好，我是米勒医生。请进，请坐。我们先把椅子立着，聊几句。
+**Pinyin:** Lúkǎsī? Nín hǎo, wǒ shì Mǐlè yīshēng. Qǐng jìn, qǐng zuò. Wǒmen xiān bǎ yǐzi lìzhe, liáo jǐ jù.
+**Dịch:** Lucas? Chào anh, tôi là bác sĩ Miller. Mời vào, mời ngồi. Mình để ghế dựng thẳng, nói chuyện vài câu trước đã.
 - **把椅子立着** (lìzhe): để ghế ở tư thế thẳng · **聊几句** (liáo jǐ jù): nói vài câu
 - Nói chuyện khi bệnh nhân còn ngồi thẳng giúp họ đỡ căng thẳng.
 
@@ -3508,9 +3508,9 @@
 **Dịch:** Đây. Điều trị tủy họ chỉ trả 50%, không phải 70%. Chưa ai nói với tôi cả.
 - **百分之五十**: 50% · **没人跟我说过**: chưa ai nói với tôi
 
-### 我看到了。您的保险公司把根管治疗算作"大型"治疗，而不是"基础"治疗。我们的报价单上两个数字都写了，也有备注，但我能理解这写得不够清楚。需要我请帕特尔医生出来吗？
-**Pinyin:** Wǒ kàn dào le. Nín de bǎoxiǎn gōngsī bǎ gēnguǎn zhìliáo suàn zuò "dàxíng" zhìliáo, ér bú shì "jīchǔ" zhìliáo. Wǒmen de bàojiàdān shàng liǎng ge shùzì dōu xiě le, yě yǒu bèizhù, dàn wǒ néng lǐjiě zhè xiě de bú gòu qīngchu. Xūyào wǒ qǐng Pàtè'ěr yīshēng chūlai ma?
-**Dịch:** Tôi thấy rồi. Bảo hiểm của anh xếp điều trị tủy vào loại điều trị "lớn" chứ không phải "cơ bản". Báo giá của chúng tôi có ghi cả hai con số, cũng có ghi chú, nhưng tôi hiểu là viết chưa đủ rõ. Anh có cần tôi mời bác sĩ Patel ra không?
+### 我看到了。您的保险公司把根管治疗算作"大型"治疗，而不是"基础"治疗。我们的报价单上两个数字都写了，也有备注，但我能理解这写得不够清楚。需要我请米勒医生出来吗？
+**Pinyin:** Wǒ kàn dào le. Nín de bǎoxiǎn gōngsī bǎ gēnguǎn zhìliáo suàn zuò "dàxíng" zhìliáo, ér bú shì "jīchǔ" zhìliáo. Wǒmen de bàojiàdān shàng liǎng ge shùzì dōu xiě le, yě yǒu bèizhù, dàn wǒ néng lǐjiě zhè xiě de bú gòu qīngchu. Xūyào wǒ qǐng Mǐlè yīshēng chūlai ma?
+**Dịch:** Tôi thấy rồi. Bảo hiểm của anh xếp điều trị tủy vào loại điều trị "lớn" chứ không phải "cơ bản". Báo giá của chúng tôi có ghi cả hai con số, cũng có ghi chú, nhưng tôi hiểu là viết chưa đủ rõ. Anh có cần tôi mời bác sĩ Miller ra không?
 - **把 A 算作 B** (suàn zuò): xếp A vào loại B · **大型** (dàxíng): loại lớn · **基础** (jīchǔ): cơ bản
 - **备注** (bèizhù): ghi chú · **不够清楚**: chưa đủ rõ
 
@@ -4361,9 +4361,9 @@
 **Dịch:** Bốn năm? Có thể còn lâu hơn chút. Công việc thật sự bận quá.
 - **实在** (shízài): thật sự
 
-### 这很常见，别担心。因为已经好几年了，您又提到出血，我建议先请帕特尔医生做个全面检查，而不是直接洗牙。她会仔细看看您的牙龈，需要的话拍个X光。洗牙可以当天做，也可以紧接着做，看她检查的结果。
-**Pinyin:** Zhè hěn chángjiàn, bié dānxīn. Yīnwèi yǐjīng hǎo jǐ nián le, nín yòu tí dào chūxiě, wǒ jiànyì xiān qǐng Pàtè'ěr yīshēng zuò ge quánmiàn jiǎnchá, ér bú shì zhíjiē xǐ yá. Tā huì zǐxì kànkan nín de yáyín, xūyào de huà pāi ge X guāng. Xǐ yá kěyǐ dàngtiān zuò, yě kěyǐ jǐn jiēzhe zuò, kàn tā jiǎnchá de jiéguǒ.
-**Dịch:** Chuyện này rất thường gặp, chị đừng lo. Vì đã mấy năm rồi, chị lại nhắc đến chảy máu, tôi đề nghị trước tiên mời bác sĩ Patel khám tổng quát, chứ không lấy cao răng ngay. Bác sĩ sẽ xem kỹ nướu của chị, cần thì chụp X-quang. Lấy cao răng có thể làm ngay hôm đó, hoặc làm ngay sau đó, tùy kết quả khám.
+### 这很常见，别担心。因为已经好几年了，您又提到出血，我建议先请米勒医生做个全面检查，而不是直接洗牙。他会仔细看看您的牙龈，需要的话拍个X光。洗牙可以当天做，也可以紧接着做，看他检查的结果。
+**Pinyin:** Zhè hěn chángjiàn, bié dānxīn. Yīnwèi yǐjīng hǎo jǐ nián le, nín yòu tí dào chūxiě, wǒ jiànyì xiān qǐng Mǐlè yīshēng zuò ge quánmiàn jiǎnchá, ér bú shì zhíjiē xǐ yá. Tā huì zǐxì kànkan nín de yáyín, xūyào de huà pāi ge X guāng. Xǐ yá kěyǐ dàngtiān zuò, yě kěyǐ jǐn jiēzhe zuò, kàn tā jiǎnchá de jiéguǒ.
+**Dịch:** Chuyện này rất thường gặp, chị đừng lo. Vì đã mấy năm rồi, chị lại nhắc đến chảy máu, tôi đề nghị trước tiên mời bác sĩ Miller khám tổng quát, chứ không lấy cao răng ngay. Bác sĩ sẽ xem kỹ nướu của chị, cần thì chụp X-quang. Lấy cao răng có thể làm ngay hôm đó, hoặc làm ngay sau đó, tùy kết quả khám.
 - **好几年** (hǎo jǐ nián): mấy năm liền · **又** (yòu): lại còn · **全面检查** (quánmiàn jiǎnchá): khám tổng quát
 - **当天** (dàngtiān): ngay hôm đó · **紧接着** (jǐn jiēzhe): ngay sau đó · **看……**: tùy vào…
 
@@ -4413,9 +4413,9 @@
 **Dịch:** Bệnh tiểu đường của tôi thì liên quan gì đến nha sĩ?
 - **A 跟 B 有什么关系？**: A liên quan gì đến B?
 
-### 其实对牙龈影响挺大的。这个帕特尔医生能解释得比我清楚多了。
-**Pinyin:** Qíshí duì yáyín yǐngxiǎng tǐng dà de. Zhège Pàtè'ěr yīshēng néng jiěshì de bǐ wǒ qīngchu duō le.
-**Dịch:** Thật ra ảnh hưởng đến nướu khá lớn. Cái này bác sĩ Patel giải thích rõ hơn tôi nhiều.
+### 其实对牙龈影响挺大的。这个米勒医生能解释得比我清楚多了。
+**Pinyin:** Qíshí duì yáyín yǐngxiǎng tǐng dà de. Zhège Mǐlè yīshēng néng jiěshì de bǐ wǒ qīngchu duō le.
+**Dịch:** Thật ra ảnh hưởng đến nướu khá lớn. Cái này bác sĩ Miller giải thích rõ hơn tôi nhiều.
 - **对……影响挺大**: ảnh hưởng đến… khá lớn · **V + 得比我 + tính từ + 多了**: … hơn tôi nhiều
 
 ### 早上好！您就是韦伯女士吧。您可真准时。
@@ -4450,7 +4450,7 @@
 **Pinyin:** Dàjiā dōu yào wèn xīyān de shì.
 **Dịch:** Ai cũng hỏi chuyện hút thuốc.
 
-### 是的。这不是在评判您，而是会影响医生看到的情况和她的建议。
+### 是的。这不是在评判您，而是会影响医生看到的情况和他的建议。
 **Pinyin:** Shì de. Zhè bú shì zài píngpàn nín, ér shì huì yǐngxiǎng yīshēng kàn dào de qíngkuàng hé tā de jiànyì.
 **Dịch:** Đúng vậy. Đây không phải phán xét chị, mà vì nó ảnh hưởng đến những gì bác sĩ thấy và lời khuyên của bác sĩ.
 - **不是……而是……**: không phải… mà là…
@@ -5226,9 +5226,9 @@
 **Dịch:** Chào chị, tôi là Hannah Weber. Tôi rất không hài lòng. Sau làm sạch sâu răng tôi ê buốt kinh khủng, đồ lạnh gì cũng không uống được. Giờ giữa các răng cửa còn xuất hiện khe đen. Tôi trông già đi. Không ai nói với tôi là nặng đến vậy.
 - **不满意** (bù mǎnyì): không hài lòng · **黑色的缝**: khe đen (tam giác đen) · **这么严重**: nghiêm trọng đến vậy
 
-### 真的很抱歉，韦伯女士。听起来太难受了。我去叫帕特尔医生，她正好在两个患者之间。
-**Pinyin:** Zhēn de hěn bàoqiàn, Wéibó nǚshì. Tīng qǐlai tài nánshòu le. Wǒ qù jiào Pàtè'ěr yīshēng, tā zhènghǎo zài liǎng ge huànzhě zhījiān.
-**Dịch:** Thật sự rất xin lỗi chị Weber. Nghe khổ sở quá. Tôi đi gọi bác sĩ Patel, đúng lúc bác sĩ đang giữa hai ca bệnh.
+### 真的很抱歉，韦伯女士。听起来太难受了。我去叫米勒医生，他正好在两个患者之间。
+**Pinyin:** Zhēn de hěn bàoqiàn, Wéibó nǚshì. Tīng qǐlai tài nánshòu le. Wǒ qù jiào Mǐlè yīshēng, tā zhènghǎo zài liǎng ge huànzhě zhījiān.
+**Dịch:** Thật sự rất xin lỗi chị Weber. Nghe khổ sở quá. Tôi đi gọi bác sĩ Miller, đúng lúc bác sĩ đang giữa hai ca bệnh.
 - **正好** (zhènghǎo): vừa đúng lúc
 
 ### 汉娜，您好。艾莎说您敏感得很厉害，而且对前牙的样子不满意。能多跟我说说吗？
@@ -5981,13 +5981,13 @@
 **Pinyin:** Hǎo. Wǒ shì xuéshēng, suǒyǐ…… fèiyòng hěn zhòngyào.
 **Dịch:** Được. Tôi là sinh viên nên… chi phí rất quan trọng.
 
-### 当然。帕特尔医生会跟您详细说明的。
-**Pinyin:** Dāngrán. Pàtè'ěr yīshēng huì gēn nín xiángxì shuōmíng de.
-**Dịch:** Tất nhiên. Bác sĩ Patel sẽ giải thích chi tiết với anh.
+### 当然。米勒医生会跟您详细说明的。
+**Pinyin:** Dāngrán. Mǐlè yīshēng huì gēn nín xiángxì shuōmíng de.
+**Dịch:** Tất nhiên. Bác sĩ Miller sẽ giải thích chi tiết với anh.
 
-### 志浩？你好，我是帕特尔医生。进来坐吧。看得出来挺疼的，你右边脸有点肿。
-**Pinyin:** Zhìhào? Nǐ hǎo, wǒ shì Pàtè'ěr yīshēng. Jìnlai zuò ba. Kàn de chūlái tǐng téng de, nǐ yòubian liǎn yǒudiǎn zhǒng.
-**Dịch:** Jiho? Chào em, tôi là bác sĩ Patel. Vào ngồi đi. Nhìn là biết khá đau, má phải em hơi sưng.
+### 志浩？你好，我是米勒医生。进来坐吧。看得出来挺疼的，你右边脸有点肿。
+**Pinyin:** Zhìhào? Nǐ hǎo, wǒ shì Mǐlè yīshēng. Jìnlai zuò ba. Kàn de chūlái tǐng téng de, nǐ yòubian liǎn yǒudiǎn zhǒng.
+**Dịch:** Jiho? Chào em, tôi là bác sĩ Miller. Vào ngồi đi. Nhìn là biết khá đau, má phải em hơi sưng.
 - **看得出来** (kàn de chūlái): nhìn ra được
 
 ### 是的。很高兴见到您。
@@ -6678,9 +6678,9 @@
 **Dịch:** Chào chị, tôi là Park Jiho. Thứ Hai tôi phẫu thuật ở chỗ bác sĩ Trần. Tôi rất không hài lòng. Mặt tôi sưng rất nặng, có một mảng bầm lớn, hôm nay còn đau hơn hôm qua. Không ai nói với tôi sẽ như vậy. Thứ Sáu tôi có buổi phỏng vấn qua video.
 - **一大片** (yí dà piàn): một mảng lớn · **视频面试** (shìpín miànshì): phỏng vấn video
 
-### 真的很抱歉，志浩。听起来太难受了，而且马上还有面试。我帮您转给帕特尔医生。陈医生正在做手术，不过帕特尔医生了解您的情况。
-**Pinyin:** Zhēn de hěn bàoqiàn, Zhìhào. Tīng qǐlai tài nánshòu le, érqiě mǎshàng hái yǒu miànshì. Wǒ bāng nín zhuǎn gěi Pàtè'ěr yīshēng. Chén yīshēng zhèngzài zuò shǒushù, búguò Pàtè'ěr yīshēng liǎojiě nín de qíngkuàng.
-**Dịch:** Thật sự rất xin lỗi, Jiho. Nghe khổ sở quá, mà sắp tới còn có phỏng vấn. Tôi chuyển máy cho bác sĩ Patel. Bác sĩ Trần đang phẫu thuật, nhưng bác sĩ Patel nắm tình hình của anh.
+### 真的很抱歉，志浩。听起来太难受了，而且马上还有面试。我帮您转给米勒医生。陈医生正在做手术，不过米勒医生了解您的情况。
+**Pinyin:** Zhēn de hěn bàoqiàn, Zhìhào. Tīng qǐlai tài nánshòu le, érqiě mǎshàng hái yǒu miànshì. Wǒ bāng nín zhuǎn gěi Mǐlè yīshēng. Chén yīshēng zhèngzài zuò shǒushù, búguò Mǐlè yīshēng liǎojiě nín de qíngkuàng.
+**Dịch:** Thật sự rất xin lỗi, Jiho. Nghe khổ sở quá, mà sắp tới còn có phỏng vấn. Tôi chuyển máy cho bác sĩ Miller. Bác sĩ Trần đang phẫu thuật, nhưng bác sĩ Miller nắm tình hình của anh.
 - **转给** (zhuǎn gěi): chuyển máy cho
 
 ### 志浩，你好。艾莎说你很疼，而且对肿胀不满意。很抱歉。我们一起看看是怎么回事。先问一下，哪一边更严重？
@@ -7229,9 +7229,9 @@
 **Pinyin:** Duìbuqǐ, duìbuqǐ. Hǎo duō le, wǒ jiù juéde bú yòng qù le.
 **Dịch:** Xin lỗi, xin lỗi. Đỡ nhiều rồi nên tôi nghĩ không cần đi nữa.
 
-### 好转了就好。帕特尔医生还是想检查一下，因为有时候感觉好了，但感染还没完全消。明天能来十分钟吗？
-**Pinyin:** Hǎozhuǎn le jiù hǎo. Pàtè'ěr yīshēng háishi xiǎng jiǎnchá yíxià, yīnwèi yǒu shíhou gǎnjué hǎo le, dàn gǎnrǎn hái méi wánquán xiāo. Míngtiān néng lái shí fēnzhōng ma?
-**Dịch:** Đỡ rồi là tốt. Bác sĩ Patel vẫn muốn kiểm tra, vì đôi khi cảm thấy khỏi rồi nhưng nhiễm trùng chưa hết hẳn. Mai anh đến được mười phút không?
+### 好转了就好。米勒医生还是想检查一下，因为有时候感觉好了，但感染还没完全消。明天能来十分钟吗？
+**Pinyin:** Hǎozhuǎn le jiù hǎo. Mǐlè yīshēng háishi xiǎng jiǎnchá yíxià, yīnwèi yǒu shíhou gǎnjué hǎo le, dàn gǎnrǎn hái méi wánquán xiāo. Míngtiān néng lái shí fēnzhōng ma?
+**Dịch:** Đỡ rồi là tốt. Bác sĩ Miller vẫn muốn kiểm tra, vì đôi khi cảm thấy khỏi rồi nhưng nhiễm trùng chưa hết hẳn. Mai anh đến được mười phút không?
 
 #### Nên nhớ
 - **有时候感觉好了，但感染还没完全消。** — lý do vẫn cần tái khám khi đã đỡ.
@@ -7322,10 +7322,10 @@
 **Dịch:** Có, cảm ơn. Xin lỗi, giờ tôi rối tung cả lên. Mười ngày nữa tôi cưới rồi.
 - **一团糟** (yì tuán zāo): rối tung, tệ hại · **就要……了**: sắp… rồi
 
-### 哎，艾米莉。恭喜你，也真遗憾偏偏这个时候出事。帕特尔医生看过很多门牙的情况，你放心交给她吧。
-**Pinyin:** Āi, Àimǐlì. Gōngxǐ nǐ, yě zhēn yíhàn piānpiān zhège shíhou chūshì. Pàtè'ěr yīshēng kàn guo hěn duō ményá de qíngkuàng, nǐ fàngxīn jiāo gěi tā ba.
-**Dịch:** Ôi Emily. Chúc mừng em, cũng thật tiếc là lại xảy ra chuyện đúng lúc này. Bác sĩ Patel đã gặp nhiều ca răng cửa rồi, em cứ yên tâm giao cho bác sĩ.
-- **偏偏** (piānpiān): lại đúng lúc (không may) · **出事** (chūshì): xảy ra chuyện · **放心交给她**: yên tâm giao cho
+### 哎，艾米莉。恭喜你，也真遗憾偏偏这个时候出事。米勒医生看过很多门牙的情况，你放心交给他吧。
+**Pinyin:** Āi, Àimǐlì. Gōngxǐ nǐ, yě zhēn yíhàn piānpiān zhège shíhou chūshì. Mǐlè yīshēng kàn guo hěn duō ményá de qíngkuàng, nǐ fàngxīn jiāo gěi tā ba.
+**Dịch:** Ôi Emily. Chúc mừng em, cũng thật tiếc là lại xảy ra chuyện đúng lúc này. Bác sĩ Miller đã gặp nhiều ca răng cửa rồi, em cứ yên tâm giao cho bác sĩ.
+- **偏偏** (piānpiān): lại đúng lúc (không may) · **出事** (chūshì): xảy ra chuyện · **放心交给他**: yên tâm giao cho
 
 ### 这是那块牙。本在出租车上把它泡进牛奶里了。
 **Pinyin:** Zhè shì nà kuài yá. Běn zài chūzūchē shàng bǎ tā pào jìn niúnǎi lǐ le.
@@ -7352,9 +7352,9 @@
 **Dịch:** Được rồi. Ben, phần bảo hiểm anh điền giúp em được không? Tay em đang run.
 - **抖** (dǒu): run
 
-### 艾米莉，你好，我是帕特尔医生。艾莎跟我说了婚礼的事。我们好好照顾你。先问一下，除了牙齿，你现在感觉怎么样？
-**Pinyin:** Àimǐlì, nǐ hǎo, wǒ shì Pàtè'ěr yīshēng. Àishā gēn wǒ shuō le hūnlǐ de shì. Wǒmen hǎohǎo zhàogù nǐ. Xiān wèn yíxià, chúle yáchǐ, nǐ xiànzài gǎnjué zěnmeyàng?
-**Dịch:** Emily, chào em, tôi là bác sĩ Patel. Aisha đã kể tôi chuyện đám cưới. Chúng tôi sẽ chăm sóc em chu đáo. Hỏi trước, ngoài răng ra, giờ em cảm thấy thế nào?
+### 艾米莉，你好，我是米勒医生。艾莎跟我说了婚礼的事。我们好好照顾你。先问一下，除了牙齿，你现在感觉怎么样？
+**Pinyin:** Àimǐlì, nǐ hǎo, wǒ shì Mǐlè yīshēng. Àishā gēn wǒ shuō le hūnlǐ de shì. Wǒmen hǎohǎo zhàogù nǐ. Xiān wèn yíxià, chúle yáchǐ, nǐ xiànzài gǎnjué zěnmeyàng?
+**Dịch:** Emily, chào em, tôi là bác sĩ Miller. Aisha đã kể tôi chuyện đám cưới. Chúng tôi sẽ chăm sóc em chu đáo. Hỏi trước, ngoài răng ra, giờ em cảm thấy thế nào?
 - **除了……** : ngoài… ra
 
 ### 发抖。嘴唇刺痛。吸气的时候牙疼。
@@ -7955,9 +7955,9 @@
 **Pinyin:** Zài, wǒ xiàng shàng cì yíyàng pào zài niúnǎi lǐ le.
 **Dịch:** Còn, tôi ngâm vào sữa như lần trước rồi.
 
-### 太好了。我先叫帕特尔医生跟你说牙的事，然后再和你一起看看保险的信。
-**Pinyin:** Tài hǎo le. Wǒ xiān jiào Pàtè'ěr yīshēng gēn nǐ shuō yá de shì, ránhòu zài hé nǐ yìqǐ kànkan bǎoxiǎn de xìn.
-**Dịch:** Tốt quá. Tôi gọi bác sĩ Patel nói chuyện răng với em trước, rồi cùng em xem thư bảo hiểm.
+### 太好了。我先叫米勒医生跟你说牙的事，然后再和你一起看看保险的信。
+**Pinyin:** Tài hǎo le. Wǒ xiān jiào Mǐlè yīshēng gēn nǐ shuō yá de shì, ránhòu zài hé nǐ yìqǐ kànkan bǎoxiǎn de xìn.
+**Dịch:** Tốt quá. Tôi gọi bác sĩ Miller nói chuyện răng với em trước, rồi cùng em xem thư bảo hiểm.
 
 ### 艾米莉，你好。很遗憾发生了这种事。疼吗？
 **Pinyin:** Àimǐlì, nǐ hǎo. Hěn yíhàn fāshēng le zhè zhǒng shì. Téng ma?
@@ -8220,9 +8220,9 @@
 **Pinyin:** Hǎo…… wǒ shìshi…… fàng jìnqu le! Tā zài yǎozhe yí kuài máojīn.
 **Dịch:** Được… để tôi thử… đặt vào rồi! Cháu đang cắn một cái khăn.
 
-### 太好了，做得很好。直接过来。帕特尔医生会等着你们。现在就带他来，哪怕他看起来没事。
-**Pinyin:** Tài hǎo le, zuò de hěn hǎo. Zhíjiē guòlai. Pàtè'ěr yīshēng huì děngzhe nǐmen. Xiànzài jiù dài tā lái, nǎpà tā kàn qǐlai méi shì.
-**Dịch:** Tốt quá, chị làm rất tốt. Đến thẳng đây. Bác sĩ Patel sẽ đợi hai mẹ con. Đưa cháu đến ngay bây giờ, dù cháu trông không sao.
+### 太好了，做得很好。直接过来。米勒医生会等着你们。现在就带他来，哪怕他看起来没事。
+**Pinyin:** Tài hǎo le, zuò de hěn hǎo. Zhíjiē guòlai. Mǐlè yīshēng huì děngzhe nǐmen. Xiànzài jiù dài tā lái, nǎpà tā kàn qǐlai méi shì.
+**Dịch:** Tốt quá, chị làm rất tốt. Đến thẳng đây. Bác sĩ Miller sẽ đợi hai mẹ con. Đưa cháu đến ngay bây giờ, dù cháu trông không sao.
 
 ### 我不想把旧的那块粘回去。我要完美的。婚礼前能做贴面吗？
 **Pinyin:** Wǒ bù xiǎng bǎ jiù de nà kuài zhān huíqu. Wǒ yào wánměi de. Hūnlǐ qián néng zuò tiēmiàn ma?
@@ -8543,9 +8543,9 @@
 **Pinyin:** Kěyǐ, hěn hǎo. Yào bu yào xiān gàosu tā? Tā pà yáyī. Tā biǎogē gēn tā jiǎng le zuān yá de shì.
 **Dịch:** Được, tốt lắm. Có nên nói trước với cháu không? Cháu sợ nha sĩ. Anh họ cháu kể cho cháu chuyện khoan răng.
 
-### 最好简单一点、正面一点。比如说："牙医要数一数你的牙，帮你照顾它们。"尽量别用"打针"、"钻牙"或"疼"这样的词，就算是说"不会疼"也别用。帕特尔医生很会跟小朋友打交道。
-**Pinyin:** Zuìhǎo jiǎndān yìdiǎn, zhèngmiàn yìdiǎn. Bǐrú shuō: "Yáyī yào shǔ yi shǔ nǐ de yá, bāng nǐ zhàogù tāmen." Jǐnliàng bié yòng "dǎ zhēn", "zuān yá" huò "téng" zhèyàng de cí, jiùsuàn shì shuō "bú huì téng" yě bié yòng. Pàtè'ěr yīshēng hěn huì gēn xiǎopéngyou dǎ jiāodao.
-**Dịch:** Tốt nhất nói đơn giản và tích cực. Ví dụ: "Nha sĩ sẽ đếm răng của con, giúp con chăm sóc chúng." Cố đừng dùng những từ như "chích", "khoan răng" hay "đau", kể cả nói "không đau" cũng đừng dùng. Bác sĩ Patel rất giỏi giao tiếp với trẻ nhỏ.
+### 最好简单一点、正面一点。比如说："牙医要数一数你的牙，帮你照顾它们。"尽量别用"打针"、"钻牙"或"疼"这样的词，就算是说"不会疼"也别用。米勒医生很会跟小朋友打交道。
+**Pinyin:** Zuìhǎo jiǎndān yìdiǎn, zhèngmiàn yìdiǎn. Bǐrú shuō: "Yáyī yào shǔ yi shǔ nǐ de yá, bāng nǐ zhàogù tāmen." Jǐnliàng bié yòng "dǎ zhēn", "zuān yá" huò "téng" zhèyàng de cí, jiùsuàn shì shuō "bú huì téng" yě bié yòng. Mǐlè yīshēng hěn huì gēn xiǎopéngyou dǎ jiāodao.
+**Dịch:** Tốt nhất nói đơn giản và tích cực. Ví dụ: "Nha sĩ sẽ đếm răng của con, giúp con chăm sóc chúng." Cố đừng dùng những từ như "chích", "khoan răng" hay "đau", kể cả nói "không đau" cũng đừng dùng. Bác sĩ Miller rất giỏi giao tiếp với trẻ nhỏ.
 - **正面** (zhèngmiàn): tích cực · **数一数** (shǔ yi shǔ): đếm thử · **就算……也……**: dù… cũng…
 - **打交道** (dǎ jiāodao): giao tiếp, tiếp xúc
 
@@ -8590,9 +8590,9 @@
 **Pinyin:** Hǎo de. Értóng jiǎnchá tōngcháng shì quán'é bàoxiāo de. Nín jìnqu kàn de shíhou, wǒ bāng nín chá yíxià zhìliáo de bàoxiāo qíngkuàng.
 **Dịch:** Vâng. Khám trẻ em thường được chi trả toàn bộ. Trong lúc chị vào khám, tôi kiểm tra giúp chị phần chi trả điều trị.
 
-### 嗨，阿宝！我是普丽娅医生。您一定是妈妈吧。阿宝，想坐坐我的魔法椅子吗？它会像宇宙飞船一样升上去、降下来。
-**Pinyin:** Hāi, Ā Bǎo! Wǒ shì Pǔlìyà yīshēng. Nín yídìng shì māma ba. Ā Bǎo, xiǎng zuòzuo wǒ de mófǎ yǐzi ma? Tā huì xiàng yǔzhòu fēichuán yíyàng shēng shàngqu, jiàng xiàlai.
-**Dịch:** Chào Bảo! Cô là bác sĩ Priya. Chị chắc là mẹ cháu. Bảo, con muốn ngồi thử ghế thần kỳ của cô không? Nó lên xuống như tàu vũ trụ đấy.
+### 嗨，阿宝！我是布莱恩医生。您一定是妈妈吧。阿宝，想坐坐我的魔法椅子吗？它会像宇宙飞船一样升上去、降下来。
+**Pinyin:** Hāi, Ā Bǎo! Wǒ shì Bùlái'ēn yīshēng. Nín yídìng shì māma ba. Ā Bǎo, xiǎng zuòzuo wǒ de mófǎ yǐzi ma? Tā huì xiàng yǔzhòu fēichuán yíyàng shēng shàngqu, jiàng xiàlai.
+**Dịch:** Chào Bảo! Chú là bác sĩ Brian. Chị chắc là mẹ cháu. Bảo, con muốn ngồi thử ghế thần kỳ của chú không? Nó lên xuống như tàu vũ trụ đấy.
 - **魔法椅子** (mófǎ yǐzi): ghế thần kỳ · **宇宙飞船** (yǔzhòu fēichuán): tàu vũ trụ · **升/降** (shēng/jiàng): lên/xuống
 - Dùng ngôn ngữ trò chơi để trẻ thấy ghế nha khoa vui.
 
@@ -8645,7 +8645,7 @@
 
 ### 你是。大孩子也还需要一个小帮手，因为后面的牙真的很难刷到。连我都觉得难。妈妈，他白天一般喝什么？
 **Pinyin:** Nǐ shì. Dà háizi yě hái xūyào yí ge xiǎo bāngshou, yīnwèi hòumiàn de yá zhēn de hěn nán shuā dào. Lián wǒ dōu juéde nán. Māma, tā báitiān yìbān hē shénme?
-**Dịch:** Đúng là vậy. Trẻ lớn cũng vẫn cần một người trợ giúp nhỏ, vì răng phía sau thật sự rất khó chải tới. Ngay cả cô cũng thấy khó. Chị ơi, ban ngày cháu thường uống gì?
+**Dịch:** Đúng là vậy. Trẻ lớn cũng vẫn cần một người trợ giúp nhỏ, vì răng phía sau thật sự rất khó chải tới. Ngay cả chú cũng thấy khó. Chị ơi, ban ngày cháu thường uống gì?
 - **小帮手** (xiǎo bāngshou): người trợ giúp nhỏ · **刷到**: chải tới · **连我都……**: ngay cả tôi cũng…
 
 #### Nên nhớ
@@ -8666,7 +8666,7 @@
 
 ### 阿宝，你能指给我看是哪颗牙在闹脾气吗？
 **Pinyin:** Ā Bǎo, nǐ néng zhǐ gěi wǒ kàn shì nǎ kē yá zài nào píqi ma?
-**Dịch:** Bảo ơi, con chỉ cho cô xem răng nào đang dỗi được không?
+**Dịch:** Bảo ơi, con chỉ cho chú xem răng nào đang dỗi được không?
 - **闹脾气** (nào píqi): dỗi, nổi cáu — cách nói với trẻ thay cho "đau"
 
 ### 这颗。在后面。我吃小熊软糖的时候它会"嗖"一下。
@@ -8729,7 +8729,7 @@
 
 ### 阿宝，看之前，我先给你看看我的工具。这是我的小镜子。你看，能看到你的鼻子。你想拿着吗？
 **Pinyin:** Ā Bǎo, kàn zhīqián, wǒ xiān gěi nǐ kànkan wǒ de gōngjù. Zhè shì wǒ de xiǎo jìngzi. Nǐ kàn, néng kàn dào nǐ de bízi. Nǐ xiǎng názhe ma?
-**Dịch:** Bảo ơi, trước khi khám, cô cho con xem dụng cụ của cô đã. Đây là cái gương nhỏ của cô. Con xem, thấy được mũi con. Con muốn cầm không?
+**Dịch:** Bảo ơi, trước khi khám, chú cho con xem dụng cụ của chú đã. Đây là cái gương nhỏ của chú. Con xem, thấy được mũi con. Con muốn cầm không?
 - Kỹ thuật **说—看—做** (nói–cho xem–làm, tell–show–do)
 
 #### Nên nhớ
@@ -8741,7 +8741,7 @@
 
 ### 这是我的数牙棒。头有一点尖，但不锋利。我先用它数数你的手指。一、二、三、四、五。疼吗？
 **Pinyin:** Zhè shì wǒ de shǔ yá bàng. Tóu yǒu yìdiǎn jiān, dàn bù fēnglì. Wǒ xiān yòng tā shǔshu nǐ de shǒuzhǐ. Yī, èr, sān, sì, wǔ. Téng ma?
-**Dịch:** Đây là que đếm răng của cô. Đầu hơi nhọn nhưng không sắc. Cô dùng nó đếm ngón tay con trước. Một, hai, ba, bốn, năm. Có đau không?
+**Dịch:** Đây là que đếm răng của chú. Đầu hơi nhọn nhưng không sắc. Chú dùng nó đếm ngón tay con trước. Một, hai, ba, bốn, năm. Có đau không?
 - **数牙棒** (shǔ yá bàng): que đếm răng (= cây thám trâm) · **尖** (jiān): nhọn
 
 ### 不疼。痒痒的。
@@ -8751,7 +8751,7 @@
 
 ### 太好了。现在我用同样的办法数你的牙。你能把嘴张得像霸王龙那么大吗？
 **Pinyin:** Tài hǎo le. Xiànzài wǒ yòng tóngyàng de bànfǎ shǔ nǐ de yá. Nǐ néng bǎ zuǐ zhāng de xiàng bàwánglóng nàme dà ma?
-**Dịch:** Tốt quá. Giờ cô dùng cách đó đếm răng con. Con há miệng to như khủng long bạo chúa được không?
+**Dịch:** Tốt quá. Giờ chú dùng cách đó đếm răng con. Con há miệng to như khủng long bạo chúa được không?
 - **同样的办法**: cách giống vậy · **张得像……那么大**: há to như…
 
 ### *（张大嘴）* 嗷——！
@@ -8760,7 +8760,7 @@
 
 ### 哇，好响的吼声。一、二、三……你有好多牙。我还看到后面有两颗新的大人牙正在长出来。那是你的"六龄牙"。
 **Pinyin:** Wā, hǎo xiǎng de hǒushēng. Yī, èr, sān…… nǐ yǒu hǎo duō yá. Wǒ hái kàn dào hòumiàn yǒu liǎng kē xīn de dàrén yá zhèngzài zhǎng chūlai. Nà shì nǐ de "liùlíngyá".
-**Dịch:** Wow, tiếng gầm to quá. Một, hai, ba… con có nhiều răng quá. Cô còn thấy phía sau có hai cái răng người lớn mới đang mọc. Đó là "răng sáu tuổi" của con.
+**Dịch:** Wow, tiếng gầm to quá. Một, hai, ba… con có nhiều răng quá. Chú còn thấy phía sau có hai cái răng người lớn mới đang mọc. Đó là "răng sáu tuổi" của con.
 - **吼声** (hǒushēng): tiếng gầm · **大人牙**: răng người lớn · **六龄牙** (liùlíngyá): răng hàm sáu tuổi
 
 ### 已经长新牙了？
@@ -8769,16 +8769,16 @@
 
 ### 对，它们长在乳牙后面，不会把乳牙顶掉。很多家长都没注意到。阿宝，我要用这个吹风小棒在你牙上吹一点风。准备好了吗？
 **Pinyin:** Duì, tāmen zhǎng zài rǔyá hòumiàn, bú huì bǎ rǔyá dǐng diào. Hěn duō jiāzhǎng dōu méi zhùyì dào. Ā Bǎo, wǒ yào yòng zhège chuīfēng xiǎo bàng zài nǐ yá shàng chuī yìdiǎn fēng. Zhǔnbèi hǎo le ma?
-**Dịch:** Đúng, chúng mọc phía sau răng sữa, không đẩy rụng răng sữa. Nhiều phụ huynh không để ý. Bảo ơi, cô dùng que thổi gió này thổi chút gió lên răng con. Sẵn sàng chưa?
+**Dịch:** Đúng, chúng mọc phía sau răng sữa, không đẩy rụng răng sữa. Nhiều phụ huynh không để ý. Bảo ơi, chú dùng que thổi gió này thổi chút gió lên răng con. Sẵn sàng chưa?
 - **顶掉** (dǐng diào): đẩy rụng · **吹风小棒**: que thổi gió (= tay xịt hơi)
 
 ### 这就是闹脾气的那颗牙。我能看到那个洞。我轻轻碰一下它旁边的牙龈。疼吗？
 **Pinyin:** Zhè jiù shì nào píqi de nà kē yá. Wǒ néng kàn dào nàge dòng. Wǒ qīngqīng pèng yíxià tā pángbiān de yáyín. Téng ma?
-**Dịch:** Đây chính là cái răng đang dỗi. Cô thấy cái lỗ rồi. Cô chạm nhẹ vào nướu bên cạnh nó. Có đau không?
+**Dịch:** Đây chính là cái răng đang dỗi. Chú thấy cái lỗ rồi. Chú chạm nhẹ vào nướu bên cạnh nó. Có đau không?
 
 ### 很好。现在我想用我的特别相机给你的牙拍两张小照片。你咬住这个，像咬饼干一样，相机会"嘀"一声。你要像雕像一样一动不动。你会玩木头人吗？
 **Pinyin:** Hěn hǎo. Xiànzài wǒ xiǎng yòng wǒ de tèbié xiàngjī gěi nǐ de yá pāi liǎng zhāng xiǎo zhàopiàn. Nǐ yǎo zhù zhège, xiàng yǎo bǐnggān yíyàng, xiàngjī huì "dī" yì shēng. Nǐ yào xiàng diāoxiàng yíyàng yí dòng bú dòng. Nǐ huì wán mùtourén ma?
-**Dịch:** Tốt lắm. Giờ cô muốn dùng máy ảnh đặc biệt chụp hai tấm ảnh nhỏ cho răng con. Con cắn cái này như cắn bánh quy, máy sẽ kêu "bíp" một tiếng. Con phải đứng yên như tượng. Con biết chơi trò "người gỗ" không?
+**Dịch:** Tốt lắm. Giờ chú muốn dùng máy ảnh đặc biệt chụp hai tấm ảnh nhỏ cho răng con. Con cắn cái này như cắn bánh quy, máy sẽ kêu "bíp" một tiếng. Con phải đứng yên như tượng. Con biết chơi trò "người gỗ" không?
 - **饼干** (bǐnggān): bánh quy · **嘀** (dī): bíp · **雕像** (diāoxiàng): tượng
 - **一动不动**: không nhúc nhích · **木头人** (mùtourén): trò chơi người gỗ (đứng im)
 
@@ -9013,7 +9013,7 @@
 
 ### 完全正确。阿宝，我也问问你好吗？下周我给你那颗闹脾气的牙戴一个机器人牙，可以吗？
 **Pinyin:** Wánquán zhèngquè. Ā Bǎo, wǒ yě wènwen nǐ hǎo ma? Xià zhōu wǒ gěi nǐ nà kē nào píqi de yá dài yí ge jīqìrén yá, kěyǐ ma?
-**Dịch:** Hoàn toàn đúng. Bảo ơi, cô cũng hỏi con nhé? Tuần sau cô đội cho cái răng đang dỗi của con một cái răng người máy, được không?
+**Dịch:** Hoàn toàn đúng. Bảo ơi, chú cũng hỏi con nhé? Tuần sau chú đội cho cái răng đang dỗi của con một cái răng người máy, được không?
 
 #### Nên nhớ
 - **阿宝，我也问问你好吗？** — xin sự đồng thuận của trẻ (assent), không chỉ phụ huynh.
@@ -9024,7 +9024,7 @@
 
 ### 我按上去的时候，可能会有一下挤挤的感觉。然后它应该就不会再"嗖"了。如果你想让我停，就像这样举起手，我就停。说好了？
 **Pinyin:** Wǒ àn shàngqu de shíhou, kěnéng huì yǒu yíxià jǐjǐ de gǎnjué. Ránhòu tā yīnggāi jiù bú huì zài "sōu" le. Rúguǒ nǐ xiǎng ràng wǒ tíng, jiù xiàng zhèyàng jǔ qǐ shǒu, wǒ jiù tíng. Shuō hǎo le?
-**Dịch:** Lúc cô ấn lên có thể có cảm giác chật chội một chút. Sau đó chắc nó sẽ không "xoẹt" nữa. Nếu con muốn cô dừng, giơ tay lên như thế này, cô sẽ dừng. Hứa nhé?
+**Dịch:** Lúc chú ấn lên có thể có cảm giác chật chội một chút. Sau đó chắc nó sẽ không "xoẹt" nữa. Nếu con muốn chú dừng, giơ tay lên như thế này, chú sẽ dừng. Hứa nhé?
 - **挤挤的** (jǐjǐ de): chật chội, bị ép · **说好了** (shuō hǎo le): thỏa thuận rồi nhé
 
 ### 说好了。
@@ -9042,17 +9042,17 @@
 
 ### 你真的很勇敢。今天是机器人牙齿日。首先，我用小钩子把橡皮圈取出来。准备好了吗？一……二。好了。
 **Pinyin:** Nǐ zhēn de hěn yǒnggǎn. Jīntiān shì jīqìrén yáchǐ rì. Shǒuxiān, wǒ yòng xiǎo gōuzi bǎ xiàngpíquān qǔ chūlai. Zhǔnbèi hǎo le ma? Yī…… èr. Hǎo le.
-**Dịch:** Con thật sự rất dũng cảm. Hôm nay là ngày răng người máy. Đầu tiên, cô dùng móc nhỏ lấy vòng thun ra. Sẵn sàng chưa? Một… hai. Xong rồi.
+**Dịch:** Con thật sự rất dũng cảm. Hôm nay là ngày răng người máy. Đầu tiên, chú dùng móc nhỏ lấy vòng thun ra. Sẵn sàng chưa? Một… hai. Xong rồi.
 - **钩子** (gōuzi): móc
 
 ### 现在我要试几个牙冠，就像试鞋子一样，找一个合适的。你会感觉到我在往下推。就这样。
 **Pinyin:** Xiànzài wǒ yào shì jǐ ge yáguān, jiù xiàng shì xiézi yíyàng, zhǎo yí ge héshì de. Nǐ huì gǎnjué dào wǒ zài wǎng xià tuī. Jiù zhèyàng.
-**Dịch:** Giờ cô thử vài cái mão, giống như thử giày, tìm cái vừa. Con sẽ thấy cô đang đẩy xuống. Như thế này.
+**Dịch:** Giờ chú thử vài cái mão, giống như thử giày, tìm cái vừa. Con sẽ thấy chú đang đẩy xuống. Như thế này.
 - **试鞋子** (shì xiézi): thử giày
 
 ### 这个太大了。这个……刚刚好。像灰姑娘一样。现在我用吹风小棒把你的牙吹干，再在牙冠里填上特别的胶水。
 **Pinyin:** Zhège tài dà le. Zhège…… gānggāng hǎo. Xiàng Huīgūniang yíyàng. Xiànzài wǒ yòng chuīfēng xiǎo bàng bǎ nǐ de yá chuī gān, zài zài yáguān lǐ tián shàng tèbié de jiāoshuǐ.
-**Dịch:** Cái này to quá. Cái này… vừa khít. Như cô bé Lọ Lem. Giờ cô dùng que thổi gió làm khô răng con, rồi đổ keo đặc biệt vào mão.
+**Dịch:** Cái này to quá. Cái này… vừa khít. Như cô bé Lọ Lem. Giờ chú dùng que thổi gió làm khô răng con, rồi đổ keo đặc biệt vào mão.
 - **灰姑娘** (Huīgūniang): cô bé Lọ Lem · **吹干** (chuī gān): thổi khô
 
 ### *（小声）* 真的不打针？
@@ -9061,12 +9061,12 @@
 
 ### 不打针。阿宝，这就是挤挤的那一步。我把牙冠放上去，然后你用力咬这个棉卷，像霸王龙吃晚饭那样。准备好了吗？
 **Pinyin:** Bù dǎ zhēn. Ā Bǎo, zhè jiù shì jǐjǐ de nà yí bù. Wǒ bǎ yáguān fàng shàngqu, ránhòu nǐ yònglì yǎo zhège miánjuǎn, xiàng bàwánglóng chī wǎnfàn nàyàng. Zhǔnbèi hǎo le ma?
-**Dịch:** Không chích. Bảo ơi, đây là bước chật chội đó. Cô đặt mão lên, rồi con cắn mạnh cuộn bông này, như khủng long bạo chúa ăn tối. Sẵn sàng chưa?
+**Dịch:** Không chích. Bảo ơi, đây là bước chật chội đó. Chú đặt mão lên, rồi con cắn mạnh cuộn bông này, như khủng long bạo chúa ăn tối. Sẵn sàng chưa?
 - **棉卷** (miánjuǎn): cuộn bông · **用力咬**: cắn mạnh
 
 ### 咬，咬，咬！强壮的霸王龙！一直咬着，我数到十。一、二、三……
 **Pinyin:** Yǎo, yǎo, yǎo! Qiángzhuàng de bàwánglóng! Yìzhí yǎozhe, wǒ shǔ dào shí. Yī, èr, sān……
-**Dịch:** Cắn, cắn, cắn! Khủng long bạo chúa khỏe mạnh! Cứ cắn giữ, cô đếm đến mười. Một, hai, ba…
+**Dịch:** Cắn, cắn, cắn! Khủng long bạo chúa khỏe mạnh! Cứ cắn giữ, chú đếm đến mười. Một, hai, ba…
 - **强壮** (qiángzhuàng): khỏe mạnh · **数到十**: đếm đến mười
 
 ### ……九、十。太棒了。可以张嘴了。感觉怎么样？
@@ -9079,7 +9079,7 @@
 
 ### 就是这样。觉得高是因为它现在稍微高一点。过一两周，你的牙会慢慢适应，就会觉得正常了。我把多余的胶水擦掉，再用牙线清理一下周围。好了！
 **Pinyin:** Jiù shì zhèyàng. Juéde gāo shì yīnwèi tā xiànzài shāowēi gāo yìdiǎn. Guò yì liǎng zhōu, nǐ de yá huì mànmàn shìyìng, jiù huì juéde zhèngcháng le. Wǒ bǎ duōyú de jiāoshuǐ cā diào, zài yòng yáxiàn qīnglǐ yíxià zhōuwéi. Hǎo le!
-**Dịch:** Đúng là vậy. Thấy cao là vì giờ nó hơi cao một chút. Qua một hai tuần, răng con sẽ dần quen, sẽ thấy bình thường. Cô lau keo thừa đi, rồi dùng chỉ làm sạch xung quanh. Xong rồi!
+**Dịch:** Đúng là vậy. Thấy cao là vì giờ nó hơi cao một chút. Qua một hai tuần, răng con sẽ dần quen, sẽ thấy bình thường. Chú lau keo thừa đi, rồi dùng chỉ làm sạch xung quanh. Xong rồi!
 
 ### 我能看看吗？
 **Pinyin:** Wǒ néng kànkan ma?
@@ -9092,12 +9092,12 @@
 
 ### 今天最后一件事：我要在你所有的牙上涂一点特别的牙齿维生素。它是黄色的，有点香蕉味。能让小洞变得更坚固。
 **Pinyin:** Jīntiān zuìhòu yí jiàn shì: wǒ yào zài nǐ suǒyǒu de yá shàng tú yìdiǎn tèbié de yáchǐ wéishēngsù. Tā shì huángsè de, yǒudiǎn xiāngjiāo wèi. Néng ràng xiǎo dòng biàn de gèng jiāngù.
-**Dịch:** Việc cuối cùng hôm nay: cô sẽ bôi một chút "vitamin răng" đặc biệt lên tất cả răng của con. Nó màu vàng, hơi có vị chuối. Giúp những lỗ nhỏ trở nên chắc hơn.
+**Dịch:** Việc cuối cùng hôm nay: chú sẽ bôi một chút "vitamin răng" đặc biệt lên tất cả răng của con. Nó màu vàng, hơi có vị chuối. Giúp những lỗ nhỏ trở nên chắc hơn.
 - **牙齿维生素**: "vitamin răng" (cách nói với trẻ cho fluor) · **坚固** (jiāngù): chắc chắn
 
 ### 有点像香蕉。你同不同意，可以告诉我。
 **Pinyin:** Yǒudiǎn xiàng xiāngjiāo. Nǐ tóng bu tóngyì, kěyǐ gàosu wǒ.
-**Dịch:** Hơi giống chuối. Con đồng ý hay không thì có thể nói cô biết.
+**Dịch:** Hơi giống chuối. Con đồng ý hay không thì có thể nói chú biết.
 
 ### 妈妈，有几件事。阿宝三十分钟后可以吃东西，但今天别吃太黏的东西，比如太妃糖或小熊软糖。今晚别刷牙，让氟保护漆起作用。明天开始正常刷。
 **Pinyin:** Māma, yǒu jǐ jiàn shì. Ā Bǎo sānshí fēnzhōng hòu kěyǐ chī dōngxi, dàn jīntiān bié chī tài nián de dōngxi, bǐrú tàifēitáng huò xiǎoxióng ruǎntáng. Jīn wǎn bié shuāyá, ràng fú bǎohùqī qǐ zuòyòng. Míngtiān kāishǐ zhèngcháng shuā.
@@ -9228,13 +9228,13 @@
 **Dịch:** Chào chị. Tôi là Nguyễn Minh, bố của Bảo. Tôi gọi từ Singapore. Tôi không hài lòng lắm. Mẹ vợ tôi gọi cho tôi, rất tức giận. Bà nói nha sĩ đặt kim loại vào miệng con trai tôi, mà còn không làm sạch chỗ sâu trước.
 - **岳母** (yuèmǔ): mẹ vợ · **连……都……**: ngay cả… cũng…
 
-### 谢谢您打电话来，阮先生。很抱歉让家里人担心了。我请帕特尔医生跟您说，她现在正好有空。
-**Pinyin:** Xièxie nín dǎ diànhuà lái, Ruǎn xiānsheng. Hěn bàoqiàn ràng jiālǐ rén dānxīn le. Wǒ qǐng Pàtè'ěr yīshēng gēn nín shuō, tā xiànzài zhènghǎo yǒu kòng.
-**Dịch:** Cảm ơn anh đã gọi điện, anh Nguyễn. Rất xin lỗi đã khiến người nhà lo lắng. Tôi mời bác sĩ Patel nói chuyện với anh, bác sĩ vừa đúng lúc đang rảnh.
+### 谢谢您打电话来，阮先生。很抱歉让家里人担心了。我请米勒医生跟您说，他现在正好有空。
+**Pinyin:** Xièxie nín dǎ diànhuà lái, Ruǎn xiānsheng. Hěn bàoqiàn ràng jiālǐ rén dānxīn le. Wǒ qǐng Mǐlè yīshēng gēn nín shuō, tā xiànzài zhènghǎo yǒu kòng.
+**Dịch:** Cảm ơn anh đã gọi điện, anh Nguyễn. Rất xin lỗi đã khiến người nhà lo lắng. Tôi mời bác sĩ Miller nói chuyện với anh, bác sĩ vừa đúng lúc đang rảnh.
 
-### 阮先生，您好，我是帕特尔医生。我知道阿宝的外婆很担心，您也很担心。我想跟您解释一下我们做了什么、为什么这么做。可以吗？
-**Pinyin:** Ruǎn xiānsheng, nín hǎo, wǒ shì Pàtè'ěr yīshēng. Wǒ zhīdào Ā Bǎo de wàipó hěn dānxīn, nín yě hěn dānxīn. Wǒ xiǎng gēn nín jiěshì yíxià wǒmen zuò le shénme, wèishénme zhème zuò. Kěyǐ ma?
-**Dịch:** Chào anh Nguyễn, tôi là bác sĩ Patel. Tôi biết bà ngoại của Bảo rất lo, anh cũng rất lo. Tôi muốn giải thích với anh chúng tôi đã làm gì, vì sao làm như vậy. Được không?
+### 阮先生，您好，我是米勒医生。我知道阿宝的外婆很担心，您也很担心。我想跟您解释一下我们做了什么、为什么这么做。可以吗？
+**Pinyin:** Ruǎn xiānsheng, nín hǎo, wǒ shì Mǐlè yīshēng. Wǒ zhīdào Ā Bǎo de wàipó hěn dānxīn, nín yě hěn dānxīn. Wǒ xiǎng gēn nín jiěshì yíxià wǒmen zuò le shénme, wèishénme zhème zuò. Kěyǐ ma?
+**Dịch:** Chào anh Nguyễn, tôi là bác sĩ Miller. Tôi biết bà ngoại của Bảo rất lo, anh cũng rất lo. Tôi muốn giải thích với anh chúng tôi đã làm gì, vì sao làm như vậy. Được không?
 
 ### 可以。但我想知道为什么你们把蛀的东西留在里面。在越南，牙医都会把它去掉。
 **Pinyin:** Kěyǐ. Dàn wǒ xiǎng zhīdào wèishénme nǐmen bǎ zhù de dōngxi liú zài lǐmiàn. Zài Yuènán, yáyī dōu huì bǎ tā qù diào.
@@ -9287,9 +9287,9 @@
 **Pinyin:** Yánzhòng ma? Wǒ zài wǎngshàng kàn dào, háizi de yáchǐ gǎnrǎn huì jìn dào xuèyè lǐ.
 **Dịch:** Có nghiêm trọng không? Tôi đọc trên mạng là nhiễm trùng răng của trẻ có thể vào máu.
 
-### “那种情况非常少见，而且通常会先出现肿胀和发烧。从您说的情况来看，不像是那样。周三帕特尔医生会好好给他检查。如果在那之前他脸肿了或者发烧，请马上给我们打电话。”
-**Pinyin:** Nà zhǒng qíngkuàng fēicháng shǎojiàn, érqiě tōngcháng huì xiān chūxiàn zhǒngzhàng hé fāshāo. Cóng nín shuō de qíngkuàng lái kàn, bú xiàng shì nàyàng. Zhōusān Pàtè'ěr yīshēng huì hǎohǎo gěi tā jiǎnchá. Rúguǒ zài nà zhīqián tā liǎn zhǒng le huòzhě fāshāo, qǐng mǎshàng gěi wǒmen dǎ diànhuà.
-**Dịch:** Tình huống đó rất hiếm, hơn nữa thường sẽ có sưng và sốt trước. Theo những gì chị kể thì không giống vậy. Thứ Tư bác sĩ Patel sẽ khám kỹ cho cháu. Nếu trước đó mặt cháu sưng hoặc sốt, xin gọi cho chúng tôi ngay.
+### “那种情况非常少见，而且通常会先出现肿胀和发烧。从您说的情况来看，不像是那样。周三米勒医生会好好给他检查。如果在那之前他脸肿了或者发烧，请马上给我们打电话。”
+**Pinyin:** Nà zhǒng qíngkuàng fēicháng shǎojiàn, érqiě tōngcháng huì xiān chūxiàn zhǒngzhàng hé fāshāo. Cóng nín shuō de qíngkuàng lái kàn, bú xiàng shì nàyàng. Zhōusān Mǐlè yīshēng huì hǎohǎo gěi tā jiǎnchá. Rúguǒ zài nà zhīqián tā liǎn zhǒng le huòzhě fāshāo, qǐng mǎshàng gěi wǒmen dǎ diànhuà.
+**Dịch:** Tình huống đó rất hiếm, hơn nữa thường sẽ có sưng và sốt trước. Theo những gì chị kể thì không giống vậy. Thứ Tư bác sĩ Miller sẽ khám kỹ cho cháu. Nếu trước đó mặt cháu sưng hoặc sốt, xin gọi cho chúng tôi ngay.
 - **从……来看**: xét từ…
 
 ### “小孩看牙医要多少钱？”
@@ -9312,7 +9312,7 @@
 
 ### “没关系，阿宝。你不用说话。如果你有最喜欢的玩具，能给我竖个大拇指吗？……大拇指！是什么玩具呀？你可以悄悄告诉妈妈。”
 **Pinyin:** Méi guānxi, Ā Bǎo. Nǐ bú yòng shuōhuà. Rúguǒ nǐ yǒu zuì xǐhuan de wánjù, néng gěi wǒ shù ge dà mǔzhǐ ma? …… Dà mǔzhǐ! Shì shénme wánjù ya? Nǐ kěyǐ qiāoqiāo gàosu māma.
-**Dịch:** Không sao, Bảo. Con không cần nói. Nếu con có món đồ chơi thích nhất, giơ ngón cái cho cô được không? … Ngón cái! Đồ chơi gì vậy? Con có thể nói thầm với mẹ.
+**Dịch:** Không sao, Bảo. Con không cần nói. Nếu con có món đồ chơi thích nhất, giơ ngón cái cho chú được không? … Ngón cái! Đồ chơi gì vậy? Con có thể nói thầm với mẹ.
 - **玩具** (wánjù): đồ chơi · **竖大拇指** (shù dà mǔzhǐ): giơ ngón cái · **悄悄** (qiāoqiāo): thì thầm
 
 #### Nên nhớ
@@ -9399,7 +9399,7 @@
 
 ### “好，阿宝。我们停下来。你很安全，现在什么都不做。要不要跟妈妈坐一会儿？你可以拿着镜子看着我做的每一件事。你说准备好了，我们才做下一步。”
 **Pinyin:** Hǎo, Ā Bǎo. Wǒmen tíng xiàlai. Nǐ hěn ānquán, xiànzài shénme dōu bú zuò. Yào bu yào gēn māma zuò yíhuìr? Nǐ kěyǐ názhe jìngzi kànzhe wǒ zuò de měi yí jiàn shì. Nǐ shuō zhǔnbèi hǎo le, wǒmen cái zuò xià yí bù.
-**Dịch:** Được, Bảo. Mình dừng lại. Con rất an toàn, bây giờ không làm gì cả. Con có muốn ngồi với mẹ một lúc không? Con có thể cầm gương xem cô làm từng việc. Con nói sẵn sàng rồi mình mới làm bước tiếp theo.
+**Dịch:** Được, Bảo. Mình dừng lại. Con rất an toàn, bây giờ không làm gì cả. Con có muốn ngồi với mẹ một lúc không? Con có thể cầm gương xem chú làm từng việc. Con nói sẵn sàng rồi mình mới làm bước tiếp theo.
 
 #### Nên nhớ
 - **你说准备好了，我们才做下一步。** — trao quyền kiểm soát cho trẻ đang sợ.
@@ -9411,7 +9411,7 @@
 
 ### “鲨鱼真的会长新牙！好几千颗呢。等你做完霸王龙大咬，我再给你讲鲨鱼的事。说好了？”
 **Pinyin:** Shāyú zhēn de huì zhǎng xīn yá! Hǎo jǐ qiān kē ne. Děng nǐ zuò wán bàwánglóng dà yǎo, wǒ zài gěi nǐ jiǎng shāyú de shì. Shuō hǎo le?
-**Dịch:** Cá mập thật sự mọc răng mới đấy! Hàng nghìn cái luôn. Đợi con làm xong cú cắn khủng long, cô sẽ kể chuyện cá mập. Hứa nhé?
+**Dịch:** Cá mập thật sự mọc răng mới đấy! Hàng nghìn cái luôn. Đợi con làm xong cú cắn khủng long, chú sẽ kể chuyện cá mập. Hứa nhé?
 - **好几千** (hǎo jǐ qiān): hàng nghìn
 
 ### *（阿兰翻译）* 她说，在她那个年代，没人补乳牙。乳牙会掉的。为什么要花钱？
@@ -9461,7 +9461,7 @@
 
 ### 没关系，阿宝。你的嘴巴你做主。那我给你看个好玩的东西吧？*（举起镜子）* 你能让镜子照到天花板吗？
 **Pinyin:** Méi guānxi, Ā Bǎo. Nǐ de zuǐba nǐ zuòzhǔ. Nà wǒ gěi nǐ kàn ge hǎowán de dōngxi ba? (Jǔ qǐ jìngzi) Nǐ néng ràng jìngzi zhào dào tiānhuābǎn ma?
-**Dịch:** Không sao, Bảo. Miệng của con, con làm chủ. Vậy cô cho con xem một thứ vui nhé? (Giơ gương lên) Con có làm gương chiếu lên trần nhà được không?
+**Dịch:** Không sao, Bảo. Miệng của con, con làm chủ. Vậy chú cho con xem một thứ vui nhé? (Giơ gương lên) Con có làm gương chiếu lên trần nhà được không?
 - **你做主**: con làm chủ · **天花板** (tiānhuābǎn): trần nhà
 
 #### Nên nhớ
@@ -9473,17 +9473,17 @@
 
 ### 哇，妈妈有好多牙。你能用镜子数数妈妈的牙吗？那我很好奇，你有多少颗牙？比妈妈多还是比妈妈少？
 **Pinyin:** Wā, māma yǒu hǎo duō yá. Nǐ néng yòng jìngzi shǔshu māma de yá ma? Nà wǒ hěn hàoqí, nǐ yǒu duōshao kē yá? Bǐ māma duō háishi bǐ māma shǎo?
-**Dịch:** Wow, mẹ có nhiều răng quá. Con dùng gương đếm răng mẹ được không? Vậy cô tò mò quá, con có bao nhiêu răng? Nhiều hơn hay ít hơn mẹ?
+**Dịch:** Wow, mẹ có nhiều răng quá. Con dùng gương đếm răng mẹ được không? Vậy chú tò mò quá, con có bao nhiêu răng? Nhiều hơn hay ít hơn mẹ?
 - **好奇** (hàoqí): tò mò
 
 ### 我们来看看。你张嘴，我来数，你喊停我就停。如果你举手，我马上停。
 **Pinyin:** Wǒmen lái kànkan. Nǐ zhāng zuǐ, wǒ lái shǔ, nǐ hǎn tíng wǒ jiù tíng. Rúguǒ nǐ jǔ shǒu, wǒ mǎshàng tíng.
-**Dịch:** Mình xem nhé. Con há miệng, cô đếm, con hô dừng là cô dừng. Nếu con giơ tay, cô dừng ngay.
+**Dịch:** Mình xem nhé. Con há miệng, chú đếm, con hô dừng là chú dừng. Nếu con giơ tay, chú dừng ngay.
 - **喊停** (hǎn tíng): hô dừng
 
 ### 一、二、三……再大一点，霸王龙那样……十、十一……停？好，我停了。你当老大当得真好。
 **Pinyin:** Yī, èr, sān…… zài dà yìdiǎn, bàwánglóng nàyàng…… shí, shíyī…… tíng? Hǎo, wǒ tíng le. Nǐ dāng lǎodà dāng de zhēn hǎo.
-**Dịch:** Một, hai, ba… há to thêm chút, như khủng long… mười, mười một… dừng? Được, cô dừng rồi. Con làm "đại ca" giỏi thật.
+**Dịch:** Một, hai, ba… há to thêm chút, như khủng long… mười, mười một… dừng? Được, chú dừng rồi. Con làm "đại ca" giỏi thật.
 - **当老大** (dāng lǎodà): làm đại ca, làm người chỉ huy
 
 ### 阿兰，今天戴牙冠之前，阿宝说这周牙疼醒了两次，旁边的牙龈看起来也有点肿。这是新情况。
@@ -9565,7 +9565,7 @@
 
 ### 我知道，挤挤的。那是牙冠正在戴上去。快好了。你能帮帮我吗？像霸王龙一样咬住，妈妈数到五。
 **Pinyin:** Wǒ zhīdào, jǐjǐ de. Nà shì yáguān zhèngzài dài shàngqu. Kuài hǎo le. Nǐ néng bāngbang wǒ ma? Xiàng bàwánglóng yíyàng yǎo zhù, māma shǔ dào wǔ.
-**Dịch:** Cô biết, chật chội. Đó là mão đang được gắn vào. Sắp xong rồi. Con giúp cô được không? Cắn chặt như khủng long, mẹ đếm đến năm.
+**Dịch:** Chú biết, chật chội. Đó là mão đang được gắn vào. Sắp xong rồi. Con giúp chú được không? Cắn chặt như khủng long, mẹ đếm đến năm.
 
 ### 好了！牙冠戴上了。可以不用咬了。阿宝，你刚才在哭，可你还是很勇敢。这两件事可以同时发生。
 **Pinyin:** Hǎo le! Yáguān dài shàng le. Kěyǐ bú yòng yǎo le. Ā Bǎo, nǐ gāngcái zài kū, kě nǐ háishi hěn yǒnggǎn. Zhè liǎng jiàn shì kěyǐ tóngshí fāshēng.
@@ -9616,7 +9616,7 @@
 
 ### 好问题。应该不会疼，但可能会觉得挤挤的。每做一件新的事情之前，我都会先告诉你。如果你觉得受不了，就举手，我马上停。这是我能做到的承诺。
 **Pinyin:** Hǎo wèntí. Yīnggāi bú huì téng, dàn kěnéng huì juéde jǐjǐ de. Měi zuò yí jiàn xīn de shìqing zhīqián, wǒ dōu huì xiān gàosu nǐ. Rúguǒ nǐ juéde shòu bu liǎo, jiù jǔ shǒu, wǒ mǎshàng tíng. Zhè shì wǒ néng zuò dào de chéngnuò.
-**Dịch:** Câu hỏi hay. Chắc là không đau, nhưng có thể thấy chật chội. Trước mỗi việc mới, cô đều nói trước với con. Nếu con thấy không chịu được, giơ tay, cô dừng ngay. Đây là lời hứa cô làm được.
+**Dịch:** Câu hỏi hay. Chắc là không đau, nhưng có thể thấy chật chội. Trước mỗi việc mới, chú đều nói trước với con. Nếu con thấy không chịu được, giơ tay, chú dừng ngay. Đây là lời hứa chú làm được.
 - **受不了** (shòu bu liǎo): không chịu nổi · **承诺** (chéngnuò): lời hứa
 
 #### Nên nhớ
@@ -9670,7 +9670,7 @@
 
 ### 没关系。你不用喜欢我。很多小朋友在牙医这里都会生气。我还是喜欢你，也还是会照顾好你的牙。我们休息一下，等一会儿再试好吗？
 **Pinyin:** Méi guānxi. Nǐ bú yòng xǐhuan wǒ. Hěn duō xiǎopéngyou zài yáyī zhèlǐ dōu huì shēngqì. Wǒ háishi xǐhuan nǐ, yě háishi huì zhàogù hǎo nǐ de yá. Wǒmen xiūxi yíxià, děng yíhuìr zài shì hǎo ma?
-**Dịch:** Không sao. Con không cần thích cô. Nhiều bạn nhỏ ở chỗ nha sĩ cũng sẽ giận. Cô vẫn thích con, và vẫn sẽ chăm sóc tốt răng con. Mình nghỉ một chút, lát nữa thử lại được không?
+**Dịch:** Không sao. Con không cần thích chú. Nhiều bạn nhỏ ở chỗ nha sĩ cũng sẽ giận. Chú vẫn thích con, và vẫn sẽ chăm sóc tốt răng con. Mình nghỉ một chút, lát nữa thử lại được không?
 
 #### Nên nhớ
 - **你不用喜欢我。……我还是喜欢你。** — bình tĩnh đón nhận cơn giận của trẻ.

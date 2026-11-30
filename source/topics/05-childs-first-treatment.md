@@ -87,7 +87,7 @@
 
 **Patient's mother:** Yes, that is good. Should I tell him before? He is scared of dentists. His cousin told him about the drill.
 
-**Receptionist:** It's best to keep it simple and positive. Something like, "The dentist is going to count your teeth and look after them." Try not to use words like "needle", "drill" or "hurt", even to say it won't hurt. Dr. Patel is very good with children.
+**Receptionist:** It's best to keep it simple and positive. Something like, "The dentist is going to count your teeth and look after them." Try not to use words like "needle", "drill" or "hurt", even to say it won't hurt. Dr. Miller is very good with children.
 
 **Patient's mother:** Okay. I will try. I am more scared than him, I think.
 
@@ -111,7 +111,7 @@
 
 ### Stage 3: Medical and Dental History
 
-**Dentist:** Hi, Bao! I'm Dr. Priya. And you must be Mum. Bao, do you want to ride in my special chair? It goes up and down like a spaceship.
+**Dentist:** Hi, Bao! I'm Dr. Brian. And you must be Mum. Bao, do you want to ride in my special chair? It goes up and down like a spaceship.
 
 **Patient:** *(hiding behind his mother)* Maybe.
 
@@ -423,9 +423,9 @@
 
 **Patient's father:** Hello. My name is Minh Nguyen. I am Bao's father. I am calling from Singapore. I am not happy. My mother-in-law called me very upset. She says the dentist put metal in my son's mouth and did not even clean the decay first.
 
-**Receptionist:** Thank you for calling, Mr. Nguyen. I'm sorry this has upset the family. Let me ask Dr. Patel to speak with you. She's free now.
+**Receptionist:** Thank you for calling, Mr. Nguyen. I'm sorry this has upset the family. Let me ask Dr. Miller to speak with you. He's free now.
 
-**Dentist:** Mr. Nguyen, hello. This is Dr. Patel. I understand Bao's grandmother is worried, and that you're worried too. I'd like to explain what we did and why. Is that okay?
+**Dentist:** Mr. Nguyen, hello. This is Dr. Miller. I understand Bao's grandmother is worried, and that you're worried too. I'd like to explain what we did and why. Is that okay?
 
 **Patient's father:** Yes. But I want to understand why you leave decay inside. In Vietnam, the dentist always removes it.
 
@@ -453,7 +453,7 @@
 
 **Patient's mother (anxious):** "Is it serious? I read on the internet that children can get infections in the blood from teeth."
 
-**Receptionist:** "That's very rare, and usually there's swelling and fever first. From what you've said, it doesn't sound like that. Dr. Patel will check him properly on Wednesday. If his face swells or he gets a fever before then, call us straight away."
+**Receptionist:** "That's very rare, and usually there's swelling and fever first. From what you've said, it doesn't sound like that. Dr. Miller will check him properly on Wednesday. If his face swells or he gets a fever before then, call us straight away."
 
 **Patient's mother (cost-focused):** "How much is it for a child to see the dentist?"
 

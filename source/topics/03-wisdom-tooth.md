@@ -127,11 +127,11 @@
 
 **Patient:** Okay. I am a student, so… the cost is important.
 
-**Receptionist:** Of course. Dr. Patel will go through everything with you.
+**Receptionist:** Of course. Dr. Miller will go through everything with you.
 
 ### Stage 3: Medical and Dental History
 
-**Dentist:** Ji-ho? Hi, I'm Dr. Patel. Come in and sit down. I can see that's sore. Your cheek is a bit swollen on the right.
+**Dentist:** Ji-ho? Hi, I'm Dr. Miller. Come in and sit down. I can see that's sore. Your cheek is a bit swollen on the right.
 
 **Patient:** Yes. Nice to meet you.
 
@@ -469,7 +469,7 @@
 
 **Patient:** Hello, it's Ji-ho Park. I had the surgery with Dr. Chen on Monday. I'm very unhappy. My face is very swollen, I have a big bruise, and today the pain is worse than yesterday. Nobody told me it would be like this. I have a job interview on video on Friday.
 
-**Receptionist:** I'm really sorry, Ji-ho. That sounds awful, especially with an interview coming. Let me put you through to Dr. Patel. Dr. Chen is in surgery, but Dr. Patel knows your case.
+**Receptionist:** I'm really sorry, Ji-ho. That sounds awful, especially with an interview coming. Let me put you through to Dr. Miller. Dr. Chen is in surgery, but Dr. Miller knows your case.
 
 **Dentist:** Ji-ho, hi. Aisha tells me you're in a lot of pain and you're unhappy with the swelling. I'm sorry. Let's work out what's happening. First, which side is worse?
 
@@ -753,7 +753,7 @@
 
 **Patient:** Sorry, sorry. It got better, so I thought I don't need to come.
 
-**Receptionist:** I'm glad it's better. Dr. Patel still wanted to check it, because it can feel better while there's infection left. Could you come for ten minutes tomorrow?
+**Receptionist:** I'm glad it's better. Dr. Miller still wanted to check it, because it can feel better while there's infection left. Could you come for ten minutes tomorrow?
 
 **Patient:** Okay. Ten minutes is okay.
 

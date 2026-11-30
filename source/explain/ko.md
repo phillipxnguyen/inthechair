@@ -1711,8 +1711,8 @@
 **Dịch:** Không, không sưng. Chỉ đau thôi. Lúc đau lúc đỡ, nhưng tối qua gần như đau suốt.
 - **-았다 -았다 하다**: lúc… lúc… (luân phiên) · **어젯밤**: tối qua · **거의**: gần như
 
-### 네, 알겠습니다. 저희가 매일 응급 진료 자리를 몇 개 비워 두거든요. 오늘 오전 11시 40분에 파텔 선생님 진료가 가능하고, 오후 4시 15분도 있어요.
-**Dịch:** Vâng, tôi hiểu rồi. Mỗi ngày chúng tôi đều để trống vài suất khám cấp cứu. Hôm nay bác sĩ Patel có thể khám lúc 11 giờ 40 sáng, cũng có 4 giờ 15 chiều.
+### 네, 알겠습니다. 저희가 매일 응급 진료 자리를 몇 개 비워 두거든요. 오늘 오전 11시 40분에 밀러 선생님 진료가 가능하고, 오후 4시 15분도 있어요.
+**Dịch:** Vâng, tôi hiểu rồi. Mỗi ngày chúng tôi đều để trống vài suất khám cấp cứu. Hôm nay bác sĩ Miller có thể khám lúc 11 giờ 40 sáng, cũng có 4 giờ 15 chiều.
 - **응급** (應急, ứng cấp): cấp cứu · **자리**: chỗ, suất · **비워 두다**: để trống sẵn
 
 ### 11시 40분이요. 꼭이요. 이 상태로는 일을 못 하겠어요.
@@ -1782,12 +1782,12 @@
 - **누구나**: bất kỳ ai · **서명** (署名): ký tên · **개인정보** (個人情報, cá nhân tình báo): thông tin cá nhân
 - **처리방침** (處理方針, xử lý phương châm): chính sách xử lý · **보관** (保管, bảo quản): lưu giữ
 
-### 감사합니다. 잠깐 앉아 계시면 파텔 선생님이 곧 부르실 거예요.
-**Dịch:** Cảm ơn anh. Anh ngồi chờ một chút, bác sĩ Patel sẽ gọi ngay.
+### 감사합니다. 잠깐 앉아 계시면 밀러 선생님이 곧 부르실 거예요.
+**Dịch:** Cảm ơn anh. Anh ngồi chờ một chút, bác sĩ Miller sẽ gọi ngay.
 - **앉아 계시다**: ngồi (kính ngữ) · **곧**: sắp, ngay · **부르다**: gọi
 
-### 루카스 님? 안녕하세요, 파텔입니다. 들어오세요. 앉으세요. 이야기하는 동안은 의자를 세워 둘게요.
-**Dịch:** Anh Lucas? Xin chào, tôi là Patel. Mời vào. Mời ngồi. Trong lúc nói chuyện tôi để ghế dựng thẳng.
+### 루카스 님? 안녕하세요, 밀러입니다. 들어오세요. 앉으세요. 이야기하는 동안은 의자를 세워 둘게요.
+**Dịch:** Anh Lucas? Xin chào, tôi là Miller. Mời vào. Mời ngồi. Trong lúc nói chuyện tôi để ghế dựng thẳng.
 - **-는 동안**: trong lúc · **세워 두다**: để dựng đứng
 
 ### 네. 죄송한데 좀 긴장돼요. 저랑 치과는… 사이가 별로 안 좋아서요.
@@ -2419,8 +2419,8 @@
 **Dịch:** Đây. Điều trị tủy họ chỉ trả 50% chứ không phải 70%. Có ai nói chuyện đó đâu.
 - **-잖아요**: … mà (trách nhẹ)
 
-### 확인했어요. 보험사에서 신경 치료를 '기본'이 아니라 '큰 치료'로 분류했네요. 저희 견적서에 두 금액이 다 적혀 있고 메모도 있었는데, 충분히 분명하지 않았던 것 같아요. 파텔 선생님 모셔 올까요?
-**Dịch:** Tôi xem rồi. Bảo hiểm xếp điều trị tủy vào "điều trị lớn" chứ không phải "cơ bản". Báo giá của chúng tôi có ghi cả hai số tiền và có ghi chú, nhưng có vẻ chưa đủ rõ. Tôi mời bác sĩ Patel ra nhé?
+### 확인했어요. 보험사에서 신경 치료를 '기본'이 아니라 '큰 치료'로 분류했네요. 저희 견적서에 두 금액이 다 적혀 있고 메모도 있었는데, 충분히 분명하지 않았던 것 같아요. 밀러 선생님 모셔 올까요?
+**Dịch:** Tôi xem rồi. Bảo hiểm xếp điều trị tủy vào "điều trị lớn" chứ không phải "cơ bản". Báo giá của chúng tôi có ghi cả hai số tiền và có ghi chú, nhưng có vẻ chưa đủ rõ. Tôi mời bác sĩ Miller ra nhé?
 - **분류** (分類, phân loại) · **적혀 있다**: được ghi · **모셔 오다**: mời đến (kính ngữ)
 
 ### 루카스 님, 안녕하세요. 아이샤한테 얘기 들었어요. 우선 헷갈리게 해 드려서 정말 죄송해요. 생각하신 금액이랑 다르게 나오면 정말 짜증 나시죠.
@@ -3049,8 +3049,8 @@
 ### 4년? 아니면 조금 더요. 일이 너무 바빠서요.
 **Dịch:** Bốn năm? Hoặc hơn chút. Vì công việc bận quá.
 
-### 아주 흔한 일이니까 걱정 마세요. 몇 년 되셨고 출혈도 있으시니까, 바로 스케일링보다는 먼저 파텔 선생님께 전체 검진을 받으시는 걸 권해 드려요. 잇몸을 제대로 보시고 필요하면 X선도 찍으실 거예요. 스케일링은 선생님 소견에 따라 같은 날이나 바로 다음에 하시면 돼요.
-**Dịch:** Chuyện rất thường gặp nên chị đừng lo. Đã mấy năm và có chảy máu, nên thay vì lấy cao răng ngay, tôi khuyên chị khám tổng quát với bác sĩ Patel trước. Bác sĩ sẽ xem kỹ nướu, cần thì chụp X-quang. Lấy cao răng tùy nhận định của bác sĩ, làm cùng ngày hoặc ngay sau đó.
+### 아주 흔한 일이니까 걱정 마세요. 몇 년 되셨고 출혈도 있으시니까, 바로 스케일링보다는 먼저 밀러 선생님께 전체 검진을 받으시는 걸 권해 드려요. 잇몸을 제대로 보시고 필요하면 X선도 찍으실 거예요. 스케일링은 선생님 소견에 따라 같은 날이나 바로 다음에 하시면 돼요.
+**Dịch:** Chuyện rất thường gặp nên chị đừng lo. Đã mấy năm và có chảy máu, nên thay vì lấy cao răng ngay, tôi khuyên chị khám tổng quát với bác sĩ Miller trước. Bác sĩ sẽ xem kỹ nướu, cần thì chụp X-quang. Lấy cao răng tùy nhận định của bác sĩ, làm cùng ngày hoặc ngay sau đó.
 - **걱정 마세요**: đừng lo · **A보다는 B**: B hơn là A · **전체 검진** (全體檢診): khám tổng quát
 - **소견** (所見, sở kiến): nhận định
 
@@ -3089,8 +3089,8 @@
 ### 치과에서 제 당뇨를 왜 신경 써요?
 **Dịch:** Sao nha khoa lại quan tâm đến tiểu đường của tôi?
 
-### 사실 잇몸에 영향이 꽤 커요. 그건 파텔 선생님이 저보다 훨씬 잘 설명해 주실 거예요.
-**Dịch:** Thật ra nó ảnh hưởng đến nướu khá lớn. Cái đó bác sĩ Patel sẽ giải thích rõ hơn tôi nhiều.
+### 사실 잇몸에 영향이 꽤 커요. 그건 밀러 선생님이 저보다 훨씬 잘 설명해 주실 거예요.
+**Dịch:** Thật ra nó ảnh hưởng đến nướu khá lớn. Cái đó bác sĩ Miller sẽ giải thích rõ hơn tôi nhiều.
 
 ### 안녕하세요! 베버 님이시죠. 시간 정말 정확하시네요.
 **Dịch:** Xin chào! Chị Weber phải không ạ. Chị thật là đúng giờ.
@@ -3684,8 +3684,8 @@
 **Dịch:** Xin chào, tôi là Hannah Weber. Tôi thật sự bất mãn. Sau khi làm sạch sâu răng tôi ê buốt kinh khủng. Đồ lạnh gì cũng không uống được. Và giữa răng cửa xuất hiện khe đen. Trông già đi. Không ai nói với tôi sẽ nặng thế này.
 - **불만** (不滿, bất mãn) · **검은 틈**: khe đen
 
-### 정말 죄송해요, 베버 님. 많이 괴로우시겠어요. 파텔 선생님 연결해 드릴게요. 마침 환자 사이에 계세요.
-**Dịch:** Thật xin lỗi chị Weber. Chắc chị khổ lắm. Tôi nối máy cho bác sĩ Patel. Vừa đúng lúc bác sĩ đang giữa hai ca.
+### 정말 죄송해요, 베버 님. 많이 괴로우시겠어요. 밀러 선생님 연결해 드릴게요. 마침 환자 사이에 계세요.
+**Dịch:** Thật xin lỗi chị Weber. Chắc chị khổ lắm. Tôi nối máy cho bác sĩ Miller. Vừa đúng lúc bác sĩ đang giữa hai ca.
 - **괴롭다**: khổ sở · **마침**: vừa đúng lúc
 
 ### 한나 님, 안녕하세요. 아이샤 말로는 시린 게 심하시고 앞니 모양이 마음에 안 드신다고요. 좀 더 자세히 말씀해 주시겠어요?
@@ -4260,8 +4260,8 @@
 ### 네. 학생이라서… 비용이 중요해요.
 **Dịch:** Vâng. Vì là sinh viên… chi phí quan trọng.
 
-### 지호 님? 안녕하세요, 파텔이에요. 들어와서 앉으세요. 많이 아프신 게 보이네요. 오른쪽 볼이 좀 부었어요.
-**Dịch:** Anh Jiho? Chào anh, tôi là Patel. Vào ngồi đi. Nhìn là thấy anh đau lắm. Má phải hơi sưng.
+### 지호 님? 안녕하세요, 밀러예요. 들어와서 앉으세요. 많이 아프신 게 보이네요. 오른쪽 볼이 좀 부었어요.
+**Dịch:** Anh Jiho? Chào anh, tôi là Miller. Vào ngồi đi. Nhìn là thấy anh đau lắm. Má phải hơi sưng.
 
 ### 저도요. 먼저 몇 가지 여쭤보고 나서 볼게요. 제가 쓰는 단어 중에 모르는 게 있으면 바로 멈춰 주세요. 치과 용어는 영어 원어민한테도 낯선 게 많아요.
 **Dịch:** Tôi cũng vậy. Tôi hỏi vài câu trước rồi mới khám. Trong những từ tôi dùng, có từ nào không hiểu thì cứ ngắt tôi ngay. Thuật ngữ nha khoa nhiều cái lạ cả với người bản ngữ tiếng Anh.
@@ -4743,8 +4743,8 @@
 **Dịch:** Xin chào, tôi là Park Jiho. Thứ Hai tôi phẫu thuật ở chỗ bác sĩ Chen. Tôi thật sự bất mãn. Mặt sưng to, bầm một mảng lớn, hôm nay còn đau hơn hôm qua. Không ai nói với tôi sẽ như vậy. Thứ Sáu tôi có phỏng vấn video.
 - **화상 면접** (畫像面接): phỏng vấn video
 
-### 정말 죄송해요, 지호 님. 많이 힘드시겠어요. 면접까지 있으시니까요. 파텔 선생님 연결해 드릴게요. 첸 선생님은 수술 중이신데, 파텔 선생님이 지호 님 상황을 잘 아세요.
-**Dịch:** Thật xin lỗi anh Jiho. Chắc anh khổ lắm, lại còn có phỏng vấn. Tôi nối máy với bác sĩ Patel. Bác sĩ Chen đang phẫu thuật, nhưng bác sĩ Patel nắm rõ tình hình của anh.
+### 정말 죄송해요, 지호 님. 많이 힘드시겠어요. 면접까지 있으시니까요. 밀러 선생님 연결해 드릴게요. 첸 선생님은 수술 중이신데, 밀러 선생님이 지호 님 상황을 잘 아세요.
+**Dịch:** Thật xin lỗi anh Jiho. Chắc anh khổ lắm, lại còn có phỏng vấn. Tôi nối máy với bác sĩ Miller. Bác sĩ Chen đang phẫu thuật, nhưng bác sĩ Miller nắm rõ tình hình của anh.
 
 ### 지호 님, 안녕하세요. 아이샤 말로는 많이 아프시고 부기 때문에 속상하시다고요. 죄송해요. 무슨 일인지 같이 알아봐요. 먼저, 어느 쪽이 더 심해요?
 **Dịch:** Chào anh Jiho. Aisha nói anh rất đau và buồn vì sưng. Tôi rất tiếc. Mình cùng tìm hiểu chuyện gì nhé. Trước hết, bên nào nặng hơn?
@@ -5182,8 +5182,8 @@
 **Dịch:** Xin lỗi, xin lỗi. Tôi đỡ rồi nên tưởng không cần đi.
 - **-는 줄 알았어요**: tưởng là…
 
-### 나아지셨다니 다행이에요. 그래도 파텔 선생님이 확인하고 싶어 하세요. 감염이 남아 있는데도 괜찮게 느껴질 수 있거든요. 내일 10분만 오실 수 있어요?
-**Dịch:** Anh đỡ rồi thì may quá. Nhưng bác sĩ Patel vẫn muốn kiểm tra. Vì dù nhiễm trùng còn, anh vẫn có thể thấy ổn. Mai anh đến 10 phút được không?
+### 나아지셨다니 다행이에요. 그래도 밀러 선생님이 확인하고 싶어 하세요. 감염이 남아 있는데도 괜찮게 느껴질 수 있거든요. 내일 10분만 오실 수 있어요?
+**Dịch:** Anh đỡ rồi thì may quá. Nhưng bác sĩ Miller vẫn muốn kiểm tra. Vì dù nhiễm trùng còn, anh vẫn có thể thấy ổn. Mai anh đến 10 phút được không?
 - **-다니 다행이에요**: nghe… thật may · **-는데도**: dù…
 
 ### 네. 10분이면 괜찮아요.
@@ -5261,8 +5261,8 @@
 **Dịch:** Vâng, cho tôi. Xin lỗi, tôi rối tung lên. Mười ngày nữa tôi cưới.
 - **엉망**: lộn xộn · **열흘**: mười ngày
 
-### 아, 에밀리 님. 축하드려요. 하필 지금 이런 일이 생겨서 정말 속상하시겠어요. 파텔 선생님은 앞니 진료를 정말 많이 하세요. 믿고 맡기셔도 돼요.
-**Dịch:** Ôi chị Emily. Chúc mừng chị. Chuyện thế này lại xảy ra đúng lúc này, chắc chị buồn lắm. Bác sĩ Patel chữa răng cửa rất nhiều. Chị cứ yên tâm giao cho bác sĩ.
+### 아, 에밀리 님. 축하드려요. 하필 지금 이런 일이 생겨서 정말 속상하시겠어요. 밀러 선생님은 앞니 진료를 정말 많이 하세요. 믿고 맡기셔도 돼요.
+**Dịch:** Ôi chị Emily. Chúc mừng chị. Chuyện thế này lại xảy ra đúng lúc này, chắc chị buồn lắm. Bác sĩ Miller chữa răng cửa rất nhiều. Chị cứ yên tâm giao cho bác sĩ.
 - **하필** (何必): sao lại đúng (lúc) · **맡기다**: giao phó
 
 ### 여기 이 조각이요. 벤이 택시 안에서 우유에 담갔어요.
@@ -5283,8 +5283,8 @@
 **Dịch:** Được. Ben, anh viết giùm phần bảo hiểm nhé? Tay em run.
 - **-어 줄래?**: …giùm nhé? (thân mật)
 
-### 에밀리 님, 안녕하세요. 파텔이에요. 아이샤한테 결혼식 얘기 들었어요. 잘 챙겨 드릴게요. 먼저, 이 말고 지금 몸은 좀 어떠세요?
-**Dịch:** Chào chị Emily. Tôi là Patel. Tôi nghe Aisha kể chuyện đám cưới. Tôi sẽ lo chu đáo. Trước hết, ngoài răng ra, người chị giờ thấy sao?
+### 에밀리 님, 안녕하세요. 밀러예요. 아이샤한테 결혼식 얘기 들었어요. 잘 챙겨 드릴게요. 먼저, 이 말고 지금 몸은 좀 어떠세요?
+**Dịch:** Chào chị Emily. Tôi là Miller. Tôi nghe Aisha kể chuyện đám cưới. Tôi sẽ lo chu đáo. Trước hết, ngoài răng ra, người chị giờ thấy sao?
 - **챙기다**: lo liệu, chăm chút
 
 ### 떨려요. 입술이 따갑고요. 숨 들이마실 때 이가 아파요.
@@ -5758,8 +5758,8 @@
 ### 네, 지난번처럼 우유에 넣어 뒀어요.
 **Dịch:** Có, tôi ngâm vào sữa như lần trước.
 
-### 잘하셨어요. 이는 파텔 선생님께 연결해 드리고, 그다음에 보험 편지를 같이 볼게요.
-**Dịch:** Tốt lắm. Về răng tôi nối máy với bác sĩ Patel, sau đó mình cùng xem thư bảo hiểm.
+### 잘하셨어요. 이는 밀러 선생님께 연결해 드리고, 그다음에 보험 편지를 같이 볼게요.
+**Dịch:** Tốt lắm. Về răng tôi nối máy với bác sĩ Miller, sau đó mình cùng xem thư bảo hiểm.
 
 ### 에밀리 님, 안녕하세요. 이런 일이 생겨서 유감이에요. 통증은 있으세요?
 **Dịch:** Chào chị Emily. Tôi rất tiếc chuyện này xảy ra. Chị có đau không?
@@ -5975,8 +5975,8 @@
 ### 네… 해 볼게요… 들어갔어요! 수건을 물고 있어요.
 **Dịch:** Vâng… tôi thử… vào rồi! Cháu đang cắn khăn.
 
-### 정말 잘하셨어요. 바로 오세요. 파텔 선생님이 기다리고 계실 거예요. 아이가 괜찮아 보여도 지금 바로 데려오세요.
-**Dịch:** Làm tốt lắm. Đến ngay nhé. Bác sĩ Patel sẽ chờ. Dù cháu trông ổn cũng đưa đến ngay.
+### 정말 잘하셨어요. 바로 오세요. 밀러 선생님이 기다리고 계실 거예요. 아이가 괜찮아 보여도 지금 바로 데려오세요.
+**Dịch:** Làm tốt lắm. Đến ngay nhé. Bác sĩ Miller sẽ chờ. Dù cháu trông ổn cũng đưa đến ngay.
 
 ### 원래 조각 붙이는 거 싫어요. 완벽하게 하고 싶어요. 결혼식 전에 라미네이트 할 수 있어요?
 **Dịch:** Tôi không thích dán mảnh cũ. Tôi muốn hoàn hảo. Trước đám cưới làm mặt dán sứ được không?
@@ -6229,8 +6229,8 @@
 **Dịch:** Vâng, được. Tôi có nên nói trước với cháu không? Cháu sợ nha sĩ. Vì anh họ kể chuyện máy khoan.
 - **사촌 형** (四寸兄): anh họ · **드릴**: máy khoan
 
-### 간단하고 긍정적으로 말해 주시는 게 좋아요. "치과 선생님이 이를 세어 보고 잘 돌봐 주실 거야" 정도요. '주사', '드릴', '아프다' 같은 말은 "안 아플 거야"라고 할 때도 안 쓰시는 게 좋아요. 파텔 선생님이 아이들을 정말 잘 보세요.
-**Dịch:** Nên nói đơn giản và tích cực. Kiểu "Cô nha sĩ sẽ đếm răng và chăm sóc răng cho con". Những từ như "tiêm", "khoan", "đau" thì kể cả khi nói "sẽ không đau đâu" cũng nên tránh. Bác sĩ Patel khám cho trẻ rất giỏi.
+### 간단하고 긍정적으로 말해 주시는 게 좋아요. "치과 선생님이 이를 세어 보고 잘 돌봐 주실 거야" 정도요. '주사', '드릴', '아프다' 같은 말은 "안 아플 거야"라고 할 때도 안 쓰시는 게 좋아요. 밀러 선생님이 아이들을 정말 잘 보세요.
+**Dịch:** Nên nói đơn giản và tích cực. Kiểu "Chú nha sĩ sẽ đếm răng và chăm sóc răng cho con". Những từ như "tiêm", "khoan", "đau" thì kể cả khi nói "sẽ không đau đâu" cũng nên tránh. Bác sĩ Miller khám cho trẻ rất giỏi.
 - **긍정적** (肯定的, khẳng định đích): tích cực · **세다**: đếm
 
 #### Nên nhớ
@@ -6268,8 +6268,8 @@
 **Dịch:** Tốt. Khám định kỳ cho trẻ thường được trả toàn bộ. Trong lúc khám tôi sẽ kiểm tra phần chi trả điều trị.
 - **전액** (全額, toàn ngạch): toàn bộ số tiền
 
-### 안녕, 바오! 나는 프리야 선생님이야. 어머님이시죠. 바오야, 선생님 특별 의자에 타 볼래? 우주선처럼 올라갔다 내려갔다 해.
-**Dịch:** Chào Bảo! Cô là bác sĩ Priya. Chị là mẹ cháu nhỉ. Bảo à, con thử ngồi ghế đặc biệt của cô không? Nó lên xuống như tàu vũ trụ đó.
+### 안녕, 바오! 나는 브라이언 선생님이야. 어머님이시죠. 바오야, 선생님 특별 의자에 타 볼래? 우주선처럼 올라갔다 내려갔다 해.
+**Dịch:** Chào Bảo! Chú là bác sĩ Brian. Chị là mẹ cháu nhỉ. Bảo à, con thử ngồi ghế đặc biệt của chú không? Nó lên xuống như tàu vũ trụ đó.
 - **-ㄹ래?**: con có muốn… không? · **우주선** (宇宙船, vũ trụ thuyền) · **-았다 -았다 하다**: lúc… lúc…
 
 ### *(엄마 뒤에 숨으며)* 생각해 볼게요.
@@ -6313,7 +6313,7 @@
 **Dịch:** Con là anh lớn rồi.
 
 ### 맞아. 그런데 형아들도 도우미가 필요해. 뒤쪽 이는 닦기가 정말 어렵거든. 선생님도 어려워. 어머님, 낮에는 주로 뭘 마셔요?
-**Dịch:** Đúng rồi. Nhưng anh lớn cũng cần người giúp. Vì răng phía trong chải khó lắm. Cô cũng thấy khó. Thưa chị, ban ngày cháu chủ yếu uống gì?
+**Dịch:** Đúng rồi. Nhưng anh lớn cũng cần người giúp. Vì răng phía trong chải khó lắm. Chú cũng thấy khó. Thưa chị, ban ngày cháu chủ yếu uống gì?
 - **도우미**: người giúp
 
 #### Nên nhớ
@@ -6328,7 +6328,7 @@
 - **간식** (間食, gián thực): đồ ăn vặt · **표현** (表現, biểu hiện) · **다툼**: cãi vã
 
 ### 바오야, 어느 이가 심술을 부리는지 보여 줄래?
-**Dịch:** Bảo à, chỉ cô xem răng nào đang giở chứng nào?
+**Dịch:** Bảo à, chỉ chú xem răng nào đang giở chứng nào?
 - **심술을 부리다**: giở chứng, quấy
 
 ### 이거요. 뒤에 있는 거. 젤리 먹으면 '찡' 해요.
@@ -6377,7 +6377,7 @@
 **Dịch:** Thông tin đó rất có ích. Chỉ đau thoáng qua với đồ ngọt, đêm không đau, không sưng. Nhiều khả năng nghĩa là tủy bị kích thích nhưng vẫn khỏe. Giờ tôi kiểm tra kỹ.
 
 ### 바오야, 보기 전에 선생님 도구 보여 줄게. 이건 선생님 거울이야. 봐, 네 코가 보이지? 들어 볼래?
-**Dịch:** Bảo à, trước khi xem cô cho con xem dụng cụ của cô. Đây là gương của cô. Nhìn này, thấy mũi con không? Con cầm thử không?
+**Dịch:** Bảo à, trước khi xem chú cho con xem dụng cụ của chú. Đây là gương của chú. Nhìn này, thấy mũi con không? Con cầm thử không?
 - **도구** (道具, đạo cụ): dụng cụ
 
 #### Nên nhớ
@@ -6387,14 +6387,14 @@
 **Dịch:** (Cầm lấy gương) Con thấy mũi con!
 
 ### 이건 이 세는 막대야. 끝이 좀 뾰족하지만 날카롭진 않아. 먼저 이걸로 네 손가락을 세어 볼게. 하나, 둘, 셋, 넷, 다섯. 아팠어?
-**Dịch:** Đây là que đếm răng. Đầu hơi nhọn nhưng không sắc. Trước tiên cô đếm ngón tay con bằng nó. Một, hai, ba, bốn, năm. Có đau không?
+**Dịch:** Đây là que đếm răng. Đầu hơi nhọn nhưng không sắc. Trước tiên chú đếm ngón tay con bằng nó. Một, hai, ba, bốn, năm. Có đau không?
 - **막대**: que · **날카롭다**: sắc
 
 ### 아니요. 간지러워요.
 **Dịch:** Không ạ. Nhột.
 
 ### 좋아. 이제 똑같이 네 이를 세어 볼게. 티라노사우루스처럼 입을 크게 벌릴 수 있어?
-**Dịch:** Tốt. Giờ cô đếm răng con y như vậy. Con há miệng to như khủng long bạo chúa được không?
+**Dịch:** Tốt. Giờ chú đếm răng con y như vậy. Con há miệng to như khủng long bạo chúa được không?
 
 ### *(크게 벌리며)* 크아앙!
 **Dịch:** (Há to) Gràoo!
@@ -6407,18 +6407,18 @@
 **Dịch:** Đã mọc răng mới rồi à?
 
 ### 네, 유치를 밀어내지 않고 유치 뒤에서 나와요. 많은 부모님들이 모르고 지나가세요. 바오야, 이 바람 간지럼 막대로 이에 바람을 조금 불 거야. 준비됐어?
-**Dịch:** Vâng, nó không đẩy răng sữa ra mà mọc phía sau răng sữa. Nhiều phụ huynh không để ý. Bảo à, cô sẽ dùng que thổi gió nhột này thổi chút gió vào răng. Sẵn sàng chưa?
+**Dịch:** Vâng, nó không đẩy răng sữa ra mà mọc phía sau răng sữa. Nhiều phụ huynh không để ý. Bảo à, chú sẽ dùng que thổi gió nhột này thổi chút gió vào răng. Sẵn sàng chưa?
 - **유치** (乳齒, nhũ xỉ): răng sữa · **불다**: thổi
 
 #### Nên nhớ
 - **많은 부모님들이 모르고 지나가세요.** — răng hàm số 6 mọc sau răng sữa, dễ bị bỏ sót.
 
 ### 이게 심술쟁이 이구나. 구멍이 보여. 주변 잇몸을 살짝 만져 볼게. 아파?
-**Dịch:** Đây là cái răng hay quấy nhỉ. Cô thấy lỗ rồi. Cô chạm nhẹ nướu xung quanh. Có đau không?
+**Dịch:** Đây là cái răng hay quấy nhỉ. Chú thấy lỗ rồi. Chú chạm nhẹ nướu xung quanh. Có đau không?
 - **심술쟁이**: đứa hay quấy (-쟁이: người hay…)
 
 ### 좋아. 이제 선생님 특별 카메라로 네 이 사진을 두 장 찍을 거야. 과자처럼 이걸 물고 있으면 카메라가 '삐' 해. 동상처럼 가만히 있어야 해. 얼음 놀이 할 줄 알아?
-**Dịch:** Tốt. Giờ cô chụp hai tấm ảnh răng con bằng máy ảnh đặc biệt. Con cắn cái này như bánh quy, rồi máy kêu "bíp". Phải đứng yên như tượng. Con biết chơi trò "đóng băng" không?
+**Dịch:** Tốt. Giờ chú chụp hai tấm ảnh răng con bằng máy ảnh đặc biệt. Con cắn cái này như bánh quy, rồi máy kêu "bíp". Phải đứng yên như tượng. Con biết chơi trò "đóng băng" không?
 - **동상** (銅像, đồng tượng): tượng · **얼음 놀이**: trò chơi đóng băng · **-ㄹ 줄 알다**: biết (cách)…
 
 ### 나 얼음 놀이 제일 잘해요.
@@ -6592,7 +6592,7 @@
 **Dịch:** Hôm nay đặt vòng cao su nhỏ vào kẽ răng. Tuần sau chụp mão bạc, không tiêm không khoan. 1–2 tuần cắn sẽ thấy cộm. Hai lỗ nhỏ thì bôi fluor, dùng chỉ nha khoa, rồi kiểm tra sau.
 
 ### 정확해요. 바오야, 너한테도 물어봐도 될까? 다음 주에 심술쟁이 이에 로봇 이를 씌워도 괜찮아?
-**Dịch:** Chính xác. Bảo à, cô hỏi con nữa được không? Tuần sau cô chụp răng rô-bốt lên cái răng hay quấy được không?
+**Dịch:** Chính xác. Bảo à, chú hỏi con nữa được không? Tuần sau chú chụp răng rô-bốt lên cái răng hay quấy được không?
 
 #### Nên nhớ
 - Hỏi cả sự đồng ý của trẻ (assent), không chỉ phụ huynh.
@@ -6601,7 +6601,7 @@
 **Dịch:** Có nhói không ạ?
 
 ### 선생님이 꾹 누를 때 잠깐 꽉 조이는 느낌이 들 수 있어. 그다음엔 찡하지 않을 거야. 멈추고 싶으면 이렇게 손을 들어. 그럼 선생님이 멈출게. 약속?
-**Dịch:** Lúc cô ấn mạnh có thể thấy chặt một lúc. Sau đó sẽ không nhói nữa. Muốn dừng thì giơ tay thế này. Cô sẽ dừng. Hứa nhé?
+**Dịch:** Lúc chú ấn mạnh có thể thấy chặt một lúc. Sau đó sẽ không nhói nữa. Muốn dừng thì giơ tay thế này. Chú sẽ dừng. Hứa nhé?
 - **조이다**: siết chặt
 
 ### 약속.
@@ -6615,25 +6615,25 @@
 - **용감하다** (勇敢)
 
 ### 정말 용감해. 오늘은 로봇 이 날이야. 먼저 작은 고리로 고무링을 뺄게. 준비됐어? 하나… 둘. 끝.
-**Dịch:** Dũng cảm thật. Hôm nay là ngày răng rô-bốt. Đầu tiên cô lấy vòng cao su ra bằng cái móc nhỏ. Sẵn sàng chưa? Một… hai. Xong.
+**Dịch:** Dũng cảm thật. Hôm nay là ngày răng rô-bốt. Đầu tiên chú lấy vòng cao su ra bằng cái móc nhỏ. Sẵn sàng chưa? Một… hai. Xong.
 - **고리**: móc
 
 ### 쉽네요.
 **Dịch:** Dễ ghê.
 
 ### 이제 신발 신어 보듯이 관을 몇 개 끼워 보면서 맞는 걸 찾을 거야. 선생님이 미는 느낌이 들 거야. 그게 다야.
-**Dịch:** Giờ cô thử vài cái mão như thử giày để tìm cái vừa. Con sẽ thấy cô đẩy. Chỉ vậy thôi.
+**Dịch:** Giờ chú thử vài cái mão như thử giày để tìm cái vừa. Con sẽ thấy chú đẩy. Chỉ vậy thôi.
 - **-듯이**: như thể
 
 ### 이건 너무 크고. 이건… 딱 맞네. 신데렐라처럼. 이제 바람 간지럼 막대로 이를 말리고 관에 특별한 풀을 채울게.
-**Dịch:** Cái này to quá. Cái này… vừa khít. Như Lọ Lem. Giờ cô dùng que thổi gió làm khô răng và đổ keo đặc biệt vào mão.
+**Dịch:** Cái này to quá. Cái này… vừa khít. Như Lọ Lem. Giờ chú dùng que thổi gió làm khô răng và đổ keo đặc biệt vào mão.
 - **풀**: keo, hồ dán
 
 ### *(작게)* 정말 주사 안 해요?
 **Dịch:** (Nói nhỏ) Thật là không tiêm ạ?
 
 ### 주사 안 해요. 바오야, 이제 꽉 조이는 부분이야. 관을 씌우면 이 솜을 티라노사우루스가 저녁 먹듯이 세게 꽉 물어. 준비됐어?
-**Dịch:** Không tiêm. Bảo à, giờ đến phần siết chặt. Cô chụp mão xong con cắn thật mạnh miếng bông này như khủng long ăn tối. Sẵn sàng chưa?
+**Dịch:** Không tiêm. Bảo à, giờ đến phần siết chặt. Chú chụp mão xong con cắn thật mạnh miếng bông này như khủng long ăn tối. Sẵn sàng chưa?
 
 ### 준비됐어요.
 **Dịch:** Con sẵn sàng rồi.
@@ -6653,7 +6653,7 @@
 **Dịch:** Chặt ạ. Và cộm.
 
 ### 딱 맞아. 지금은 조금 높게 올라와 있어서 높게 느껴지는 거야. 1–2주 지나면 이가 자리를 잡아서 괜찮아질 거야. 남은 풀을 닦고 주변을 치실로 정리할게. 끝!
-**Dịch:** Đúng vậy. Giờ nó hơi cao nên con thấy cộm. 1–2 tuần nữa răng vào đúng chỗ sẽ ổn. Cô lau keo thừa và dùng chỉ làm sạch xung quanh. Xong!
+**Dịch:** Đúng vậy. Giờ nó hơi cao nên con thấy cộm. 1–2 tuần nữa răng vào đúng chỗ sẽ ổn. Chú lau keo thừa và dùng chỉ làm sạch xung quanh. Xong!
 - **자리를 잡다**: ổn định vị trí
 
 ### 봐도 돼요?
@@ -6667,13 +6667,13 @@
 - **반짝반짝**: lấp lánh
 
 ### 오늘 마지막으로 할 거야. 네 이 전체에 특별한 이 비타민을 바를 거야. 노란색이고 맛이 좀 바나나 같아. 작은 구멍을 튼튼하게 해 줘.
-**Dịch:** Đây là việc cuối hôm nay. Cô bôi vitamin răng đặc biệt lên toàn bộ răng con. Màu vàng và vị hơi giống chuối. Nó làm mấy lỗ nhỏ chắc lại.
+**Dịch:** Đây là việc cuối hôm nay. Chú bôi vitamin răng đặc biệt lên toàn bộ răng con. Màu vàng và vị hơi giống chuối. Nó làm mấy lỗ nhỏ chắc lại.
 
 ### 바나나요?
 **Dịch:** Chuối ạ?
 
 ### 바나나 비슷해. 맞는지 네가 말해 줘.
-**Dịch:** Giống chuối. Con nói cô xem có đúng không nhé.
+**Dịch:** Giống chuối. Con nói chú xem có đúng không nhé.
 
 ### 어머님, 몇 가지 말씀드릴게요. 바오는 30분 뒤부터 먹어도 되지만, 오늘은 캐러멜이나 젤리처럼 아주 끈적한 건 피해 주세요. 그리고 바니시가 잘 작용하도록 오늘 밤엔 양치하지 마세요. 내일부터 평소처럼 하시면 돼요.
 **Dịch:** Thưa chị, tôi dặn vài điều. Bảo ăn được sau 30 phút, nhưng hôm nay tránh đồ rất dính như caramel hay kẹo dẻo. Và để vecni phát huy tác dụng, tối nay đừng đánh răng. Từ mai làm như bình thường.
@@ -6767,12 +6767,12 @@
 **Dịch:** Xin chào. Tôi là Minh Nguyễn, bố của Bảo. Tôi gọi từ Singapore. Tôi không vui. Mẹ vợ tôi gọi điện, rất bực bội. Bà nói nha khoa cho kim loại vào miệng con tôi mà không lấy phần sâu ra trước.
 - **장모님** (丈母-): mẹ vợ · **치우다**: dọn đi
 
-### 전화 주셔서 감사합니다, 응우옌 님. 가족분들이 속상하셨다니 죄송해요. 파텔 선생님과 통화하실 수 있게 해 드릴게요. 지금 시간이 되세요.
-**Dịch:** Cảm ơn anh Nguyễn đã gọi. Rất tiếc gia đình anh đã buồn lòng. Tôi sẽ nối máy để anh nói chuyện với bác sĩ Patel. Bác sĩ đang rảnh.
+### 전화 주셔서 감사합니다, 응우옌 님. 가족분들이 속상하셨다니 죄송해요. 밀러 선생님과 통화하실 수 있게 해 드릴게요. 지금 시간이 되세요.
+**Dịch:** Cảm ơn anh Nguyễn đã gọi. Rất tiếc gia đình anh đã buồn lòng. Tôi sẽ nối máy để anh nói chuyện với bác sĩ Miller. Bác sĩ đang rảnh.
 - **-다니**: nghe nói… (nên)
 
-### 응우옌 님, 안녕하세요. 파텔이에요. 바오 외할머니께서 걱정하시고, 아버님도 걱정되신다는 거 알아요. 저희가 무엇을 했고 왜 그랬는지 설명드려도 될까요?
-**Dịch:** Chào anh Nguyễn. Tôi là Patel. Tôi biết bà ngoại Bảo lo lắng, anh cũng lo. Tôi giải thích chúng tôi đã làm gì và vì sao được không?
+### 응우옌 님, 안녕하세요. 밀러예요. 바오 외할머니께서 걱정하시고, 아버님도 걱정되신다는 거 알아요. 저희가 무엇을 했고 왜 그랬는지 설명드려도 될까요?
+**Dịch:** Chào anh Nguyễn. Tôi là Miller. Tôi biết bà ngoại Bảo lo lắng, anh cũng lo. Tôi giải thích chúng tôi đã làm gì và vì sao được không?
 - **외할머니** (外-): bà ngoại · **아버님**: bố (của bệnh nhi, kính ngữ)
 
 ### 네. 근데 왜 썩은 걸 안에 남겨 두는지 이해하고 싶어요. 베트남에서는 치과에서 항상 그걸 빼거든요.
@@ -6816,8 +6816,8 @@
 **Dịch:** Có nghiêm trọng không? Tôi đọc trên mạng là nhiễm trùng răng trẻ có thể lan vào máu.
 - **퍼지다**: lan
 
-### 그런 경우는 아주 드물고, 보통 먼저 붓거나 열이 나요. 말씀하신 걸 들어 보면 그런 상황은 아닌 것 같아요. 수요일에 파텔 선생님이 잘 봐 주실 거예요. 그 전에 얼굴이 붓거나 열이 나면 바로 전화 주세요.
-**Dịch:** Trường hợp đó rất hiếm, và thường sẽ sưng hoặc sốt trước. Nghe chị kể thì có vẻ không phải tình huống đó. Thứ Tư bác sĩ Patel sẽ khám kỹ. Trước đó nếu mặt sưng hoặc sốt thì gọi ngay.
+### 그런 경우는 아주 드물고, 보통 먼저 붓거나 열이 나요. 말씀하신 걸 들어 보면 그런 상황은 아닌 것 같아요. 수요일에 밀러 선생님이 잘 봐 주실 거예요. 그 전에 얼굴이 붓거나 열이 나면 바로 전화 주세요.
+**Dịch:** Trường hợp đó rất hiếm, và thường sẽ sưng hoặc sốt trước. Nghe chị kể thì có vẻ không phải tình huống đó. Thứ Tư bác sĩ Miller sẽ khám kỹ. Trước đó nếu mặt sưng hoặc sốt thì gọi ngay.
 
 ### 아이 치과 진료는 얼마예요?
 **Dịch:** Khám răng cho trẻ bao nhiêu tiền?
@@ -6834,7 +6834,7 @@
 - **참고** (參考, tham khảo)
 
 ### 괜찮아, 바오야. 말 안 해도 돼. 제일 좋아하는 장난감이 있으면 엄지 척 해 줄래? …엄지 척! 뭐야? 엄마한테 귓속말로 알려 줘.
-**Dịch:** Không sao, Bảo à. Con không cần nói. Nếu có đồ chơi thích nhất thì giơ ngón cái cho cô nhé? …Giơ ngón cái rồi! Là gì vậy? Con thì thầm với mẹ nhé.
+**Dịch:** Không sao, Bảo à. Con không cần nói. Nếu có đồ chơi thích nhất thì giơ ngón cái cho chú nhé? …Giơ ngón cái rồi! Là gì vậy? Con thì thầm với mẹ nhé.
 - **엄지 척**: giơ ngón cái · **귓속말**: thì thầm
 
 #### Nên nhớ
@@ -6903,7 +6903,7 @@
 **Dịch:** (Bắt đầu khóc) Không chịu! Con muốn về nhà!
 
 ### 알았어, 바오야. 멈출게. 넌 안전하고, 지금 아무것도 안 해. 엄마랑 잠깐 앉아 있을래? 거울을 들고 선생님이 하는 걸 다 봐도 돼. 네가 준비됐다고 할 때만 다음 걸 할게.
-**Dịch:** Được rồi Bảo à. Cô dừng. Con an toàn, giờ cô không làm gì cả. Con ngồi với mẹ một lát nhé? Con có thể cầm gương xem hết cô làm gì. Chỉ khi con nói sẵn sàng cô mới làm bước tiếp.
+**Dịch:** Được rồi Bảo à. Chú dừng. Con an toàn, giờ chú không làm gì cả. Con ngồi với mẹ một lát nhé? Con có thể cầm gương xem hết chú làm gì. Chỉ khi con nói sẵn sàng chú mới làm bước tiếp.
 
 #### Nên nhớ
 - **네가 준비됐다고 할 때만 다음 걸 할게.**
@@ -6913,7 +6913,7 @@
 - **강아지**: chó con · **상어**: cá mập
 
 ### 상어는 새 이가 나! 수천 개나. 티라노 꽉 물기 끝나면 상어 얘기 더 해 줄게. 약속?
-**Dịch:** Cá mập mọc răng mới! Hàng nghìn cái luôn. Cắn chặt kiểu khủng long xong cô kể thêm về cá mập. Hứa nhé?
+**Dịch:** Cá mập mọc răng mới! Hàng nghìn cái luôn. Cắn chặt kiểu khủng long xong chú kể thêm về cá mập. Hứa nhé?
 
 #### Nên nhớ
 - Dùng câu hỏi lan man của trẻ làm phần thưởng sau bước khó.
@@ -6948,7 +6948,7 @@
 - **조부모** (祖父母, tổ phụ mẫu): ông bà · **습관** (習慣, tập quán): thói quen
 
 ### 괜찮아, 바오야. 네 입은 네가 대장이야. 대신 멋진 거 보여 줄까? *(거울을 들어 보이며)* 이 거울로 천장 보이게 할 수 있어?
-**Dịch:** Không sao Bảo à. Miệng con thì con làm chủ. Thay vào đó cô cho xem cái hay nhé? (Giơ gương lên) Con dùng gương này soi lên trần nhà được không?
+**Dịch:** Không sao Bảo à. Miệng con thì con làm chủ. Thay vào đó chú cho xem cái hay nhé? (Giơ gương lên) Con dùng gương này soi lên trần nhà được không?
 - **대장** (大將, đại tướng): người chỉ huy · **천장** (天障): trần nhà
 
 #### Nên nhớ
@@ -6964,11 +6964,11 @@
 **Dịch:** Ít hơn ạ.
 
 ### 확인해 보자. 네가 입을 벌리면 선생님이 셀게. 그만하라고 하면 멈출게. 손 들면 바로 멈추고.
-**Dịch:** Mình kiểm tra nhé. Con há miệng thì cô đếm. Con bảo thôi là cô dừng. Giơ tay là dừng ngay.
+**Dịch:** Mình kiểm tra nhé. Con há miệng thì chú đếm. Con bảo thôi là chú dừng. Giơ tay là dừng ngay.
 - **-자**: mình hãy… (rủ rê)
 
 ### 하나, 둘, 셋… 조금만 더, 티라노처럼… 열, 열하나… 그만? 응, 멈췄어. 대장 노릇 정말 잘한다.
-**Dịch:** Một, hai, ba… thêm chút nữa, như khủng long… mười, mười một… thôi à? Ừ, cô dừng rồi. Con làm chỉ huy giỏi thật.
+**Dịch:** Một, hai, ba… thêm chút nữa, như khủng long… mười, mười một… thôi à? Ừ, chú dừng rồi. Con làm chỉ huy giỏi thật.
 - **노릇**: vai trò
 
 ### 란 님, 오늘 관을 씌우기 전에요, 바오가 이번 주에 이 때문에 밤에 두 번 깼다고 하고, 옆 잇몸도 조금 부어 보여요. 새로 생긴 증상이에요.
@@ -7030,7 +7030,7 @@
 **Dịch:** (Vừa khóc) Chặt quá!
 
 ### 알아, 꽉 조이지. 관이 들어가는 중이야. 거의 다 됐어. 도와줄래? 엄마가 다섯 셀 때까지 티라노처럼 꽉 물어.
-**Dịch:** Cô biết, chặt nhỉ. Mão đang vào. Gần xong rồi. Con giúp cô nhé? Cắn chặt như khủng long cho đến khi mẹ đếm đến năm.
+**Dịch:** Chú biết, chặt nhỉ. Mão đang vào. Gần xong rồi. Con giúp chú nhé? Cắn chặt như khủng long cho đến khi mẹ đếm đến năm.
 
 ### 끝! 관이 씌워졌어. 이제 안 물어도 돼. 바오야, 울면서도 용감했어. 그 두 개는 같이 할 수 있는 거야.
 **Dịch:** Xong! Mão vào rồi. Giờ không cần cắn nữa. Bảo à, con vừa khóc vừa dũng cảm. Hai điều đó có thể đi cùng nhau.
@@ -7080,7 +7080,7 @@
 **Dịch:** Có đau không ạ?
 
 ### 좋은 질문이야. 아프진 않을 텐데, 꽉 조이는 느낌은 들 수 있어. 새로운 걸 할 때마다 먼저 말해 줄게. 너무 힘들면 손을 들어. 그럼 멈출게. 그건 선생님이 지킬 수 있는 약속이야.
-**Dịch:** Câu hỏi hay. Chắc không đau đâu, nhưng có thể thấy chặt. Mỗi khi làm gì mới cô sẽ nói trước. Khó quá thì giơ tay. Cô sẽ dừng. Đó là lời hứa cô giữ được.
+**Dịch:** Câu hỏi hay. Chắc không đau đâu, nhưng có thể thấy chặt. Mỗi khi làm gì mới chú sẽ nói trước. Khó quá thì giơ tay. Chú sẽ dừng. Đó là lời hứa chú giữ được.
 
 #### Nên nhớ
 - **그건 선생님이 지킬 수 있는 약속이야.** — chỉ hứa điều giữ được.
@@ -7089,7 +7089,7 @@
 **Dịch:** (Nói với Bảo) Đừng lo, cô sẽ không dùng kim tiêm với máy khoan đâu.
 
 ### *(부드럽게)* 바오야, 오늘은 이를 세고 사진만 찍을 거야. *(란에게 조용히)* 좋은 마음으로 하신 말씀인데, 아이들은 '주사'랑 '드릴'만 듣는 경우가 많아요. '이 세기', '이 사진' 같은 말을 써 봐요.
-**Dịch:** (Nhẹ nhàng) Bảo à, hôm nay cô chỉ đếm răng và chụp ảnh thôi. (Nói nhỏ với Lan) Chị nói với ý tốt, nhưng trẻ con thường chỉ nghe thấy "tiêm" và "khoan". Mình thử dùng những từ như "đếm răng", "chụp ảnh răng".
+**Dịch:** (Nhẹ nhàng) Bảo à, hôm nay chú chỉ đếm răng và chụp ảnh thôi. (Nói nhỏ với Lan) Chị nói với ý tốt, nhưng trẻ con thường chỉ nghe thấy "tiêm" và "khoan". Mình thử dùng những từ như "đếm răng", "chụp ảnh răng".
 
 ### 아, 알겠어요. 죄송해요.
 **Dịch:** À, tôi hiểu rồi. Xin lỗi.
@@ -7119,7 +7119,7 @@
 **Dịch:** Cô xấu! Con ghét cô!
 
 ### 괜찮아. 선생님을 좋아하지 않아도 돼. 치과에서 화나는 아이들 많아. 그래도 선생님은 바오가 좋고, 계속 네 이를 잘 돌봐 줄 거야. 잠깐 쉬었다가 조금 있다 다시 해 볼까?
-**Dịch:** Không sao. Con không cần thích cô. Nhiều bạn nổi giận ở nha sĩ lắm. Nhưng cô vẫn quý Bảo, và sẽ tiếp tục chăm sóc răng con. Mình nghỉ chút rồi lát nữa thử lại nhé?
+**Dịch:** Không sao. Con không cần thích chú. Nhiều bạn nổi giận ở nha sĩ lắm. Nhưng chú vẫn quý Bảo, và sẽ tiếp tục chăm sóc răng con. Mình nghỉ chút rồi lát nữa thử lại nhé?
 
 #### Nên nhớ
 - **선생님을 좋아하지 않아도 돼.** — không phản ứng với lời gay gắt của trẻ.

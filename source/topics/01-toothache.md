@@ -88,7 +88,7 @@
 
 **Patient:** No, no swelling. Just the pain. It comes and goes, but last night it basically didn't stop.
 
-**Receptionist:** Okay, that helps. We keep a few emergency slots every day. I can offer you 11:40 this morning with Dr. Patel, or 4:15 this afternoon.
+**Receptionist:** Okay, that helps. We keep a few emergency slots every day. I can offer you 11:40 this morning with Dr. Miller, or 4:15 this afternoon.
 
 **Patient:** 11:40. Please. I can't work like this.
 
@@ -124,11 +124,11 @@
 
 **Patient:** Done.
 
-**Receptionist:** Perfect. Have a seat, and Dr. Patel will come and get you shortly.
+**Receptionist:** Perfect. Have a seat, and Dr. Miller will come and get you shortly.
 
 ### Stage 3: Medical and Dental History
 
-**Dentist:** Lucas? Hi, I'm Dr. Priya Patel. Come on through. Have a seat. We'll keep the chair upright for now while we talk.
+**Dentist:** Lucas? Hi, I'm Dr. Brian Miller. Come on through. Have a seat. We'll keep the chair upright for now while we talk.
 
 **Patient:** Okay. Sorry, I'm a bit nervous. Dentists and me… we're not best friends.
 
@@ -482,7 +482,7 @@
 
 **Patient:** Here. They paid 50% for the root canal, not 70%. Nobody told me that.
 
-**Receptionist:** I see it. Your insurer has classed the root canal as "major" treatment, not "basic." Our estimate showed both figures with a note, but I can see how that wasn't clear enough. Would you like me to ask Dr. Patel to come out?
+**Receptionist:** I see it. Your insurer has classed the root canal as "major" treatment, not "basic." Our estimate showed both figures with a note, but I can see how that wasn't clear enough. Would you like me to ask Dr. Miller to come out?
 
 **Patient:** Yes, please.
 

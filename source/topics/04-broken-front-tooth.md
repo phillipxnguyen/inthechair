@@ -101,7 +101,7 @@
 
 **Patient:** Yes, please. Sorry, I'm a mess. I'm getting married in ten days.
 
-**Receptionist:** Oh, Emily. Congratulations, and I'm so sorry this happened now. Dr. Patel sees a lot of front teeth. You're in good hands.
+**Receptionist:** Oh, Emily. Congratulations, and I'm so sorry this happened now. Dr. Miller sees a lot of front teeth. You're in good hands.
 
 **Patient:** Here's the tooth bit. Ben put it in milk in the taxi.
 
@@ -115,7 +115,7 @@
 
 ### Stage 3: Medical and Dental History
 
-**Dentist:** Emily, hi, I'm Dr. Priya Patel. Aisha told me about the wedding. Let's take care of you. First, how are you feeling right now, apart from the tooth?
+**Dentist:** Emily, hi, I'm Dr. Brian Miller. Aisha told me about the wedding. Let's take care of you. First, how are you feeling right now, apart from the tooth?
 
 **Patient:** Shaky. My lip stings. The tooth hurts when I breathe in.
 
@@ -437,7 +437,7 @@
 
 **Patient:** Yes, I put it in milk like last time.
 
-**Receptionist:** Perfect. Let me get Dr. Patel for the tooth, and then I'll look at the insurance letter with you.
+**Receptionist:** Perfect. Let me get Dr. Miller for the tooth, and then I'll look at the insurance letter with you.
 
 **Dentist:** Emily, hi. I'm sorry this happened. Is there any pain?
 
@@ -573,7 +573,7 @@
 
 **Patient (parent calling):** Okay… I'm trying… It's in! He's biting on a flannel.
 
-**Receptionist:** Brilliant, well done. Come straight here. Dr. Patel will be waiting. Bring him in now, even if he seems fine.
+**Receptionist:** Brilliant, well done. Come straight here. Dr. Miller will be waiting. Bring him in now, even if he seems fine.
 
 ### F2. Branch at Stage 9: The Patient Wants a Veneer Before the Wedding
 
@@ -815,7 +815,7 @@
 
 **Patient:** Amazing. Sorry, I completely forgot.
 
-**Receptionist:** No problem at all. Dr. Patel would still like to see you soon. These checks catch problems before they hurt. Could you come next week?
+**Receptionist:** No problem at all. Dr. Miller would still like to see you soon. These checks catch problems before they hurt. Could you come next week?
 
 **Patient:** Yes. Tuesday after school?
 

@@ -79,7 +79,7 @@
 
 **Patient:** Four years? Possibly a little more. Work has been crazy.
 
-**Receptionist:** That's very common, don't worry. Because it's been a few years and you've mentioned bleeding, I'd suggest a full check-up with Dr. Patel first rather than going straight to a cleaning. She'll look at your gums properly and take X-rays if needed. The cleaning can be on the same day or straight after, depending on what she finds.
+**Receptionist:** That's very common, don't worry. Because it's been a few years and you've mentioned bleeding, I'd suggest a full check-up with Dr. Miller first rather than going straight to a cleaning. He'll look at your gums properly and take X-rays if needed. The cleaning can be on the same day or straight after, depending on what he finds.
 
 **Patient:** Is that a way of making it more expensive?
 
@@ -99,7 +99,7 @@
 
 **Patient:** Why would the dentist care about my diabetes?
 
-**Receptionist:** It affects the gums quite a lot, actually. Dr. Patel can explain it much better than I can.
+**Receptionist:** It affects the gums quite a lot, actually. Dr. Miller can explain it much better than I can.
 
 ### Stage 2: Reception and Patient Registration
 
@@ -115,7 +115,7 @@
 
 **Patient:** Everyone always asks about smoking.
 
-**Receptionist:** We do. It's not a judgment. It changes what the dentist sees and what she recommends.
+**Receptionist:** We do. It's not a judgment. It changes what the dentist sees and what he recommends.
 
 **Patient:** Okay. About ten a day. I'll write it.
 
@@ -127,7 +127,7 @@
 
 ### Stage 3: Medical and Dental History
 
-**Dentist:** Hannah? Good morning, I'm Dr. Priya Patel. Come in. Please have a seat.
+**Dentist:** Hannah? Good morning, I'm Dr. Brian Miller. Come in. Please have a seat.
 
 **Patient:** Good morning. I'm hoping this will be quick. I have a nine-thirty meeting.
 
@@ -475,7 +475,7 @@
 
 **Patient:** Hi, it's Hannah Weber. I'm not happy. My teeth are extremely sensitive since the deep cleaning. I can't drink anything cold. And now I have these black gaps between my front teeth. I look older. Nobody told me it would be this bad.
 
-**Receptionist:** I'm really sorry, Ms. Weber. That sounds miserable. Let me get Dr. Patel. She's between patients.
+**Receptionist:** I'm really sorry, Ms. Weber. That sounds miserable. Let me get Dr. Miller. He's between patients.
 
 **Dentist:** Hannah, hi. Aisha says the sensitivity has been bad, and you're unhappy with how the front teeth look. Can you tell me more?
 
@@ -917,11 +917,11 @@
 
 ### I4. Missed Maintenance Visits
 
-**Receptionist:** Hi, Ms. Weber, it's Aisha from Lingua Dental. You've missed your last two maintenance appointments. Dr. Patel asked me to call and see if everything's okay.
+**Receptionist:** Hi, Ms. Weber, it's Aisha from Lingua Dental. You've missed your last two maintenance appointments. Dr. Miller asked me to call and see if everything's okay.
 
 **Patient:** I know. I've been traveling. And honestly, my gums feel fine now.
 
-**Receptionist:** That's great to hear. Dr. Patel wanted me to mention that gum disease often feels fine while it's coming back. That's why the three-month visits matter. Could we find a time in the next few weeks?
+**Receptionist:** That's great to hear. Dr. Miller wanted me to mention that gum disease often feels fine while it's coming back. That's why the three-month visits matter. Could we find a time in the next few weeks?
 
 **Patient:** Fine. But early morning.
 
@@ -947,12 +947,12 @@
 
 **Receptionist:** I'm sorry about that. Let me check. I see the problem. Your insurer has classified "periodontal maintenance" as gum treatment, at 60%, not as a routine cleaning at 100%.
 
-**Patient:** Dr. Patel said she thought it would be preventive.
+**Patient:** Dr. Miller said he thought it would be preventive.
 
 **Receptionist:** Yes. In your notes she said she believed it would be, and that I'd confirm in writing. I didn't send that confirmation before your visit. That's my mistake, and I'm sorry.
 
 **Patient:** So what happens?
 
-**Receptionist:** I'll ask the practice manager to review today's charge, and I'll send your insurer a request to reconsider, with Dr. Patel's notes. For future visits, I'll send you the exact amount in writing beforehand. You'll hear from me by Friday.
+**Receptionist:** I'll ask the practice manager to review today's charge, and I'll send your insurer a request to reconsider, with Dr. Miller's notes. For future visits, I'll send you the exact amount in writing beforehand. You'll hear from me by Friday.
 
 **Patient:** Okay. Thank you for owning it.

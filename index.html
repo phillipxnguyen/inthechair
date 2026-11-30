@@ -835,7 +835,7 @@ const SAY_ICON = '<svg class="i-say" viewBox="0 0 16 16" aria-hidden="true"><pat
 const STOP_ICON = '<svg class="i-stop" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="4" width="8" height="8" rx="1.5" fill="currentColor"/></svg>';
 
 const AV_LOOK = {
-  dentist: { style: "bun", top: "coat", glasses: true, mask: true },
+  dentist: { style: "short", top: "coat", glasses: true, mask: true, beard: true },
   surgeon: { style: "cap", top: "scrubs", mask: true },
   ortho: { style: "bob", top: "coat", glasses: true },
   manager: { style: "short", top: "collar", glasses: true },
@@ -1363,7 +1363,7 @@ const Book = (() => {
       <p><span class="sc">Study in two languages.</span> Choose an edition below the book${langs ? ` (${esc(langs)})` : ""}. The translation sits under each English line, written as people really speak in the clinic.</p>
       <p><span class="sc">Work the pages.</span> Turn on Workbook and pick your role. Your lines become ruled blanks; say the line aloud, then tap it to check. For timed, line-by-line practice with speech checking, use the Role-play studio.</p>
       <h4>The clinic</h4>
-      <div class="cast">${[["Dentist", "Dr. Priya Patel", "General dentist"], ["Receptionist", "Aisha", "Receptionist"], ["Hygienist", "Tom", "Dental hygienist"], ["Surgeon", "Dr. Chen", "Oral surgeon (referrals)"]].map(([k, n, r]) => `${avatar(castOf(null, k), "hd")}<b>${n}</b><span>${r}</span>`).join("")}</div>
+      <div class="cast">${[["Dentist", "Dr. Brian Miller", "General dentist"], ["Receptionist", "Aisha", "Receptionist"], ["Hygienist", "Tom", "Dental hygienist"], ["Surgeon", "Dr. Chen", "Oral surgeon (referrals)"]].map(([k, n, r]) => `${avatar(castOf(null, k), "hd")}<b>${n}</b><span>${r}</span>`).join("")}</div>
       <h4>This edition</h4>
       <p class="c">${ts.length} chapter${ts.length === 1 ? "" : "s"} · ${turns.toLocaleString()} speaking turns · ${words.toLocaleString()} English words. Printed ${new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.</p>
       <p class="c"><em>Clinical details are for communication training and follow common practice; they are not treatment advice for a particular patient.</em></p></div>`;
