@@ -1076,7 +1076,9 @@ const Book = (() => {
             <div class="msep"></div>
             <button id="bbSound" role="menuitemcheckbox" aria-checked="${!!P.sound}">Page-turn sound</button>
             <button id="bbPdf">Export PDF to print…</button>
-            <button id="bbVoc">Export all vocabulary (for wikiPhidia)</button>
+            <div class="mh">Vocabulary for wikiPhidia</div>
+            <button id="bbVocSec">Export this section</button>
+            <button id="bbVocCh">Export this chapter</button>
             <button id="bbClose">Close the book</button>
           </div></div>
       </div></div>
@@ -1768,23 +1770,52 @@ const Book = (() => {
     }
     return out;
   }
-  let lastVocab = { list: [], lang: "" };
   function vocabText(list, lang){
     const ed = vEdits()[lang] || {}, hid = vHidden(lang);
-    return list.filter(v => !hid.has(v.w)).map(v => { const E = ed[v.w] || {}; const r = String(E.r != null ? E.r : v.r || "").trim(), m = String(E.m != null ? E.m : v.m || "").replace(/\s+/g, " ").trim(); return v.w + "\t" + [r, m].filter(Boolean).join(" – "); }).join("\n");
+    return list.filter(v => v.ex || !hid.has(v.w)).map(v => { const E = ed[v.w] || {}; const r = String(E.r != null ? E.r : v.r || "").trim(), m = String(E.m != null ? E.m : v.m || "").replace(/\s+/g, " ").trim(); return v.w + "\t" + [r, m].filter(Boolean).join(" – "); }).join("\n");
+  }
+  function explainVocab(texts, lang){
+    const out = [], seen = new Set();
+    const add = (w, r, m) => { w = w.replace(/[*_]/g, "").trim(); m = String(m || "").replace(/[*_]/g, "").replace(/\s+/g, " ").trim(); if (!w || !m || seen.has(w)) return; seen.add(w); out.push({ w, r: String(r || "").trim(), m, ex: true }); };
+    for (const t of texts){
+      const ex = explainFor(lang, t); if (!ex) continue;
+      let skip = false;
+      for (const line of ex.split("\n")){
+        const h = line.match(/^####\s+(.*)$/);
+        if (h){ skip = /nên nhớ|collocation/i.test(h[1]); const c = h[1].match(/^\d+\.\s*(.+?)\s+—\s+(.+)$/); if (c && !skip) add(c[1], "", c[2]); continue; }
+        if (skip || !/^\s*-\s/.test(line)) continue;
+        for (const part of line.replace(/^\s*-\s*/, "").split(/\s+·\s+/)){
+          const m = part.match(/^\*\*(.+?)\*\*\s*(?:\(([^)]*)\))?\s*[:：]\s*(.+)$/);
+          if (m) add(m[1], m[2], m[3]);
+        }
+      }
+    }
+    return out;
   }
   function exportVocab(list, lang, what){
-    const txt = vocabText(list, lang); if (!txt){ toast("No words to export."); return; }
+    const txt = vocabText(list, lang); if (!txt){ toast("No explained words here yet."); return; }
     const n = txt.split("\n").length;
     const copied = navigator.clipboard ? navigator.clipboard.writeText(txt).then(() => true, () => false) : Promise.resolve(false);
     const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt + "\n"], { type: "text/plain;charset=utf-8" })); a.download = `in-the-chair-vocabulary-${lang}-${what}.txt`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
-    copied.then(ok => toast(`${n} words ${ok ? "copied and " : ""}saved as a file (word, tab, reading – meaning). Paste or import them into wikiPhidia's Vocabulary.`));
+    copied.then(ok => toast(`${n} words and phrases ${ok ? "copied and " : ""}saved as a file (word, tab, reading – meaning). Paste or import them into wikiPhidia's Vocabulary.`));
   }
-  function exportAllVocab(){
+  function exportHereVocab(scope){
     const ed = edition(); if (ed.lang !== "zh" && ed.lang !== "ko"){ toast("Choose English · 中文 or English · 한국어 (or 中文 / 한국어) below the book first."); return; }
-    const text = sorted().map(t => { const r = trFor(t, ed.lang); return r && !r.stale ? Object.values(r.units).filter(Boolean).join("\n") : ""; }).join("\n");
-    exportVocab(vocabOf(text, ed.lang), ed.lang, "whole-book");
+    if (!opened){ toast("Open the book at the part you are studying first."); return; }
+    const f = single ? [pages[cur]] : [pages[cur], pages[cur + 1]]; const pg = f.find(x => x && x.tid) || f.find(x => x && x.unit);
+    const t = pg && pg.tid ? S.topics.find(x => x.id === pg.tid) : null;
+    if (!t){ toast("Turn to a chapter page first."); return; }
+    const r = trFor(t, ed.lang); if (!r || r.stale){ toast("This chapter has no translation in that language."); return; }
+    const us = []; const B = build(t);
+    const un = pg.unit ? UNITS.find(x => x.id === pg.unit) : null;
+    const secs = un ? B.secs.filter(x => x.key === "D") : scope === "section" && pg.sec ? B.secs.filter(x => x.key === pg.sec) : B.secs;
+    if (!secs.length){ toast("Turn to a chapter page first."); return; }
+    for (const sx of secs){ if (!un) us.push(sx.u); let sn = 0; for (const b of sx.blocks){ if (b.t === "h3" || b.t === "h4"){ const m = b.text.match(/^Stage\s+(\d+)/i); sn = m ? +m[1] : 0; } if (un && !(scope === "chapter" || un.stages.includes(sn))) continue; if (b.t === "dlg"){ us.push(b.u, b.u + 1); } else if (b.t === "ul" || b.t === "ol"){ b.items.forEach((x, i) => us.push(b.u + i)); } else if (b.t === "table"){ b.cells.forEach(row => row.forEach(u => { if (u >= 0) us.push(u); })); } else if (b.u != null) us.push(b.u); } }
+    const texts = us.map(u => r.units[u]).filter(Boolean);
+    const name = (t.kind === "specialty" ? slug(t.title) : "chapter-" + t.number) + (un && scope === "section" ? "-" + un.id : !un && scope === "section" && pg.sec ? "-" + pg.sec : "");
+    exportVocab(explainVocab(texts, ed.lang), ed.lang, name);
   }
+
   function trTextOf(els, ed){
     return els.map(el => { if (ed.mode === "tr") return el.textContent; const box = el.closest(".dlg") || el; return [...box.querySelectorAll(".tr")].map(x => x.textContent).join(" "); }).join("\n");
   }
@@ -1831,7 +1862,7 @@ const Book = (() => {
       if (ex) h += `<h4>Explanation</h4><div class="nexp" lang="${esc(ed.lang)}">${mdHTML(ex)}</div>`; }
     const vl = ed.lang === "zh" || ed.lang === "ko" ? vocabOf(trTextOf(line ? [line] : pageLines(), ed), ed.lang) : [];
     const hid = ed.lang ? vHidden(ed.lang) : new Set();
-    const vl2 = vl; lastVocab = { list: vl, lang: ed.lang };
+    const vl2 = vl;
     const nHid = vl2.filter(v => !v.mine && hid.has(v.w)).length, shown = vl2.filter(v => v.mine || showHidden || !hid.has(v.w));
     if (vl2.length){
       h += `<h4>Vocabulary · ${esc(LANGS[ed.lang].name)} <i>${shown.length - (showHidden ? nHid : 0)}</i>${nHid ? `<button class="nshow" data-vshow>${showHidden ? "Hide known" : `+${nHid} known`}</button>` : ""}<button class="nshow" data-vexp title="Copy and save these words for wikiPhidia">Export</button></h4><div class="nvoc" lang="${esc(ed.lang)}">` + shown.map(v => { notesHits.push(new RegExp(v.form && v.form !== v.w ? v.form : v.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); const E = (vEdits()[ed.lang] || {})[v.w] || {}; const rr = E.r != null ? E.r : String(v.r || "").trim(), mm = E.m != null ? E.m : v.m, nn = E.n || ""; const isOpen = openWord === v.w || nn;
@@ -2104,7 +2135,8 @@ const Book = (() => {
         case "bbNext": next(); break;
         case "bbClose": close(); break;
         case "bbPdf": printBook(); break;
-        case "bbVoc": exportAllVocab(); break;
+        case "bbVocSec": exportHereVocab("section"); break;
+        case "bbVocCh": exportHereVocab("chapter"); break;
         case "bbSound": P.sound = !P.sound; saveP(); updateUI(); if (P.sound) sound(); break;
         case "bbRead": toggleRead(); break;
         case "bbFwd": stepLine(1); break;
@@ -2121,7 +2153,7 @@ const Book = (() => {
     ne0.addEventListener("click", e => { if (e.target.closest("[data-nx]")){ toggleNotes(false); return; }
       const vx = e.target.closest("[data-vx]"); if (vx){ const lang = edition().lang; const w = vx.dataset.vx; const known = vHidden(lang).has(w); setHidden(lang, w, !known); const sc = ne0.scrollTop; renderNotes(); ne0.scrollTop = sc; return; }
       if (e.target.closest("[data-vshow]")){ showHidden = !showHidden; renderNotes(); return; }
-      if (e.target.closest("[data-vexp]")){ exportVocab(lastVocab.list, lastVocab.lang, notesLine ? "line" : "page"); return; }
+      if (e.target.closest("[data-vexp]")){ const ed = edition(); const els = notesLine && notesLine.isConnected ? [notesLine] : pageLines(); exportVocab(explainVocab(els.map(el => trTextOf([el], ed)), ed.lang), ed.lang, notesLine ? "line" : "page"); return; }
       if (e.target.closest("[data-ndock]")){ if (dockSide){ const r0 = ne0.getBoundingClientRect(); P.notesMode = "float"; P.notesPos = Object.assign({}, P.notesPos, P.notesPos && P.notesPos.x != null ? {} : { x: Math.round(r0.left - 24), y: Math.round(r0.top + 12) }); } else P.notesMode = "dock"; saveP(); layout(); if (opened) paintAll(); else renderNotes(); return; }
       const row = e.target.closest(".nv"); if (row && !e.target.closest("[data-vx]")){ openWord = row.dataset.w; ne0.querySelectorAll(".nv.open").forEach(r => { if (r !== row && !r.querySelector(".vn").textContent.trim()) r.classList.remove("open"); }); row.classList.add("open"); if (!e.target.closest("[contenteditable]")){ const vn = row.querySelector(".vn"); vn.focus(); } }
       if (e.target.closest("[data-nback]")){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = null; renderNotes(); return; } const it = e.target.closest("[data-hit]"); if (it){ markIn(notesHits[+it.dataset.hit]); } });
