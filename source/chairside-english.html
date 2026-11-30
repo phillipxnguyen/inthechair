@@ -655,6 +655,20 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .k-front .fp .avt{background:#fff;border-radius:50%;border-bottom:0;padding:.3em;max-width:4.6em}
 .k-front .fp figcaption,.k-front .fp-cap{color:rgba(255,255,255,.82)}
 .bk>h3.sub:first-child{border-top:0;padding-top:0;margin-top:0}
+
+#printBook{display:none}
+@media print{
+  @page{size:7in 10in;margin:0}
+  html,body{background:#fff!important;padding:0!important;margin:0!important}
+  body::before{display:none}
+  body>*:not(#printBook){display:none!important}
+  #printBook{display:block}
+  #printBook .pp{position:relative;width:var(--pw);height:calc(var(--ph) - 2px);zoom:var(--pz);overflow:hidden;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #printBook .pp:last-child{break-after:auto;page-break-after:auto}
+  #printBook .sheet{box-shadow:none!important;border-radius:0!important}
+  #printBook .bk .hint,#printBook .rehearse{display:none!important}
+}
+.bookbar:has(.menu:not([hidden])){z-index:48}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -960,6 +974,7 @@ const Book = (() => {
             ${[["", "Off"], ["dentist", "I'm the dentist"], ["patient", "I'm the patient"], ["staff", "I'm the receptionist"]].map(([v, n]) => `<button data-wb="${v}" role="menuitemradio" aria-checked="${P.wb === v}">${esc(n)}</button>`).join("")}
             <div class="msep"></div>
             <button id="bbSound" role="menuitemcheckbox" aria-checked="${!!P.sound}">Page-turn sound</button>
+            <button id="bbPdf">Export PDF to print…</button>
             <button id="bbClose">Close the book</button>
           </div></div>
       </div></div>
@@ -1319,6 +1334,21 @@ const Book = (() => {
     const head = p.kind === "content" ? `<div class="rh">${esc(i % 2 ? p.rhR : p.rhL)}</div>` : "";
     const fo = p.folio ? `<div class="fo">${esc(p.folio)}</div>` : "";
     return `<div class="sheet ${side} k-${p.kind}">${head}<div class="pin bk">${p.html || ""}</div>${fo}</div>`;
+  }
+  function printBook(){
+    if (!pages.length) return;
+    let box = document.getElementById("printBook"); if (box) box.remove();
+    box = document.createElement("div"); box.id = "printBook";
+    const ed = edition(); box.className = "printbook" + (ed.mode === "bi" ? " ed-bi" : ed.mode === "tr" ? " ed-tr" : "");
+    for (const k of ["--pw","--ph","--fs","--mt","--mb","--mo","--mi","--ms"]) box.style.setProperty(k, desk.style.getPropertyValue(k));
+    box.style.setProperty("--pz", (7 * 96 / L.pw).toFixed(4));
+    let h = "";
+    for (let i = 1; i < pages.length; i++){ if (pages[i].kind === "endpaper") continue; h += `<div class="pp">${sheetHTML(i, i % 2 ? "r" : "l")}</div>`; }
+    box.innerHTML = h; document.body.appendChild(box);
+    const done = () => { box.remove(); window.removeEventListener("afterprint", done); };
+    window.addEventListener("afterprint", done);
+    toast("In the print window choose “Save as PDF”, or your printer. Page size 7 × 10 in; set margins to None.");
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(() => window.print(), 300));
   }
   function paint(el, i, side){
     el.innerHTML = sheetHTML(i, side) + `<div class="fx"></div>`; el.dataset.i = i;
@@ -1887,6 +1917,7 @@ const Book = (() => {
         case "bbPrev": prev(); break;
         case "bbNext": next(); break;
         case "bbClose": close(); break;
+        case "bbPdf": printBook(); break;
         case "bbSound": P.sound = !P.sound; saveP(); updateUI(); if (P.sound) sound(); break;
         case "bbRead": toggleRead(); break;
         case "bbFwd": stepLine(1); break;

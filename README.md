@@ -43,6 +43,7 @@ A reference part, "When the patient says…", is planned next.
 - **Voices:** the same choice as wikiPhidia: novelty voices are skipped, and natural voices come first (in Edge, Microsoft's "Online (Natural)" voices), then Google and Premium voices. A voice that does not start within 3 seconds is replaced by one installed on the computer.
 - **Look words up:** with the mouse you can select text on a page (dragging on text selects it instead of turning the page; turn pages from the margins, the arrows or the keys), so the wikiPhidia browser extension shows a word's meaning and can save it to your Vocabulary.
 - A bookmark ribbon, and the page you were reading is remembered.
+- **Export PDF to print:** ⋯ → Export PDF to print… opens the print window with the whole book exactly as it is laid out, one book page per sheet at 7 × 10 in, in the edition chosen below the book (English, bilingual or translation only), front matter through the last chapter, without the endpapers. Choose “Save as PDF” to keep a file, or a printer; set the margins to None. Odd pages are right-hand pages, so the file prints double-sided as a book.
 
 ## Study tools
 
