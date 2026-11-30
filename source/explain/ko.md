@@ -9448,3 +9448,89 @@
 ### **항생제:** 감염이 퍼지거나 전신 증상이 없는 치수염에는 필요하지 않음.
 **Dịch:** Kháng sinh: không cần cho viêm tủy khi không có nhiễm trùng lan rộng hay triệu chứng toàn thân.
 - **전신** (全身): toàn thân
+
+## Chương 2 · Chảy máu nướu · C. Bối cảnh lâm sàng
+
+### **주 호소:** 몇 달째 양치할 때 잇몸 출혈, 입 냄새, 아래 앞니가 약간 흔들림.
+**Dịch:** Lý do đến khám: mấy tháng nay chảy máu nướu khi đánh răng, hôi miệng, răng cửa dưới hơi lung lay.
+- **주 호소** (主呼訴, chủ hô tố): lý do chính đến khám · **-째**: đã… (kéo dài) · **입 냄새**: hôi miệng
+
+### 잇몸: 대부분의 치아 주변 잇몸이 붉고 부어 있음. 특히 아래 앞니 사이와 뒤쪽 어금니 주변. 탐침 시 출혈은 약 60% 부위.
+**Dịch:** Nướu: nướu quanh phần lớn răng đỏ và sưng. Nhất là giữa các răng cửa dưới và quanh răng hàm sau. Chảy máu khi thăm dò ở khoảng 60% vị trí.
+- **붉다**: đỏ · **탐침** (探針, thám châm): cây thăm dò · **N 시** (時): khi N
+
+### 치태와 치석: 아래 앞니 안쪽에 치석이 많고, 어금니 주변 잇몸 아래에도 치석. 담배 착색.
+**Dịch:** Mảng bám và vôi răng: mặt trong răng cửa dưới nhiều vôi, dưới nướu quanh răng hàm cũng có vôi. Có vết ố thuốc lá.
+- **착색** (着色): nhiễm màu, ố
+
+### 치주낭 깊이: 어금니와 아래 앞니 주변 5–7mm(건강한 상태는 1–3mm). 그 외 일부 4mm.
+**Dịch:** Độ sâu túi nha chu: quanh răng hàm và răng cửa dưới 5–7 mm (khỏe mạnh là 1–3 mm). Ngoài ra một số chỗ 4 mm.
+- **상태** (狀態): trạng thái · **그 외** (-外): ngoài ra
+
+### 잇몸 퇴축: 아래 앞니와 일부 위 작은어금니에서 2–3mm.
+**Dịch:** Tụt nướu: 2–3 mm ở răng cửa dưới và một số răng hàm nhỏ trên.
+- **퇴축** (退縮, thoái súc): tụt · **작은어금니**: răng hàm nhỏ
+
+### 동요도: 아래 중절치 두 개(31, 41)에 경미한(1도) 동요.
+**Dịch:** Độ lung lay: hai răng cửa giữa dưới (31, 41) lung lay nhẹ (độ 1).
+- **중절치** (中切齒): răng cửa giữa · **경미하다** (輕微): nhẹ
+
+### 치근 이개부 병변(어금니 뿌리 사이의 뼈 소실): 36, 46에 초기 침범.
+**Dịch:** Tổn thương chẽ chân răng (mất xương giữa các chân răng hàm): 36, 46 bị ảnh hưởng giai đoạn đầu.
+- **이개부** (離開部, ly khai bộ): vùng chẽ · **병변** (病變): tổn thương · **침범** (侵犯): xâm phạm
+
+### 치아: 활동성 충치는 없음. 위 작은어금니 잇몸 경계 부근에 강한 양치로 인한 경미한 마모.
+**Dịch:** Răng: không có sâu đang hoạt động. Gần viền nướu răng hàm nhỏ trên có mòn nhẹ do chải mạnh.
+- **활동성** (活動性): đang hoạt động · **부근** (附近): gần · **N(으)로 인한**: do N gây ra · **마모** (磨耗): mòn
+
+### 기타: 궤양 없음, 이상 연조직 병변 없음.
+**Dịch:** Khác: không loét, không tổn thương mô mềm bất thường.
+- **기타** (其他): khác · **궤양** (潰瘍): loét · **연조직** (軟組織): mô mềm
+
+### **X선(교익 사진 및 일부 치근단 사진):** 뿌리 길이의 약 30–40%에 이르는 전반적인 수평성 골소실. 왼쪽 아래 첫 번째 어금니(36) 뒤쪽에 더 깊은 수직성 골결손.
+**Dịch:** X-quang (phim cắn cánh và một số phim quanh chóp): tiêu xương ngang toàn bộ đến khoảng 30–40% chiều dài chân răng. Phía sau răng hàm lớn thứ nhất dưới trái (36) có khuyết xương dọc sâu hơn.
+- **교익** (咬翼): cắn cánh · **N에 이르다**: đạt đến N · **전반적** (全般的): toàn bộ · **수평성/수직성** (水平性/垂直性): ngang/dọc
+- **골소실** (骨消失): mất xương · **골결손** (骨缺損): khuyết xương
+
+### **진단:** 전반적 치주염, 3단계(Stage III), C등급(Grade C). 하루 10개비 이상 흡연과 당화혈색소 7% 초과 당뇨가 진행을 빠르게 하므로 둘 다 위험 요인으로 봄.
+**Dịch:** Chẩn đoán: viêm nha chu toàn thể, giai đoạn III, độ C. Hút trên 10 điếu mỗi ngày và tiểu đường có HbA1c trên 7% làm bệnh tiến triển nhanh nên cả hai được xem là yếu tố nguy cơ.
+- **등급** (等級): cấp độ · **개비**: điếu · **당화혈색소** (糖化血色素): HbA1c · **초과** (超過): vượt quá
+
+### 단순 치은염: 골소실과 깊은 치주낭이 있어 배제.
+**Dịch:** Viêm nướu đơn thuần: loại trừ vì đã có mất xương và túi sâu.
+- **단순** (單純): đơn thuần · **치은염** (齒齦炎): viêm nướu
+
+### 혈액·응고 장애로 인한 출혈: 잇몸을 건드릴 때만 피가 나고, 원인 모를 멍이 없으며, 치태와 염증으로 충분히 설명되므로 가능성 낮음. 치료 후에도 출혈이 나아지지 않으면 혈액 검사가 적절함.
+**Dịch:** Chảy máu do rối loạn máu hay đông máu: ít khả năng vì chỉ chảy khi chạm vào nướu, không có vết bầm không rõ nguyên nhân, và mảng bám cùng viêm đủ để giải thích. Nếu sau điều trị vẫn không đỡ thì nên xét nghiệm máu.
+- **응고** (凝固): đông · **장애** (障礙): rối loạn · **원인 모를**: không rõ nguyên nhân · **멍**: vết bầm · **-(으)며**: và · **적절하다** (適切): thích hợp
+
+### 약물로 인한 잇몸 비대: 현재 복용 약으로는 해당 없음.
+**Dịch:** Phì đại nướu do thuốc: thuốc đang dùng không thuộc loại gây ra.
+- **약물** (藥物): thuốc · **해당 없음**: không áp dụng
+
+### 괴사성 잇몸병: 궤양 없음, '움푹 파인' 잇몸 끝 없음, 심한 통증 없음.
+**Dịch:** Bệnh nướu hoại tử: không loét, không có đầu nhú nướu "bị khoét lõm", không đau dữ dội.
+- **괴사성** (壞死性): hoại tử · **움푹 파이다**: lõm sâu
+
+### **1단계:** 설명, 가정 관리 코칭(부드러운 칫솔이나 전동 칫솔, 치간 칫솔로 치아 사이 청소), 잇몸 위 스케일링, 위험 요인 조절: 금연, 주치의와 함께 당 조절 개선.
+**Dịch:** Giai đoạn 1: giải thích, hướng dẫn chăm sóc tại nhà (bàn chải mềm hoặc điện, dùng bàn chải kẽ làm sạch kẽ răng), cạo vôi trên nướu, kiểm soát yếu tố nguy cơ: bỏ thuốc, cùng bác sĩ điều trị cải thiện kiểm soát đường.
+- **가정** (家庭): gia đình · **코칭**: hướng dẫn · **금연** (禁煙): bỏ thuốc · **개선** (改善): cải thiện
+
+### **2단계:** 국소 마취하에 잇몸 아래 깊은 세정(치은연하 기구 조작, 흔히 '치근활택술'이라고도 함)을 두 번에 나누어 시행.
+**Dịch:** Giai đoạn 2: dưới gây tê tại chỗ, làm sạch sâu dưới nướu (thao tác dụng cụ dưới nướu, thường còn gọi là "xử lý mặt gốc răng"), chia làm hai lần.
+- **국소 마취** (局所痲醉): gây tê tại chỗ · **-하에**: dưới (điều kiện) · **치은연하** (齒齦緣下): dưới bờ nướu
+- **기구** (器具): dụng cụ · **조작** (操作): thao tác · **치근활택술** (齒根滑澤術): làm nhẵn chân răng · **시행** (施行): tiến hành
+
+### **재평가:** 8–12주 후 잇몸 검사 기록을 다시 함.
+**Dịch:** Đánh giá lại: sau 8–12 tuần làm lại bảng khám nướu.
+
+### **3단계:** 여전히 깊은(6mm 이상) 치주낭은 치주과 전문의에게 의뢰해 추가 치료나 수술을 고려.
+**Dịch:** Giai đoạn 3: túi vẫn sâu (từ 6 mm trở lên) thì chuyển bác sĩ chuyên khoa nha chu để cân nhắc điều trị thêm hoặc phẫu thuật.
+- **여전히** (如前): vẫn như trước · **이상** (以上): trở lên
+
+### **4단계:** 3개월마다 유지 관리 세정.
+**Dịch:** Giai đoạn 4: làm sạch duy trì mỗi 3 tháng.
+
+### **항생제:** 일반적으로 필요 없음. 진행이 빠른 일부 경우에 보조적으로 고려할 수 있지만 세정을 대신하지는 못함. 가글은 약간 도움이 되지만 치아 사이 청소를 대신하지 못함.
+**Dịch:** Kháng sinh: thường không cần. Ở một số ca tiến triển nhanh có thể cân nhắc dùng hỗ trợ, nhưng không thay được làm sạch. Nước súc miệng giúp chút ít nhưng không thay được làm sạch kẽ răng.
+- **보조적** (補助的): hỗ trợ · **대신하다** (代身): thay thế
