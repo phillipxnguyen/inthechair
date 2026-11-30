@@ -705,6 +705,44 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .md .dlg .who .avt{width:32px;height:32px;margin:0 auto;display:block}
 .md .dlg.fam .body{border-left-color:#6B4FA0}
 @media (max-width:820px){.md .dlg{grid-template-columns:32px minmax(0,1fr) 36px}.md .dlg .who{grid-column:auto;padding-top:4px}.md .dlg .who .avt{width:28px;height:28px;display:block;margin:0}}
+
+.gd{font-size:1em}
+.gd .gk{font:600 .56em/1 var(--read);letter-spacing:.24em;text-transform:uppercase;color:var(--pg-gold);margin-bottom:.5em}
+.gd h2{font:600 1.45em/1.1 var(--book);margin:0 0 .35em;color:var(--pg-ink);padding-bottom:.3em;border-bottom:2px solid var(--pg-dentist)}
+.gd .gi{font-size:.74em;line-height:1.4;color:var(--pg-soft);margin:0 0 .9em}
+.gd .gr{display:grid;grid-template-columns:minmax(0,56%) minmax(0,1fr);gap:0 1.3em;align-items:center;margin:0 0 .85em}
+.gd .spec{font-size:.7em;line-height:1.35;border:1px solid var(--pg-rule);border-radius:.35em;padding:.65em .7em;background:#fff;box-shadow:0 2px 6px -3px rgba(0,0,0,.18);overflow:hidden}
+.gd .spec h2.sec{margin:0;font-size:1.3em}
+.gd .spec .cast-in{margin:0}
+.gd .spec .dlg{display:grid;grid-template-columns:2.05em minmax(0,1fr);gap:.6em;margin:0 0 .45em}
+.gd .spec .dlg:last-child{margin-bottom:0}
+.gd .spec .avt-w .avt{width:2.05em;height:2.05em}
+.gd .spec .dlg.staff .avt{box-shadow:inset 0 0 0 1.5px var(--pg-staff)} .gd .spec .dlg.patient .avt{box-shadow:inset 0 0 0 1.5px var(--pg-patient)}
+.gd .spec .say p{margin:0}
+.gd .spec .ruled{height:1.5em;border-bottom:1px solid var(--pg-rule)}
+.gd .call{position:relative;border:1px solid var(--pg-ink);padding:.45em .6em .5em;font-size:.66em;line-height:1.38}
+.gd .call::before{content:"";position:absolute;right:100%;top:50%;width:1.95em;border-top:1px solid var(--pg-ink)}
+.gd .call::after{content:"";position:absolute;right:calc(100% + 1.75em);top:50%;width:.45em;height:.45em;margin-top:-.22em;border-radius:50%;background:var(--pg-ink)}
+.gd .call h5{font:700 .82em/1.2 var(--read);letter-spacing:.14em;text-transform:uppercase;color:var(--pg-dentist);margin:0 0 .25em}
+.gd .call p{margin:0;text-align:left}
+.gd .mini-op .mc{display:inline-flex;align-items:stretch;margin-bottom:.4em}
+.gd .mini-op .mc .cn{background:var(--pg-dentist);color:#fff;font:600 1.6em/1 var(--book);padding:.1em .25em;font-variant-numeric:lining-nums}
+.gd .mini-op .mc .ck{display:flex;align-items:center;padding:0 .6em;border:1px solid var(--pg-dentist);border-left:0;font:600 .7em var(--read);letter-spacing:.25em;text-transform:uppercase;color:var(--pg-dentist)}
+.gd .mini-op .mt{font:600 1.3em/1.1 var(--book);margin-bottom:.4em}
+.gd .mini-op .mbx{border-top:1px solid var(--pg-rule);padding-top:.35em;color:var(--pg-soft);font-size:.9em}
+.gd .mini-tc span{display:block;font:600 1.3em var(--book)}
+.gd .mini-tc b{display:block;font:600 1em var(--book);margin:.3em 0 .1em}
+.gd .mini-tc i{color:var(--pg-soft)}
+.gd .mini-bar{display:flex;flex-wrap:wrap;gap:.35em}
+.gd .mini-bar span{border:1px solid var(--pg-rule);border-radius:.4em;padding:.25em .55em;font:600 .95em var(--display)}
+.gd .mini-bar span:nth-child(2){background:var(--pg-dentist);color:#fff;border-color:var(--pg-dentist)}
+.gd .mini-ref{font:600 1.3em/1.2 var(--book)}
+.gd .mini-ref i{font:italic .7em var(--read);color:var(--pg-soft)}
+.gd .spec .voc{border-top:0;border-bottom:0;padding:0}
+.gd .spec h3.sub.gcard{margin:0}
+.bk .refi{font-size:.78em;line-height:1.45;color:var(--pg-soft);font-style:italic;margin-bottom:.8em}
+.bk .refh{font:600 .6em/1 var(--read);letter-spacing:.22em;text-transform:uppercase;color:var(--pg-gold);margin:1em 0 .5em;padding-bottom:.35em;border-bottom:1px solid var(--pg-rule)}
+.bk p.ref{font-size:.74em;line-height:1.42;margin:0 0 .5em;padding-left:1.4em;text-indent:-1.4em}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1249,6 +1287,7 @@ const Book = (() => {
   function tocBlocks(metas){
     const bl = [{ html: `<h1 class="toc-h">Contents</h1>`, keep: true }];
     bl.push({ html: `<div class="tcf" data-goto="2"><span>How to use this book</span><span>${pages[2] ? pages[2].folio : "ii"}</span></div>` });
+    const gi = pages.findIndex(p => p.kind === "guide"); if (gi > 0) bl.push({ html: `<div class="tcf" data-goto="${gi}"><span>Guide to this book</span><span>${pages[gi].folio || ""}</span></div>` });
     if (unitsG.length){
       bl.push({ html: `<div class="tpart">Part One · Around the clinic</div>`, keep: true });
       unitsG.forEach(um => bl.push({ html: `<div class="tc tu" data-goto="${um.start}"><span class="n" style="background:${um.u.c}">${pad(um.n)}</span><span class="t">${placeIcon(um.u.id)}${esc(um.u.title)}</span><span class="f">${pages[um.start] ? pages[um.start].folio : "00"}</span></div>` }));
@@ -1261,6 +1300,8 @@ const Book = (() => {
       bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n">${pad(t.number)}</span><span class="t">${avatar(castOf(t, "Patient"), "hd")}${esc(t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true });
       bl.push({ html: `<div class="tcs">${["A","E","F","G","I"].map(sec).filter(Boolean).join(" · ")}</div>` });
     });
+    bl.push({ html: `<div class="tpart">Back matter</div>`, keep: true });
+    bl.push({ html: `<div class="tcf" data-goto="@@A:refs@@"><span>References</span><span>@@P:refs@@</span></div>` });
     return bl;
   }
   const family = k => ({ A: "The case", B: "The case", C: "The case", D: "The conversation", E: "The conversation", F: "The conversation", G: "Communication", H: "Language", I: "After the visit" }[k] || "");
@@ -1293,6 +1334,53 @@ const Book = (() => {
       <button class="rehearse" data-practice="${esc(t.id)}">Rehearse in the Role-play studio →</button></div>`;
   }
 
+
+  function guidePages(){
+    const pt = sorted().find(t => t.kind !== "specialty") || null;
+    const av = k => avatar(castOf(k === "Patient" ? pt : null, k), "hd");
+    const row = (spec, title, text) => `<div class="gr"><div class="spec">${spec}</div><div class="call"><h5>${title}</h5><p>${text}</p></div></div>`;
+    const p1 = `<div class="gd"><div class="gk">Guide to this book · 1</div><h2>The parts of a chapter</h2><p class="gi">Every chapter is built the same way, so you always know where you are. The book has three parts: Part One follows a visit through the clinic, Part Two covers a specialty, and Part Three keeps each case whole.</p>
+      ${row(`<div class="mini-op"><div class="mc"><span class="cn">01</span><span class="ck">Chapter</span></div><div class="mt">Toothache at an International Dental Clinic</div><div class="mbx">In this chapter · A Scenario · B Patient · C Background · E Other responses · F Branches · G Difficult moments · I Follow-up</div></div>`, "Chapter opener", "The first page of each chapter names the <b>case</b>, shows the patient's first words and lists the <b>sections</b> with their page numbers. A coloured page before it shows <b>who you will meet</b>.")}
+      ${row(`<h2 class="sec" style="--sc:${secColor("E")}"><span class="lt">E</span><span><span class="kk">The conversation</span>Alternative Patient Responses</span></h2>`, "Section heading", "Each section starts on a <b>new page</b> under a coloured band with its letter. Teal: the case. Red: the conversation. Orange: difficult moments. Blue: language. Green: after the visit.")}
+      ${row(`<h3 class="sub" style="--sc:${secColor("D")};border:0;padding:0;margin:0"><span class="stg">Stage 7</span>Explaining the Findings</h3>`, "Stage", "A visit is told in <b>fifteen stages</b>, from the first phone call to a complaint. Each stage is set off by a rule and a coloured label.")}
+      </div>`;
+    const p2 = `<div class="gd"><div class="gk">Guide to this book · 2</div><h2>Reading a conversation</h2><p class="gi">The conversations are the heart of the book. They are written as people really speak in a clinic, with the patient's worries, interruptions and questions.</p>
+      ${row(`<div class="cast-in"><span class="cm staff">${av("Receptionist")}<span class="cn">Receptionist</span></span><span class="cm patient">${av("Patient")}<span class="cn">Patient</span></span></div>`, "Who is speaking", "At the start of each scene the <b>speakers are named once</b>, with their faces. After that each line shows only the face.")}
+      ${row(`<div class="dlg staff"><span class="avt-w">${av("Receptionist")}</span><div class="say"><p class="main">Good morning, Harbourview International Dental, Aisha speaking.</p></div></div><div class="dlg patient"><span class="avt-w">${av("Patient")}</span><div class="say"><p class="main">Hi, yes, um… I have a really bad toothache.</p></div></div>`, "Colours", "The ring round each face shows the role: <b style=\"color:var(--pg-dentist)\">teal</b> dentist, <b style=\"color:var(--pg-patient)\">red</b> patient, <b style=\"color:#6B4FA0\">purple</b> family, <b style=\"color:var(--pg-staff)\">gold</b> clinic staff.")}
+      ${row(`<div class="dlg staff"><span class="avt-w">${av("Receptionist")}</span><div class="say"><p class="main">Good morning, Harbourview International Dental, Aisha speaking. How can I help you?</p><span class="tr" lang="ko">안녕하세요, 하버뷰 국제치과 아이샤입니다. 무엇을 도와드릴까요?</span></div></div>`, "Two languages", "Choose an <b>edition</b>: English, English with 中文 or 한국어 under each line, or the translation alone. Translations are written by hand, line by line.")}
+      ${row(`<div class="dlg patient"><span class="avt-w">${av("Patient")}</span><div class="say"><p class="ruled">&nbsp;</p><p class="ruled">&nbsp;</p></div></div>`, "Workbook", "Turn on <b>Workbook</b> and pick your role: your lines become ruled blanks. Say the line aloud, then tap it to check.")}</div>`;
+    const p3 = `<div class="gd"><div class="gk">Guide to this book · 3</div><h2>Language and study tools</h2><p class="gi">Each chapter gathers the language you need and the moments that are hard to get right. In the app, more tools sit around the page.</p>
+      ${row(`<div class="voc first last"><span class="term">feel sick / dizzy</span><span class="ex">"Have you felt sick or dizzy since the fall?"</span></div>`, "Key phrases", "Useful phrases with a real example from the conversations. In Part One they are gathered <b>by place</b> in the clinic.")}
+      ${row(`<h3 class="sub gcard" style="--sc:${secColor("G")};margin:0"><span class="stg">G2</span>The patient who says "yes" to everything</h3>`, "Difficult moments", "Short scenes for the conversations that go wrong: fear, anger, cost, family, consent. Read them as models for what to say.")}
+      ${row(`<div class="mini-bar"><span>☰</span><span>▶ Listen</span><span>English · 中文</span><span>Aa</span><span>⋯</span></div>`, "In the app", "<b>Listen</b> reads the page aloud. <b>Aa</b> opens study notes: words, readings and a full explanation of a line in Vietnamese. <b>⋯</b> holds Workbook and <b>Export PDF to print</b>.")}
+      ${row(`<div class="mini-ref">References<br><i>Clinical guidelines · dictionaries · typefaces</i></div>`, "References", "The clinical guidance the cases follow, and the dictionaries and typefaces used, are listed at the end of the book.")}</div>`;
+    return [p1, p2, p3].map((html, i) => ({ kind: "guide", html, anchors: ["guide" + (i ? ":" + i : "")] }));
+  }
+  function refsBlocks(){
+    const R = (t) => ({ html: `<p class="ref">${t}</p>` });
+    const H = (t) => ({ html: `<h4 class="refh">${t}</h4>`, keep: true });
+    return [
+      { html: `<h1 class="toc-h">References</h1>`, keep: true },
+      { html: `<p class="refi">The conversations, cases and translations in this book are original. The clinical details follow the published guidance below. It is listed so that readers can check the medicine behind the words, and to credit the people whose work the book relies on.</p>` },
+      H("Clinical guidance"),
+      R(`Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. <i>Dental Traumatology</i>. 2020;36(4):314–330.`),
+      R(`Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. <i>Dental Traumatology</i>. 2020;36(4):331–342.`),
+      R(`Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I–III periodontitis: the EFP S3 level clinical practice guideline. <i>Journal of Clinical Periodontology</i>. 2020;47(Suppl 22):4–60.`),
+      R(`National Institute for Clinical Excellence. <i>Guidance on the extraction of wisdom teeth</i>. Technology appraisal guidance TA1. London: NICE; 2000.`),
+      R(`Leung YY, Cheung LK. Safety of coronectomy versus excision of wisdom teeth: a randomized controlled trial. <i>Oral Surgery, Oral Medicine, Oral Pathology, Oral Radiology, and Endodontology</i>. 2009;108(6):821–827.`),
+      R(`Agnihotry A, Thompson W, Fedorowicz Z, van Zuuren EJ, Sprakel J. Antibiotic use for irreversible pulpitis. <i>Cochrane Database of Systematic Reviews</i>. 2019;(5):CD004969.`),
+      R(`Innes NP, Evans DJ, Stirrups DR. The Hall Technique; a randomized controlled clinical trial of a novel method of managing carious primary molars in general dental practice. <i>BMC Oral Health</i>. 2007;7:18.`),
+      R(`Crystal YO, Marghalani AA, Ureles SD, et al. Use of silver diamine fluoride for dental caries management in children and adolescents, including those with special health care needs. <i>Pediatric Dentistry</i>. 2017;39(5):135–145.`),
+      R(`Office for Health Improvement and Disparities. <i>Delivering better oral health: an evidence-based toolkit for prevention</i>. 4th ed. London: OHID; 2021.`),
+      H("Dictionaries"),
+      R(`<b>CC-CEDICT</b> Chinese–English dictionary. MDBG and contributors. Licensed under Creative Commons Attribution-ShareAlike 4.0. Used for the Chinese word list in the study notes.`),
+      R(`<b>Kengdic</b> Korean–English dictionary. Compiled by Joe Speigle and contributors; maintained at github.com/garfieldnate/kengdic. Mozilla Public License 2.0. Used for the Korean word list in the study notes.`),
+      H("Typefaces"),
+      R(`Cormorant Garamond (Christian Thalmann), Source Serif 4 (Frank Grießhammer for Adobe), Noto Serif SC and Noto Serif KR (Google and Adobe), Bricolage Grotesque (Mathieu Triay) and IBM Plex Mono (Mike Abbink and Bold Monday for IBM). All under the SIL Open Font License 1.1, served by Google Fonts.`),
+      H("This book"),
+      R(`Conversations, cases, Chinese and Korean translations, Vietnamese sentence explanations and line illustrations were written and drawn for this book. Clinical details are for communication training and follow common practice; they are not treatment advice for a particular patient.`)
+    ];
+  }
   /* ---- assemble the whole book ---- */
   function caseBlocks(t, cb){
     const out = [];
@@ -1324,9 +1412,9 @@ const Book = (() => {
       arr.forEach(b => { if (b.head) st = ""; if (b.stage){ st = b.stage; stages.push({ sec: b.sec, label: b.stage, pi }); } });
       return { html: arr.map(b => b.html).join(""), anchors: arr.map(b => b.anchor).filter(Boolean), secStarts: secs, rhR: first && first.sec ? `${first.sec} · ${first.secTitle}` : "", sec: first ? first.sec : "", stage: top };
     }); return { t, pages: pg, stages, translated: cb.translated, wanted: cb.wanted }; });
-    let tocCount = 1, metas = [];
+    let tocCount = 1, metas = []; const refPages = flow(refsBlocks());
     for (let pass = 0; pass < 4; pass++){
-      pages = [{ kind: "endpaper", anchors: ["front"] }, { kind: "title", html: titleHTML(), anchors: ["title"] }, { kind: "about", html: aboutHTML(), anchors: ["about"] }];
+      pages = [{ kind: "endpaper", anchors: ["front"] }, { kind: "title", html: titleHTML(), anchors: ["title"] }, { kind: "about", html: aboutHTML(), anchors: ["about"] }, ...guidePages()];
       const tocStart = pages.length; for (let k = 0; k < tocCount; k++) pages.push({ kind: "toc", html: "", anchors: ["toc"] });
       metas = []; const umetas = [];
       if (units.length){
@@ -1352,6 +1440,8 @@ const Book = (() => {
         metas.push({ spec: c.t.kind === "specialty", t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: start + 1 + x.pi }, x)), translated: c.translated, wanted: c.wanted });
       }
       if (!chapters.length) pages.push({ kind: "note", html: `<p class="c"><em>The first chapter will appear here as soon as it is written. Ask Claude for a topic, or bring one in from another AI on the Import page.</em></p>`, anchors: ["empty"] });
+      if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] });
+      refPages.forEach((arr, k) => pages.push({ kind: "content", html: arr.map(b => b.html).join(""), anchors: k ? [] : ["refs"], rhL: "References", rhR: "References" }));
       if (pages.length % 2 === 0) pages.push({ kind: "blank", html: "", anchors: [] });
       pages.push({ kind: "endpaper", anchors: ["back"] });
       const firstBody = pages.findIndex(p => p.kind === "part" || p.kind === "opener" || p.kind === "front");
