@@ -2565,7 +2565,7 @@ function rpPaint(){
     const L = all.find(x => rpSide(x) === "l"), R = all.find(x => rpSide(x) === "r");
     const lg = RPL[P.lang && app.querySelector(".md .dlg .body .tr") ? P.lang : "en"];
     const side = P.rpRole === "patient" ? "patient" : P.rpRole === "clinic" ? "clinic" : "";
-    h += `<p class="rp-scene">${rpG.length} exchanges</p><div class="rp-row">${rpWho(L, "l", true)}<div class="rp-start"><button class="rp-go" data-rp="start" aria-label="Start">${PLAY_BIG}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how">${side ? `Listen to the other side, then say the ${side} lines yourself.` : "Listen to each exchange, then read it."}</p></div>${rpWho(R, "r", true)}</div></div>`;
+    h += `<p class="rp-scene">${rpG.length} exchanges</p><div class="rp-row">${rpWho(L, "l", true)}<div class="rp-start"><button class="rp-go" data-rp="start" aria-label="Start">${PLAY_BIG}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how">${side ? `Listen to the other side, then say the ${side} lines from memory.` : "Listen and read along, one exchange at a time."}</p></div>${rpWho(R, "r", true)}</div></div>`;
     st.innerHTML = h; st.classList.remove("speaking"); return;
   }
   const shown = g.lines.slice(0, Math.max(0, rp.done ? g.lines.length : rp.pos + 1));
@@ -2575,8 +2575,8 @@ function rpPaint(){
   let scene = ""; app.querySelectorAll(".md h3, .md h4").forEach(hh => { if (hh.compareDocumentPosition(g.lines[0]) & Node.DOCUMENT_POSITION_FOLLOWING) scene = [...hh.childNodes].map(n => n.textContent.trim()).filter(Boolean).join(" · "); });
   const bubs = shown.map((el, i) => {
     const T = rpText(el), sd = rpSide(el), tone = rpTone(el);
-    if (rp.done) return `<button class="rp-bub ${sd} ${tone}" data-rp="line" data-i="${i}" title="Hear this line"><span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}</button>`;
-    if (rpMine(el)) return `<div class="rp-bub ${sd} ${tone} mine${el === cur ? " now" : ""}" data-i="${i}"><span class="yt">${MIC_ICON}Your turn</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}</div>`;
+    if (rp.done || !P.rpRole) return `<button class="rp-bub ${sd} ${tone}" data-rp="line" data-i="${i}" title="Hear this line"><span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}</button>`;
+    if (rpMine(el)) return `<div class="rp-bub ${sd} ${tone} mine${el === cur ? " now" : ""}" data-i="${i}"><span class="yt">${MIC_ICON}Your turn</span></div>`;
     return `<div class="rp-bub ${sd} ${tone} wave" data-i="${i}"><span class="rp-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>`;
   }).join("");
   const onSide = cur ? rpSide(cur) : "";
