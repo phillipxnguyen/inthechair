@@ -10594,3 +10594,147 @@
 
 #### Nên nhớ
 - **这正是您该做的。……但今天您做得很好。** — dạy cho lần sau mà không làm cha mẹ thấy có lỗi.
+
+## Chương 5 · Trẻ em điều trị lần đầu · I. Tái khám và biến chứng
+
+### 你好，阿宝吃太妃糖的时候，银色的牙冠掉了。我放在一个袋子里了。
+**Pinyin:** Nǐ hǎo, Ābǎo chī tàifēitáng de shíhou, yínsè de yáguān diào le. Wǒ fàng zài yí ge dàizi lǐ le.
+**Dịch:** Chào bác sĩ, lúc Bảo ăn kẹo toffee, cái mão bạc bị rơi. Tôi đã cho vào một cái túi rồi.
+- **太妃糖** (tàifēitáng): kẹo toffee · **银色的牙冠** (yínsè de yáguān): mão bạc (mão thép) · **袋子** (dàizi): túi
+
+### 谢谢您把它收好了。阿宝疼吗？
+**Pinyin:** Xièxie nín bǎ tā shōu hǎo le. Ābǎo téng ma?
+**Dịch:** Cảm ơn chị đã cất giữ nó. Bảo có đau không?
+- **收好** (shōu hǎo): cất cẩn thận
+
+### 不疼。他只是很伤心。
+**Pinyin:** Bù téng. Tā zhǐshì hěn shāngxīn.
+**Dịch:** Không đau. Cháu chỉ buồn lắm thôi.
+- **伤心** (shāngxīn): buồn
+
+### 那就不算急诊，不过这一两天带他来看看。通常我们把牙冠和牙齿清洁一下，再粘回去就好。还有，机器人牙齿以后可能就别吃太妃糖了。
+**Pinyin:** Nà jiù bú suàn jízhěn, búguò zhè yì liǎng tiān dài tā lái kànkan. Tōngcháng wǒmen bǎ yáguān hé yáchǐ qīngjié yíxià, zài zhān huiqu jiù hǎo. Hái yǒu, jīqìrén yáchǐ yǐhòu kěnéng jiù bié chī tàifēitáng le.
+**Dịch:** Vậy không tính là cấp cứu, nhưng trong một hai ngày này đưa cháu đến xem. Thường chúng tôi làm sạch mão và răng rồi gắn lại là xong. Còn nữa, răng rô-bốt sau này có lẽ đừng ăn kẹo toffee nữa.
+- **带他来** (dài tā lái): đưa cháu đến · **粘回去** (zhān huiqu): gắn lại · **……就好**: là được
+- **机器人牙齿** (jīqìrén yáchǐ): "răng rô-bốt" — cách gọi mão thép cho trẻ
+
+#### Nên nhớ
+- **那就不算急诊，不过这一两天带他来看看。** — phân loại mức gấp qua điện thoại.
+
+### 阿宝银色牙冠旁边的牙龈上有个小包。不怎么疼。
+**Pinyin:** Ābǎo yínsè yáguān pángbiān de yáyín shang yǒu ge xiǎo bāo. Bù zěnme téng.
+**Dịch:** Trên nướu cạnh mão bạc của Bảo có một cục nhỏ. Không đau lắm.
+- **小包** (xiǎo bāo): cục nhỏ · **不怎么 + adj**: không… lắm
+
+### 谢谢您打电话来。牙龈上的小包可能是牙根感染的信号，就算不疼也一样。他脸肿吗？发烧吗？
+**Pinyin:** Xièxie nín dǎ diànhuà lái. Yáyín shang de xiǎo bāo kěnéng shì yágēn gǎnrǎn de xìnhào, jiùsuàn bù téng yě yíyàng. Tā liǎn zhǒng ma? Fāshāo ma?
+**Dịch:** Cảm ơn chị đã gọi. Cục nhỏ trên nướu có thể là dấu hiệu nhiễm trùng chân răng, dù không đau cũng vậy. Cháu có sưng mặt không? Có sốt không?
+- **牙根感染** (yágēn gǎnrǎn): nhiễm trùng chân răng · **就算……也** (jiùsuàn … yě): dù… cũng
+
+#### Nên nhớ
+- **就算不疼也一样。** — không đau không có nghĩa là không có vấn đề.
+
+### 好。请这周带他过来，我拍个X光。如果神经已经感染了，这颗牙可能需要拔掉，我们再讨论间隙保持器。如果他脸开始肿或者发烧，请马上给我们打电话。
+**Pinyin:** Hǎo. Qǐng zhè zhōu dài tā guòlai, wǒ pāi ge X guāng. Rúguǒ shénjīng yǐjīng gǎnrǎn le, zhè kē yá kěnéng xūyào bá diào, wǒmen zài tǎolùn jiànxì bǎochíqì. Rúguǒ tā liǎn kāishǐ zhǒng huòzhě fāshāo, qǐng mǎshàng gěi wǒmen dǎ diànhuà.
+**Dịch:** Được. Tuần này chị đưa cháu đến, tôi chụp X-quang. Nếu tủy đã nhiễm trùng, răng này có thể phải nhổ, rồi mình bàn về khí cụ giữ khoảng. Nếu cháu bắt đầu sưng mặt hoặc sốt, hãy gọi cho chúng tôi ngay.
+- **拔掉** (bá diào): nhổ bỏ · **间隙保持器** (jiànxì bǎochíqì): khí cụ giữ khoảng (space maintainer)
+
+### 阿兰，今天的X光上，有一个小洞比六个月前大了一点。另一个没变。
+**Pinyin:** Ā Lán, jīntiān de X guāng shang, yǒu yí ge xiǎo dòng bǐ liù ge yuè qián dà le yìdiǎn. Lìng yí ge méi biàn.
+**Dịch:** Chị Lan, trên phim X-quang hôm nay, một lỗ sâu nhỏ to hơn sáu tháng trước một chút. Lỗ kia không thay đổi.
+- **小洞** (xiǎo dòng): lỗ sâu nhỏ · **比……大了一点**: to hơn… một chút · **没变**: không đổi
+
+### 可我们每天晚上都用牙线！
+**Pinyin:** Kě wǒmen měitiān wǎnshang dōu yòng yáxiàn!
+**Dịch:** Nhưng tối nào chúng tôi cũng dùng chỉ nha khoa mà!
+- **牙线** (yáxiàn): chỉ nha khoa
+
+### 效果也看得出来。另一个已经完全停了，他的牙龈也健康多了。牙缝里的龋坏很难完全阻止。变大的那个，我建议补一个小小的牙，或者用氟化氨银。我们来看看这两种选择。
+**Pinyin:** Xiàoguǒ yě kàn de chūlai. Lìng yí ge yǐjīng wánquán tíng le, tā de yáyín yě jiànkāng duō le. Yáfèng lǐ de qǔhuài hěn nán wánquán zǔzhǐ. Biàn dà de nàge, wǒ jiànyì bǔ yí ge xiǎoxiǎo de yá, huòzhě yòng fúhuà ān yín. Wǒmen lái kànkan zhè liǎng zhǒng xuǎnzé.
+**Dịch:** Hiệu quả cũng thấy rõ. Lỗ kia đã ngừng hẳn, nướu cháu cũng khỏe hơn nhiều. Sâu ở kẽ răng rất khó chặn hoàn toàn. Lỗ bị to ra, tôi khuyên trám một miếng nhỏ, hoặc dùng bạc diamine fluoride. Mình cùng xem hai lựa chọn này.
+- **看得出来** (kàn de chūlai): nhìn ra được · **停了**: ngừng tiến triển · **牙缝** (yáfèng): kẽ răng · **龋坏** (qǔhuài): sâu răng
+- **阻止** (zǔzhǐ): ngăn chặn · **补牙** (bǔyá): trám răng · **氟化氨银** (fúhuà ān yín): bạc diamine fluoride (SDF)
+
+#### Nên nhớ
+- **效果也看得出来。** — ghi nhận công sức của gia đình trước khi nói tin xấu.
+
+### 我妈妈暑假又来了。她在睡觉前给他糖吃。我不想跟她吵。
+**Pinyin:** Wǒ māma shǔjià yòu lái le. Tā zài shuìjiào qián gěi tā táng chī. Wǒ bù xiǎng gēn tā chǎo.
+**Dịch:** Mẹ tôi nghỉ hè lại sang. Bà cho cháu ăn kẹo trước khi ngủ. Tôi không muốn cãi nhau với bà.
+- **暑假** (shǔjià): nghỉ hè · **睡觉前** (shuìjiào qián): trước khi ngủ · **跟……吵** (chǎo): cãi nhau với…
+
+### 这确实有点难办。我给外婆写一张简短的"医生小纸条"，解释为什么糖最好在晚饭后吃，而不是睡前，会不会有帮助？有时候建议从牙医那里来，比从女儿那里来更容易被接受。
+**Pinyin:** Zhè quèshí yǒudiǎn nán bàn. Wǒ gěi wàipó xiě yì zhāng jiǎnduǎn de "yīshēng xiǎo zhǐtiáo", jiěshì wèishénme táng zuì hǎo zài wǎnfàn hòu chī, ér bú shì shuì qián, huì bu huì yǒu bāngzhù? Yǒu shíhou jiànyì cóng yáyī nàlǐ lái, bǐ cóng nǚ'ér nàlǐ lái gèng róngyì bèi jiēshòu.
+**Dịch:** Chuyện này đúng là hơi khó xử. Nếu tôi viết cho bà ngoại một "mảnh giấy của bác sĩ" ngắn, giải thích vì sao kẹo tốt nhất nên ăn sau bữa tối chứ không phải trước khi ngủ, liệu có giúp được không? Đôi khi lời khuyên đến từ nha sĩ dễ được chấp nhận hơn là từ con gái.
+- **难办** (nán bàn): khó xử · **小纸条** (xiǎo zhǐtiáo): mảnh giấy nhắn · **最好** (zuì hǎo): tốt nhất nên
+- **会不会有帮助?**: liệu có giúp không? · **从……那里来**: đến từ chỗ… · **被接受** (bèi jiēshòu): được chấp nhận
+
+#### Nên nhớ
+- **有时候建议从牙医那里来，比从女儿那里来更容易被接受。** — giúp gia đình tránh va chạm thế hệ.
+
+### 好。她很尊重医生。拜托了。
+**Pinyin:** Hǎo. Tā hěn zūnzhòng yīshēng. Bàituō le.
+**Dịch:** Vâng. Bà rất kính trọng bác sĩ. Nhờ bác sĩ nhé.
+- **尊重** (zūnzhòng): tôn trọng · **拜托了** (bàituō le): nhờ anh/chị nhé
+
+### 阿宝，机器人牙齿怎么样？
+**Pinyin:** Ābǎo, jīqìrén yáchǐ zěnmeyàng?
+**Dịch:** Bảo ơi, răng rô-bốt thế nào rồi?
+
+### 很好。我的朋友现在也有一个了！
+**Pinyin:** Hěn hǎo. Wǒ de péngyou xiànzài yě yǒu yí ge le!
+**Dịch:** Tốt lắm ạ. Bạn con giờ cũng có một cái rồi!
+
+### 你引领潮流了。妈妈，一切都很稳定。牙冠很健康，窝沟封闭完好，有一个小洞已经完全停了。我们继续每三个月涂一次氟保护漆。
+**Pinyin:** Nǐ yǐnlǐng cháoliú le. Māma, yíqiè dōu hěn wěndìng. Yáguān hěn jiànkāng, wōgōu fēngbì wánhǎo, yǒu yí ge xiǎo dòng yǐjīng wánquán tíng le. Wǒmen jìxù měi sān ge yuè tú yí cì fú bǎohùqī.
+**Dịch:** Con dẫn đầu xu hướng rồi đấy. Mẹ ơi, mọi thứ đều ổn định. Mão răng khỏe, trám bít hố rãnh còn nguyên, một lỗ sâu nhỏ đã ngừng hẳn. Mình tiếp tục ba tháng bôi vecni fluor một lần.
+- **引领潮流** (yǐnlǐng cháoliú): dẫn đầu xu hướng · **稳定** (wěndìng): ổn định
+- **窝沟封闭** (wōgōu fēngbì): trám bít hố rãnh · **完好** (wánhǎo): còn nguyên vẹn · **涂** (tú): bôi · **氟保护漆** (fú bǎohùqī): vecni fluor
+
+#### Nên nhớ
+- **一切都很稳定。** — báo kết quả tái khám tốt ngắn gọn.
+
+### 谢谢您。我现在也没那么怕牙医了。
+**Pinyin:** Xièxie nín. Wǒ xiànzài yě méi nàme pà yáyī le.
+**Dịch:** Cảm ơn bác sĩ. Giờ tôi cũng không sợ nha sĩ như trước nữa.
+- **没那么 + adj + 了**: không còn… như thế nữa
+
+### 这可能是我最喜欢的结果。
+**Pinyin:** Zhè kěnéng shì wǒ zuì xǐhuan de jiéguǒ.
+**Dịch:** Đó có lẽ là kết quả tôi thích nhất.
+
+### 你好，Lingua口腔。
+**Pinyin:** Nǐ hǎo, Lingua kǒuqiāng.
+**Dịch:** Xin chào, nha khoa Lingua.
+
+### 宝……牙……疼。
+**Pinyin:** Bǎo…… yá…… téng.
+**Dịch:** Bảo… răng… đau.
+
+### 您好。您是阿宝的外婆吗？我来接通我们的电话翻译，这样我们就能听懂彼此了。请不要挂断。
+**Pinyin:** Nín hǎo. Nín shì Ābǎo de wàipó ma? Wǒ lái jiētōng wǒmen de diànhuà fānyì, zhèyàng wǒmen jiù néng tīng dǒng bǐcǐ le. Qǐng bú yào guàduàn.
+**Dịch:** Chào bà. Bà là bà ngoại của Bảo phải không ạ? Tôi nối máy phiên dịch qua điện thoại, như vậy mình hiểu được nhau. Bà đừng cúp máy nhé.
+- **接通** (jiētōng): nối máy · **电话翻译** (diànhuà fānyì): phiên dịch qua điện thoại · **彼此** (bǐcǐ): lẫn nhau
+- **挂断** (guàduàn): cúp máy
+
+#### Nên nhớ
+- **我来接通我们的电话翻译……请不要挂断。** — xử lý khi người gọi không nói được tiếng.
+
+### 阿宝说银色的牙疼。他妈妈在上班。
+**Pinyin:** Ābǎo shuō yínsè de yá téng. Tā māma zài shàngbān.
+**Dịch:** Bảo nói cái răng bạc đau. Mẹ cháu đang đi làm.
+- **上班** (shàngbān): đi làm
+
+### 谢谢您。他脸肿吗？发烧吗？
+**Pinyin:** Xièxie nín. Tā liǎn zhǒng ma? Fāshāo ma?
+**Dịch:** Cảm ơn bà. Cháu có sưng mặt không? Có sốt không?
+
+### 没肿。没发烧。他吃了一颗硬糖。
+**Pinyin:** Méi zhǒng. Méi fāshāo. Tā chī le yì kē yìngtáng.
+**Dịch:** Không sưng. Không sốt. Cháu ăn một viên kẹo cứng.
+- **硬糖** (yìngtáng): kẹo cứng
+
+### 好的。今天请别再给他吃硬糖了。我现在给他妈妈打电话，约明天来检查。如果他脸肿了，请给我们打电话，或者去急诊。
+**Pinyin:** Hǎo de. Jīntiān qǐng bié zài gěi tā chī yìngtáng le. Wǒ xiànzài gěi tā māma dǎ diànhuà, yuē míngtiān lái jiǎnchá. Rúguǒ tā liǎn zhǒng le, qǐng gěi wǒmen dǎ diànhuà, huòzhě qù jízhěn.
+**Dịch:** Vâng. Hôm nay xin bà đừng cho cháu ăn kẹo cứng nữa. Tôi gọi cho mẹ cháu ngay, hẹn mai đến khám. Nếu cháu sưng mặt, xin gọi cho chúng tôi, hoặc đi cấp cứu.
+- **别再……了**: đừng… nữa · **约** (yuē): hẹn
