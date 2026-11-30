@@ -783,6 +783,13 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 #bbEdit[aria-pressed="true"]{background:#0E5F64;color:#fff;border-color:#0E5F64}
 @media print{.edbar{display:none!important}}
 @media print{#printBook [data-hid]{display:none!important}#printBook .ed-brk{border:0;padding-top:0}}
+
+.bb .edonly{display:none}
+.bb.editing-bar .edonly{display:inline-grid}
+.bb .edcancel{font:600 13px var(--display);padding:0 12px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--bad);cursor:pointer;place-items:center}
+.editing .pin [data-fx]{cursor:text;border-radius:2px}
+.editing .pin [data-fx]:hover{background:rgba(13,102,108,.07)}
+.editing .pin [data-fx]:focus{outline:2px solid #0E5F64;outline-offset:1px;background:#fff}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1088,6 +1095,7 @@ const Book = (() => {
         <div class="zoom"><button id="bbZout" class="ic" title="Zoom out (Ctrl −)" aria-label="Zoom out">−</button><button id="bbZfit" class="zpct" title="Fit the page to the window (Ctrl 0)">100%</button><button id="bbZin" class="ic" title="Zoom in (Ctrl +)" aria-label="Zoom in">+</button></div>
         <button id="bbNotesBtn" class="ic" aria-pressed="false" title="Study notes: words and grammar (N)" aria-label="Study notes"><b style="font:700 14px var(--book)">Aa</b></button>
         <button id="bbEdit" class="ic" aria-pressed="${!!P.edit}" title="Edit the book: change text, move, delete, add space or a page break" aria-label="Edit the book"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 13l.6-2.6L10.8 3.2a1.4 1.4 0 0 1 2 2L5.6 12.4z"/><path d="M9.6 4.4l2 2"/></svg></button>
+        <button id="bbUndo" class="ic edonly" title="Undo (Ctrl/⌘ Z)" aria-label="Undo">↶</button><button id="bbRedo" class="ic edonly" title="Redo (Ctrl/⌘ Shift Z)" aria-label="Redo">↷</button><button id="bbCancel" class="edonly edcancel" title="Drop every change made since you pressed the pencil">Cancel</button>
         <button id="bbMark" class="ic" aria-pressed="false" title="Bookmark this page (B)" aria-label="Bookmark">${ICON.mark}</button>
         <div class="more"><button id="bbMore" class="ic" aria-haspopup="true" aria-expanded="false" aria-label="More">${ICON.dots}</button>
           <div class="menu" id="bbMenu" hidden>
@@ -1155,7 +1163,7 @@ const Book = (() => {
   }
   function applyClasses(){
     const ed = edition();
-    desk.classList.toggle("ed-bi", ed.mode === "bi"); desk.classList.toggle("ed-tr", ed.mode === "tr"); desk.classList.toggle("editing", editing());
+    desk.classList.toggle("ed-bi", ed.mode === "bi"); desk.classList.toggle("ed-tr", ed.mode === "tr"); desk.classList.toggle("editing", editing()); if (bar) bar.classList.toggle("editing-bar", editing());
     for (const r of ["dentist","patient","staff"]) desk.classList.toggle("wb-" + r, P.wb === r);
   }
 
@@ -1170,8 +1178,27 @@ const Book = (() => {
   const EW = (h, u, l) => u == null || u < 0 ? h : `<span class="ed-t" data-u="${u}" data-l="${l}">${h}</span>`;
   function X(tu, mode, lang, u, en){ const t = tu && tu[u]; if (mode === "tr" && t) return { main: EW(inline(t), u, lang), sub: "" }; if (mode === "bi" && t) return { main: EW(inline(en), u, "en"), sub: `<span class="tr" lang="${lang}" data-u="${u}" data-l="${lang}">${inline(t)}</span>` }; return { main: EW(inline(en), u, "en"), sub: "" }; }
   const EDK = "chairside.edits";
-  const edits = () => { try { const e = JSON.parse(localStorage.getItem(EDK) || "{}"); e.text = e.text || {}; e.blocks = e.blocks || {}; e.order = e.order || {}; return e; } catch(err){ return { text: {}, blocks: {}, order: {} }; } };
-  const saveEdits = e => { try { localStorage.setItem(EDK, JSON.stringify(e)); } catch(err){ toast("Your browser would not save the edit."); } };
+  const edits = () => { try { const e = JSON.parse(localStorage.getItem(EDK) || "{}"); e.text = e.text || {}; e.blocks = e.blocks || {}; e.order = e.order || {}; e.fx = e.fx || {}; return e; } catch(err){ return { text: {}, blocks: {}, order: {}, fx: {} }; } };
+  const rawEdits = () => { try { return localStorage.getItem(EDK) || "{}"; } catch(err){ return "{}"; } };
+  const saveEdits = e => { try { localStorage.setItem(EDK, typeof e === "string" ? e : JSON.stringify(e)); } catch(err){ toast("Your browser would not save the edit."); } };
+  const EH = { undo: [], redo: [], start: null };
+  const commitEdits = e => { const before = rawEdits(), after = JSON.stringify(e); if (before === after) return false; EH.undo.push(before); if (EH.undo.length > 200) EH.undo.shift(); EH.redo = []; saveEdits(after); return true; };
+  const FX_SKIP = "svg,.edbar,[data-u],.avt,script,style";
+  function fxNodes(root){
+    const out = [];
+    const walk = el => { for (const c of el.children){ if (c.matches(FX_SKIP)) continue; if (c.querySelector("[data-u]")) { walk(c); continue; } const direct = [...c.childNodes].some(n => n.nodeType === 3 && n.nodeValue.trim()); if (direct) out.push(c); else walk(c); } };
+    walk(root); return out;
+  }
+  const fxClean = h => h.replace(/<(?!\/?(b|i|em|strong|br|span)\b)[^>]*>/gi, "").replace(/<(span|b|i|em|strong)\s[^>]*>/gi, "<$1>").replace(/&nbsp;/g, " ").trim();
+  function applyFx(html, pk, E){
+    if (!E || !Object.keys(E.fx).length) return html;
+    const tp = document.createElement("template"); tp.innerHTML = html; const root = tp.content; let hit = false;
+    root.querySelectorAll("[data-a]").forEach(bk => { fxNodes(bk).forEach((el, n) => { const v = E.fx[bk.dataset.a + "#" + n]; if (v != null){ el.innerHTML = v; hit = true; } }); });
+    const wrap = document.createElement("div"); wrap.append(...root.childNodes);
+    fxNodes(wrap).filter(el => !el.closest("[data-a]")).forEach((el, n) => { const v = E.fx["pg:" + pk + "#" + n]; if (v != null){ el.innerHTML = v; hit = true; } });
+    return hit ? wrap.innerHTML : html;
+  }
+  const pageKey = (p, i) => (p.anchors && p.anchors[0]) || (p.kind + ":" + i);
   const editing = () => !!P.edit;
   function editedBuild(t, E){
     const B0 = build(t), en = u => E.text[t.id + "|en|" + u];
@@ -1183,6 +1210,7 @@ const Book = (() => {
         if ((b.t === "h3" || b.t === "h4" || b.t === "p") && en(b.u) != null) b.text = en(b.u);
         else if (b.t === "ul" || b.t === "ol") b.items = b.items.map((x, i) => en(b.u + i) != null ? en(b.u + i) : x);
         else if (b.t === "dlg"){ if (en(b.u) != null) b.who = en(b.u); if (en(b.u + 1) != null) b.say = en(b.u + 1); }
+        else if (b.t === "table"){ b.rows = b.rows.map((r, ri) => r.map((c, ci) => { const u = b.cells[ri] && b.cells[ri][ci]; return u != null && u >= 0 && en(u) != null ? en(u) : c; })); }
       }
     }
     return B;
@@ -1207,14 +1235,14 @@ const Book = (() => {
         if (b.t === "h3" || b.t === "h4"){
           const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)\s*[:.]\s*(.*)$/i); const x = X(tu, mode, lang, b.u, b.text);
           let html;
-          if (m && mode !== "tr"){ html = `<span class="stg">${esc(m[1])}</span>${inline(m[2])}${x.sub}`; } else html = x.main + x.sub;
+          if (m && mode !== "tr"){ html = `<span class="stg">${esc(m[1])}</span><span class="ed-t" data-u="${b.u}" data-l="en" data-pre="${esc(m[1])}: ">${inline(m[2])}</span>${x.sub}`; } else html = x.main + x.sub;
           out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}">${html}</h3>`, keep: true, stage: plain(b.text), sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "p"){
           const x = X(tu, mode, lang, b.u, b.text); const short = plain(b.text).length < 90; const tt = tu && tu[b.u];
           const sp = splitter(mode === "tr" && tt ? tt : b.text, mode === "bi" && tt ? tt : "", lang, mode, (m, sb, first) => `<p class="${short ? "c" : ""} main${first ? "" : " cont"}"><span class="ed-t" data-u="${b.u}" data-l="${mode === "tr" && tt ? lang : "en"}">${inline(m)}</span>${sb ? `<span class="tr" lang="${lang}" data-u="${b.u}" data-l="${lang}">${inline(sb)}</span>` : ""}</p>`);
           out.push({ html: `<p class="${short ? "c" : ""} main">${x.main}${x.sub}</p>`, split: sp, sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "ul" || b.t === "ol"){
-          if (s.key === "H" || b.items.every(it => /^\*\*.+?\*\*\s*[:：]/.test(it))){ b.items.forEach((it, i) => { const src = mode === "tr" && tu && tu[b.u + i] ? tu[b.u + i] : it; const x = X(tu, mode, lang, b.u + i, it); const m = src.match(/^\*\*(.+?)\*\*\s*[:：]\s*(.*)$/); const body = m ? `<span class="term">${inline(m[1])}</span><span class="ex">${inline(m[2])}</span>` : `<span class="ex">${x.main}</span>`; out.push({ html: `<div class="voc main${i === 0 ? " first" : ""}${i === b.items.length - 1 ? " last" : ""}">${body}${x.sub}</div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); }); continue; }
+          if (s.key === "H" || b.items.every(it => /^\*\*.+?\*\*\s*[:：]/.test(it))){ b.items.forEach((it, i) => { const src = mode === "tr" && tu && tu[b.u + i] ? tu[b.u + i] : it; const x = X(tu, mode, lang, b.u + i, it); const m = src.match(/^\*\*(.+?)\*\*\s*[:：]\s*(.*)$/); const vl = mode === "tr" && tu && tu[b.u + i] ? lang : "en"; const body = m ? `<span class="term" data-u="${b.u + i}" data-l="${vl}" data-vp="term">${inline(m[1])}</span><span class="ex" data-u="${b.u + i}" data-l="${vl}" data-vp="ex">${inline(m[2])}</span>` : `<span class="ex">${x.main}</span>`; out.push({ html: `<div class="voc main${i === 0 ? " first" : ""}${i === b.items.length - 1 ? " last" : ""}">${body}${x.sub}</div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); }); continue; }
           b.items.forEach((it, i) => { const x = X(tu, mode, lang, b.u + i, it); out.push({ html: `<div class="li${i === b.items.length - 1 ? " last" : ""}"><span class="mk">${b.t === "ol" ? (i + 1) + "." : "–"}</span><span class="main">${x.main}${x.sub}</span></div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); });
         } else if (b.t === "table"){
           const hdrRow = b.rows.length > 1 && b.rows[0].every(c => c && !/\*\*/.test(c)) && b.rows[0].length === 2 && /treatment|item|fee|cost|治疗|치료/i.test(b.rows[0].join(" "));
@@ -1549,6 +1577,7 @@ const Book = (() => {
     metasG = metas;
     fitPages();
     pages.forEach(pg => { if (pg.html && pg.html.includes("@@")) pg.html = pg.html.replace(/@@A:([\w:.-]+)@@/g, (x, a) => String(findAnchor(a))).replace(/@@P:([\w:.-]+)@@/g, (x, a) => { const i = findAnchor(a); return pages[i] ? pages[i].folio : "–"; }); });
+    { const E = edits(); if (Object.keys(E.fx).length) pages.forEach((pg, i) => { if (pg.html) pg.html = applyFx(pg.html, pageKey(pg, i), E); }); }
   }
 
   /* ---- painting ---- */
@@ -1578,7 +1607,7 @@ const Book = (() => {
     if (act === "del"){ be.hide = be.hide ? 0 : 1; }
     else if (act === "brk"){ be.brk = be.brk ? 0 : 1; }
     else if (act === "sp+" || act === "sp-"){ be.sp = Math.max(-2, Math.min(8, (be.sp || 0) + (act === "sp+" ? 1 : -1))); }
-    else if (act === "reset"){ delete E.blocks[a]; Object.keys(E.order).forEach(k => { E.order[k] = E.order[k]; }); }
+    else if (act === "reset"){ delete E.blocks[a]; Object.keys(E.fx).forEach(k => { if (k.startsWith(a + "#")) delete E.fx[k]; }); }
     else if (act === "up" || act === "down"){
       const t = S.topics.find(x => x.id === tid); if (!t) return;
       const key = tid + ":" + sec; const cur = chapterBlocks(t).blocks.filter(b => b.sec === sec && b.anchor && !b.head).map(b => b.anchor);
@@ -1586,15 +1615,24 @@ const Book = (() => {
       [cur[i], cur[j]] = [cur[j], cur[i]]; E.order[key] = cur;
     }
     if (E.blocks[a] && !Object.values(E.blocks[a]).some(Boolean)) delete E.blocks[a];
-    saveEdits(E); refresh(true);
+    if (commitEdits(E)) refresh(true);
   }
   function edSaveText(x){
+    const E = edits();
+    if (x.dataset.fx && !x.dataset.u){ const h = fxClean(x.innerHTML); if (h === x.dataset.origH) return; E.fx[x.dataset.fx] = h; if (commitEdits(E)) refresh(true); return; }
     const blk = x.closest("[data-a]"); if (!blk) return; const tid = blk.dataset.a.split(":")[0];
     const v = x.innerText.replace(/\s+/g, " ").trim(); if (v === x.dataset.orig) return;
-    const E = edits(); const k = tid + "|" + x.dataset.l + "|" + x.dataset.u;
-    if (v) E.text[k] = v; else delete E.text[k];
-    saveEdits(E); refresh(true);
+    let val = v;
+    if (x.dataset.pre) val = x.dataset.pre + v;
+    if (x.dataset.vp){ const other = blk.querySelector(`[data-vp="${x.dataset.vp === "term" ? "ex" : "term"}"][data-u="${x.dataset.u}"]`); const ot = other ? other.innerText.replace(/\s+/g, " ").trim() : ""; const term = x.dataset.vp === "term" ? v : ot, ex = x.dataset.vp === "term" ? ot : v; val = `**${term}**: ${ex}`; }
+    const k = tid + "|" + x.dataset.l + "|" + x.dataset.u;
+    if (v) E.text[k] = val; else delete E.text[k];
+    if (commitEdits(E)) refresh(true);
   }
+  function edUndo(){ if (!EH.undo.length){ toast("Nothing to undo."); return; } EH.redo.push(rawEdits()); saveEdits(EH.undo.pop()); refresh(true); }
+  function edRedo(){ if (!EH.redo.length){ toast("Nothing to redo."); return; } EH.undo.push(rawEdits()); saveEdits(EH.redo.pop()); refresh(true); }
+  function edStart(){ EH.start = rawEdits(); EH.undo = []; EH.redo = []; }
+  function edCancel(){ if (EH.start != null) saveEdits(EH.start); EH.undo = []; EH.redo = []; P.edit = false; saveP(); bar.querySelector("#bbEdit").setAttribute("aria-pressed", "false"); toast("Editing cancelled. The book is as it was before you started."); refresh(true); }
   function exportEdits(){
     const E = edits(); const n = Object.keys(E.text).length + Object.keys(E.blocks).length + Object.keys(E.order).length;
     if (!n){ toast("You have not changed anything yet."); return; }
@@ -1625,7 +1663,8 @@ const Book = (() => {
   const EDBAR = `<span class="edbar" contenteditable="false"><button data-ed="up" title="Move up">↑</button><button data-ed="down" title="Move down">↓</button><button data-ed="sp-" title="Less space above">−</button><button data-ed="sp+" title="More space above">＋</button><button data-ed="brk" title="Start a new page here">⤒</button><button data-ed="del" title="Delete (hide)">✕</button><button data-ed="reset" title="Undo my changes to this block">↺</button></span>`;
   function paint(el, i, side){
     el.innerHTML = sheetHTML(i, side) + `<div class="fx"></div>`; el.dataset.i = i;
-    if (editing()){ el.querySelectorAll(".pin [data-a]").forEach(b => { b.insertAdjacentHTML("beforeend", EDBAR); const be = edits().blocks[b.dataset.a] || {}; if (be.brk) b.classList.add("ed-brk"); }); el.querySelectorAll(".pin [data-u][data-l]").forEach(x => { x.contentEditable = "true"; x.spellcheck = false; }); }
+    if (editing()){ const pin0 = el.querySelector(".pin"); if (pin0 && pages[i]){ pin0.querySelectorAll("[data-a]").forEach(bk => fxNodes(bk).forEach((x, n) => { x.dataset.fx = bk.dataset.a + "#" + n; })); fxNodes(pin0).filter(x => !x.closest("[data-a]")).forEach((x, n) => { x.dataset.fx = "pg:" + pageKey(pages[i], i) + "#" + n; }); pin0.querySelectorAll("[data-fx]").forEach(x => { x.contentEditable = "true"; x.spellcheck = false; }); }
+      el.querySelectorAll(".pin [data-a]").forEach(b => { b.insertAdjacentHTML("beforeend", EDBAR); const be = edits().blocks[b.dataset.a] || {}; if (be.brk) b.classList.add("ed-brk"); }); el.querySelectorAll(".pin [data-u][data-l]").forEach(x => { x.contentEditable = "true"; x.spellcheck = false; }); }
     const pin = el.querySelector(".pin"); if (pin && pin.scrollHeight > pin.clientHeight + 1){ let f = parseFloat(getComputedStyle(pin).fontSize) || L.fs; for (let k = 0; k < 14 && pin.scrollHeight > pin.clientHeight + 1; k++){ f *= 0.97; pin.style.fontSize = f.toFixed(2) + "px"; } }
     el.querySelectorAll(".dlg[data-k]").forEach(d => { if (S.reveal.has(d.dataset.k)) d.classList.add("rv"); });
   }
@@ -2160,7 +2199,7 @@ const Book = (() => {
       }
       if (Math.abs(e.clientX - d.x) > 6) return;
       const t = e.target;
-      if (editing() && t.closest("[contenteditable='true'],.edbar,[data-a]")) return;
+      if (editing() && t.closest("[contenteditable='true'],.edbar,[data-a],.pin")) return;
       const dl = t.closest(".dlg[data-k]");
       const blank = dl && P.wb && dl.classList.contains(P.wb) && !dl.classList.contains("rv");
       if (dl && !blank && t.closest(".who,.avt") && opened){ if (dl.classList.contains("speaking")) stopSpeaking(); else readSpread(dl.classList.contains("cont") ? dl : dl, true); return; }
@@ -2173,12 +2212,14 @@ const Book = (() => {
       if (single){ if (d.relX > w * 0.62) next(); else if (d.relX < w * 0.28) prev(); }
       else { if (d.side === "r" && d.relX > w * 0.6) next(); else if (d.side === "l" && d.relX < w * 0.4) prev(); }
     };
-    bookEl.addEventListener("focusin", e => { const x = e.target.closest("[data-u][data-l]"); if (x && editing()) x.dataset.orig = x.innerText.replace(/\s+/g, " ").trim(); });
-    bookEl.addEventListener("focusout", e => { const x = e.target.closest("[data-u][data-l]"); if (x && editing()) edSaveText(x); });
-    bookEl.addEventListener("keydown", e => { const x = e.target.closest && e.target.closest("[data-u][data-l]"); if (!x || !editing()) return; if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); x.blur(); } else if (e.key === "Escape"){ x.innerText = x.dataset.orig || x.innerText; x.blur(); } e.stopPropagation(); });
+    const edEl = t => t && t.closest ? t.closest("[data-u][data-l],[data-fx]") : null;
+    bookEl.addEventListener("focusin", e => { const x = edEl(e.target); if (x && editing()){ x.dataset.orig = x.innerText.replace(/\s+/g, " ").trim(); x.dataset.origH = fxClean(x.innerHTML); x.dataset.origRaw = x.innerHTML; } });
+    bookEl.addEventListener("focusout", e => { const x = edEl(e.target); if (x && editing()) edSaveText(x); });
+    bookEl.addEventListener("keydown", e => { const x = edEl(e.target); if (!x || !editing()) return; if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); x.blur(); } else if (e.key === "Escape"){ x.innerHTML = x.dataset.origRaw || x.innerHTML; x.blur(); } e.stopPropagation(); });
     bookEl.addEventListener("pointerup", up); bookEl.addEventListener("pointercancel", e => { if (ds && ds.drag && flip){ const f = flip; run(f, 0, 300, () => cancel(f)); } ds = null; });
     bookEl.addEventListener("click", e => {
       const eb = e.target.closest("[data-ed]"); if (eb){ e.preventDefault(); e.stopPropagation(); edAction(eb); return; }
+      if (editing() && e.target.closest("[contenteditable='true']")) return;
       const g = e.target.closest("[data-goto]"); if (g){ e.preventDefault(); turnTo(+g.dataset.goto, true); return; }
       const pr = e.target.closest("[data-practice]"); if (pr){ go("practice", pr.dataset.practice, "D"); return; }
       const cv = e.target.closest("[data-cover]"); if (cv){ if (cv.dataset.cover === "last"){ open(findAnchor(P.last)); } else open(); }
@@ -2198,10 +2239,13 @@ const Book = (() => {
         case "bbNext": next(); break;
         case "bbClose": close(); break;
         case "bbPdf": printBook(); break;
-        case "bbEdit": P.edit = !P.edit; saveP(); b.setAttribute("aria-pressed", String(P.edit)); toast(P.edit ? "Editing: click any text to change it; point at a block for ↑ ↓ − ＋ ⤒ ✕ ↺. Press the pencil again to read." : "Reading mode."); refresh(true); break;
+        case "bbEdit": P.edit = !P.edit; saveP(); b.setAttribute("aria-pressed", String(P.edit)); if (P.edit) edStart(); toast(P.edit ? "Editing: click any text to change it; point at a block for ↑ ↓ − ＋ ⤒ ✕ ↺. ↶ undo, ↷ redo, Cancel drops this session's changes, the pencil keeps them." : "Changes kept. Reading mode."); refresh(true); break;
+        case "bbUndo": edUndo(); break;
+        case "bbRedo": edRedo(); break;
+        case "bbCancel": edCancel(); break;
         case "bbEdExp": exportEdits(); break;
         case "bbEdImp": importEdits(); break;
-        case "bbEdClr": if (confirm("Undo all your edits to the book?")){ saveEdits({ text: {}, blocks: {}, order: {} }); refresh(true); } break;
+        case "bbEdClr": if (confirm("Undo all your edits to the book?")){ commitEdits({ text: {}, blocks: {}, order: {}, fx: {} }); refresh(true); toast("All edits undone. ↶ brings them back while editing."); } break;
         case "bbSound": P.sound = !P.sound; saveP(); updateUI(); if (P.sound) sound(); break;
         case "bbRead": toggleRead(); break;
         case "bbFwd": stepLine(1); break;
@@ -2264,6 +2308,7 @@ const Book = (() => {
   }
   document.addEventListener("keydown", e => {
     if (S.view !== "book" || !isMounted() || e.target.closest("input,textarea,select,[contenteditable='true']")) return;
+    if (editing() && (e.ctrlKey || e.metaKey) && (e.key === "z" || e.key === "Z" || e.key === "y")){ e.preventDefault(); if (e.shiftKey || e.key === "y") edRedo(); else edUndo(); return; }
     if ((e.ctrlKey || e.metaKey) && ["=", "+", "-", "0"].includes(e.key)){ e.preventDefault(); if (e.key === "0") zoomTo(1); else zoomTo(zStep(e.key === "-" ? -1 : 1)); return; }
     if (["ArrowRight","PageDown"].includes(e.key) || (e.key === " " && !e.target.closest("button"))){ e.preventDefault(); next(); }
     else if (["ArrowLeft","PageUp"].includes(e.key)){ e.preventDefault(); prev(); }
