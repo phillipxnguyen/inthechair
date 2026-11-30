@@ -749,6 +749,13 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 
 .k-blank .ilb{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font:italic 400 calc(var(--fs) * .78) var(--read);color:var(--pg-soft);letter-spacing:.02em}
 .sheet{font-variant-numeric:lining-nums}
+
+.bk h3.sub{margin-top:2.1em}
+.bk h2.sec+p+h3.sub,.bk h2.sec+h3.sub{margin-top:.8em}
+.gd .gr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.rh{white-space:nowrap;line-height:1}
+.bk h2.sec.scene{margin-top:2.2em}
+.bk>h2.sec.scene:first-child{margin-top:0}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1010,7 +1017,7 @@ function langBadges(t){ return `<div class="lang-badges">${Object.entries(LANGS)
    ===================================================================== */
 const Book = (() => {
   let desk, bookEl, pL, pR, leaf, fF, fB, cover, cF, cB, ribbon, mPin, mSheetWrap, bar;
-  let wasOpen = false;
+  let wasOpen = false, fontHook = false;
   let NW = 0, NH = 0, dockSide = "", K = 1, fitK = 1, Z = 1, docked = false, notesSheet = false, notesLine = null, metasG = [], unitsG = [], drawerOpen = false, pages = [], cur = 0, opened = false, busy = false, single = false, L = {}, pending = null, refreshT = null, flip = null, actx = null, chapters = [];
   const ICON = {
     toc: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 4h10M3 8h10M3 12h7"/></svg>',
@@ -1076,6 +1083,7 @@ const Book = (() => {
     if (pending) refresh(true);
     else if (wasOpen){ const i = findAnchor(P.last); openInstant(i >= 0 ? i : 0); }
     if (document.fonts && document.fonts.status !== "loaded"){ document.fonts.ready.then(() => { if (isMounted()) refresh(true); }); }
+    if (document.fonts && !fontHook){ fontHook = true; let ft = null; const onDone = () => { clearTimeout(ft); ft = setTimeout(() => { if (isMounted()) refresh(true); }, 300); }; document.fonts.addEventListener("loadingdone", onDone); setTimeout(() => document.fonts.removeEventListener("loadingdone", onDone), 20000); }
   }
   const isMounted = () => !!(bookEl && bookEl.isConnected);
 
@@ -1147,7 +1155,7 @@ const Book = (() => {
           const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)\s*[:.]\s*(.*)$/i); const x = X(tu, mode, lang, b.u, b.text);
           let html;
           if (m && mode !== "tr"){ html = `<span class="stg">${esc(m[1])}</span>${inline(m[2])}${x.sub}`; } else html = x.main + x.sub;
-          out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}">${html}</h3>`, keep: true, brk: true, soft: true, stage: plain(b.text), sec: s.key, secTitle: s.title, anchor: a });
+          out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}">${html}</h3>`, keep: true, stage: plain(b.text), sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "p"){
           const x = X(tu, mode, lang, b.u, b.text); const short = plain(b.text).length < 90; const tt = tu && tu[b.u];
           const sp = splitter(mode === "tr" && tt ? tt : b.text, mode === "bi" && tt ? tt : "", lang, mode, (m, sb, first) => `<p class="${short ? "c" : ""} main${first ? "" : " cont"}">${inline(m)}${sb ? `<span class="tr" lang="${lang}">${inline(sb)}</span>` : ""}</p>`);
@@ -1221,7 +1229,7 @@ const Book = (() => {
       const bl = cbs.get(t.id).blocks.filter(b => b.sec === "D" && u.stages.includes(b.sn));
       if (!bl.length) return; scenes++;
       const nm = patientName(t);
-      out.push({ html: `<h2 class="sec scene" style="--sc:${u.c}"><span class="lt av">${avatar(castOf(t, "Patient"), "hd")}</span><span><span class="kk">Chapter ${t.number}${nm ? " · " + esc(nm) : ""}</span>${esc(t.title)}</span></h2>`, keep: true, head: true, brk: true, sec: "S", secTitle: t.title, tid: t.id, anchor: `u:${u.id}:${t.id}` });
+      out.push({ html: `<h2 class="sec scene" style="--sc:${u.c}"><span class="lt av">${avatar(castOf(t, "Patient"), "hd")}</span><span><span class="kk">Chapter ${t.number}${nm ? " · " + esc(nm) : ""}</span>${esc(t.title)}</span></h2>`, keep: true, head: true, sec: "S", secTitle: t.title, tid: t.id, anchor: `u:${u.id}:${t.id}` });
       bl.forEach(b => out.push(Object.assign({}, b, { secTitle: t.title })));
     });
     return { blocks: out, scenes, kp: kp.length };
@@ -1361,7 +1369,14 @@ const Book = (() => {
       ${row(`<h3 class="sub gcard" style="--sc:${secColor("G")};margin:0"><span class="stg">G2</span>The patient who says "yes" to everything</h3>`, "Difficult moments", "Short scenes for the conversations that go wrong: fear, anger, cost, family, consent. Read them as models for what to say.")}
       ${row(`<div class="mini-bar"><span>☰</span><span>▶ Listen</span><span>English · 中文</span><span>Aa</span><span>⋯</span></div>`, "In the app", "<b>Listen</b> reads the page aloud. <b>Aa</b> opens study notes: words, readings and a full explanation of a line in Vietnamese. <b>⋯</b> holds Workbook and <b>Export PDF to print</b>.")}
       ${row(`<div class="mini-ref">References<br><i>Clinical guidelines · dictionaries · typefaces</i></div>`, "References", "The clinical guidance the cases follow, and the dictionaries and typefaces used, are listed at the end of the book.")}</div>`;
-    return [p1, p2, p3].map((html, i) => ({ kind: "guide", html, anchors: ["guide" + (i ? ":" + i : "")] }));
+    const bl = [];
+    [p1, p2, p3].forEach(html => {
+      const tp = document.createElement("template"); tp.innerHTML = html.replace(/Guide to this book · \d/, "Guide to this book"); const gd = tp.content.firstElementChild; const kids = [...gd.children];
+      const head = kids.filter(k => !k.classList.contains("gr")).map(k => k.outerHTML).join("");
+      bl.push({ html: `<div class="gd">${head}</div>`, keep: true, brk: true });
+      kids.filter(k => k.classList.contains("gr")).forEach(k => bl.push({ html: `<div class="gd">${k.outerHTML}</div>` }));
+    });
+    return flow(bl).map((arr, i) => ({ kind: "guide", html: arr.map(b => b.html).join(""), anchors: [i ? "guide:" + i : "guide"] }));
   }
   function refsBlocks(){
     const R = (t) => ({ html: `<p class="ref">${t}</p>` });
@@ -1483,7 +1498,8 @@ const Book = (() => {
     const p = pages[i];
     if (!p) return `<div class="sheet ${side} k-blank"></div>`;
     if (p.kind === "endpaper") return `<div class="sheet ${side} k-endpaper"></div>`;
-    const head = p.kind === "content" ? `<div class="rh">${esc(i % 2 ? p.rhR : p.rhL)}</div>` : "";
+    const rht = p.kind === "content" ? String((i % 2 ? p.rhR : p.rhL) || "") : "", rk = rht.length > 44 ? Math.max(.62, 44 / rht.length) : 1;
+    const head = p.kind === "content" ? `<div class="rh"${rk < 1 ? ` style="font-size:calc(var(--fs) * ${(0.62 * rk).toFixed(3)})"` : ""}>${esc(rht)}</div>` : "";
     const fo = p.folio ? `<div class="fo">${esc(p.folio)}</div>` : "";
     return `<div class="sheet ${side} k-${p.kind}">${head}<div class="pin bk"${p.fit && p.fit < 1 ? ` style="font-size:${(L.fs * p.fit).toFixed(2)}px"` : ""}>${p.html || ""}</div>${fo}</div>`;
   }
@@ -1504,6 +1520,7 @@ const Book = (() => {
   }
   function paint(el, i, side){
     el.innerHTML = sheetHTML(i, side) + `<div class="fx"></div>`; el.dataset.i = i;
+    const pin = el.querySelector(".pin"); if (pin && pin.scrollHeight > pin.clientHeight + 1){ let f = parseFloat(getComputedStyle(pin).fontSize) || L.fs; for (let k = 0; k < 14 && pin.scrollHeight > pin.clientHeight + 1; k++){ f *= 0.97; pin.style.fontSize = f.toFixed(2) + "px"; } }
     el.querySelectorAll(".dlg[data-k]").forEach(d => { if (S.reveal.has(d.dataset.k)) d.classList.add("rv"); });
   }
   function paintAll(){
