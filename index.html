@@ -822,8 +822,6 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .rpst .rp-bub.speaking{box-shadow:0 0 0 2px var(--c)}
 .rpst .rp-wave{display:inline-flex;align-items:center;gap:4px;height:22px}
 .rpst .rp-wave i{display:block;width:4px;height:6px;border-radius:2px;background:var(--c)}
-.rpst .rp-bub.speaking .rp-wave i{animation:rpWave 1s ease-in-out infinite}
-.rpst .rp-bub.speaking .rp-wave i:nth-child(2){animation-delay:.15s} .rpst .rp-bub.speaking .rp-wave i:nth-child(3){animation-delay:.3s} .rpst .rp-bub.speaking .rp-wave i:nth-child(4){animation-delay:.45s} .rpst .rp-bub.speaking .rp-wave i:nth-child(5){animation-delay:.6s}
 @keyframes rpWave{50%{height:22px}}
 .rpst .rp-start{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 0}
 .rpst .rp-go{width:84px;height:84px;border-radius:50%;border:0;background:var(--accent);color:var(--paper);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -10px var(--accent)}
@@ -832,7 +830,7 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .rpst .rp-lang{font:600 30px/1.1 var(--cjk);color:var(--ink)}
 .rpst .rp-lang small{display:block;margin-top:4px;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .rpst .rp-how{margin:0;font:15px/1.5 var(--display);color:var(--muted);max-width:420px}
-@media (prefers-reduced-motion:reduce){.rpst.speaking .rp-who.on .avt,.rpst .rp-bub.speaking .rp-wave i{animation:none}}
+@media (prefers-reduced-motion:reduce){.rpst.speaking .rp-who.on .avt,.rpst .rp-wave i,.rpst .think i,.rpst .cue,.rpst .think,.rpst .rp-bub.pop{animation:none!important}}
 @media (max-width:640px){
   .rpst .rp-top{padding:12px}
   .rpst .rp-body{padding:12px 10px 18px}
@@ -859,16 +857,39 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .notes .nexpbox .nexp>:last-child{margin-bottom:0}
 @media (max-width:640px){.bb .edsel{flex:1 1 0;min-width:0}.bb .edbtn{width:100%;max-width:none}.bb .edsel .menu{left:auto;right:0}}
 
-.rpst .rp-bub{position:relative;border:2px solid transparent}
-.rpst .rp-bub.hid .main,.rpst .rp-bub.hid .sub{visibility:hidden}
-.rpst .rp-bub .ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-.rpst .rp-bub.mine{background:var(--card);border:2px dashed var(--c)}
-.rpst .rp-bub.mine .mic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:var(--card)}
-.rpst .rp-bub.mine .mic svg{width:22px;height:22px}
-.rpst .rp-bub.mine.now{border-style:solid;box-shadow:none}
-.rpst .rp-bub.mine.now .mic{animation:rpMic 1.4s ease-out infinite}
-@keyframes rpMic{0%{box-shadow:0 0 0 0 var(--bs)}70%{box-shadow:0 0 0 14px transparent}100%{box-shadow:0 0 0 0 transparent}}
-@media (prefers-reduced-motion:reduce){.rpst .rp-bub.mine.now .mic{animation:none}}
+
+.rpst .rp-bub{border:2px solid transparent}
+.rpst .rp-bub.ghost{visibility:hidden}
+.rpst .rp-bub.pop{animation:rpPop .45s cubic-bezier(.2,.9,.3,1.25) both;animation-delay:var(--d)}
+@keyframes rpPop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+.rpst .rp-bub.speaking{box-shadow:0 0 0 2px var(--c)}
+.rpst .rp-who{position:relative}
+.rpst .rp-who .face{position:relative;display:block}
+.rpst .cue,.rpst .think{position:absolute;top:-30px;display:flex;align-items:center;justify-content:center;pointer-events:none;opacity:0;transform:scale(.4) translateY(10px);transition:opacity .2s,transform .35s cubic-bezier(.2,.9,.3,1.4)}
+.rpst .rp-who.l .cue,.rpst .rp-who.l .think{left:46px;transform-origin:0 100%}
+.rpst .rp-who.r .cue,.rpst .rp-who.r .think{right:46px;transform-origin:100% 100%}
+.rpst .cue{height:34px;padding:0 12px;border-radius:17px;background:var(--c);color:var(--card);box-shadow:0 6px 14px -6px var(--c)}
+.rpst .rp-who.l .cue{border-bottom-left-radius:4px}
+.rpst .rp-who.r .cue{border-bottom-right-radius:4px}
+.rpst .cue .rp-wave i{background:var(--card);height:5px}
+.rpst .rp-row:has(.rp-bub.speaking.l) .rp-who.l .cue,.rpst .rp-row:has(.rp-bub.speaking.r) .rp-who.r .cue{opacity:1;transform:none}
+.rpst .rp-row:has(.rp-bub.speaking.l) .rp-who.l .cue i,.rpst .rp-row:has(.rp-bub.speaking.r) .rp-who.r .cue i{animation:rpBar .9s ease-in-out infinite}
+.rpst .cue i:nth-child(2){animation-delay:.12s!important}.rpst .cue i:nth-child(3){animation-delay:.24s!important}.rpst .cue i:nth-child(4){animation-delay:.36s!important}.rpst .cue i:nth-child(5){animation-delay:.48s!important}
+@keyframes rpBar{0%,100%{height:5px}50%{height:18px}}
+.rpst .rp-row:has(.rp-bub.speaking.l) .rp-who.r,.rpst .rp-row:has(.rp-bub.speaking.r) .rp-who.l{opacity:.4}
+.rpst .think{top:-44px}
+.rpst .think b{display:flex;gap:5px;align-items:center;height:34px;padding:0 13px;border-radius:17px;background:var(--card);border:2px solid var(--c);box-shadow:0 6px 14px -8px var(--c)}
+.rpst .think b i{width:7px;height:7px;border-radius:50%;background:var(--c);opacity:.35}
+.rpst .think::before,.rpst .think::after{content:"";position:absolute;border-radius:50%;background:var(--card);border:2px solid var(--c)}
+.rpst .rp-who.l .think::before{left:-2px;bottom:-9px;width:9px;height:9px}.rpst .rp-who.l .think::after{left:-9px;bottom:-16px;width:5px;height:5px}
+.rpst .rp-who.r .think::before{right:-2px;bottom:-9px;width:9px;height:9px}.rpst .rp-who.r .think::after{right:-9px;bottom:-16px;width:5px;height:5px}
+.rpst .rp-row.think-l .rp-who.l .think,.rpst .rp-row.think-r .rp-who.r .think{opacity:1;transform:none}
+.rpst .rp-row.think-l .rp-who.l .think i,.rpst .rp-row.think-r .rp-who.r .think i{animation:rpDot 1.2s ease-in-out infinite}
+.rpst .think i:nth-child(2){animation-delay:.2s!important}.rpst .think i:nth-child(3){animation-delay:.4s!important}
+@keyframes rpDot{0%,80%,100%{opacity:.35;transform:none}40%{opacity:1;transform:translateY(-4px)}}
+.rpst .rp-row.think-l .rp-who.l .avt,.rpst .rp-row.think-r .rp-who.r .avt{animation:rpPulse 1.6s ease-in-out infinite}
+.rpst .rp-row.think-l .rp-who.r,.rpst .rp-row.think-r .rp-who.l{opacity:.4}
+@media (max-width:640px){.rpst .cue,.rpst .think{top:-26px}.rpst .rp-who.l .cue,.rpst .rp-who.l .think{left:30px}.rpst .rp-who.r .cue,.rpst .rp-who.r .think{right:30px}.rpst .cue,.rpst .think b{height:28px}.rpst .rp-body{padding-top:24px}}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -2587,7 +2608,7 @@ const rpRecall = (g, el) => rpMine(el) && !g.said.has(el);
 function rpWho(el, side, on){
   if (!el) return `<span class="rp-who ${side}"></span>`;
   const av = el.querySelector(".who .avt"), nm = el.querySelector(".who .nm"), you = rpMine(el);
-  return `<button class="rp-who ${side} ${rpTone(el)}${on ? " on" : " off"}" data-rp="replay" title="Hear this exchange again" aria-label="Hear this exchange again">${av ? av.outerHTML : ""}<span class="nm">${nm ? nm.innerHTML : ""}</span>${you ? `<span class="you">You</span>` : ""}</button>`;
+  return `<button class="rp-who ${side} ${rpTone(el)}${on ? " on" : " off"}" data-rp="replay" title="Hear this exchange again" aria-label="Hear this exchange again"><span class="face">${av ? av.outerHTML : ""}<span class="cue" aria-hidden="true"><span class="rp-wave"><i></i><i></i><i></i><i></i><i></i></span></span><span class="think" aria-hidden="true"><b><i></i><i></i><i></i></b></span></span><span class="nm">${nm ? nm.innerHTML : ""}</span>${you ? `<span class="you">You</span>` : ""}</button>`;
 }
 function rpPaint(){
   const st = document.getElementById("rpStage"); if (!st) return;
@@ -2604,19 +2625,21 @@ function rpPaint(){
     st.innerHTML = h; st.classList.remove("speaking"); return;
   }
   const shown = g.lines.slice(0, Math.max(0, rp.done ? g.lines.length : rp.pos + 1));
+  const listen = !P.rpRole;
   const cur = rp.done ? null : g.lines[rp.pos];
   const before = all.slice(0, all.indexOf(g.lines[0]));
   const lastOf = sd => [...shown].reverse().find(x => rpSide(x) === sd) || g.lines.find(x => rpSide(x) === sd) || [...before].reverse().find(x => rpSide(x) === sd) || all.find(x => rpSide(x) === sd);
   let scene = ""; app.querySelectorAll(".md h3, .md h4").forEach(hh => { if (hh.compareDocumentPosition(g.lines[0]) & Node.DOCUMENT_POSITION_FOLLOWING) scene = [...hh.childNodes].map(n => n.textContent.trim()).filter(Boolean).join(" · "); });
-  const bubs = shown.map((el, i) => {
+  const bubs = g.lines.map((el, i) => {
     const T = rpText(el), sd = rpSide(el), tone = rpTone(el);
     const txt = `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`;
-    if (rp.done || !P.rpRole) return `<button class="rp-bub ${sd} ${tone}" data-rp="line" data-i="${i}" title="Hear this line">${txt}</button>`;
-    if (rpRecall(g, el)) return `<div class="rp-bub ${sd} ${tone} hid mine${el === cur ? " now" : ""}" data-i="${i}" aria-label="Your turn">${txt}<span class="ov" aria-hidden="true"><span class="mic">${MIC_ICON}</span></span></div>`;
-    return `<div class="rp-bub ${sd} ${tone} hid" data-i="${i}">${txt}<span class="ov" aria-hidden="true"><span class="rp-wave"><i></i><i></i><i></i><i></i><i></i></span></span></div>`;
+    const vis = rp.done || (listen && i <= rp.pos);
+    if (vis) return `<button class="rp-bub ${sd} ${tone}${rp.done && !listen ? " pop" : ""}" style="--d:${rp.done && !listen ? i * 90 : 0}ms" data-rp="line" data-i="${i}" title="Hear this line">${txt}</button>`;
+    return `<div class="rp-bub ${sd} ${tone} ghost" data-i="${i}" aria-hidden="true">${txt}</div>`;
   }).join("");
   const onSide = cur ? rpSide(cur) : "";
-  h += `<p class="rp-scene">${esc(scene || " ")}</p><div class="rp-row">${rpWho(lastOf("l"), "l", !cur || onSide === "l")}<div class="rp-mid">${bubs}</div>${rpWho(lastOf("r"), "r", !cur || onSide === "r")}</div></div>`;
+  const think = rp.wait && cur ? rpSide(cur) : "";
+  h += `<p class="rp-scene">${esc(scene || " ")}</p><div class="rp-row${think ? " think-" + think : ""}">${rpWho(lastOf("l"), "l", !cur || onSide === "l")}<div class="rp-mid">${bubs}</div>${rpWho(lastOf("r"), "r", !cur || onSide === "r")}</div></div>`;
   st.innerHTML = h;
 }
 function rpBar(){
