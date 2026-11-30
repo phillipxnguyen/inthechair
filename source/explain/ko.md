@@ -9062,3 +9062,150 @@
 ### "회복을 한 번만 하시게 양쪽을 같이 하시겠어요?"
 **Dịch:** Em có muốn làm cả hai bên cùng lúc để chỉ phải hồi phục một lần không?
 - **양쪽** (兩-): hai bên · **-게**: để
+
+## Chương 4 · Gãy răng cửa · H. Cụm từ hay dùng
+
+### **come off your bike / fall off (자전거에서 넘어지다)**: "방금 자전거에서 넘어졌어요."
+**Dịch:** Tôi vừa ngã xe đạp.
+- **방금** (方今): vừa mới · **넘어지다**: ngã
+
+### **black out / lose consciousness (정신을 잃다 / 의식을 잃다)**: "잠깐이라도 정신을 잃으셨어요?"
+**Dịch:** Chị có bất tỉnh dù chỉ một chút không?
+- **정신을 잃다** (精神): bất tỉnh · **잠깐이라도**: dù chỉ một chút
+
+### **feel sick / dizzy (메스껍다 / 어지럽다)**: "넘어진 뒤로 메스껍거나 어지러우셨어요?"
+**Dịch:** Từ lúc ngã có buồn nôn hay chóng mặt không?
+- **메스껍다**: buồn nôn · **-(으)ㄴ 뒤로**: từ sau khi
+
+### **the broken piece / the fragment (부러진 조각 / 파절편)**: "부러진 이 조각 갖고 계세요?"
+**Dịch:** Chị có giữ mảnh răng gãy không?
+- **파절편** (破折片): mảnh gãy · **갖고 계시다**: đang giữ (kính ngữ)
+
+### **keep it moist / store it in milk (촉촉하게 두다 / 우유에 보관하다)**: "마르지 않게 우유에 조금 담가 두세요."
+**Dịch:** Ngâm nó trong chút sữa để không bị khô.
+- **촉촉하다**: ẩm · **마르다**: khô · **담그다** → **담가 두다**: ngâm sẵn
+
+### **hold it by the crown (치관 부분을 잡다)**: "뿌리 말고 이의 머리 부분을 잡으세요."
+**Dịch:** Cầm vào phần đầu (thân) răng, không phải chân răng.
+- **치관** (齒冠): thân răng · **N 말고**: không phải N mà
+
+### **push it back into the socket (빈자리에 다시 끼우다)**: "가능하면 빈자리에 살살 다시 끼우세요."
+**Dịch:** Nếu được, nhẹ nhàng cắm nó lại vào chỗ trống.
+- **가능하면** (可能): nếu có thể
+
+### **knock out a tooth (이가 빠지다)**: "앞니가 통째로 빠졌어요."
+**Dịch:** Răng cửa rụng nguyên cả cái.
+- **통째로**: nguyên cả
+
+### **chip / break a tooth (이가 깨지다 / 부러지다)**: "앞니가 깨졌어요."
+**Dịch:** Răng cửa bị mẻ.
+- **깨지다**: vỡ, mẻ · **부러지다**: gãy
+
+### **a graze / a cut (찰과상 / 베인 상처)**: "턱에 찰과상이 있고 입술 안쪽에 상처가 있어요."
+**Dịch:** Cằm bị trầy, mặt trong môi có vết thương.
+- **찰과상** (擦過傷): vết trầy · **베이다**: bị cắt · **상처** (傷處): vết thương
+
+### **swollen lip (부은 입술)**: "윗입술이 꽤 부었어요."
+**Dịch:** Môi trên sưng khá nhiều.
+
+### **loose / wobbly (흔들리는)**: "옆 이가 좀 흔들려요."
+**Dịch:** Răng bên cạnh hơi lung lay.
+
+### **pushed out of position (제자리에서 밀려나다)**: "제자리에서 밀려나진 않았어요."
+**Dịch:** Nó không bị đẩy lệch khỏi chỗ.
+- **밀려나다**: bị đẩy ra
+
+### **the nerve is exposed / showing (신경이 드러나다)**: "신경이 아주 조금 드러났어요."
+**Dịch:** Tủy bị lộ ra một chút xíu.
+
+### **no sign of a root fracture (치근 파절 소견 없음)**: "뿌리가 부러진 흔적은 없어요."
+**Dịch:** Không có dấu vết gãy chân răng.
+- **파절** (破折): gãy · **흔적** (痕跡): dấu vết
+
+### **the tooth is stunned (이가 기절한 상태)**: "이가 기절한 상태라 한동안 반응이 약할 수 있어요."
+**Dịch:** Răng đang "choáng" nên một thời gian phản ứng có thể yếu.
+- **기절** (氣絶): ngất · **한동안**: một thời gian · **반응** (反應): phản ứng
+
+### **fits well / fits perfectly (잘 맞다 / 딱 맞다)**: "가져오신 조각이 딱 맞아요."
+**Dịch:** Mảnh chị mang đến khớp vừa khít.
+
+### **rehydrate the fragment (조각에 수분을 공급하다)**: "수분이 차도록 조각을 담가 두고 있어요."
+**Dịch:** Chúng tôi đang ngâm mảnh răng cho nó ngậm nước.
+- **수분** (水分): nước · **공급** (供給): cung cấp · **차다**: đầy
+
+### **keep the nerve alive (신경을 살리다)**: "신경을 살리는 게 목표예요."
+**Dịch:** Mục tiêu là giữ tủy sống.
+- **목표** (目標): mục tiêu
+
+### **seal the nerve (신경을 밀봉하다)**: "회복을 돕는 재료로 신경을 밀봉할게요."
+**Dịch:** Tôi sẽ bịt kín tủy bằng vật liệu giúp hồi phục.
+- **밀봉** (密封): bịt kín
+
+### **bond / stick the piece back on (조각을 다시 붙이다)**: "조각을 다시 붙여 드릴 수 있어요."
+**Dịch:** Tôi có thể dán lại mảnh răng cho chị.
+
+### **rebuild the corner (모서리를 다시 만들다)**: "안 맞으면 모서리를 다시 만들어 드릴게요."
+**Dịch:** Nếu không khớp, tôi sẽ đắp lại góc răng.
+- **모서리**: góc
+
+### **a flexible splint (유연한 고정 장치)**: "얇고 유연한 고정 장치로 흔들리는 이를 받칠 수 있어요."
+**Dịch:** Có thể dùng nẹp mỏng, mềm dẻo để đỡ răng lung lay.
+- **유연하다** (柔軟): mềm dẻo · **받치다**: đỡ
+
+### **let things settle (안정되길 기다리다)**: "라미네이트는 안정된 다음에 생각해요."
+**Dịch:** Veneer thì để ổn định rồi hãy tính.
+- **-(으)ㄴ 다음에**: sau khi
+
+### **soft diet / soft food only (부드러운 음식만)**: "2주 동안은 부드러운 음식만 드세요."
+**Dịch:** Trong 2 tuần chỉ ăn đồ mềm.
+
+### **don't bite into anything (아무것도 베어 물지 않기)**: "앞니로는 아무것도 베어 물지 마세요."
+**Dịch:** Đừng cắn bất cứ thứ gì bằng răng cửa.
+
+### **a tetanus booster (파상풍 추가 접종)**: "파상풍 추가 접종은 병원에 문의하세요."
+**Dịch:** Hỏi bệnh viện về mũi tiêm nhắc uốn ván.
+- **파상풍** (破傷風): uốn ván · **접종** (接種): tiêm chủng · **문의** (問議): hỏi
+
+### **turn darker / discolour (어두워지다 / 변색되다)**: "이가 어두워지기 시작하면 전화 주세요."
+**Dịch:** Nếu răng bắt đầu sẫm màu thì gọi cho chúng tôi.
+- **변색** (變色): đổi màu
+
+### **keep an eye on it (지켜보다)**: "1년 동안 두 이를 지켜볼 거예요."
+**Dịch:** Chúng tôi sẽ theo dõi hai răng trong 1 năm.
+
+### "실제보다 심해 보이는 거예요."
+**Dịch:** Trông nặng hơn thực tế thôi.
+- **실제** (實際): thực tế · **-아/어 보이다**: trông có vẻ
+
+#### Nên nhớ
+- Câu trấn an đầu tiên khi bệnh nhân chấn thương hoảng sợ.
+
+### "믿고 맡기셔도 돼요."
+**Dịch:** Chị cứ yên tâm giao cho chúng tôi.
+- **맡기다**: giao phó
+
+### "허영이 아니에요. 중요한 날이잖아요."
+**Dịch:** Đâu phải sĩ diện. Đó là ngày quan trọng mà.
+- **허영** (虛榮): hư vinh
+
+### "누구 탓인지에 힘 쓰지 말아요."
+**Dịch:** Mình đừng tốn sức vào chuyện lỗi của ai.
+- **탓**: lỗi · **힘(을) 쓰다**: dùng sức
+
+### "대부분 알아보지 못할 거예요."
+**Dịch:** Phần lớn người ta sẽ không nhận ra.
+- **알아보다**: nhận ra
+
+### "외상은 나중에 드러나기도 해요."
+**Dịch:** Chấn thương đôi khi về sau mới lộ ra.
+- **외상** (外傷): chấn thương
+
+### "어느 쪽으로 갈지 약속드릴 수는 없어요."
+**Dịch:** Tôi không thể hứa nó sẽ đi theo hướng nào.
+
+### "대부분 잘 회복되지만 다 그렇진 않아요."
+**Dịch:** Phần lớn hồi phục tốt, nhưng không phải tất cả.
+
+### "그렇게 되더라도 방법은 있어요."
+**Dịch:** Dù có như vậy thì vẫn có cách.
+- **-더라도**: dù cho
