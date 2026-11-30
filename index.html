@@ -743,6 +743,9 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .bk .refi{font-size:.78em;line-height:1.45;color:var(--pg-soft);font-style:italic;margin-bottom:.8em}
 .bk .refh{font:600 .6em/1 var(--read);letter-spacing:.22em;text-transform:uppercase;color:var(--pg-gold);margin:1em 0 .5em;padding-bottom:.35em;border-bottom:1px solid var(--pg-rule)}
 .bk p.ref{font-size:.74em;line-height:1.42;margin:0 0 .5em;padding-left:1.4em;text-indent:-1.4em}
+
+.rh{white-space:normal;overflow:visible;text-overflow:clip;max-width:calc(var(--pw) - var(--mo) - var(--mi));line-height:1.25;letter-spacing:.12em}
+.op .gl span,.op .scene .bub .q,.narrow .op .scene .bub .q{display:block;-webkit-line-clamp:unset;overflow:visible}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1455,17 +1458,29 @@ const Book = (() => {
     metas.forEach(m => { pages[m.start].html = openerHTML(m); });
     unitsG.forEach(um => { pages[um.start].html = unitOpenerHTML(um); });
     metasG = metas;
+    fitPages();
     pages.forEach(pg => { if (pg.html && pg.html.includes("@@")) pg.html = pg.html.replace(/@@A:([\w:.-]+)@@/g, (x, a) => String(findAnchor(a))).replace(/@@P:([\w:.-]+)@@/g, (x, a) => { const i = findAnchor(a); return pages[i] ? pages[i].folio : "–"; }); });
   }
 
   /* ---- painting ---- */
+  function fitPages(){
+    const H = mPin.clientHeight;
+    pages.forEach(p => {
+      p.fit = 1; if (!p.html || p.kind === "endpaper" || p.kind === "blank") return;
+      mPin.style.fontSize = ""; mPin.innerHTML = p.html;
+      if (mPin.scrollHeight <= H + 1) return;
+      let f = 1; while (f > 0.62 && mPin.scrollHeight > H + 1){ f -= 0.03; mPin.style.fontSize = (L.fs * f).toFixed(2) + "px"; }
+      p.fit = f;
+    });
+    mPin.style.fontSize = ""; mPin.innerHTML = "";
+  }
   function sheetHTML(i, side){
     const p = pages[i];
     if (!p) return `<div class="sheet ${side} k-blank"></div>`;
     if (p.kind === "endpaper") return `<div class="sheet ${side} k-endpaper"></div>`;
     const head = p.kind === "content" ? `<div class="rh">${esc(i % 2 ? p.rhR : p.rhL)}</div>` : "";
     const fo = p.folio ? `<div class="fo">${esc(p.folio)}</div>` : "";
-    return `<div class="sheet ${side} k-${p.kind}">${head}<div class="pin bk">${p.html || ""}</div>${fo}</div>`;
+    return `<div class="sheet ${side} k-${p.kind}">${head}<div class="pin bk"${p.fit && p.fit < 1 ? ` style="font-size:${(L.fs * p.fit).toFixed(2)}px"` : ""}>${p.html || ""}</div>${fo}</div>`;
   }
   function printBook(){
     if (!pages.length) return;
