@@ -8909,3 +8909,156 @@
 ### "같이 원인을 찾아봐요."
 **Dịch:** Mình cùng tìm nguyên nhân nhé.
 - **원인** (原因): nguyên nhân
+
+## Chương 3 · Răng khôn · H. Cụm từ hay dùng
+
+### **swollen gum / gum flap (부은 잇몸 / 잇몸 덮개)**: "맨 끝 이 뒤쪽 잇몸 덮개가 부었어요?"
+**Dịch:** Vạt nướu sau răng cuối cùng có sưng không?
+- **맨 끝**: tận cùng · **덮개**: nắp, vạt che
+
+### **can't open your mouth fully (입이 다 안 벌어지다)**: "입이 끝까지 벌어지세요, 아니면 제한이 있으세요?"
+**Dịch:** Miệng há hết cỡ được không, hay bị hạn chế?
+- **끝까지**: đến hết · **제한** (制限, chế hạn): hạn chế
+
+### **a bad taste in the mouth (입안의 불쾌한 맛)**: "입안에서 불쾌한 맛이 나세요?"
+**Dịch:** Trong miệng có vị khó chịu không?
+
+### **hurts to swallow (삼킬 때 아프다)**: "그쪽으로 삼킬 때 아프세요?"
+**Dịch:** Bên đó lúc nuốt có đau không?
+
+### **spread to the ear / throat (귀 / 목으로 퍼지다)**: "통증이 귀나 목으로 퍼지세요?"
+**Dịch:** Cơn đau có lan lên tai hay xuống họng không?
+- **목**: cổ, họng
+
+### **feel hot and shivery (열이 나고 으슬으슬하다)**: "열이 나거나 으슬으슬하신 적 있어요?"
+**Dịch:** Có lúc nào bị sốt hay ớn lạnh không?
+
+### **flare up (도지다)**: "스트레스 받을 때 잘 도지는 편이에요?"
+**Dịch:** Lúc bị căng thẳng nó có hay tái phát không?
+- **도지다**: tái phát · **-는 편이다**: thuộc dạng hay…
+
+### **swelling spreading to the neck (목으로 퍼지는 부기)**: "부기가 목 아래로 퍼지고 있어요?"
+**Dịch:** Chỗ sưng có đang lan xuống cổ không?
+
+### **under the tongue (혀 밑)**: "혀가 위로 밀리는 느낌이 있어요?"
+**Dịch:** Có cảm giác lưỡi bị đẩy lên không?
+- **밀리다**: bị đẩy
+
+### **difficulty breathing or swallowing (호흡 곤란이나 삼킴 곤란)**: "숨쉬기나 삼키기 힘든 건 없어요?"
+**Dịch:** Không khó thở hay khó nuốt chứ?
+- **호흡 곤란** (呼吸困難): khó thở · **삼킴**: sự nuốt
+
+### **go straight to the emergency department (바로 응급실로 가다)**: "그렇게 되면 바로 응급실로 가세요."
+**Dịch:** Nếu vậy thì đi thẳng phòng cấp cứu.
+
+### **a wisdom tooth that hasn't fully come through (완전히 나오지 않은 사랑니)**: "완전히 나오지 않은 사랑니예요."
+**Dịch:** Đây là răng khôn chưa mọc hết.
+- **사랑니**: răng khôn · **나오다**: mọc ra
+
+### **stuck / impacted (걸려 있다 / 매복되다)**: "앞 이에 걸려서 '매복'되어 있어요."
+**Dịch:** Nó vướng vào răng phía trước nên bị "mọc ngầm".
+- **매복** (埋伏, mai phục): mọc ngầm, mọc kẹt · **걸리다**: vướng
+
+### **tilted forward / leaning against (앞으로 기울다 / 기대다)**: "앞으로 기울어서 두 번째 어금니에 기대어 있어요."
+**Dịch:** Nó nghiêng về trước và tựa vào răng hàm thứ hai.
+- **기울다**: nghiêng · **기대다**: tựa
+
+### **trap food and bacteria (음식과 세균이 끼다)**: "잇몸 덮개에 음식이랑 세균이 껴요."
+**Dịch:** Thức ăn và vi khuẩn giắt vào vạt nướu.
+- **끼다**: giắt, kẹt
+
+### **damage the tooth in front (앞 이를 손상시키다)**: "앞 이를 손상시키기 시작했어요."
+**Dịch:** Nó đã bắt đầu làm hại răng phía trước.
+
+### **close to the nerve (신경에 가까운)**: "뿌리가 신경에 아주 가까워요."
+**Dịch:** Chân răng rất gần dây thần kinh.
+
+### **numbness or tingling (감각 저하나 저림)**: "입술에 감각 저하나 저림이 생길 위험이 있어요."
+**Dịch:** Có nguy cơ môi bị giảm cảm giác hoặc tê rần.
+- **저림**: tê rần
+
+### **temporary / permanent (일시적 / 영구적)**: "대부분은 일시적이고, 영구적인 건 드물어요."
+**Dịch:** Phần lớn là tạm thời, vĩnh viễn thì hiếm.
+- **일시적** (一時的): tạm thời · **드물다**: hiếm
+
+### **affect feeling, not movement (움직임이 아니라 감각에 영향)**: "움직임이 아니라 감각에 영향을 줘요."
+**Dịch:** Ảnh hưởng đến cảm giác, không phải cử động.
+
+### **give you a number for your tooth (이 이에 대한 숫자를 드리다)**: "촬영하면 지호 님 이에 대한 숫자를 드릴 수 있어요."
+**Dịch:** Chụp phim xong tôi có thể cho em con số dành cho răng của em.
+- **촬영** (撮影): chụp · **N에 대한**: về N
+
+### **calm the infection down first (먼저 감염을 가라앉히다)**: "먼저 감염을 가라앉혀야 해요."
+**Dịch:** Trước tiên phải làm dịu nhiễm trùng.
+- **가라앉히다**: làm lắng xuống
+
+### **wash out under the gum (잇몸 밑을 씻어 내다)**: "잇몸 덮개 밑을 씻어 낼게요."
+**Dịch:** Tôi sẽ rửa sạch dưới vạt nướu.
+
+### **smooth the top tooth (위쪽 이를 다듬다)**: "위쪽 이 끝을 다듬을게요."
+**Dịch:** Tôi sẽ mài gọn đầu răng phía trên.
+- **다듬다**: chỉnh gọt
+
+### **take the tooth out / remove the tooth (이를 빼다)**: "가라앉으면 이를 빼시는 걸 권해요."
+**Dịch:** Khi đã dịu xuống, tôi khuyên nhổ răng.
+
+### **leave the roots in place (뿌리를 그대로 두다)**: "치관절제술은 뿌리를 그대로 둬요."
+**Dịch:** Cắt thân răng thì để nguyên chân răng.
+
+### **refer you to an oral surgeon (구강외과 전문의에게 의뢰하다)**: "구강외과 선생님께 의뢰하고 싶어요."
+**Dịch:** Tôi muốn chuyển em đến bác sĩ phẫu thuật miệng.
+
+### **warm salt-water rinses (따뜻한 소금물 가글)**: "하루 네다섯 번 따뜻한 소금물로 가글하세요."
+**Dịch:** Mỗi ngày súc miệng bằng nước muối ấm bốn năm lần.
+- **가글**: súc miệng (gargle)
+
+### **finish the course (끝까지 복용하다)**: "항생제는 꼭 끝까지 다 드세요."
+**Dịch:** Kháng sinh nhất định phải uống hết.
+- **복용** (服用): uống thuốc
+
+### **take it with food (식후에 복용하다)**: "속이 불편하지 않게 식후에 드세요."
+**Dịch:** Uống sau ăn để bụng không khó chịu.
+- **식후** (食後): sau ăn · **속**: bụng
+
+### **the swelling peaks (부기가 가장 심해지다)**: "부기는 보통 이틀에서 사흘째에 가장 심해요."
+**Dịch:** Sưng thường nặng nhất vào ngày thứ hai đến thứ ba.
+- **사흘째**: ngày thứ ba
+
+### **dry socket (드라이 소켓)**: "사흘째부터 더 아프면 드라이 소켓일 수 있어요."
+**Dịch:** Nếu từ ngày thứ ba đau hơn thì có thể là ổ răng khô.
+
+### "시험 아니에요. 제가 잘 설명했는지 확인하고 싶어서요."
+**Dịch:** Không phải thi đâu. Tôi chỉ muốn kiểm tra xem mình đã giải thích rõ chưa.
+- **설명** (說明): giải thích · **-아/어서요**: vì… (lý do)
+
+### "친구가 제가 뭐라고 했는지 물으면 뭐라고 하실 거예요?"
+**Dịch:** Nếu bạn em hỏi tôi đã nói gì, em sẽ kể thế nào?
+
+#### Nên nhớ
+- Hỏi teach-back nhẹ nhàng, không như kiểm tra.
+
+### "진짜 '네'예요, 예의상 '네'예요?"
+**Dịch:** "Vâng" thật, hay "vâng" cho lịch sự?
+- **예의상** (禮儀上): vì phép lịch sự
+
+### "크게 적어 드릴게요."
+**Dịch:** Tôi sẽ viết chữ to cho em.
+
+### "제 잘못이에요, 전문 용어였어요."
+**Dịch:** Lỗi của tôi, đó là thuật ngữ chuyên môn.
+- **전문 용어** (專門用語): thuật ngữ
+
+### "시험 일정에 맞춰서 계획해요."
+**Dịch:** Mình lên kế hoạch theo lịch thi.
+- **일정** (日程): lịch
+
+### "시험 주간에 수술하는 사람은 없어야 해요."
+**Dịch:** Không ai nên phẫu thuật vào tuần thi.
+- **주간** (週間): tuần
+
+### "학교에 낼 확인서를 써 드릴게요."
+**Dịch:** Tôi sẽ viết giấy xác nhận để nộp cho trường.
+
+### "회복을 한 번만 하시게 양쪽을 같이 하시겠어요?"
+**Dịch:** Em có muốn làm cả hai bên cùng lúc để chỉ phải hồi phục một lần không?
+- **양쪽** (兩-): hai bên · **-게**: để
