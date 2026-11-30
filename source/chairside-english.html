@@ -911,6 +911,7 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .rpst .rp-list{gap:14px}
 .rpst .rp-line .nm{white-space:nowrap}
 .rpst .rp-line .nm .tr{display:inline}
+.rpst .rp-line .nm .cj{font:600 13px var(--cjk);letter-spacing:0}
 .rpst .rp-line .cue,.rpst .rp-line .think{top:-38px}
 .rpst .rp-line.l .cue,.rpst .rp-line.l .think{left:-2px}
 .rpst .rp-line.r .cue,.rpst .rp-line.r .think{right:-2px}
@@ -2670,7 +2671,7 @@ function rpPaint(){
       const pop = k === gi && rp.done && !listen;
       h += `<div class="rp-line ${sd} ${tone}${k === gi ? " now" : ""}${cur && rp.wait ? " thinking" : ""}${rpMine(el) ? " me" : ""}" data-g="${k}" data-i="${i}">`
         + `<button class="face" data-rp="line" data-g="${k}" data-i="${i}" title="Hear this line" aria-label="Hear this line">${av ? av.outerHTML : ""}<span class="cue" aria-hidden="true"><span class="rp-wave"><i></i><i></i><i></i><i></i><i></i></span></span><span class="think" aria-hidden="true"><b><i></i><i></i><i></i></b></span></button>`
-        + `<div class="col">${who !== prevWho ? `<span class="nm">${nm ? nm.innerHTML : esc(who)}${rpMine(el) ? ` <em>You</em>` : ""}</span>` : ""}<button class="rp-bub ${sd} ${tone}${vis ? "" : " ghost"}${pop ? " pop" : ""}" style="--d:${pop ? i * 90 : 0}ms" data-rp="line" data-g="${k}" data-i="${i}" title="Hear this line">${txt}</button></div></div>`;
+        + `<div class="col">${who !== prevWho ? `<span class="nm">${T.lang !== "en" && nm && nm.querySelector(".tr") ? `<span lang="${T.lang}" class="cj">${esc(nm.querySelector(".tr").textContent)}</span>` : esc(who)}${rpMine(el) ? ` <em>${{ zh: "你", ko: "나", vi: "Bạn" }[T.lang] || "You"}</em>` : ""}</span>` : ""}<button class="rp-bub ${sd} ${tone}${vis ? "" : " ghost"}${pop ? " pop" : ""}" style="--d:${pop ? i * 90 : 0}ms" data-rp="line" data-g="${k}" data-i="${i}" title="Hear this line">${txt}</button></div></div>`;
       prevWho = who;
     });
   });
