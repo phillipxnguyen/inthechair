@@ -8259,3 +8259,241 @@
 ### **warm salt water rinse (따뜻한 소금물 헹굼)**: "하루 두 번 따뜻한 소금물로 헹구세요."
 **Dịch:** Mỗi ngày súc bằng nước muối ấm hai lần.
 - **소금물**: nước muối · **헹구다**: súc
+
+## Chương Chỉnh nha · Key phrases G–L
+
+### **change to a thicker wire (더 굵은 와이어로 바꾸다)**: "오늘은 더 굵은 와이어로 바꿀 거예요."
+**Dịch:** Hôm nay sẽ đổi sang dây cung dày hơn.
+- **굵다**: dày, to · **와이어**: dây cung · **N(으)로 바꾸다**: đổi sang N
+
+### **halfway through (절반 오다)**: "좋은 소식은 벌써 절반 왔다는 거예요."
+**Dịch:** Tin vui là đã đi được một nửa rồi.
+- **절반** (折半, chiết bán): một nửa · **소식** (消息): tin · **벌써**: đã… rồi
+
+### **elastics / rubber bands (고무줄, 악간 고무줄)**: "고무줄을 위쪽 고리에서 아래쪽 고리로 걸어요."
+**Dịch:** Móc thun từ móc phía trên xuống móc phía dưới.
+- **악간** (顎間, ngạc gian): giữa hai hàm · **고리**: móc · **걸다**: móc vào
+
+### **fix the bite (교합을 맞추다)**: "브라켓은 이를 가지런하게 하고, 고무줄은 교합을 맞춰요."
+**Dịch:** Mắc cài làm răng đều, còn thun chỉnh khớp cắn.
+- **교합** (咬合, giảo hợp): khớp cắn · **가지런하다**: ngay ngắn, đều · **맞추다**: làm khớp
+
+### **lose their stretch (탄력이 떨어지다)**: "탄력이 떨어지니까 하루에 세 번 바꿔요."
+**Dịch:** Vì thun mất độ đàn hồi nên mỗi ngày thay ba lần.
+- **탄력** (彈力, đàn lực): độ đàn hồi · **떨어지다**: giảm
+
+### **undo progress (진전을 없애다)**: "하루 쉬면 며칠 동안의 진전이 없어질 수 있어요."
+**Dịch:** Nghỉ một ngày có thể mất tiến triển của mấy ngày.
+- **진전** (進展, tiến triển) · **없어지다**: mất đi
+
+### **thanks for being honest (솔직하게 말해 줘서 고마워)**: "솔직하게 말해 줘서 고마워. 뭐가 어려워?"
+**Dịch:** Cảm ơn em đã nói thật. Cái gì khó với em?
+- **솔직하게** (率直): thật lòng · **-아/어 줘서 고마워**: cảm ơn vì đã… (nói trống)
+
+### **a power chain (파워 체인)**: "파워 체인이 이를 당겨서 틈을 닫아요."
+**Dịch:** Thun chuỗi kéo răng lại để đóng khe.
+- **당기다**: kéo · **틈**: khe · **닫다**: đóng
+
+### **close the gaps (틈을 닫다)**: "앞으로 몇 번 오는 동안 틈이 닫힐 거예요."
+**Dịch:** Trong vài lần đến tới, khe sẽ khép lại.
+- **닫히다**: được đóng lại · **앞으로**: sắp tới
+
+### **a routine progress X-ray (정기 진행 확인 엑스레이)**: "정기 확인이에요. 추측보다 확인이 나아요."
+**Dịch:** Đây là kiểm tra định kỳ. Kiểm tra thì tốt hơn đoán.
+- **정기** (定期): định kỳ · **진행** (進行): tiến trình · **추측** (推測, suy trắc): đoán · **낫다**: tốt hơn
+
+### **attachments (어태치먼트)**: "어태치먼트가 손잡이 역할을 해서 장치가 치아를 잡을 수 있어요."
+**Dịch:** Nút bám đóng vai trò tay nắm để khay giữ được răng.
+- **손잡이**: tay nắm · **역할** (役割): vai trò · **잡다**: nắm, giữ
+
+### **IPR / interproximal reduction (인접면 삭제)**: "치아 사이에 종이 한 장 두께 정도 공간을 만들어요."
+**Dịch:** Tạo khoảng trống giữa các răng dày cỡ một tờ giấy.
+- **인접면** (隣接面, lân tiếp diện): mặt bên tiếp giáp · **삭제** (削除, tước trừ): mài bớt · **두께**: độ dày · **정도** (程度): cỡ
+
+### **ease them off (살살 빼다)**: "뒤쪽부터 시작해서 살살 빼세요."
+**Dịch:** Bắt đầu từ phía sau và nhẹ nhàng tháo ra.
+- **살살**: nhè nhẹ · **빼다**: tháo · **N부터**: từ N
+
+### **twenty-two hours a day (하루 22시간)**: "하루 22시간 끼세요."
+**Dịch:** Đeo 22 tiếng mỗi ngày.
+
+### **warp the plastic (플라스틱을 변형시키다)**: "뜨거운 음료는 플라스틱을 변형시킬 수 있어요."
+**Dịch:** Đồ uống nóng có thể làm nhựa biến dạng.
+- **변형** (變形, biến hình): biến dạng · **-시키다**: làm cho
+
+### **change trays (장치를 바꾸다)**: "열흘마다 다음 장치로 바꾸세요."
+**Dịch:** Cứ mười ngày đổi sang khay tiếp theo.
+- **열흘**: mười ngày · **N마다**: mỗi N
+
+### **chewies (츄이)**: "새 장치를 끼운 뒤에 츄이를 물어 주세요."
+**Dịch:** Sau khi lắp khay mới thì cắn que cắn nhé.
+- **끼우다**: lắp · **-(으)ㄴ 뒤에**: sau khi
+
+### **behind schedule (계획보다 늦다)**: "그 치아가 계획보다 늦어요."
+**Dịch:** Răng đó chậm hơn kế hoạch.
+- **계획** (計劃): kế hoạch · **늦다**: chậm
+
+### **it adds up (쌓이면 커지다)**: "하루에 한 시간씩 덜 껴도 쌓이면 커요."
+**Dịch:** Mỗi ngày đeo thiếu một tiếng thôi, tích lại cũng lớn.
+- **-씩**: mỗi (lần) · **덜**: ít hơn · **쌓이다**: tích lại
+
+### **a refinement (추가 교정)**: "투명 교정은 대부분 마지막에 추가 교정이 필요해요."
+**Dịch:** Chỉnh nha trong suốt phần lớn cuối cùng cần chỉnh thêm.
+- **추가** (追加, truy gia): thêm
+
+### **a growth seam (성장 봉합)**: "위턱 가운데에 성장 봉합이 있어서 살살 벌릴 수 있어요."
+**Dịch:** Giữa hàm trên có đường khớp tăng trưởng nên có thể nong nhẹ.
+- **성장** (成長): tăng trưởng · **봉합** (縫合, phùng hợp): đường khớp · **벌리다**: nới ra
+
+### **a jaw shift (턱 밀림)**: "이를 맞추려고 아래턱이 한쪽으로 밀려요."
+**Dịch:** Để răng khớp nhau, hàm dưới bị đẩy lệch sang một bên.
+- **밀리다**: bị đẩy · **-(으)려고**: để · **한쪽**: một bên
+
+### **phase one / phase two (1단계 / 2단계)**: "이번 단계는 반대교합을 고치고, 나중에 2단계가 필요할 수 있어요."
+**Dịch:** Giai đoạn này sửa cắn chéo, sau này có thể cần giai đoạn 2.
+- **단계** (段階, đoạn giai): giai đoạn · **고치다**: sửa
+
+### **an expander (확장 장치)**: "확장 장치는 위쪽 이에 붙어서 위턱을 넓혀요."
+**Dịch:** Khí cụ nong gắn vào răng trên để làm rộng hàm trên.
+- **확장** (擴張, khuếch trương): nong rộng · **넓히다**: làm rộng
+
+### **turn the key (나사를 돌리다)**: "하루에 한 번이에요. 따라잡으려고 두 번 돌리지 마세요."
+**Dịch:** Mỗi ngày một lần. Đừng vặn hai lần để bù.
+- **나사**: ốc · **돌리다**: vặn · **따라잡다**: đuổi kịp, bù
+
+### **a good sign (좋은 신호)**: "앞니 사이에 틈이 생기는 건 좋은 신호예요."
+**Dịch:** Giữa hai răng cửa có khe là dấu hiệu tốt.
+
+### **an open bite (개방교합)**: "앞니가 안 닿아요. 개방교합이라고 해요."
+**Dịch:** Răng cửa không chạm nhau. Gọi là cắn hở.
+- **개방교합** (開放咬合, khai phóng giảo hợp): cắn hở · **닿다**: chạm
+
+### **a habit appliance / reward chart (습관 교정 장치 / 칭찬 스티커판)**: "어떤 아이들은 칭찬 스티커판을 좋아해요."
+**Dịch:** Có bé thích bảng dán sticker khen thưởng.
+- **습관** (習慣): thói quen · **칭찬** (稱讚, xưng tán): khen · **스티커판**: bảng dán sticker
+
+### **a wear indicator (착용 표시)**: "파란 점이 낄수록 흐려져서 잘 끼는지 볼 수 있어요."
+**Dịch:** Chấm xanh càng đeo càng mờ đi nên biết được có đeo đủ không.
+- **착용** (着用, trước dụng): đeo · **-(으)ㄹ수록**: càng… càng · **흐려지다**: mờ đi
+
+### **meet halfway (서로 한발씩 양보하다)**: "투명 교정으로 시작하고, 착용이 부족하면 브라켓으로 바꿔요."
+**Dịch:** Bắt đầu bằng khay trong suốt, nếu đeo không đủ thì đổi sang mắc cài.
+- **한발씩 양보하다** (讓步): mỗi bên nhường một bước · **부족하다** (不足): thiếu
+
+### **stick into / poke (찌르다)**: "와이어가 볼을 찔러요."
+**Dịch:** Dây cung đâm vào má.
+- **찌르다**: đâm · **볼**: má
+
+### **push it flat (평평하게 누르다)**: "숟가락 뒷면으로 눌러서 평평하게 하세요."
+**Dịch:** Dùng mặt sau thìa ấn cho phẳng.
+- **숟가락**: thìa · **뒷면**: mặt sau · **평평하다** (平平): phẳng
+
+### **trim the wire (와이어를 자르다)**: "김 원장님이 와이어를 잘라 드릴 수 있어요. 몇 분이면 돼요."
+**Dịch:** Bác sĩ Kim có thể cắt dây cung cho. Vài phút là xong.
+- **원장님** (院長): bác sĩ trưởng phòng khám
+
+### **a loose / spinning bracket (떨어진 / 도는 브라켓)**: "브라켓이 떨어져서 와이어에서 돌아요."
+**Dịch:** Mắc cài bị bong nên xoay trên dây.
+- **돌다**: xoay
+
+### **it's not urgent (급하지 않다)**: "찌르거나 아프지 않으면 급하지 않아요."
+**Dịch:** Nếu không đâm hay đau thì không gấp.
+- **급하다** (急): gấp
+
+### **a repair appointment (수리 예약)**: "수리 예약을 잡아 드릴게요."
+**Dịch:** Tôi sẽ đặt lịch sửa cho.
+- **수리** (修理, tu lý): sửa
+
+### **go back a tray / move on a tray (이전 장치로 돌아가다 / 다음 장치로 넘어가다)**: "다음 장치가 안 맞으면 이전 걸로 돌아가고 전화 주세요."
+**Dịch:** Nếu khay tiếp theo không vừa thì quay lại khay trước và gọi cho chúng tôi.
+- **이전** (以前): trước · **넘어가다**: chuyển sang · **맞다**: vừa
+
+### **clip the wire (와이어를 끊다)**: "빠진 끝을 브라켓에 최대한 가깝게 자르세요."
+**Dịch:** Cắt đầu dây bị tuột càng sát mắc cài càng tốt.
+- **끝**: đầu · **최대한** (最大限): tối đa · **가깝게**: gần
+
+### **lose consciousness (의식을 잃다)**: "아이가 의식을 잃었거나 토했나요?"
+**Dịch:** Cháu có bị mất ý thức hay nôn không?
+- **의식** (意識, ý thức) · **잃다**: mất · **토하다** (吐): nôn
+
+### **go to the emergency department (응급실에 가다)**: "졸려 하거나 혼란스러워하면 응급실로 가세요."
+**Dịch:** Nếu cháu lơ mơ buồn ngủ hay lú lẫn thì đến phòng cấp cứu.
+- **졸려 하다**: tỏ ra buồn ngủ · **혼란스러워하다** (混亂): tỏ ra lú lẫn
+
+### **take the braces off / debond (장치를 떼다)**: "오늘 장치를 뗄 거예요."
+**Dịch:** Hôm nay sẽ tháo mắc cài.
+- **떼다**: tháo, gỡ
+
+### **pop off (톡 떨어지다)**: "브라켓을 집으면 톡 떨어져요."
+**Dịch:** Kẹp mắc cài là nó bật ra "tách" một cái.
+- **집다**: kẹp · **톡**: (tượng thanh) tách
+
+### **polish away the glue (접착제를 갈아 정리하다)**: "남은 접착제를 갈아서 정리할게요."
+**Dịch:** Tôi sẽ mài sạch phần keo còn lại.
+- **남다**: còn sót · **갈다**: mài · **정리** (整理): làm gọn
+
+### **a bonded (fixed) retainer (고정식 유지 장치)**: "이 얇은 와이어는 앞니 뒤쪽에 붙어 있어요."
+**Dịch:** Sợi dây mảnh này được dán ở mặt sau răng cửa.
+- **고정식** (固定式): loại cố định · **얇다**: mỏng
+
+### **a removable retainer (가철식 유지 장치)**: "이 투명한 유지 장치는 위쪽 이에 껴요."
+**Dịch:** Hàm duy trì trong suốt này đeo ở răng trên.
+- **가철식** (可撤式, khả triệt thức): loại tháo lắp
+
+### **full-time, then nights (하루 종일, 그다음엔 밤에)**: "석 달은 하루 종일, 그다음엔 매일 밤 평생 껴요."
+**Dịch:** Ba tháng đeo cả ngày, sau đó đeo mỗi đêm suốt đời.
+- **석 달**: ba tháng · **하루 종일** (終日): cả ngày
+
+### **feel tight (꽉 끼다)**: "꽉 끼면 이가 움직이기 시작했다는 뜻이에요."
+**Dịch:** Nếu thấy chật nghĩa là răng đã bắt đầu dịch chuyển.
+
+### **keep the result (결과를 지키다)**: "결과를 지켜 주는 게 유지 장치예요."
+**Dịch:** Thứ giữ kết quả chính là hàm duy trì.
+- **지키다**: giữ gìn
+
+### **in one piece (한 덩어리로)**: "아직 한 덩어리인가요?"
+**Dịch:** Nó vẫn còn nguyên một khối chứ?
+- **덩어리**: khối
+
+### **the sooner the better (빠를수록 좋다)**: "빨리 예약하세요. 며칠 만에도 이가 움직일 수 있어요."
+**Dịch:** Đặt lịch sớm nhé. Chỉ vài ngày răng cũng có thể dịch chuyển.
+- **-(으)ㄹ수록**: càng… càng · **N 만에도**: chỉ sau N cũng
+
+### **a biological speed (생물학적인 속도)**: "치아는 생물학적인 속도로 움직여요. 힘을 더 주면 뿌리가 손상될 수 있어요."
+**Dịch:** Răng di chuyển theo tốc độ sinh học. Dùng lực mạnh hơn có thể làm tổn thương chân răng.
+- **생물학적** (生物學的): sinh học · **속도** (速度) · **힘을 주다**: dùng lực · **손상** (損傷): tổn thương
+
+### **a shorter plan / a compromise (짧은 계획 / 절충안)**: "6개월 정도의 짧은 계획이 현실적이지만 교합은 완전히 고쳐지지 않아요."
+**Dịch:** Kế hoạch ngắn khoảng 6 tháng là thực tế, nhưng khớp cắn sẽ không được sửa hoàn toàn.
+- **절충안** (折衷案, chiết trung án): phương án dung hòa · **현실적** (現實的): thực tế · **고쳐지다**: được sửa
+
+### **I understand your frustration (답답하신 마음 이해해요)**: "맞아요. 답답하신 마음 이해해요."
+**Dịch:** Đúng vậy. Tôi hiểu cảm giác bức bối của anh/chị.
+- **답답하다**: bức bối · **마음**: lòng, tâm trạng
+
+### **harder to move than expected (예상보다 잘 안 움직이다)**: "교합이 제 예상보다 잘 안 움직였어요."
+**Dịch:** Khớp cắn đã khó dịch chuyển hơn tôi dự đoán.
+- **예상** (豫想): dự đoán
+
+### **accept the bite as it is (지금 교합을 받아들이다)**: "지금 교합을 그대로 받아들일지 이야기해요."
+**Dịch:** Mình bàn xem có chấp nhận khớp cắn như hiện tại không.
+- **받아들이다**: chấp nhận · **-(으)ㄹ지**: liệu có… không
+
+### **can and can't do (할 수 있는 것과 없는 것)**: "교정으로 할 수 있는 것과 없는 것을 솔직하게 말씀드릴게요."
+**Dịch:** Tôi sẽ nói thẳng những gì chỉnh nha làm được và không làm được.
+
+### **promise less and give more (적게 약속하고 더 많이 주다)**: "저는 적게 약속하고 더 많이 드리고 싶어요."
+**Dịch:** Tôi muốn hứa ít mà làm được cho anh/chị nhiều hơn.
+- **드리다**: đưa, trao (kính ngữ)
+
+### **an unexpected bill (예상 못 한 청구서)**: "예상 못 한 청구서는 누구도 반갑지 않죠."
+**Dịch:** Hóa đơn ngoài dự kiến thì chẳng ai vui cả.
+- **청구서** (請求書): hóa đơn · **누구도 …지 않다**: không ai… · **반갑다**: vui mừng
+
+### **listed in the agreement (계약서에 나와 있다)**: "치료 계약서에 나와 있었어요."
+**Dịch:** Điều đó đã có trong hợp đồng điều trị.
+- **계약서** (契約書): hợp đồng · **나와 있다**: có ghi
+
+### **split the payment (나눠 내다)**: "두 달로 나눠 내시게 해 드릴게요."
+**Dịch:** Tôi sẽ để anh/chị chia ra trả trong hai tháng.
+- **-게 해 드리다**: làm cho (anh/chị) được…
