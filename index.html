@@ -1104,8 +1104,6 @@ const Book = (() => {
             <div class="msep"></div>
             <button id="bbSound" role="menuitemcheckbox" aria-checked="${!!P.sound}">Page-turn sound</button>
             <button id="bbPdf">Export PDF to print…</button>
-            <div class="msep"></div>
-            <button id="bbEdExp">Export my earlier edits (for Claude)</button>
             <button id="bbClose">Close the book</button>
           </div></div>
       </div></div>
@@ -1174,8 +1172,6 @@ const Book = (() => {
   }
   const EW = (h, u, l) => u == null || u < 0 ? h : `<span class="ed-t" data-u="${u}" data-l="${l}">${h}</span>`;
   function X(tu, mode, lang, u, en){ const t = tu && tu[u]; if (mode === "tr" && t) return { main: EW(inline(t), u, lang), sub: "" }; if (mode === "bi" && t) return { main: EW(inline(en), u, "en"), sub: `<span class="tr" lang="${lang}" data-u="${u}" data-l="${lang}">${inline(t)}</span>` }; return { main: EW(inline(en), u, "en"), sub: "" }; }
-  const EDK = "chairside.edits";
-  const storedEdits = () => { try { const e = JSON.parse(localStorage.getItem(EDK) || "{}"); e.text = e.text || {}; e.blocks = e.blocks || {}; e.order = e.order || {}; e.fx = e.fx || {}; return e; } catch(err){ return { text: {}, blocks: {}, order: {}, fx: {} }; } };
   function chapterBlocks(t){
     const B = build(t), ed = edition(), trr = trFor(t, ed.lang), tu = trr && !trr.stale ? trr.units : null, mode = tu ? ed.mode : "en", lang = ed.lang;
     const out = [];
@@ -1554,13 +1550,7 @@ const Book = (() => {
     const fo = p.folio ? `<div class="fo">${esc(p.folio)}</div>` : "";
     return `<div class="sheet ${side} k-${p.kind}">${head}<div class="pin bk"${p.fit && p.fit < 1 ? ` style="font-size:${(L.fs * p.fit).toFixed(2)}px"` : ""}>${p.html || ""}</div>${fo}</div>`;
   }
-  function exportEdits(){
-    const E = storedEdits(); const n = Object.keys(E.text).length + Object.keys(E.blocks).length + Object.keys(E.order).length;
-    if (!n){ toast("You have not changed anything yet."); return; }
-    const blob = new Blob([JSON.stringify(Object.assign({ book: S.meta.title, exported: new Date().toISOString() }, E), null, 2)], { type: "application/json" });
-    const aEl = document.createElement("a"); aEl.href = URL.createObjectURL(blob); aEl.download = "in-the-chair-edits.json"; document.body.appendChild(aEl); aEl.click(); setTimeout(() => { URL.revokeObjectURL(aEl.href); aEl.remove(); }, 1000);
-    toast("Edits saved as in-the-chair-edits.json. Send this file to Claude to make them permanent.");
-  }
+
   function printBook(){
     if (!pages.length) return;
     let box = document.getElementById("printBook"); if (box) box.remove();
@@ -2142,7 +2132,6 @@ const Book = (() => {
         case "bbNext": next(); break;
         case "bbClose": close(); break;
         case "bbPdf": printBook(); break;
-        case "bbEdExp": exportEdits(); break;
         case "bbSound": P.sound = !P.sound; saveP(); updateUI(); if (P.sound) sound(); break;
         case "bbRead": toggleRead(); break;
         case "bbFwd": stepLine(1); break;
