@@ -11858,3 +11858,198 @@
 **Pinyin:** Wǒmen yìqǐ lái zhǎo yuányīn.
 **Dịch:** Mình cùng nhau tìm nguyên nhân.
 - **原因** (yuányīn): nguyên nhân
+
+## Chương 3 · Răng khôn · H. Cụm từ hay dùng
+
+### **swollen gum / gum flap（牙龈肿／龈瓣肿）**：“最后一颗牙后面的龈瓣肿了吗？”
+**Pinyin:** Zuìhòu yì kē yá hòumian de yínbàn zhǒng le ma?
+**Dịch:** Vạt nướu phía sau răng cuối cùng có sưng không?
+- **龈瓣** (yínbàn): vạt nướu (trùm răng khôn)
+
+### **can't open your mouth fully（嘴张不开）**：“嘴能完全张开吗，还是受限？”
+**Pinyin:** Zuǐ néng wánquán zhāng kāi ma, háishi shòuxiàn?
+**Dịch:** Miệng có há hết cỡ được không, hay bị hạn chế?
+- **张开** (zhāng kāi): há ra · **受限** (shòuxiàn): bị hạn chế
+
+### **a bad taste in the mouth（嘴里有怪味）**：“有没有觉得嘴里有怪味？”
+**Pinyin:** Yǒu méiyǒu juéde zuǐ lǐ yǒu guàiwèi?
+**Dịch:** Có thấy miệng có vị lạ không?
+
+### **hurts to swallow（吞咽疼痛）**：“那一边吞咽的时候疼吗？”
+**Pinyin:** Nà yì biān tūnyàn de shíhou téng ma?
+**Dịch:** Bên đó lúc nuốt có đau không?
+
+### **spread to the ear / throat（放射到耳朵／喉咙）**：“疼痛会放射到耳朵或喉咙吗？”
+**Pinyin:** Téngtòng huì fàngshè dào ěrduo huò hóulong ma?
+**Dịch:** Cơn đau có lan lên tai hoặc họng không?
+- **喉咙** (hóulong): cổ họng
+
+### **feel hot and shivery（发热发冷）**：“有没有觉得忽冷忽热？”
+**Pinyin:** Yǒu méiyǒu juéde hū lěng hū rè?
+**Dịch:** Có thấy lúc lạnh lúc nóng không?
+
+### **flare up（发作）**：“压力大的时候它是不是容易发作？”
+**Pinyin:** Yālì dà de shíhou tā shì bu shì róngyì fāzuò?
+**Dịch:** Lúc căng thẳng nhiều nó có dễ tái phát không?
+- **压力大** (yālì dà): áp lực lớn, căng thẳng
+
+### **swelling spreading to the neck（肿胀扩散到脖子）**：“肿胀有没有往脖子下面扩散？”
+**Pinyin:** Zhǒngzhàng yǒu méiyǒu wǎng bózi xiàmian kuòsàn?
+**Dịch:** Chỗ sưng có lan xuống cổ không?
+
+### **under the tongue（舌下）**：“有没有感觉舌头被往上顶？”
+**Pinyin:** Yǒu méiyǒu gǎnjué shétou bèi wǎng shàng dǐng?
+**Dịch:** Có thấy lưỡi bị đẩy lên không?
+- **舌下** (shéxià): dưới lưỡi · **顶** (dǐng): đẩy lên
+
+### **difficulty breathing or swallowing（呼吸或吞咽困难）**：“有没有呼吸或吞咽困难？”
+**Pinyin:** Yǒu méiyǒu hūxī huò tūnyàn kùnnan?
+**Dịch:** Có khó thở hoặc khó nuốt không?
+
+### **go straight to the emergency department（直接去急诊）**：“如果出现这种情况，直接去急诊。”
+**Pinyin:** Rúguǒ chūxiàn zhè zhǒng qíngkuàng, zhíjiē qù jízhěn.
+**Dịch:** Nếu xảy ra tình huống này, đi thẳng cấp cứu.
+
+### **a wisdom tooth that hasn't fully come through（没有完全长出来的智齿）**：“这是一颗没有完全长出来的智齿。”
+**Pinyin:** Zhè shì yì kē méiyǒu wánquán zhǎng chūlai de zhìchǐ.
+**Dịch:** Đây là một răng khôn chưa mọc hết.
+- **智齿** (zhìchǐ): răng khôn · **长出来** (zhǎng chūlai): mọc ra
+
+### **stuck / impacted（卡住／阻生）**：“它卡在前面那颗牙上，也就是'阻生'。”
+**Pinyin:** Tā qiǎ zài qiánmian nà kē yá shang, yě jiù shì "zǔshēng".
+**Dịch:** Nó bị kẹt vào răng phía trước, tức là "mọc ngầm/mọc kẹt".
+- **卡** (qiǎ): kẹt · **阻生** (zǔshēng): mọc kẹt, mọc ngầm · **也就是**: tức là
+
+### **tilted forward / leaning against（往前倾斜／靠在……上）**：“它往前倾，靠在你的第二磨牙上。”
+**Pinyin:** Tā wǎng qián qīng, kào zài nǐ de dì èr móyá shang.
+**Dịch:** Nó nghiêng về trước, tựa vào răng hàm thứ hai của em.
+- **倾斜** (qīngxié): nghiêng · **靠** (kào): tựa vào
+
+### **trap food and bacteria（藏食物和细菌）**：“龈瓣会藏食物和细菌。”
+**Pinyin:** Yínbàn huì cáng shíwù hé xìjūn.
+**Dịch:** Vạt nướu sẽ giắt thức ăn và vi khuẩn.
+- **藏** (cáng): giấu, chứa
+
+### **damage the tooth in front（损害前面的牙）**：“它开始损害前面那颗牙了。”
+**Pinyin:** Tā kāishǐ sǔnhài qiánmian nà kē yá le.
+**Dịch:** Nó đã bắt đầu làm hại răng phía trước.
+- **损害** (sǔnhài): làm hại
+
+### **close to the nerve（离神经很近）**：“牙根离神经非常近。”
+**Pinyin:** Yágēn lí shénjīng fēicháng jìn.
+**Dịch:** Chân răng rất gần dây thần kinh.
+
+### **numbness or tingling（麻木或刺麻）**：“嘴唇有出现麻木或刺麻的风险。”
+**Pinyin:** Zuǐchún yǒu chūxiàn mámù huò cì má de fēngxiǎn.
+**Dịch:** Có nguy cơ môi bị tê hoặc tê rần.
+
+### **temporary / permanent（暂时的／永久的）**：“大多数变化是暂时的，永久的很少见。”
+**Pinyin:** Dàduōshù biànhuà shì zànshí de, yǒngjiǔ de hěn shǎojiàn.
+**Dịch:** Phần lớn thay đổi là tạm thời, vĩnh viễn thì rất hiếm.
+- **暂时** (zànshí): tạm thời · **少见** (shǎojiàn): hiếm gặp
+
+### **affect feeling, not movement（影响感觉，不影响运动）**：“影响的是感觉，不是运动。”
+**Pinyin:** Yǐngxiǎng de shì gǎnjué, bú shì yùndòng.
+**Dịch:** Bị ảnh hưởng là cảm giác, không phải cử động.
+- **运动** (yùndòng): vận động
+
+### **give you a number for your tooth（给出针对你这颗牙的数字）**：“扫描后我能给你一个针对这颗牙的数字。”
+**Pinyin:** Sǎomiáo hòu wǒ néng gěi nǐ yí ge zhēnduì zhè kē yá de shùzì.
+**Dịch:** Sau khi chụp quét tôi có thể cho em con số dành riêng cho răng này.
+- **针对** (zhēnduì): riêng cho · **数字** (shùzì): con số
+
+### **calm the infection down first（先让感染平息）**：“我们需要先让感染平息下来。”
+**Pinyin:** Wǒmen xūyào xiān ràng gǎnrǎn píngxī xialai.
+**Dịch:** Mình cần làm cho nhiễm trùng dịu xuống trước.
+- **平息** (píngxī): lắng xuống
+
+### **wash out under the gum（冲洗牙龈下面）**：“我会冲洗龈瓣下面。”
+**Pinyin:** Wǒ huì chōngxǐ yínbàn xiàmian.
+**Dịch:** Tôi sẽ bơm rửa dưới vạt nướu.
+
+### **smooth the top tooth（磨平上面的牙）**：“我会把上面那颗牙的尖磨平。”
+**Pinyin:** Wǒ huì bǎ shàngmian nà kē yá de jiān mó píng.
+**Dịch:** Tôi sẽ mài phẳng múi nhọn của răng hàm trên đó.
+- **尖** (jiān): múi nhọn · **磨平** (mó píng): mài phẳng
+
+### **take the tooth out / remove the tooth（拔牙）**：“等它平息了，我建议把这颗牙拔掉。”
+**Pinyin:** Děng tā píngxī le, wǒ jiànyì bǎ zhè kē yá bá diào.
+**Dịch:** Đợi nó lắng xuống, tôi đề nghị nhổ răng này.
+- **等……了**: đợi đến khi…
+
+### **leave the roots in place（保留牙根）**：“冠切术会把牙根留在原处。”
+**Pinyin:** Guānqiēshù huì bǎ yágēn liú zài yuánchù.
+**Dịch:** Cắt thân răng sẽ để chân răng lại tại chỗ.
+- **保留** (bǎoliú): giữ lại · **原处** (yuánchù): chỗ cũ
+
+### **refer you to an oral surgeon（转诊给口腔外科医生）**：“我想把你转给一位口腔外科医生。”
+**Pinyin:** Wǒ xiǎng bǎ nǐ zhuǎn gěi yí wèi kǒuqiāng wàikē yīshēng.
+**Dịch:** Tôi muốn chuyển em đến một bác sĩ phẫu thuật miệng.
+
+### **warm salt-water rinses（温盐水漱口）**：“一天用温盐水漱口四到五次。”
+**Pinyin:** Yì tiān yòng wēn yánshuǐ shùkǒu sì dào wǔ cì.
+**Dịch:** Mỗi ngày súc miệng nước muối ấm bốn đến năm lần.
+
+### **finish the course（吃完疗程）**：“一定要把抗生素的疗程吃完。”
+**Pinyin:** Yídìng yào bǎ kàngshēngsù de liáochéng chī wán.
+**Dịch:** Nhất định phải uống hết liệu trình kháng sinh.
+- **疗程** (liáochéng): liệu trình · **一定要** (yídìng yào): nhất định phải
+
+### **take it with food（饭后服用）**：“饭后吃，免得胃不舒服。”
+**Pinyin:** Fàn hòu chī, miǎnde wèi bù shūfu.
+**Dịch:** Uống sau ăn, để khỏi khó chịu dạ dày.
+- **服用** (fúyòng): uống (thuốc) · **免得** (miǎnde): để khỏi · **胃** (wèi): dạ dày
+
+### **the swelling peaks（肿胀达到高峰）**：“肿胀通常在第二、三天达到高峰。”
+**Pinyin:** Zhǒngzhàng tōngcháng zài dì èr, sān tiān dádào gāofēng.
+**Dịch:** Sưng thường đạt đỉnh vào ngày thứ hai, thứ ba.
+- **达到高峰** (dádào gāofēng): đạt đỉnh
+
+### **dry socket（干槽症）**：“如果从第三天开始越来越疼，可能是干槽症。”
+**Pinyin:** Rúguǒ cóng dì sān tiān kāishǐ yuè lái yuè téng, kěnéng shì gāncáozhèng.
+**Dịch:** Nếu từ ngày thứ ba bắt đầu càng lúc càng đau, có thể là ổ răng khô.
+- **越来越** (yuè lái yuè): càng lúc càng
+
+### “这不是考试。我只是想确认我讲清楚了。”
+**Pinyin:** Zhè bú shì kǎoshì. Wǒ zhǐshì xiǎng quèrèn wǒ jiǎng qīngchu le.
+**Dịch:** Đây không phải bài kiểm tra. Tôi chỉ muốn chắc là mình đã giải thích rõ.
+- **确认** (quèrèn): xác nhận · **讲清楚** (jiǎng qīngchu): nói rõ
+
+### “如果你朋友问你我说了什么，你会怎么跟他说？”
+**Pinyin:** Rúguǒ nǐ péngyou wèn nǐ wǒ shuō le shénme, nǐ huì zěnme gēn tā shuō?
+**Dịch:** Nếu bạn em hỏi tôi đã nói gì, em sẽ kể với bạn thế nào?
+
+#### Nên nhớ
+- Cách hỏi teach-back nhẹ nhàng, không như kiểm tra.
+
+### “这是真的'是'，还是客气的'是'？”
+**Pinyin:** Zhè shì zhēn de "shì", háishi kèqi de "shì"?
+**Dịch:** Đây là "vâng" thật, hay "vâng" cho lịch sự?
+- **客气** (kèqi): khách sáo
+
+### “我用大字给你写下来。”
+**Pinyin:** Wǒ yòng dà zì gěi nǐ xiě xialai.
+**Dịch:** Tôi viết ra chữ to cho em.
+
+### “是我不好，那些是专业词。”
+**Pinyin:** Shì wǒ bù hǎo, nàxiē shì zhuānyè cí.
+**Dịch:** Là lỗi tôi, mấy từ đó là từ chuyên môn.
+- **专业词** (zhuānyè cí): thuật ngữ chuyên môn
+
+### “我们围绕你的考试来安排。”
+**Pinyin:** Wǒmen wéirào nǐ de kǎoshì lái ānpái.
+**Dịch:** Mình sắp xếp xoay quanh lịch thi của em.
+- **围绕** (wéirào): xoay quanh
+
+### “谁都不应该在考试那周做手术。”
+**Pinyin:** Shéi dōu bù yīnggāi zài kǎoshì nà zhōu zuò shǒushù.
+**Dịch:** Không ai nên phẫu thuật vào tuần thi cả.
+
+### “我可以给你的学校开一张证明。”
+**Pinyin:** Wǒ kěyǐ gěi nǐ de xuéxiào kāi yì zhāng zhèngmíng.
+**Dịch:** Tôi có thể viết giấy xác nhận gửi trường em.
+- **开证明** (kāi zhèngmíng): cấp giấy xác nhận
+
+### “你想两边一起做，只恢复一次吗？”
+**Pinyin:** Nǐ xiǎng liǎng biān yìqǐ zuò, zhǐ huīfù yí cì ma?
+**Dịch:** Em có muốn làm cả hai bên cùng lúc, chỉ phải hồi phục một lần không?
