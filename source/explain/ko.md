@@ -8497,3 +8497,235 @@
 ### **split the payment (나눠 내다)**: "두 달로 나눠 내시게 해 드릴게요."
 **Dịch:** Tôi sẽ để anh/chị chia ra trả trong hai tháng.
 - **-게 해 드리다**: làm cho (anh/chị) được…
+
+## Chương 1 · Đau răng · H. Cụm từ hay dùng
+
+### **sharp / dull / throbbing / constant / intermittent pain (날카로운 / 둔한 / 욱신거리는 / 지속적인 / 간헐적인 통증)**: "찌르듯이 아프세요, 아니면 묵직하게 아프세요?"
+**Dịch:** Đau như bị đâm, hay đau âm âm nặng nề?
+- **날카롭다**: sắc, nhói · **둔하다** (鈍): âm ỉ · **지속적** (持續的): liên tục · **간헐적** (間歇的, gián hiết): từng cơn
+- **찌르듯이**: như bị đâm · **묵직하다**: nặng nề, âm âm
+
+### **pain that lingers (오래가는 통증)**: "찬 걸 마신 뒤에 통증이 오래가요?"
+**Dịch:** Uống đồ lạnh xong cơn đau có kéo dài không?
+- **오래가다**: kéo dài · **-(으)ㄴ 뒤에**: sau khi
+
+### **wake someone up at night (밤에 깨게 하다)**: "밤에 아파서 깨세요?"
+**Dịch:** Ban đêm anh có đau đến tỉnh giấc không?
+
+### **come on by itself (저절로 생기다)**: "가만히 있어도 저절로 아플 때가 있어요?"
+**Dịch:** Có lúc nào ngồi yên mà vẫn tự nhiên đau không?
+- **가만히 있다**: ở yên · **저절로**: tự nhiên, tự nó
+
+### **radiate / spread to (~로 퍼지다)**: "귀나 관자놀이까지 통증이 퍼져요?"
+**Dịch:** Cơn đau có lan lên tai hoặc thái dương không?
+- **관자놀이**: thái dương · **퍼지다**: lan
+
+### **tender to bite on (씹을 때 아픈)**: "씹을 때 아프세요?"
+**Dịch:** Khi nhai có đau không?
+
+### **pinpoint the tooth (어느 이인지 정확히 짚다)**: "어느 이인지 정확히 짚으실 수 있어요?"
+**Dịch:** Anh chỉ chính xác được là răng nào không?
+- **짚다**: chỉ trúng, chạm vào · **정확히** (正確): chính xác
+
+### **on a scale of zero to ten (0에서 10까지 점수로)**: "0에서 10까지 점수로 하면 얼마나 아프세요?"
+**Dịch:** Nếu cho điểm từ 0 đến 10 thì đau mức nào?
+- **점수** (點數): điểm · **얼마나**: bao nhiêu, mức nào
+
+### **put someone off their food (입맛을 잃게 하다)**: "아파서 잘 못 드세요?"
+**Dịch:** Đau quá nên anh không ăn được mấy à?
+- **입맛**: khẩu vị · **잃다**: mất · **잘 못 드시다**: ăn không được (kính ngữ)
+
+### **decay has crept in under the filling (때운 것 밑으로 충치가 파고들다)**: "오래 때운 것 밑으로 충치가 파고들었어요."
+**Dịch:** Sâu đã ăn vào bên dưới miếng trám cũ.
+- **때운 것**: chỗ đã trám · **밑으로**: xuống dưới · **파고들다**: đào sâu vào
+
+### **close to the nerve (신경에 가까운)**: "충치가 신경에 아주 가까워요."
+**Dịch:** Lỗ sâu rất gần dây thần kinh.
+
+### **inflamed beyond the point of healing (회복할 수 없을 만큼 염증이 생긴)**: "신경이 스스로 회복할 수 없을 만큼 염증이 생겼어요."
+**Dịch:** Tủy đã viêm đến mức không thể tự hồi phục.
+- **스스로**: tự mình · **-(으)ㄹ 만큼**: đến mức · **염증** (炎症): viêm
+
+### **no sign of an abscess (농양 소견 없음)**: "농양은 보이지 않아요. 다행이에요."
+**Dịch:** Không thấy áp xe. May quá.
+- **소견** (所見, sở kiến): dấu hiệu quan sát được · **다행** (多幸): may mắn
+
+### **the X-ray shows / suggests (X선상 ~로 보인다)**: "X선상 뿌리 주변 조직이 자극받은 걸로 보여요."
+**Dịch:** Trên X-quang, mô quanh chân răng trông như bị kích thích.
+- **X선상** (-線上): trên phim X-quang · **조직** (組織): mô · **자극받다** (刺戟): bị kích thích
+
+### **rule out a crack (금을 배제하다)**: "아직은 금을 배제할 수 없어요."
+**Dịch:** Hiện chưa thể loại trừ vết nứt.
+- **금**: vết nứt · **배제** (排除, bài trừ): loại trừ
+
+### **fit with / point to (~와 맞아떨어지다 / ~를 가리키다)**: "모든 게 신경 염증을 가리켜요."
+**Dịch:** Mọi thứ đều chỉ về viêm tủy.
+- **맞아떨어지다**: khớp với · **가리키다**: chỉ về
+
+### "~하기 전까지는 100% 확신할 수 없어요."
+**Dịch:** Trước khi…, tôi không thể chắc chắn 100%.
+- **-기 전까지는**: cho đến trước khi · **확신** (確信): chắc chắn
+
+### "가장 가능성이 높은 건 ~예요."
+**Dịch:** Khả năng cao nhất là…
+- **가능성** (可能性): khả năng
+
+### "나중에 놀라시는 것보다 지금 제게서 들으시는 게 나아요."
+**Dịch:** Nghe từ tôi bây giờ vẫn hơn là sau này bị bất ngờ.
+- **놀라다**: giật mình · **N에게서**: từ N · **A보다 B가 낫다**: B tốt hơn A
+
+### "만약 ~가 발견되면 계획이 바뀌어요."
+**Dịch:** Nếu phát hiện…, kế hoạch sẽ thay đổi.
+- **만약** (萬若): nếu · **발견되다** (發見): được phát hiện
+
+### "대부분은 ~하지만, 항상 그런 건 아니에요."
+**Dịch:** Phần lớn là…, nhưng không phải lúc nào cũng vậy.
+- **항상** (恒常): luôn luôn
+
+### **save the tooth (이를 살리다)**: "첫 번째 방법은 이를 살리는 거예요."
+**Dịch:** Cách thứ nhất là giữ lại răng.
+- **살리다**: cứu, giữ sống
+
+### **take the tooth out (이를 빼다)**: "두 번째는 이를 빼는 거예요."
+**Dịch:** Cách thứ hai là nhổ răng.
+
+### **fill the gap (빈자리를 채우다)**: "나중에 빈자리를 채우고 싶으시면 방법이 있어요."
+**Dịch:** Sau này nếu muốn lấp chỗ trống thì có cách.
+- **빈자리**: chỗ trống · **채우다**: lấp đầy
+
+### **buy some time (시간을 벌다)**: "이렇게 하면 결정할 시간을 벌 수 있어요."
+**Dịch:** Làm vậy thì có thêm thời gian để quyết định.
+- **시간을 벌다**: câu giờ, có thêm thời gian
+
+### **a long-term trade-off (장기적인 득실)**: "그냥 싼 선택이 아니라 장기적인 득실이 있는 선택이에요."
+**Dịch:** Đây không chỉ là lựa chọn rẻ, mà là lựa chọn có được mất lâu dài.
+- **장기적** (長期的): lâu dài · **득실** (得失, đắc thất): được mất
+
+### **weigh up the options (선택지를 따져 보다)**: "천천히 선택지를 따져 보세요."
+**Dịch:** Hãy từ từ cân nhắc các lựa chọn.
+- **선택지** (選擇肢): các phương án · **따지다**: cân nhắc kỹ
+
+### **it's entirely your choice (전적으로 본인의 선택)**: "어떻게 하시든 전적으로 환자분 선택이에요."
+**Dịch:** Dù anh làm thế nào thì hoàn toàn là lựa chọn của anh.
+- **전적으로** (全的): hoàn toàn · **-든**: dù
+
+### **a small chance of (~할 작은 가능성)**: "감각 저하가 오래갈 작은 가능성이 있어요."
+**Dịch:** Có một khả năng nhỏ là giảm cảm giác kéo dài.
+- **감각 저하** (感覺低下): giảm cảm giác
+
+### **a flare-up (급성 악화)**: "치료 후에 가끔 급성 악화가 올 수 있어요."
+**Dịch:** Sau điều trị đôi khi có thể có đợt bùng phát cấp.
+- **가끔**: thỉnh thoảng
+
+### **refer someone to a specialist (전문의에게 의뢰하다)**: "전문의에게 의뢰해야 할 수도 있어요."
+**Dịch:** Có thể phải chuyển anh đến bác sĩ chuyên khoa.
+
+### **a written estimate (서면 견적)**: "시작 전에 서면 견적을 드릴게요."
+**Dịch:** Trước khi bắt đầu tôi sẽ đưa báo giá bằng văn bản.
+
+### **spread the cost (비용을 나누어 내다)**: "몇 달에 걸쳐 나누어 내실 수 있어요."
+**Dịch:** Có thể chia ra trả trong vài tháng.
+
+### **set up a payment plan (분할 납부를 잡다)**: "실장님이 분할 납부를 잡아 드릴 수 있어요."
+**Dịch:** Quản lý có thể sắp xếp trả góp cho anh.
+- **분할 납부** (分割納付): trả góp
+
+### **pre-approval from your insurer (보험사 사전 승인)**: "어떤 치료는 보험사 사전 승인이 필요해요."
+**Dịch:** Một số điều trị cần bảo hiểm duyệt trước.
+- **사전** (事前): trước · **승인** (承認, thừa nhận): phê duyệt
+
+### "오늘 무엇을 하는지 직접 말씀해 주시겠어요?"
+**Dịch:** Anh có thể tự nói lại hôm nay mình sẽ làm gì không ạ?
+- **직접** (直接): tự mình · **-는지**: (việc) … gì
+
+#### Nên nhớ
+- Câu kiểm tra hiểu biết (teach-back) trước khi đồng ý điều trị.
+
+### "언제든 마음을 바꾸셔도 돼요."
+**Dịch:** Anh có thể đổi ý bất cứ lúc nào.
+- **마음을 바꾸다**: đổi ý · **-아/어도 돼요**: … cũng được
+
+### "혹시 잘 이해 안 되는 부분 있으세요?"
+**Dịch:** Có phần nào anh chưa hiểu rõ không ạ?
+- **부분** (部分): phần
+
+### "~에 대해 상의했다고 기록해 둘게요."
+**Dịch:** Tôi sẽ ghi lại là chúng ta đã bàn về…
+- **N에 대해**: về N · **상의** (相議): bàn bạc · **기록해 두다** (記錄): ghi lại
+
+### "손 드시면 멈출게요."
+**Dịch:** Anh giơ tay là tôi dừng.
+- **손(을) 들다**: giơ tay · **멈추다**: dừng
+
+### "뭘 하든 먼저 말씀드릴게요."
+**Dịch:** Làm gì tôi cũng sẽ nói trước.
+
+### "코로 천천히 숨 들이마시세요."
+**Dịch:** Hít thở chậm bằng mũi.
+- **들이마시다**: hít vào
+
+### "정말 잘하고 계세요."
+**Dịch:** Anh đang làm rất tốt.
+
+### "환자분 속도에 맞춰서 할게요."
+**Dịch:** Tôi sẽ làm theo nhịp của anh.
+- **속도** (速度): tốc độ · **N에 맞추다**: làm theo N
+
+### **numb the tooth / top up the anesthetic (이를 마취하다 / 마취를 추가하다)**: "마취를 조금 더 할게요."
+**Dịch:** Tôi gây tê thêm một chút.
+- **마취** (痲醉): gây tê · **추가** (追加): thêm
+
+### **pressure, not pain (아픈 게 아니라 누르는 느낌)**: "누르는 느낌은 있지만 아프진 않을 거예요."
+**Dịch:** Sẽ có cảm giác đè ép nhưng không đau.
+- **누르다**: ấn, đè
+
+### **keep your head still (고개를 가만히 두다)**: "이 부분은 고개를 가만히 있어 주세요."
+**Dịch:** Đoạn này xin giữ đầu yên.
+- **고개**: đầu (cổ) · **가만히**: yên
+
+### **bite down gently (살짝 물다)**: "살짝 물어 보세요."
+**Dịch:** Cắn nhẹ thử xem.
+
+### **feel high (높게 느껴지다)**: "때운 데가 높게 느껴지세요?"
+**Dịch:** Chỗ trám có thấy cộm cao không?
+- **데**: chỗ · **느껴지다**: cảm thấy
+
+### **avoid chewing on that side (그쪽으로 씹지 않기)**: "크라운 씌울 때까지 그쪽으로 씹지 마세요."
+**Dịch:** Cho đến khi chụp mão xong, đừng nhai bên đó.
+- **씌우다**: chụp lên · **N까지**: cho đến N
+
+### **until the numbness wears off (마취가 풀릴 때까지)**: "마취가 풀릴 때까지 드시지 마세요."
+**Dịch:** Đừng ăn cho đến khi hết tê.
+- **풀리다**: hết, tan
+
+### **at regular intervals (시간 맞춰)**: "파라세타몰은 시간 맞춰 드세요."
+**Dịch:** Paracetamol thì uống đúng giờ.
+- **시간 맞추다**: canh đúng giờ
+
+### **don't exceed the maximum dose (최대 용량을 넘기지 않기)**: "설명서의 최대 용량을 넘기지 마세요."
+**Dịch:** Đừng uống quá liều tối đa trong tờ hướng dẫn.
+- **용량** (用量): liều · **넘기다**: vượt quá · **설명서** (說明書): tờ hướng dẫn
+
+### **call us straight away if… (~하면 바로 전화하기)**: "부기가 생기면 바로 전화 주세요."
+**Dịch:** Nếu bị sưng thì gọi ngay cho chúng tôi.
+
+### **a bit tender for a few days (며칠 좀 욱신거림)**: "며칠 좀 욱신거리는 건 정상이에요."
+**Dịch:** Vài ngày hơi nhức là bình thường.
+
+### "충분히 그렇게 말씀하실 만해요."
+**Dịch:** Anh nói vậy là hoàn toàn có lý.
+- **-(으)ㄹ 만하다**: đáng, có lý để
+
+### "죄송해요. 있어서는 안 될 일이었어요."
+**Dịch:** Tôi xin lỗi. Đó là chuyện lẽ ra không được xảy ra.
+- **-아/어서는 안 되다**: không được phép…
+
+### "그건 저희 잘못이에요."
+**Dịch:** Đó là lỗi của chúng tôi.
+
+### "알아보고 ~까지 연락드릴게요."
+**Dịch:** Tôi sẽ tìm hiểu và liên lạc lại trước…
+- **알아보다**: tìm hiểu · **연락드리다** (連絡): liên lạc (kính ngữ)
+
+### "~를 약속드릴 수는 없지만, ~는 꼭 할게요."
+**Dịch:** Tôi không thể hứa…, nhưng chắc chắn tôi sẽ…
