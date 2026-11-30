@@ -7574,3 +7574,183 @@
 ### 알겠어요. 잘못을 인정해 주셔서 고마워요.
 **Dịch:** Tôi hiểu rồi. Cảm ơn cô đã nhận lỗi.
 - **잘못**: lỗi · **인정하다** (認定): thừa nhận
+
+## Chương 3 · Răng khôn · I. Tái khám và biến chứng
+
+### 안녕하세요, 지호예요. 항생제 먹고 있는데 오늘 아침에 부기가 더 커졌고 목 쪽으로 내려가요. 삼키기도 힘들어요.
+**Dịch:** Chào bác sĩ, tôi là Ji-ho. Tôi đang uống kháng sinh mà sáng nay sưng to hơn, còn lan xuống phía cổ. Nuốt cũng khó.
+- **-고 있는데**: đang… mà · **부기** (浮氣): chỗ sưng · **커지다**: to ra · **내려가다**: đi xuống
+- **삼키기**: việc nuốt (-기 danh từ hóa)
+
+### 지호 님, 전화 주셔서 감사해요. 이건 중요해요. 지금 숨은 괜찮으세요?
+**Dịch:** Ji-ho, cảm ơn em đã gọi. Việc này quan trọng. Giờ thở có ổn không?
+- **숨**: hơi thở · **N은/는**: (nhấn, đối chiếu)
+
+### 네, 근데 삼키기가 힘들어요. 목소리도 좀 이상해요.
+**Dịch:** Vâng, nhưng nuốt khó. Giọng cũng hơi lạ.
+- **목소리**: giọng · **이상하다** (異常): lạ
+
+### 알겠어요. 지금 바로 병원 응급실로 가셔야 해요. 여기 예약 기다리지 마세요. 목까지 부기가 퍼지고 삼키기 힘든 건 빠르게 심각해질 수 있고, 필요하면 거기서 수액으로 치료할 수 있어요.
+**Dịch:** Tôi hiểu. Em phải đến phòng cấp cứu bệnh viện ngay bây giờ. Đừng đợi lịch hẹn ở đây. Sưng lan xuống cổ và khó nuốt có thể nặng lên nhanh, nếu cần thì ở đó có thể truyền dịch điều trị.
+- **지금 바로**: ngay bây giờ · **-셔야 해요**: phải… (kính ngữ) · **-지 마세요**: đừng…
+- **N까지**: đến N · **심각하다** (深刻): nghiêm trọng · **수액** (輸液, thâu dịch): dịch truyền
+
+#### Nên nhớ
+- **지금 바로 병원 응급실로 가셔야 해요. 여기 예약 기다리지 마세요.** — chỉ dẫn dứt khoát khi có dấu hiệu nguy hiểm.
+
+### 많이 안 좋은 거예요?
+**Dịch:** Có tệ lắm không ạ?
+- **안 좋다**: không tốt, tệ · **-(으)ㄴ 거예요?**: có phải là… không?
+
+### 오늘 병원에서 봐야 하는 상황이고, 거기는 이런 경우에 잘 대비되어 있어요. 같이 가 줄 사람 있어요? 언제든 숨쉬기가 더 힘들어지면 구급차를 부르세요.
+**Dịch:** Đây là tình huống cần khám ở bệnh viện hôm nay, và ở đó họ đã chuẩn bị sẵn cho trường hợp thế này. Có ai đi cùng em không? Bất cứ lúc nào thở khó hơn thì gọi xe cứu thương.
+- **상황** (狀況, trạng huống): tình huống · **대비되다** (對備): được chuẩn bị sẵn · **같이 가 주다**: đi cùng giúp
+- **언제든**: bất cứ lúc nào · **구급차** (救急車, cứu cấp xa): xe cứu thương · **부르다**: gọi
+
+#### Nên nhớ
+- **거기는 이런 경우에 잘 대비되어 있어요.** — trả lời thật mà vẫn trấn an.
+
+### 룸메이트가 있어요. 지금 바로 갈게요.
+**Dịch:** Có bạn cùng phòng. Tôi đi ngay đây.
+- **룸메이트**: bạn cùng phòng · **-(으)ㄹ게요**: tôi sẽ… (hứa)
+
+### 좋아요. 병원 구강외과에 전화해서 지호 님이 간다고 알려 둘게요. 어떻게 됐는지 꼭 알려 주세요.
+**Dịch:** Được. Tôi sẽ gọi khoa phẫu thuật miệng của bệnh viện báo trước là Ji-ho sắp đến. Nhất định báo cho tôi kết quả thế nào nhé.
+- **구강외과** (口腔外科, khẩu xoang ngoại khoa): khoa phẫu thuật miệng · **-다고 알려 두다**: báo trước rằng…
+- **어떻게 됐는지**: chuyện đã ra sao · **꼭**: nhất định
+
+### 통증이 좋아졌었는데 오늘 더 심해요. 아주 깊게 아프고 귀까지 울려요. 진통제가 안 들어요.
+**Dịch:** Cơn đau đã đỡ rồi mà hôm nay nặng hơn. Đau rất sâu, lan đến tận tai. Thuốc giảm đau không ăn thua.
+- **통증** (痛症, thống chứng): cơn đau · **-았/었었는데**: đã từng… (nhưng giờ khác) · **심하다** (甚): nặng
+- **울리다**: (đau) dội lên · **진통제** (鎭痛劑, trấn thống tễ): thuốc giảm đau · **(약이) 듣다**: có tác dụng
+
+### 드라이 소켓 같아요. 뺀 자리의 피딱지가 녹거나 빠져서 아래 뼈가 드러난 거예요. 많이 아프지만 위험하진 않고, 대부분 감염도 아니에요.
+**Dịch:** Có vẻ là viêm ổ răng khô. Cục máu đông ở chỗ nhổ bị tan hoặc rơi ra nên xương bên dưới bị lộ. Đau nhiều nhưng không nguy hiểm, và phần lớn cũng không phải nhiễm trùng.
+- **드라이 소켓**: ổ răng khô (dry socket) · **뺀 자리**: chỗ đã nhổ · **피딱지**: cục máu đông, vảy máu
+- **녹다**: tan · **드러나다**: lộ ra · **위험하다** (危險): nguy hiểm
+
+#### Nên nhớ
+- **많이 아프지만 위험하진 않고** — đau nhưng không nguy hiểm.
+
+### 제가 뭘 잘못한 거예요?
+**Dịch:** Có phải tôi đã làm sai gì không?
+- **잘못하다**: làm sai
+
+### 꼭 그런 건 아니에요. 주의사항을 다 지켜도 생길 수 있어요. 흡연, 빨대 사용, 첫날 세게 헹구는 것이 위험을 높이긴 하지만, 그냥 생기기도 해요. 오늘 오세요. 씻어 내고 드레싱을 넣어 드릴게요. 대부분 한 시간 안에 훨씬 편해지세요.
+**Dịch:** Không hẳn vậy đâu. Dù giữ đúng mọi lời dặn vẫn có thể xảy ra. Hút thuốc, dùng ống hút, súc mạnh ngày đầu đúng là làm tăng nguy cơ, nhưng cũng có khi tự xảy ra. Hôm nay em đến nhé. Tôi rửa sạch rồi đặt thuốc băng vào. Đa số trong vòng một giờ là dễ chịu hơn nhiều.
+- **꼭 그런 건 아니다**: không hẳn là vậy · **주의사항** (注意事項): lời dặn · **지키다**: giữ, tuân theo · **-아/어도**: dù… cũng
+- **흡연** (吸煙): hút thuốc · **빨대**: ống hút · **헹구다**: súc · **-긴 하지만**: đúng là… nhưng
+- **씻어 내다**: rửa sạch ra · **드레싱**: thuốc băng (dressing) · **훨씬**: hơn nhiều
+
+#### Nên nhớ
+- **주의사항을 다 지켜도 생길 수 있어요.** — gỡ cảm giác có lỗi cho bệnh nhân.
+
+### 이틀 지났는데 오른쪽 아랫입술이랑 턱이 아직 멍해요. 마취는 진작 풀렸어야 하잖아요.
+**Dịch:** Đã hai ngày mà môi dưới và cằm bên phải vẫn còn tê. Thuốc tê lẽ ra phải hết từ lâu rồi chứ.
+- **마취** (痲醉, ma túy): gây tê · **진작**: từ sớm · **풀리다**: hết (tê) · **-았/었어야 하다**: lẽ ra phải…
+
+### 바로 알려 주셔서 감사해요. 완전히 감각이 없으세요, 아니면 저리세요, 아니면 일부만 멍하세요?
+**Dịch:** Cảm ơn em đã báo ngay. Hoàn toàn mất cảm giác, hay tê rần, hay chỉ tê một phần?
+- **저리다**: tê rần · **일부만** (一部): chỉ một phần
+
+### 저려요. 느껴지는 데도 있고 안 느껴지는 데도 있어요.
+**Dịch:** Tê rần ạ. Có chỗ cảm thấy, có chỗ không.
+- **-는 데도 있고 … 데도 있다**: có chỗ… cũng có chỗ…
+
+### 일부 감각이 있고 저리다는 건 오히려 희망적인 신호예요. 신경이 심하게 손상된 게 아니라 멍이 든 거라는 뜻이거든요. 이런 경우 대부분 몇 주에서 몇 달에 걸쳐 서서히 회복돼요. 이번 주에 첸 선생님을 뵈셨으면 해요. 범위를 표시하고 정기적으로 확인해 주실 거예요.
+**Dịch:** Còn một phần cảm giác và tê rần thì ngược lại là dấu hiệu đầy hy vọng. Vì nó có nghĩa là dây thần kinh bị bầm chứ không phải tổn thương nặng. Trường hợp này phần lớn hồi phục dần trong vài tuần đến vài tháng. Tôi mong tuần này em gặp bác sĩ Chen. Bác sĩ sẽ đánh dấu vùng tê và kiểm tra định kỳ.
+- **희망적** (希望的): đầy hy vọng · **손상** (損傷, tổn thương) · **멍이 들다**: bị bầm · **서서히** (徐徐히): từ từ
+- **-았/었으면 해요**: tôi mong là… · **뵈다**: gặp (khiêm nhường)
+
+#### Nên nhớ
+- **오히려 희망적인 신호예요.** — dị cảm một phần là dấu hiệu tốt.
+
+### 완전히 돌아와요?
+**Dịch:** Có trở lại hoàn toàn không ạ?
+- **돌아오다**: trở lại
+
+### 대부분은요. 약속은 못 드려요. 일부 작은 부위에 느낌이 달라진 채로 남는 분들도 있어요. 꼼꼼히 지켜볼 거고, 답답하게 혼자 두지 않을게요.
+**Dịch:** Phần lớn là có. Tôi không hứa được. Có người còn lại một vùng nhỏ cảm giác khác đi. Chúng tôi sẽ theo dõi kỹ, và sẽ không để em một mình bức bối đâu.
+- **약속** (約束, ước thúc): lời hứa · **-(으)ㄴ 채로**: trong tình trạng đã… · **남다**: còn lại
+- **답답하다**: bức bối · **두다**: để (ai) như thế
+
+#### Nên nhớ
+- **대부분은요. 약속은 못 드려요.** — trả lời thật, ngắn.
+
+### 아직 피가 나요. 베개에 피가 묻었어요. 지금 밤 11시예요.
+**Dịch:** Vẫn còn chảy máu. Máu dính lên gối. Giờ là 11 giờ đêm.
+- **베개**: gối · **묻다**: dính
+
+### 네, 같이 해결해 봐요. 하루 이틀은 침에 분홍빛이 도는 게 정상이에요. 분홍색 침이에요, 아니면 새빨간 피가 입안에 고여요?
+**Dịch:** Vâng, mình cùng giải quyết. Một hai ngày nước bọt có ánh hồng là bình thường. Là nước bọt màu hồng, hay máu đỏ tươi đọng đầy trong miệng?
+- **해결** (解決, giải quyết) · **침**: nước bọt · **분홍빛이 돌다** (粉紅): ửng hồng · **새빨갛다**: đỏ tươi · **고이다**: đọng
+
+#### Nên nhớ
+- **분홍색 침이에요, 아니면 새빨간 피가 입안에 고여요?** — phân biệt rỉ máu bình thường với chảy máu thật.
+
+### 대부분 분홍색이요. 근데 빨간 것도 좀 있어요.
+**Dịch:** Phần lớn màu hồng ạ. Nhưng cũng có chút màu đỏ.
+
+### 깨끗한 거즈를, 있으면 젖은 티백도 괜찮아요, 접어서 뺀 자리에 대고 30분 동안 확인하지 말고 꽉 무세요. 눕지 말고 앉아 계세요. 헹구지 마시고요. 그래도 피가 많이 나거나 어지럽고 쓰러질 것 같으면 응급실로 가세요.
+**Dịch:** Lấy gạc sạch, nếu có thì túi trà ướt cũng được, gấp lại đặt lên chỗ nhổ rồi cắn chặt 30 phút, đừng mở ra xem. Đừng nằm mà ngồi đó. Đừng súc miệng nhé. Nếu vẫn chảy nhiều máu, hoặc chóng mặt như sắp ngã quỵ thì đi cấp cứu.
+- **거즈**: gạc · **젖다** → **젖은**: ướt · **티백**: túi trà · **접다**: gấp · **대다**: áp vào · **꽉 물다**: cắn chặt
+- **눕다**: nằm · **앉아 계시다**: ngồi (kính ngữ) · **어지럽다**: chóng mặt · **쓰러지다**: ngã quỵ · **-(으)ㄹ 것 같다**: như sắp…
+
+#### Nên nhớ
+- **접어서 뺀 자리에 대고 30분 동안 확인하지 말고 꽉 무세요.** — hướng dẫn cầm máu qua điện thoại.
+
+### 티백이요? 진짜요?
+**Dịch:** Túi trà ạ? Thật á?
+
+### 진짜요. 일반 홍차가 피를 멎게 하는 데 도움이 돼요. 어느 쪽이든 30분 뒤에 다시 전화 주세요.
+**Dịch:** Thật. Trà đen thông thường giúp cầm máu. Dù thế nào thì 30 phút sau gọi lại cho tôi nhé.
+- **홍차** (紅茶): trà đen · **피를 멎게 하다**: làm máu ngừng chảy · **-는 데 도움이 되다**: có ích cho việc…
+- **어느 쪽이든**: dù bên nào, dù thế nào
+
+### 수술한 지 일주일인데 아직 입이 크게 안 벌어져요. 정상인가요?
+**Dịch:** Phẫu thuật được một tuần rồi mà miệng vẫn không há to được. Có bình thường không ạ?
+- **V-(으)ㄴ 지 + thời gian**: đã… được bao lâu · **벌어지다**: mở ra, há ra
+
+### 씹는 근육이 늘어나고 염증이 생겨서 1–2주 정도 뻣뻣한 건 흔해요. 통증은 나아지고 있고, 새로 붓거나 열이 나진 않으세요?
+**Dịch:** Cơ nhai bị kéo giãn và viêm nên cứng khoảng 1–2 tuần là thường gặp. Cơn đau đang đỡ dần chứ, và không có sưng mới hay sốt chứ ạ?
+- **씹는 근육** (筋肉): cơ nhai · **늘어나다**: giãn ra · **염증** (炎症, viêm chứng): viêm · **뻣뻣하다**: cứng
+- **나아지다**: đỡ dần
+
+### 통증은 나아졌어요. 열도 없어요.
+**Dịch:** Cơn đau đã đỡ rồi. Cũng không sốt.
+
+### 좋아요. 가벼운 턱 운동이 도움이 돼요. 편한 만큼 천천히 벌리고 몇 초 버틴 뒤, 열 번 반복해서 하루에 몇 번 하세요. 볼에 따뜻한 찜질도 좋아요. 일주일 더 지나도 안 나아지면 와서 확인받으세요.
+**Dịch:** Được. Tập hàm nhẹ nhàng sẽ có ích. Há từ từ đến mức còn dễ chịu, giữ vài giây, lặp lại mười lần, mỗi ngày làm vài lần. Chườm ấm lên má cũng tốt. Thêm một tuần nữa vẫn không đỡ thì đến cho tôi kiểm tra.
+- **턱 운동** (運動): tập hàm · **-(으)ㄴ 만큼**: ở mức… · **버티다**: giữ, cầm cự · **반복** (反復, phản phục): lặp lại
+- **볼**: má · **찜질**: chườm · **확인받다**: được kiểm tra
+
+#### Nên nhớ
+- **편한 만큼 천천히 벌리고 몇 초 버틴 뒤, 열 번 반복해서** — hướng dẫn bài tập há miệng.
+
+### 친구가 다니는 치과 선생님이 치관절제술은 구식이고 뿌리를 남기는 건 안 좋대요. 제가 잘못 선택한 걸까요?
+**Dịch:** Nha sĩ chỗ bạn tôi hay đến nói cắt thân răng là lỗi thời, để lại chân răng là không tốt. Có phải tôi đã chọn sai không?
+- **치관절제술** (齒冠切除術, xỉ quan thiết trừ thuật): cắt thân răng giữ chân · **구식** (舊式): lỗi thời
+- **남기다**: để lại · **-대요**: nghe nói là · **-(으)ㄴ 걸까요?**: liệu có phải đã…?
+
+### 그런 말을 들으면 걱정되실 만해요. 치관절제술은 뿌리가 신경에 아주 가까운 이에 쓰는, 근거가 있는 인정된 방법이고 요즘도 널리 쓰여요. 치과 의사마다 선호가 다른 건 자연스러운 일이에요. 6개월 X선을 보면 뿌리가 어떻게 지내는지 알 수 있어요. 원하시면 다른 의견을 들어 보셔도 좋고, 촬영 자료도 드릴게요.
+**Dịch:** Nghe vậy thì lo cũng phải. Cắt thân răng là phương pháp được công nhận, có cơ sở, dùng cho răng có chân rất gần dây thần kinh, ngày nay vẫn được dùng rộng rãi. Mỗi nha sĩ có thiên hướng khác nhau là chuyện tự nhiên. Xem phim X-quang lúc 6 tháng sẽ biết chân răng đang thế nào. Nếu em muốn thì cứ nghe thêm ý kiến khác, tôi cũng sẽ đưa em dữ liệu phim chụp.
+
+#### 1. 걱정되실 만해요 — lo cũng là đáng
+- **-(으)ㄹ 만하다**: đáng để…, cũng phải thôi
+
+#### 2. 근거가 있는 인정된 방법 — phương pháp có cơ sở, được công nhận
+- **가깝다** → **가까운**: gần · **근거** (根據, căn cứ): cơ sở, bằng chứng · **인정되다** (認定): được công nhận · **널리**: rộng rãi
+
+#### 3. 다른 의견 — ý kiến khác
+- **N마다**: mỗi N · **선호** (選好, tuyển hảo): sở thích, thiên hướng · **자연스럽다** (自然): tự nhiên · **촬영 자료** (撮影資料): dữ liệu phim
+
+#### Nên nhớ
+- **원하시면 다른 의견을 들어 보셔도 좋고** — ủng hộ bệnh nhân hỏi ý kiến thứ hai.
+
+### 아니에요, 선생님 믿어요. 그냥 듣고 싶었어요.
+**Dịch:** Không đâu, tôi tin bác sĩ. Tôi chỉ muốn nghe thôi.
+- **믿다**: tin
+
+### 충분히 그럴 수 있어요. 궁금하면 언제든 물어보세요.
+**Dịch:** Hoàn toàn có thể như vậy. Thắc mắc gì cứ hỏi bất cứ lúc nào.
+- **궁금하다**: thắc mắc · **물어보다**: hỏi
