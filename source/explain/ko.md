@@ -4170,3 +4170,287 @@
 
 #### Nên nhớ
 - **짐을 더 얹는 게 아니라 조금 덜어 드리는 걸 수도 있어요.**
+
+## Chương 3 · Răng khôn · Giai đoạn 1–7
+
+### 안녕하세요. 음, 죄송해요. 제가 전화 영어가 좀 서툴러서요. 입안 깊은 데가 아파요.
+**Dịch:** Xin chào. Ừm, xin lỗi. Tiếng Anh qua điện thoại của tôi hơi kém. Tôi đau chỗ sâu trong miệng.
+- **서투르다**: vụng, kém · **깊은 데**: chỗ sâu
+
+### 전혀 문제없어요. 천천히 말씀하세요. 성함이 어떻게 되세요?
+**Dịch:** Hoàn toàn không sao. Anh cứ nói từ từ. Quý danh của anh là gì ạ?
+
+### 감사합니다, 박 님. 지호 님이라고 불러도 될까요?
+**Dịch:** Cảm ơn anh Park. Tôi gọi anh là Jiho được không?
+- **-(이)라고 부르다**: gọi là…
+
+### 네, 지호 님. 이가 아프세요, 아니면 잇몸이 아프세요?
+**Dịch:** Vâng, anh Jiho. Đau răng hay đau nướu ạ?
+
+### 제 생각엔… 맨 끝 이 뒤쪽 잇몸이요. 부었어요. 그리고 지금 입이 잘 안 벌어져요.
+**Dịch:** Tôi nghĩ là… nướu phía sau răng cuối cùng. Bị sưng. Và giờ miệng không há ra được mấy.
+- **맨 끝**: cuối cùng · **벌어지다**: mở ra
+
+### 그렇군요. 손가락 두 개가 이 사이에 들어갈 만큼 벌어지세요?
+**Dịch:** Vậy ạ. Anh há được đủ để hai ngón tay lọt vào giữa răng không?
+- **-(으)ㄹ 만큼**: đến mức…
+
+#### Nên nhớ
+- **손가락 두 개가 들어갈 만큼 벌어지세요?** — đánh giá há miệng hạn chế qua điện thoại.
+
+### 잠깐만요… 아니요. 한 개 반 정도요.
+**Dịch:** Đợi chút… Không. Khoảng một ngón rưỡi.
+
+### 확인해 주셔서 감사해요. 삼키는 건 괜찮으세요? 숨 쉬는 건요?
+**Dịch:** Cảm ơn anh đã thử. Nuốt có ổn không? Thở thì sao?
+
+### 숨은 괜찮아요. 오른쪽으로 삼키면 조금 아픈데, 삼킬 수는 있어요.
+**Dịch:** Thở thì ổn. Nuốt bên phải hơi đau, nhưng nuốt được.
+
+### 부기가 입안에만 있어요, 아니면 얼굴도 부었어요?
+**Dịch:** Sưng chỉ trong miệng, hay mặt cũng sưng?
+- **부기** (浮氣): chỗ sưng
+
+### 얼굴도… 여기 턱 밑이 조금요.
+**Dịch:** Mặt cũng… dưới cằm chỗ này hơi sưng.
+
+### 알겠어요. 오늘 선생님이 보셨으면 해요. 오늘 오후 2시 30분 가능해요.
+**Dịch:** Hiểu rồi. Tôi muốn bác sĩ khám cho anh hôm nay. Chiều nay 2 giờ 30 được ạ.
+
+### 3시까지 실험 수업이 있어요. 내일은 안 될까요?
+**Dịch:** Tôi có giờ thực hành đến 3 giờ. Ngày mai không được sao?
+- **실험** (實驗, thực nghiệm): thí nghiệm
+
+### 부기도 있고 입도 잘 안 벌어지셔서, 오늘 오시는 걸 꼭 권해 드려요. 5시 10분도 있어요.
+**Dịch:** Vì có sưng và miệng há không được mấy, tôi thật sự khuyên anh đến hôm nay. Còn có 5 giờ 10.
+
+### 5시 10분 괜찮아요. 감사합니다.
+**Dịch:** 5 giờ 10 được. Cảm ơn chị.
+
+### 좋아요. 중요한 거 하나만요. 그 전에 부기가 목 아래로 퍼지거나, 삼키거나 숨쉬기 힘들거나, 입이 아예 안 벌어지면 저희 기다리지 마시고 바로 응급실로 가세요. 아시겠죠?
+**Dịch:** Tốt. Một điều quan trọng: trước giờ hẹn, nếu sưng lan xuống cổ, khó nuốt hoặc khó thở, hoặc miệng hoàn toàn không há được, đừng đợi chúng tôi mà đến thẳng phòng cấp cứu. Anh hiểu chứ?
+- **아예**: hoàn toàn · **아시겠죠?**: anh hiểu chứ?
+
+#### Nên nhớ
+- **저희 기다리지 마시고 바로 응급실로 가세요.** — dặn dấu hiệu nguy hiểm.
+
+### 네. 더 나빠지면 응급실이요.
+**Dịch:** Vâng. Nặng hơn thì đi cấp cứu.
+
+### 맞아요. 보험 카드랑 학생증 가져오세요.
+**Dịch:** Đúng. Mang theo thẻ bảo hiểm và thẻ sinh viên.
+- **학생증** (學生證): thẻ sinh viên
+
+### 지호 님, 오셨네요. 통증은 좀 어떠세요?
+**Dịch:** Anh Jiho, anh đến rồi. Đau thế nào rồi?
+
+### 그대로예요. 조금 더 심해진 것 같기도 하고요.
+**Dịch:** Vẫn vậy. Có khi còn nặng hơn chút.
+
+### 저런. 여기 문진표요. 영어로 드릴까요, 한국어로 드릴까요? 둘 다 있어요.
+**Dịch:** Ôi. Đây là phiếu hỏi bệnh. Tôi đưa bản tiếng Anh hay tiếng Hàn? Có cả hai.
+
+### 한국어요? 진짜요? 한국어로 주세요. 감사합니다.
+**Dịch:** Tiếng Hàn à? Thật không? Cho tôi tiếng Hàn. Cảm ơn.
+
+### 그럼요. 나중에 동의서도 필요하시면 한국어로 있어요. 보험이 유학생 보험이시네요. 응급 진료는 보통 보장이 잘돼요. 수술은 비율이 다른데, 예약 전에 정확한 금액을 알려 드릴게요.
+**Dịch:** Tất nhiên. Sau này cần bản đồng ý cũng có tiếng Hàn. Bảo hiểm của anh là bảo hiểm du học sinh. Khám cấp cứu thường được chi trả tốt. Phẫu thuật thì tỷ lệ khác, trước khi hẹn tôi sẽ báo số tiền chính xác.
+- **유학생** (留學生, lưu học sinh): du học sinh · **비율** (比率, tỷ suất): tỷ lệ
+
+### 네. 학생이라서… 비용이 중요해요.
+**Dịch:** Vâng. Vì là sinh viên… chi phí quan trọng.
+
+### 지호 님? 안녕하세요, 파텔이에요. 들어와서 앉으세요. 많이 아프신 게 보이네요. 오른쪽 볼이 좀 부었어요.
+**Dịch:** Anh Jiho? Chào anh, tôi là Patel. Vào ngồi đi. Nhìn là thấy anh đau lắm. Má phải hơi sưng.
+
+### 저도요. 먼저 몇 가지 여쭤보고 나서 볼게요. 제가 쓰는 단어 중에 모르는 게 있으면 바로 멈춰 주세요. 치과 용어는 영어 원어민한테도 낯선 게 많아요.
+**Dịch:** Tôi cũng vậy. Tôi hỏi vài câu trước rồi mới khám. Trong những từ tôi dùng, có từ nào không hiểu thì cứ ngắt tôi ngay. Thuật ngữ nha khoa nhiều cái lạ cả với người bản ngữ tiếng Anh.
+- **용어** (用語, dụng ngữ): thuật ngữ · **원어민** (原語民): người bản ngữ · **낯설다**: lạ lẫm
+
+#### Nên nhớ
+- **모르는 게 있으면 바로 멈춰 주세요.** — mời bệnh nhân nước ngoài hỏi lại.
+
+### 문진표에 천식이라고 적으셨네요. 흡입기는 얼마나 자주 쓰세요?
+**Dịch:** Phiếu ghi anh bị hen. Bình xịt anh dùng thường xuyên thế nào?
+- **천식** (喘息, suyễn tức): hen suyễn · **흡입기** (吸入器, hấp nhập khí): bình xịt
+
+### 자주는 안 써요. 한 달에 한 번 정도요. 뛸 때나 아주 추울 때요.
+**Dịch:** Không hay dùng. Khoảng một tháng một lần. Khi chạy hoặc khi rất lạnh.
+
+### 이부프로펜이나 아스피린을 먹고 천식 발작이 온 적이 있어요?
+**Dịch:** Có lần nào uống ibuprofen hay aspirin rồi lên cơn hen không?
+- **발작** (發作, phát tác): lên cơn
+
+#### Nên nhớ
+- **이부프로펜이나 아스피린을 먹고 천식 발작이 온 적이 있어요?** — hỏi bắt buộc với người hen.
+
+### 아니요. 어제도 이부프로펜 먹었는데 괜찮았어요.
+**Dịch:** Không. Hôm qua tôi cũng uống ibuprofen mà không sao.
+
+### 좋아요. 천식 있는 분들 중에 그런 약에 안 좋게 반응하는 분들이 있어서 늘 확인해요. 약물 알레르기는요?
+**Dịch:** Tốt. Có người bị hen phản ứng xấu với những thuốc đó nên tôi luôn hỏi. Còn dị ứng thuốc?
+- **약물** (藥物, dược vật): thuốc
+
+### 다른 질환이나 드시는 약은요?
+**Dịch:** Còn bệnh khác hay thuốc đang dùng?
+
+### 없어요. 에너지 음료만요. 에너지 음료 엄청 많이요. 시험 기간이라서요.
+**Dịch:** Không có. Chỉ có nước tăng lực. Rất nhiều nước tăng lực. Vì đang mùa thi.
+
+### *(웃으며)* 그것도 적어 둘게요. 시험이 언제예요?
+**Dịch:** (Cười) Cái đó tôi cũng ghi lại. Khi nào thi?
+
+### 네, 계획 세울 때 알아 두면 좋아요. 치과에서 사랑니에 대해 들은 적 있으세요?
+**Dịch:** Vâng, biết để lên kế hoạch thì tốt. Anh từng nghe nha sĩ nói về răng khôn chưa?
+- **사랑니**: răng khôn
+
+### 사랑니… 맨 마지막 이요?
+**Dịch:** Răng khôn… là răng cuối cùng à?
+
+### 네, 제일 안쪽에 있는 이요. 대부분 10대 후반에서 20대에 나와요.
+**Dịch:** Vâng, là răng trong cùng. Phần lớn mọc cuối tuổi teen đến tuổi hai mươi.
+- **후반** (後半): nửa sau · **나오다**: mọc
+
+### 아. 한국에서 열아홉 살 때, 치과 선생님이 아래 사랑니가 옆으로 나고 있다고 했어요. 언젠가 빼야 할 수도 있다고요.
+**Dịch:** À. Ở Hàn Quốc lúc 19 tuổi, nha sĩ nói răng khôn dưới đang mọc nằm ngang. Bảo có thể một lúc nào đó phải nhổ.
+- **옆으로 나다**: mọc ngang · **언젠가**: một lúc nào đó
+
+### 그거 정말 도움이 돼요. 이 부위가 전에도 아팠던 적 있어요?
+**Dịch:** Điều đó thật sự có ích. Chỗ này trước đây từng đau chưa?
+
+### 작년에 두 번이요. 조금 아프다가 며칠 지나니까 없어졌어요.
+**Dịch:** Năm ngoái hai lần. Hơi đau rồi vài ngày sau thì hết.
+
+### 이번에는 어떠세요?
+**Dịch:** Lần này thì thế nào?
+
+### 3일 전에 오른쪽 맨 끝 이 뒤쪽 잇몸이 부었어요. 지금은 너무 아프고, 입이 잘 안 벌어지고, 불쾌한 맛이 나요. 그리고 귀까지 아파요.
+**Dịch:** Ba ngày trước nướu sau răng cuối bên phải bị sưng. Giờ rất đau, miệng há không ra mấy, có vị khó chịu. Và đau lan đến tai.
+- **불쾌하다** (不快): khó chịu
+
+### 감사해요. 아주 명확하게 설명해 주셨어요.
+**Dịch:** Cảm ơn anh. Anh mô tả rất rõ ràng.
+- **명확하다** (明確): rõ ràng
+
+### 계속 아파요, 아니면 아팠다 안 아팠다 해요?
+**Dịch:** Đau liên tục, hay lúc đau lúc không?
+
+### 지금은 계속이요. 막… 쿵, 쿵.
+**Dịch:** Giờ thì liên tục. Kiểu… thình, thình.
+
+### 욱신욱신. 더 아프게 하는 게 있어요?
+**Dịch:** Đau giật giật. Có gì làm đau hơn không?
+
+### 먹을 때요. 이를 다물면 위쪽 이가 부은 잇몸을 쳐요. 그리고 하품할 때요.
+**Dịch:** Lúc ăn. Khép răng lại thì răng trên đập vào nướu sưng. Và lúc ngáp.
+- **치다**: đập · **하품**: ngáp
+
+### 입 벌어지는 정도가 날마다 줄었어요?
+**Dịch:** Mức há miệng có giảm dần mỗi ngày không?
+- **날마다**: mỗi ngày
+
+### 네. 첫날은 괜찮았어요. 지금은 이만큼이요. *(손가락 두 개 정도 너비로 벌린다)*
+**Dịch:** Vâng. Ngày đầu thì ổn. Giờ chỉ cỡ này. (Há rộng khoảng hai ngón tay)
+
+### 네. 열이 나거나 으슬으슬했던 적은요?
+**Dịch:** Vâng. Có sốt hay ớn lạnh không?
+- **으슬으슬하다**: ớn lạnh
+
+### 어젯밤에 좀 뜨거운 느낌이었어요. 근데 체온계가 없어요.
+**Dịch:** Tối qua thấy người hơi nóng. Nhưng tôi không có nhiệt kế.
+- **체온계** (體溫計): nhiệt kế
+
+### 오늘 재 볼게요. 숨쉬기 힘들거나, 혀가 위로 밀리는 느낌은요?
+**Dịch:** Hôm nay mình đo. Có khó thở, hoặc cảm giác lưỡi bị đẩy lên không?
+- **밀리다**: bị đẩy
+
+#### Nên nhớ
+- **혀가 위로 밀리는 느낌은요?** — hỏi dấu hiệu nhiễm trùng lan sàn miệng.
+
+### 좋아요. 요즘 뭘 드셨어요?
+**Dịch:** Tốt. Dạo này anh ăn gì?
+
+### 부드러운 것만요. 라면, 바나나, 요거트요. 그리고 에너지 음료요.
+**Dịch:** Chỉ đồ mềm. Mì gói, chuối, sữa chua. Và nước tăng lực.
+
+### 통증에 도움이 된 게 있어요?
+**Dịch:** Có gì giúp giảm đau không?
+
+### 이부프로펜이 조금요. 가글도 했는데 따가워요.
+**Dịch:** Ibuprofen thì đỡ chút. Có súc miệng nhưng rát.
+- **따갑다**: rát
+
+### 잠은요? 시험 앞두고 잘 주무세요?
+**Dịch:** Còn giấc ngủ? Sắp thi anh ngủ có ngon không?
+- **앞두다**: sắp đến
+
+### 그게 꽤 중요해요. 피곤하고 스트레스 받으면 이런 잇몸 감염이 아주 흔하게 생겨요. 시험 기간에 자주 터져요.
+**Dịch:** Điều đó khá quan trọng. Mệt và căng thẳng thì loại nhiễm trùng nướu này rất hay xảy ra. Mùa thi hay bùng phát.
+- **터지다**: bùng phát
+
+### 정말요? 매번 시험 기간이었어요. 생각도 못 했어요.
+**Dịch:** Thật à? Lần nào cũng vào mùa thi. Tôi không hề nghĩ tới.
+
+### 한번 볼게요. 먼저 체온 재고 턱 밑을 만져 볼게요.
+**Dịch:** Để tôi xem. Đo nhiệt độ trước rồi sờ dưới cằm.
+
+### 37.6도. 미열이 있네요. 여기 오른쪽 턱 밑, 아프세요?
+**Dịch:** 37,6 độ. Hơi sốt nhẹ. Chỗ dưới cằm bên phải này có đau không?
+- **미열** (微熱, vi nhiệt): sốt nhẹ
+
+### 림프절이에요. 감염과 싸우는 걸 돕는 샘이에요. 약간 부었는데, 지금 상황이랑 맞아요. 이제 편하게 벌릴 수 있는 만큼 크게 벌려 보세요. 억지로 하진 마시고요.
+**Dịch:** Đây là hạch bạch huyết, tuyến giúp chống nhiễm trùng. Hơi sưng, phù hợp với tình trạng hiện giờ. Giờ anh há to hết mức thoải mái. Đừng gượng.
+- **림프절** (-節): hạch bạch huyết · **샘**: tuyến · **억지로**: gượng ép
+
+### 28mm 정도예요. 보통은 45 정도예요. 이제 작은 거울로 안쪽을 볼게요. 살살 할게요.
+**Dịch:** Khoảng 28 mm. Bình thường khoảng 45. Giờ tôi xem bên trong bằng gương nhỏ. Tôi làm nhẹ thôi.
+
+### 아… 거기요.
+**Dịch:** Á… chỗ đó.
+
+### 죄송해요. 사랑니가 보여요. 아주 조금만 나왔고 나머지는 잇몸 덮개가 덮고 있어요. 그 덮개가 엄청 부었고 아래에 고름이 좀 있어요. 위쪽 사랑니가 바로 그 위를 물고 있어서 계속 자극을 받아요.
+**Dịch:** Xin lỗi. Tôi thấy răng khôn rồi. Nó chỉ mọc ra rất ít, phần còn lại bị vạt nướu che. Vạt đó sưng rất to, bên dưới có ít mủ. Răng khôn hàm trên cắn đúng lên đó nên nó liên tục bị kích thích.
+- **잇몸 덮개**: vạt nướu (lợi trùm) · **덮다**: che · **고름**: mủ
+- Chẩn đoán: **치관주위염** (齒冠周圍炎): viêm quanh thân răng
+
+### 혀 밑이랑 입바닥도 확인하고 있어요. 말랑하고 정상이에요. 좋아요. 목도 괜찮아 보여요. 파노라마 X선을 찍고 싶어요. 기계가 머리 주위를 한 바퀴 도는 큰 사진이요. 이 전체랑 턱 안의 신경이 보여요.
+**Dịch:** Tôi cũng đang kiểm tra dưới lưỡi và sàn miệng. Mềm và bình thường. Tốt. Họng cũng trông ổn. Tôi muốn chụp phim toàn cảnh, loại phim lớn máy quay một vòng quanh đầu. Thấy được toàn bộ răng và dây thần kinh trong hàm.
+- **입바닥**: sàn miệng · **말랑하다**: mềm · **한 바퀴**: một vòng
+
+### 여기 X선이요. 이게 오른쪽 아래 사랑니예요. 앞으로 기울어서 앞 이에 기대어 있는 거 보이세요? 책 한 권이 다른 책 쪽으로 쓰러진 것처럼요.
+**Dịch:** Đây là phim X-quang. Đây là răng khôn dưới phải. Anh thấy nó nghiêng về trước, tựa vào răng phía trước không? Như một cuốn sách đổ về phía cuốn khác.
+- **기대다**: tựa · **쓰러지다**: đổ
+
+### 네. 누워 있네요.
+**Dịch:** Vâng. Nó đang nằm.
+
+### 맞아요. 앞 이가 막고 있어서 제대로 올라오지 못해요. 그래서 반쯤 걸린 채로 있고, 위의 잇몸 덮개 밑에 음식이랑 세균이 끼어요. 그게 계속 염증이 생기는 이유예요.
+**Dịch:** Đúng. Răng phía trước chặn nên nó không mọc lên được. Vì vậy nó kẹt nửa chừng, dưới vạt nướu phía trên bị giắt thức ăn và vi khuẩn. Đó là lý do viêm cứ tái đi tái lại.
+- **올라오다**: mọc lên · **걸리다**: mắc, kẹt
+
+### X선에서 두 가지가 더 있어요. 앞 이, 그러니까 두 번째 어금니 뒷면에 이 어두운 부분은 충치로 보여요. 두 이 사이에 음식이 끼는데 거기는 닦을 수가 없거든요.
+**Dịch:** Trên phim còn hai điều. Chỗ tối ở mặt sau răng phía trước, tức răng hàm lớn thứ hai, trông như sâu răng. Thức ăn giắt giữa hai răng mà chỗ đó không chải được.
+- **뒷면**: mặt sau
+
+### 그럼 사랑니가 멀쩡한 이를 망가뜨리고 있는 거예요?
+**Dịch:** Vậy răng khôn đang làm hỏng răng lành à?
+- **망가뜨리다**: làm hỏng
+
+### 네, 정확한 표현이에요. 그리고 두 번째로, 이 어두운 선이 신경관이에요. 그 안의 신경이 아랫입술이랑 턱의 감각을 담당해요. X선상 사랑니 뿌리가 그거랑 겹쳐 있어요.
+**Dịch:** Vâng, nói chính xác. Và thứ hai, đường tối này là ống thần kinh. Dây thần kinh trong đó phụ trách cảm giác môi dưới và cằm. Trên phim, chân răng khôn chồng lên nó.
+- **신경관** (神經管): ống thần kinh · **담당** (擔當, đảm đương): phụ trách · **겹치다**: chồng lên
+
+### 지호 님, 제가 말을 많이 했네요. 저희가 찾은 걸 직접 말씀해 주시겠어요? 시험 아니에요. 제가 잘 설명했는지 확인하고 싶어서요.
+**Dịch:** Anh Jiho, tôi nói nhiều rồi. Anh tự nói lại những gì chúng ta tìm thấy được không? Không phải bài thi đâu. Tôi muốn chắc là mình giải thích rõ.
+
+### 음… 사랑니가… 옆으로 누웠어요. 잇몸에 염증. 그리고… 신경?
+**Dịch:** Ừm… răng khôn… nằm ngang. Viêm nướu. Và… thần kinh?
+
+### 아주 좋아요. 앞 이는요?
+**Dịch:** Rất tốt. Còn răng phía trước?
+
+### 아, 맞다. 사랑니 때문에 충치가 생겼어요.
+**Dịch:** À đúng rồi. Bị sâu vì răng khôn.
+
+### 정확해요. 신경 얘기는 중요해서 잠시 후에 천천히 다시 설명드릴게요.
+**Dịch:** Chính xác. Chuyện thần kinh quan trọng nên lát nữa tôi giải thích lại từ từ.
