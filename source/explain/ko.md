@@ -9635,3 +9635,92 @@
 
 ### **47:** 48 발치 후 충치 치료.
 **Dịch:** 47: chữa sâu sau khi nhổ 48.
+
+## Chương 4 · Gãy răng cửa · C. Bối cảnh lâm sàng
+
+### **주 호소:** 약 두 시간 전 자전거에서 넘어져 왼쪽 위 앞니가 부러졌고, 찬 공기를 들이마시면 찌릿하게 아픔.
+**Dịch:** Lý do khám: khoảng hai giờ trước ngã xe đạp, gãy răng cửa trên trái, hít khí lạnh vào thì buốt nhói.
+- **찌릿하다**: buốt nhói như điện giật
+
+### **두부 손상 선별 검사:** 의식 소실 없음. 두통, 구토, 어지럼증, 복시, 기억 공백 없음. 헬멧은 긁혔지만 멀쩡함. 목 움직임 정상.
+**Dịch:** Sàng lọc chấn thương đầu: không mất ý thức. Không đau đầu, nôn, chóng mặt, nhìn đôi, mất trí nhớ. Mũ bảo hiểm bị xước nhưng còn nguyên. Cử động cổ bình thường.
+- **두부** (頭部): đầu · **선별** (選別): sàng lọc · **소실** (消失): mất · **구토** (嘔吐): nôn · **복시** (複視): nhìn đôi
+- **공백** (空白): khoảng trống · **긁히다**: bị xước · **멀쩡하다**: nguyên vẹn
+
+### 얼굴: 턱에 작은 찰과상, 윗입술이 붓고 안쪽에 6mm 정도의 얕은 열상. 입술 안에서 치아 조각은 만져지지 않음.
+**Dịch:** Mặt: cằm có vết trầy nhỏ, môi trên sưng, mặt trong có vết rách nông khoảng 6 mm. Trong môi không sờ thấy mảnh răng.
+- **얕다**: nông · **열상** (裂傷, liệt thương): vết rách · **만져지다**: sờ thấy
+
+### 왼쪽 위 중절치(21): 치관의 약 3분의 1이 사선으로 부러짐. 가운데에 바늘 끝만 한 빨간 점(약 1mm 치수 노출)이 보이며 약간 출혈.
+**Dịch:** Răng cửa giữa trên trái (21): khoảng 1/3 thân răng gãy chéo. Ở giữa thấy chấm đỏ cỡ đầu kim (lộ tủy khoảng 1 mm), chảy máu ít.
+- **3분의 1**: một phần ba · **사선** (斜線): đường chéo · **바늘 끝만 한**: cỡ đầu kim · **노출** (露出): lộ ra
+
+### 오른쪽 위 중절치(11): 파절 없음, 타진 시 통증, 약간 흔들림, 잇몸 경계에 소량 출혈. 변위 없음.
+**Dịch:** Răng cửa giữa trên phải (11): không gãy, gõ đau, hơi lung lay, viền nướu chảy ít máu. Không lệch.
+- **소량** (少量): ít · **변위** (變位): lệch vị trí
+
+### 교합: 정상. 다른 파절된 치아 없음. 입은 정상적으로 벌어지고 턱관절 압통 없음.
+**Dịch:** Khớp cắn: bình thường. Không có răng gãy khác. Há miệng bình thường, khớp hàm không đau khi ấn.
+
+### 치수 감각 검사(냉 검사): 21은 반응함. 11은 반응이 약한데, 외상 직후에는 흔한 일.
+**Dịch:** Thử cảm giác tủy (thử lạnh): 21 có phản ứng. 11 phản ứng yếu, điều này thường gặp ngay sau chấn thương.
+- **직후** (直後): ngay sau
+
+### **X선(앞니 여러 각도):** 11, 21 모두 치근 파절 없음. 변위 없음. 치근 형성 완료. 골 정상.
+**Dịch:** X-quang (răng cửa nhiều góc): cả 11 và 21 không gãy chân răng. Không lệch. Chân răng đã hình thành xong. Xương bình thường.
+- **각도** (角度): góc · **형성** (形成): hình thành · **완료** (完了): hoàn tất
+
+### **파절편:** 하나의 큰 조각, 깨끗함, 약 두 시간 동안 휴지에 싸서 마른 상태로 보관. 부러진 치아에 잘 맞음.
+**Dịch:** Mảnh gãy: một mảnh lớn, sạch, gói trong khăn giấy để khô khoảng hai giờ. Khớp tốt với răng gãy.
+- **휴지**: khăn giấy · **싸다**: gói
+
+### 21: 복잡 치관 파절(법랑질, 상아질 파절 및 치수 노출).
+**Dịch:** 21: gãy thân răng phức tạp (gãy men, ngà và lộ tủy).
+- **복잡** (複雜): phức tạp · **상아질** (象牙質): ngà răng
+
+### 11: 아탈구(흔들리지만 변위 없음).
+**Dịch:** 11: bán trật (lung lay nhưng không lệch).
+- **아탈구** (亞脫臼): bán trật khớp
+
+### 윗입술과 턱의 연조직 손상.
+**Dịch:** Tổn thương mô mềm ở môi trên và cằm.
+
+### **감별 고려 사항:**
+**Dịch:** Các điểm cân nhắc phân biệt.
+
+### 치근 파절: 여러 각도에서 찍은 X선으로 배제.
+**Dịch:** Gãy chân răng: loại trừ bằng X-quang chụp nhiều góc.
+
+### 11의 변위성 탈구: 치아 위치와 교합이 정상.
+**Dịch:** Trật khớp có lệch ở 11: vị trí răng và khớp cắn bình thường.
+- **탈구** (脫臼): trật khớp
+
+### 입술 안에 박힌 치아 조각: 입술을 확인했고 파절편이 온전해서 입술 X선은 필요 없음.
+**Dịch:** Mảnh răng găm trong môi: đã kiểm tra môi và mảnh gãy còn nguyên nên không cần chụp X-quang môi.
+- **박히다**: găm vào · **온전하다** (穩全): nguyên vẹn
+
+### 두부 손상: 선별 질문에 모두 음성이지만 주의 신호를 설명함.
+**Dịch:** Chấn thương đầu: các câu sàng lọc đều âm tính nhưng đã giải thích dấu hiệu cần chú ý.
+- **음성** (陰性): âm tính · **주의** (注意): chú ý
+
+### 치아를 마취하고 평가하는 동안 파절편을 식염수에 담가 수분을 공급.
+**Dịch:** Trong lúc gây tê và đánh giá răng, ngâm mảnh gãy vào nước muối để bù nước.
+
+### 21 부분 치수 절단술: 노출된 치수의 위쪽 2mm 정도를 제거하고 변색되지 않는 규산칼슘 계열 재료로 밀봉해서 신경을 살림.
+**Dịch:** 21 lấy tủy buồng một phần: bỏ khoảng 2 mm phần trên của tủy bị lộ, bịt bằng vật liệu nhóm calcium silicate không đổi màu để giữ tủy sống.
+- **규산칼슘** (硅酸-): calcium silicate · **계열** (系列): nhóm
+
+### 원래 파절편을 본딩으로 다시 붙임(맞지 않으면 치아 색 복합 레진으로 수복).
+**Dịch:** Dán lại mảnh gãy ban đầu bằng bonding (nếu không khớp thì phục hồi bằng composite màu răng).
+- **복합 레진** (複合-): composite
+
+### 11: 흔들림이 경미하면 고정 장치 필요 없음. 2주간 부드러운 음식. 불편하면 2주간 유연한 고정 장치.
+**Dịch:** 11: nếu lung lay nhẹ thì không cần nẹp. Ăn mềm 2 tuần. Nếu khó chịu thì nẹp mềm 2 tuần.
+
+### 입술: 상처를 세척, 봉합은 필요 없음. 10년이 넘었으므로 주치의를 통해 파상풍 추가 접종.
+**Dịch:** Môi: rửa vết thương, không cần khâu. Vì đã hơn 10 năm nên tiêm nhắc uốn ván qua bác sĩ gia đình.
+- **봉합** (縫合): khâu · **N을/를 통해**: thông qua N
+
+### 2주, 6–8주, 3개월, 6개월, 1년에 냉 검사와 X선으로 추적 검사.
+**Dịch:** Theo dõi bằng thử lạnh và X-quang lúc 2 tuần, 6–8 tuần, 3 tháng, 6 tháng, 1 năm.
+- **추적 검사** (追跡檢査): khám theo dõi
