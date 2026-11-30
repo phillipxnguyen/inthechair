@@ -664,9 +664,9 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
   body::before{display:none}
   body>*:not(#printBook){display:none!important}
   #printBook{display:block}
-  #printBook .pp{position:relative;width:var(--pw);height:calc(var(--ph) - 2px);zoom:var(--pz);overflow:hidden;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #printBook .pp{position:relative;width:7in;height:10in;overflow:hidden;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   #printBook .pp:last-child{break-after:auto;page-break-after:auto}
-  #printBook .sheet{box-shadow:none!important;border-radius:0!important}
+  #printBook .pp>.sheet{right:auto;bottom:auto;width:var(--pw);height:var(--ph);transform:scale(var(--pz));transform-origin:0 0;box-shadow:none!important;border-radius:0!important}
   #printBook .bk .hint,#printBook .rehearse{display:none!important}
 }
 .bookbar:has(.menu:not([hidden])){z-index:48}
