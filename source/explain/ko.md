@@ -8729,3 +8729,183 @@
 
 ### "~를 약속드릴 수는 없지만, ~는 꼭 할게요."
 **Dịch:** Tôi không thể hứa…, nhưng chắc chắn tôi sẽ…
+
+## Chương 2 · Chảy máu nướu · H. Cụm từ hay dùng
+
+### **bleed when you brush (양치할 때 피가 나다)**: "양치할 때 잇몸에서 피가 나세요?"
+**Dịch:** Khi đánh răng nướu có chảy máu không?
+- **양치** (養齒): đánh răng · **피가 나다**: chảy máu
+
+### **bleed by itself (저절로 피가 나다)**: "건드리지 않아도 저절로 피가 날 때가 있어요?"
+**Dịch:** Có lúc nào không chạm vào mà tự chảy máu không?
+- **건드리다**: chạm vào
+
+### **puffy / swollen / tender gums (붓고 / 부어오르고 / 누르면 아픈 잇몸)**: "잇몸이 붓거나 누르면 아프세요?"
+**Dịch:** Nướu có sưng hoặc ấn vào thì đau không?
+- **부어오르다**: sưng phồng · **누르다**: ấn
+
+### **a bad taste in the mouth (입안의 불쾌한 맛)**: "아침에 입안에서 불쾌한 맛이 나세요?"
+**Dịch:** Buổi sáng trong miệng có vị khó chịu không?
+- **불쾌하다** (不快): khó chịu
+
+### **a loose / wobbly tooth (흔들리는 이)**: "흔들리기 시작한 이가 있어요?"
+**Dịch:** Có răng nào bắt đầu lung lay không?
+
+### **teeth have moved / drifted (이가 움직이다 / 벌어지다)**: "이 위치가 바뀐 걸 느끼셨어요?"
+**Dịch:** Chị có thấy vị trí răng thay đổi không?
+- **위치** (位置): vị trí · **벌어지다**: thưa ra
+
+### **gaps appearing between the teeth (이 사이에 틈이 생기다)**: "이 사이에 틈이 생겼어요?"
+**Dịch:** Giữa các răng có xuất hiện khe không?
+
+### **run in the family (가족력이 있다)**: "가족 중에 잇몸병이 있는 분이 있어요?"
+**Dịch:** Trong gia đình có ai bị bệnh nướu không?
+- **가족력** (家族歷): tiền sử gia đình · **잇몸병**: bệnh nướu
+
+### **the gum pulls away from the tooth (잇몸이 이에서 떨어지다)**: "잇몸이 이에서 떨어지면서 주머니가 생겨요."
+**Dịch:** Nướu tách khỏi răng và tạo thành túi.
+- **주머니**: túi
+
+### **tartar builds up below the gumline (잇몸 아래에 치석이 쌓이다)**: "손이 닿지 않는 잇몸 아래에 치석이 쌓여요."
+**Dịch:** Vôi răng tích tụ dưới nướu, chỗ tay không với tới.
+- **치석** (齒石): vôi răng · **쌓이다**: tích tụ
+
+### **lose bone around the teeth (이 주변 뼈가 소실되다)**: "이 이들 주변 뼈가 일부 없어졌어요."
+**Dịch:** Xương quanh mấy răng này đã mất đi một phần.
+- **소실** (消失, tiêu thất): mất đi
+
+### **a warning sign (경고 신호)**: "출혈이 첫 번째 경고 신호인 경우가 많아요."
+**Dịch:** Chảy máu thường là tín hiệu cảnh báo đầu tiên.
+- **경고** (警告, cảnh cáo): cảnh báo · **출혈** (出血)
+
+### **progresses quietly (조용히 진행되다)**: "잇몸병은 보통 통증 없이 조용히 진행돼요."
+**Dịch:** Bệnh nướu thường tiến triển âm thầm, không đau.
+- **조용히**: lặng lẽ · **N 없이**: không có N · **진행** (進行): tiến triển
+
+### **a long-term condition (장기 질환)**: "당뇨처럼 오래 관리하는 질환이에요."
+**Dịch:** Đây là bệnh cần quản lý lâu dài, giống tiểu đường.
+- **질환** (疾患): bệnh · **당뇨** (糖尿): tiểu đường · **N처럼**: giống N
+
+### **control, not cure (완치가 아니라 조절)**: "아주 잘 조절할 수 있지만 계속 관리가 필요해요."
+**Dịch:** Có thể kiểm soát rất tốt, nhưng cần chăm sóc liên tục.
+- **완치** (完治): chữa khỏi hẳn · **조절** (調節, điều tiết): kiểm soát
+
+#### Nên nhớ
+- **완치가 아니라 조절** — cách nói thật về bệnh nha chu.
+
+### **take measurements / chart the gums (측정하다 / 잇몸 차트를 작성하다)**: "잇몸 차트를 작성할게요."
+**Dịch:** Tôi sẽ lập bảng đo nướu.
+- **측정** (測定): đo · **작성** (作成, tác thành): lập
+
+### **a pocket depth of… millimeters (치주낭 깊이 …mm)**: "이 치주낭은 7mm예요."
+**Dịch:** Túi nha chu này sâu 7 mm.
+- **깊이**: độ sâu
+
+### **bleeding at… percent of sites (…% 부위에서 출혈)**: "검사 부위의 약 60%에서 피가 났어요."
+**Dịch:** Khoảng 60% vị trí khám đã chảy máu.
+- **검사** (檢査): khám, kiểm tra · **약** (約): khoảng
+
+### **compare with the baseline (기준치와 비교하다)**: "오늘 기준치와 비교할 거예요."
+**Dịch:** Sẽ so với số liệu chuẩn hôm nay.
+- **기준치** (基準値): giá trị chuẩn, mốc
+
+### **pockets have shallowed / reduced (치주낭이 얕아지다)**: "치주낭 대부분이 3–4mm로 줄었어요."
+**Dịch:** Phần lớn túi nha chu đã giảm xuống 3–4 mm.
+- **얕아지다**: nông đi · **줄다**: giảm
+
+### **a risk factor (위험 요인)**: "흡연은 가장 큰 위험 요인 중 하나예요."
+**Dịch:** Hút thuốc là một trong những yếu tố nguy cơ lớn nhất.
+- **요인** (要因): yếu tố · **N 중 하나**: một trong N
+
+### **slow down healing (회복을 늦추다)**: "흡연은 회복을 늦춰요."
+**Dịch:** Hút thuốc làm chậm hồi phục.
+- **늦추다**: làm chậm
+
+### **blood sugar control (혈당 조절)**: "혈당 조절이 잘되면 잇몸이 더 잘 나아요."
+**Dịch:** Kiểm soát đường huyết tốt thì nướu lành tốt hơn.
+- **혈당** (血糖): đường huyết · **낫다**: lành
+
+### **it works both ways (양방향으로 작용하다)**: "당뇨가 잇몸에 영향을 주고, 그 반대도 마찬가지예요."
+**Dịch:** Tiểu đường ảnh hưởng đến nướu, và ngược lại cũng vậy.
+- **양방향** (兩方向): hai chiều · **영향** (影響): ảnh hưởng · **반대** (反對): ngược lại · **마찬가지**: cũng vậy
+
+### **cut down / stop smoking (줄이다 / 끊다)**: "일주일만이라도 줄여 보시면 도움이 돼요."
+**Dịch:** Dù chỉ một tuần thử hút ít đi cũng có ích.
+- **N만이라도**: dù chỉ N · **줄이다**: giảm · **끊다**: bỏ
+
+### **deep cleaning / clean below the gumline (깊은 세정 / 잇몸 아래 청소)**: "다음 단계는 잇몸 아래 깊은 세정이에요."
+**Dịch:** Bước tiếp theo là làm sạch sâu dưới nướu.
+
+### **numb the area (부위를 마취하다)**: "편하시도록 그 부위를 마취할게요."
+**Dịch:** Để chị dễ chịu, tôi gây tê vùng đó.
+- **-도록**: để cho
+
+### **one side at a time (한 번에 한쪽씩)**: "한 번에 한쪽씩 할게요."
+**Dịch:** Mỗi lần làm một bên.
+
+### **re-measure / re-evaluate (다시 재다 / 재평가하다)**: "10주쯤 뒤에 다시 잴 거예요."
+**Dịch:** Khoảng 10 tuần sau sẽ đo lại.
+- **재다**: đo · **재평가** (再評價): đánh giá lại
+
+### **refer you to a gum specialist (치주과 전문의에게 의뢰하다)**: "깊은 곳은 치주과 전문의에게 의뢰할게요."
+**Dịch:** Những chỗ sâu tôi sẽ chuyển đến bác sĩ chuyên khoa nha chu.
+
+### **maintenance visits every three months (3개월마다 유지 관리)**: "그다음엔 3개월마다 유지 관리를 받으셔야 해요."
+**Dịch:** Sau đó chị cần đến duy trì mỗi 3 tháng.
+
+### **teeth may look longer (이가 길어 보일 수 있다)**: "잇몸이 단단해지면서 이가 조금 길어 보일 수 있어요."
+**Dịch:** Khi nướu săn chắc lại, răng có thể trông dài hơn chút.
+
+### **sensitive to cold (찬 것에 시리다)**: "몇 주 동안 찬 것에 시릴 수 있어요."
+**Dịch:** Vài tuần có thể ê buốt với đồ lạnh.
+- **시리다**: ê buốt
+
+### **gaps may become more noticeable (틈이 더 눈에 띌 수 있다)**: "작은 틈이 더 눈에 띌 수 있어요."
+**Dịch:** Khe nhỏ có thể dễ thấy hơn.
+- **눈에 띄다**: dễ thấy
+
+### **the swelling was hiding it (부기가 가리고 있었다)**: "부기가 뼈 소실 일부를 가리고 있었어요."
+**Dịch:** Chỗ sưng đã che một phần tiêu xương.
+- **가리다**: che
+
+### **firm up (단단해지다)**: "염증이 가라앉으면 흔들리던 이가 단단해지는 경우가 많아요."
+**Dịch:** Khi viêm lắng xuống, răng đang lung lay thường chắc lại.
+- **가라앉다**: lắng xuống · **흔들리던**: đã từng lung lay
+
+### **clean between your teeth (이 사이를 닦다)**: "이 사이를 닦는 게 가장 중요해요."
+**Dịch:** Làm sạch kẽ răng là quan trọng nhất.
+
+### **interdental brushes (치간 칫솔)**: "치간 칫솔은 크기가 여러 가지예요."
+**Dịch:** Bàn chải kẽ có nhiều cỡ khác nhau.
+- **크기**: kích cỡ · **여러 가지**: nhiều loại
+
+### **brush gently / don't scrub (살살 닦다 / 박박 문지르지 않다)**: "살살 닦으세요. 박박 문지르지 마시고요."
+**Dịch:** Chải nhẹ nhàng. Đừng chà mạnh nhé.
+- **박박**: (chà) mạnh · **문지르다**: chà xát
+
+### **a pressure sensor (압력 센서)**: "세게 닦으시면 압력 센서 있는 전동 칫솔이 도움이 돼요."
+**Dịch:** Nếu chị chải mạnh, bàn chải điện có cảm biến lực sẽ có ích.
+- **압력** (壓力): áp lực · **전동** (電動): chạy điện
+
+### **leave toothpaste on overnight (치약을 밤새 발라 두다)**: "시린이 치약을 조금 발라서 밤새 두세요."
+**Dịch:** Bôi một chút kem chống ê buốt rồi để qua đêm.
+- **시린이 치약**: kem đánh răng chống ê buốt · **바르다**: bôi · **밤새**: suốt đêm
+
+### "판단하려는 게 아니에요."
+**Dịch:** Tôi không có ý phán xét đâu.
+- **판단** (判斷): đánh giá, phán xét · **-(으)려는 게 아니다**: không định…
+
+### "잇몸 출혈은 거의 모든 사람이 무시해요."
+**Dịch:** Chảy máu nướu thì hầu như ai cũng bỏ qua.
+- **무시** (無視): phớt lờ
+
+### "그건 본인이 결정하실 일이에요."
+**Dịch:** Đó là việc chị tự quyết định.
+
+### "약속해 달라는 게 아니에요."
+**Dịch:** Tôi không bắt chị hứa đâu.
+- **-아/어 달라는 게 아니다**: không phải là nhờ/bắt…
+
+### "같이 원인을 찾아봐요."
+**Dịch:** Mình cùng tìm nguyên nhân nhé.
+- **원인** (原因): nguyên nhân
