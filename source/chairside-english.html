@@ -868,6 +868,60 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .rpst .rp-row.think-l .rp-who.l .avt,.rpst .rp-row.think-r .rp-who.r .avt{animation:rpPulse 1.6s ease-in-out infinite}
 .rpst .rp-row.think-l .rp-who.r,.rpst .rp-row.think-r .rp-who.l{opacity:.4}
 @media (max-width:640px){.rpst .cue,.rpst .think{top:-26px}.rpst .rp-who.l .cue,.rpst .rp-who.l .think{left:30px}.rpst .rp-who.r .cue,.rpst .rp-who.r .think{right:30px}.rpst .cue,.rpst .think b{height:28px}.rpst .rp-body{padding-top:24px}}
+
+.rpst .rp-list{display:flex;flex-direction:column;gap:6px}
+.rpst .rp-list .rp-scene{margin:18px 0 8px}
+.rpst .rp-list .rp-scene:first-child{margin-top:4px}
+.rpst .rp-line{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:end;max-width:86%;transition:opacity .3s}
+.rpst .rp-line.r{grid-template-columns:minmax(0,1fr) 44px;align-self:flex-end}
+.rpst .rp-line.r .face{grid-column:2;grid-row:1}
+.rpst .rp-line.r .col{grid-column:1;grid-row:1;align-items:flex-end}
+.rpst .rp-line .col{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.rpst .rp-line .nm{font:500 11px var(--mono);letter-spacing:.04em;color:var(--c);margin:6px 4px 3px}
+.rpst .rp-line .nm .tr{font:11px var(--cjk);color:var(--muted);margin-left:4px}
+.rpst .rp-line .nm em{font:600 9px var(--display);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--card);background:var(--c);border-radius:999px;padding:1px 6px;margin-left:4px}
+.rpst .rp-line .face{position:relative;width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer;margin-bottom:2px}
+.rpst .rp-line .face .avt{width:40px;height:40px;margin:2px;border-radius:50%;box-shadow:0 0 0 2px var(--card),0 0 0 3px var(--line)}
+.rpst .rp-line.now .face .avt{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--c)}
+.rpst .rp-line .rp-bub{max-width:100%;font-size:17px;padding:10px 14px}
+.rpst .rp-line .rp-bub.ghost{visibility:visible;background:var(--bs);opacity:.55;cursor:default}
+.rpst .rp-line .rp-bub.ghost .main,.rpst .rp-line .rp-bub.ghost .sub{visibility:hidden}
+.rpst .rp-line .rp-bub.ghost::after{content:"";position:absolute;left:16px;right:30%;top:50%;height:8px;margin-top:-4px;border-radius:4px;background:var(--c);opacity:.18}
+.rpst .rp-line .rp-bub{position:relative}
+.rpst .rp-line.l .rp-bub{border-bottom-left-radius:4px}.rpst .rp-line.r .rp-bub{border-bottom-right-radius:4px}
+.rpst .rp-line .cue,.rpst .rp-line .think{top:-30px}
+.rpst .rp-line.l .cue,.rpst .rp-line.l .think{left:30px;right:auto;transform-origin:0 100%}
+.rpst .rp-line.r .cue,.rpst .rp-line.r .think{right:30px;left:auto;transform-origin:100% 100%}
+.rpst .rp-line.l .cue{border-bottom-left-radius:4px}.rpst .rp-line.r .cue{border-bottom-right-radius:4px}
+.rpst .rp-line .think{top:-42px}
+.rpst .rp-line.l .think::before{left:-2px;bottom:-9px;width:9px;height:9px}.rpst .rp-line.l .think::after{left:-9px;bottom:-16px;width:5px;height:5px}
+.rpst .rp-line.r .think::before{right:-2px;bottom:-9px;width:9px;height:9px}.rpst .rp-line.r .think::after{right:-9px;bottom:-16px;width:5px;height:5px}
+.rpst .rp-line:has(.rp-bub.speaking) .cue{opacity:1;transform:none}
+.rpst .rp-line:has(.rp-bub.speaking) .cue i{animation:rpBar .9s ease-in-out infinite}
+.rpst .rp-line:has(.rp-bub.speaking) .face .avt{animation:rpPulse 1.2s ease-in-out infinite}
+.rpst .rp-line.thinking .think{opacity:1;transform:none}
+.rpst .rp-line.thinking .think i{animation:rpDot 1.2s ease-in-out infinite}
+.rpst .rp-line.thinking .face .avt{animation:rpPulse 1.6s ease-in-out infinite}
+.rpst .rp-line.thinking .rp-bub.ghost{opacity:1;background:var(--card);border:2px dashed var(--c)}
+.rpst .rp-narr{align-self:center;max-width:80%;margin:6px 0 10px;padding:10px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);font:italic 15px/1.5 var(--book);color:var(--ink);text-align:center}
+.rpst .rp-narr.speaking{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.rpst .rp-start{margin:0 0 18px;padding:18px 0 22px;border-bottom:1px solid var(--line)}
+@media (max-width:640px){.rpst .rp-line{max-width:96%;grid-template-columns:36px minmax(0,1fr);gap:8px}.rpst .rp-line.r{grid-template-columns:minmax(0,1fr) 36px}.rpst .rp-line .face{width:36px;height:36px}.rpst .rp-line .face .avt{width:32px;height:32px}.rpst .rp-line .rp-bub{font-size:16px}.rpst .rp-line.l .cue,.rpst .rp-line.l .think{left:22px}.rpst .rp-line.r .cue,.rpst .rp-line.r .think{right:22px}}
+
+.rpst .rp-list{gap:14px}
+.rpst .rp-line .nm{white-space:nowrap}
+.rpst .rp-line .nm .tr{display:inline}
+.rpst .rp-line .cue,.rpst .rp-line .think{top:-38px}
+.rpst .rp-line.l .cue,.rpst .rp-line.l .think{left:-2px}
+.rpst .rp-line.r .cue,.rpst .rp-line.r .think{right:-2px}
+.rpst .rp-line .cue{height:30px;padding:0 8px}
+.rpst .rp-line .cue .rp-wave{gap:3px}
+.rpst .rp-line .cue .rp-wave i{width:3px}
+.rpst .rp-line .think b{height:30px;padding:0 9px;gap:4px}
+.rpst .rp-line .think b i{width:6px;height:6px}
+.rpst .rp-line.l .think::before{left:12px;bottom:-8px;width:8px;height:8px}.rpst .rp-line.l .think::after{left:8px;bottom:-14px;width:4px;height:4px}
+.rpst .rp-line.r .think::before{right:12px;bottom:-8px;width:8px;height:8px}.rpst .rp-line.r .think::after{right:8px;bottom:-14px;width:4px;height:4px}
+.rpst .rp-line .think{top:-46px}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -2571,53 +2625,56 @@ function rpText(el){
   const lang = P.lang && tr ? P.lang : "en";
   return lang === "en" ? { lang, main: say ? say.innerHTML : esc(el.dataset.en), sub: "", say: spoken(el.dataset.en) } : { lang, main: tr.innerHTML, sub: say ? say.innerHTML : "", say: spoken(tr.textContent) };
 }
+function rpSceneOf(el){ let sc = ""; app.querySelectorAll(".md h3, .md h4").forEach(hh => { if (hh.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING) sc = [...hh.childNodes].map(n => n.textContent.trim()).filter(Boolean)[0] || ""; }); return sc; }
 function rpGroups(){
   const gs = []; let g = null; const lines = [...app.querySelectorAll(".md .dlg[data-seq]")];
   if (!P.rpRole){ lines.forEach(el => { const sd = rpSide(el); if (!g || (g.other && sd === g.first)){ g = { first: sd, other: false, lines: [], said: new Set() }; gs.push(g); } if (sd !== g.first) g.other = true; g.lines.push(el); }); return gs; }
   lines.forEach(el => {
     const last = g && g.lines[g.lines.length - 1];
     if (!g || (!rpMine(el) && last && rpMine(last) && g.lines.some(x => !rpMine(x)))){ g = { lines: [], said: new Set() }; gs.push(g); }
-    if (rpMine(el) && !g.lines.some(x => !rpMine(x))) g.said.add(el);
     g.lines.push(el);
   });
+  const f = gs[0];
+  if (f && rpMine(f.lines[0])){
+    const who = (f.lines[0].querySelector(".who") || {}).title || "clinic";
+    const other = lines.find(x => !rpMine(x)); const ow = other ? ((other.querySelector(".who") || {}).title || "") : "";
+    const sc = rpSceneOf(f.lines[0]).replace(/^(Stage\s+\d+|[A-Z]\d+)[.:]\s*/i, "").replace(/\s*\(.*?\)\s*/g, " ").trim();
+    f.narrate = `${sc ? sc + ". " : ""}You are the ${who.toLowerCase()}${ow ? `, and the ${ow.toLowerCase()} is here` : ""}. You speak first.`.replace(/\.\./g, ".");
+  }
   return gs;
 }
 const rpRecall = (g, el) => rpMine(el) && !g.said.has(el);
-function rpWho(el, side, on){
-  if (!el) return `<span class="rp-who ${side}"></span>`;
-  const av = el.querySelector(".who .avt"), nm = el.querySelector(".who .nm"), you = rpMine(el);
-  return `<button class="rp-who ${side} ${rpTone(el)}${on ? " on" : " off"}" data-rp="replay" title="Hear this exchange again" aria-label="Hear this exchange again"><span class="face">${av ? av.outerHTML : ""}<span class="cue" aria-hidden="true"><span class="rp-wave"><i></i><i></i><i></i><i></i><i></i></span></span><span class="think" aria-hidden="true"><b><i></i><i></i><i></i></b></span></span><span class="nm">${nm ? nm.innerHTML : ""}</span>${you ? `<span class="you">You</span>` : ""}</button>`;
-}
 function rpPaint(){
   const st = document.getElementById("rpStage"); if (!st) return;
-  const g = rpG[stepIdx - 1];
+  const gi = stepIdx - 1, g = rpG[gi], listen = !P.rpRole;
   const langs = [["", "English"], ...Object.entries(LANGS).map(([k, Lg]) => [k, Lg.name])];
   const roles = [["", "Just listen"], ["clinic", "I'm the clinic"], ["patient", "I'm the patient"]];
   let h = `<div class="rp-top"><div class="grp"><span class="lbl">Speak</span><div class="seg lng" role="group" aria-label="Language">${langs.map(([k, n]) => `<button data-rp="lang" data-v="${k}" aria-pressed="${(P.lang || "") === k}">${esc(n)}</button>`).join("")}</div></div><div class="grp"><span class="lbl">Role</span><div class="seg" role="group" aria-label="Your role">${roles.map(([k, n]) => `<button data-rp="role" data-v="${k}" aria-pressed="${(P.rpRole || "") === k}">${n}</button>`).join("")}</div></div></div><div class="rp-body">`;
-  const all = rpG.flatMap(x => x.lines);
   if (!g){
-    const L = all.find(x => rpSide(x) === "l"), R = all.find(x => rpSide(x) === "r");
     const lg = RPL[P.lang && app.querySelector(".md .dlg .body .tr") ? P.lang : "en"];
     const side = P.rpRole === "patient" ? "patient" : P.rpRole === "clinic" ? "clinic" : "";
-    h += `<p class="rp-scene">${rpG.length} exchanges</p><div class="rp-row">${rpWho(L, "l", true)}<div class="rp-start"><button class="rp-go" data-rp="start" aria-label="Start">${PLAY_BIG}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how">${side ? `Listen to the other side, then say the ${side} lines from memory.` : "Listen and read along, one exchange at a time."}</p></div>${rpWho(R, "r", true)}</div></div>`;
-    st.innerHTML = h; st.classList.remove("speaking"); return;
+    h += `<div class="rp-start"><button class="rp-go" data-rp="start" aria-label="Start">${PLAY_BIG}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how">${side ? `Listen to the other side, then say the ${side} lines from memory.` : "Listen and read along."}</p></div>`;
   }
-  const shown = g.lines.slice(0, Math.max(0, rp.done ? g.lines.length : rp.pos + 1));
-  const listen = !P.rpRole;
-  const cur = rp.done ? null : g.lines[rp.pos];
-  const before = all.slice(0, all.indexOf(g.lines[0]));
-  const lastOf = sd => [...shown].reverse().find(x => rpSide(x) === sd) || g.lines.find(x => rpSide(x) === sd) || [...before].reverse().find(x => rpSide(x) === sd) || all.find(x => rpSide(x) === sd);
-  let scene = ""; app.querySelectorAll(".md h3, .md h4").forEach(hh => { if (hh.compareDocumentPosition(g.lines[0]) & Node.DOCUMENT_POSITION_FOLLOWING) scene = [...hh.childNodes].map(n => n.textContent.trim()).filter(Boolean).join(" · "); });
-  const bubs = g.lines.map((el, i) => {
-    const T = rpText(el), sd = rpSide(el), tone = rpTone(el);
-    const txt = `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`;
-    const vis = rp.done || (listen && i <= rp.pos);
-    if (vis) return `<button class="rp-bub ${sd} ${tone}${rp.done && !listen ? " pop" : ""}" style="--d:${rp.done && !listen ? i * 90 : 0}ms" data-rp="line" data-i="${i}" title="Hear this line">${txt}</button>`;
-    return `<button class="rp-bub ${sd} ${tone} ghost" data-rp="line" data-i="${i}" title="Hear this line" tabindex="-1">${txt}</button>`;
-  }).join("");
-  const onSide = cur ? rpSide(cur) : "";
-  const think = rp.wait && cur ? rpSide(cur) : "";
-  h += `<p class="rp-scene">${esc(scene || " ")}</p><div class="rp-row${think ? " think-" + think : ""}">${rpWho(lastOf("l"), "l", !cur || onSide === "l")}<div class="rp-mid">${bubs}</div>${rpWho(lastOf("r"), "r", !cur || onSide === "r")}</div></div>`;
+  let scene = "", prevWho = "";
+  h += `<div class="rp-list">`;
+  rpG.forEach((x, k) => {
+    x.lines.forEach((el, i) => {
+      const sc = rpSceneOf(el); if (sc && sc !== scene){ scene = sc; prevWho = ""; h += `<p class="rp-scene">${esc(sc)}</p>`; }
+      if (i === 0 && x.narrate){ h += `<div class="rp-narr" data-g="${k}" data-n="1">${esc(x.narrate)}</div>`; prevWho = ""; }
+      const T = rpText(el), sd = rpSide(el), tone = rpTone(el), who = (el.querySelector(".who") || {}).title || "";
+      const heard = k < gi || (k === gi && (rp.done || (listen && i <= rp.pos)));
+      const vis = listen || heard;
+      const cur = k === gi && !rp.done && i === rp.pos;
+      const av = el.querySelector(".who .avt"), nm = el.querySelector(".who .nm");
+      const txt = `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`;
+      const pop = k === gi && rp.done && !listen;
+      h += `<div class="rp-line ${sd} ${tone}${k === gi ? " now" : ""}${cur && rp.wait ? " thinking" : ""}${rpMine(el) ? " me" : ""}" data-g="${k}" data-i="${i}">`
+        + `<button class="face" data-rp="line" data-g="${k}" data-i="${i}" title="Hear this line" aria-label="Hear this line">${av ? av.outerHTML : ""}<span class="cue" aria-hidden="true"><span class="rp-wave"><i></i><i></i><i></i><i></i><i></i></span></span><span class="think" aria-hidden="true"><b><i></i><i></i><i></i></b></span></button>`
+        + `<div class="col">${who !== prevWho ? `<span class="nm">${nm ? nm.innerHTML : esc(who)}${rpMine(el) ? ` <em>You</em>` : ""}</span>` : ""}<button class="rp-bub ${sd} ${tone}${vis ? "" : " ghost"}${pop ? " pop" : ""}" style="--d:${pop ? i * 90 : 0}ms" data-rp="line" data-g="${k}" data-i="${i}" title="Hear this line">${txt}</button></div></div>`;
+      prevWho = who;
+    });
+  });
+  h += `</div></div>`;
   st.innerHTML = h;
 }
 function rpBar(){
@@ -2628,20 +2685,29 @@ function rpBar(){
   document.getElementById("stepNext").disabled = stepIdx >= rpG.length && rp.done;
   document.getElementById("stepBack").disabled = stepIdx <= 1;
 }
-function rpBubbles(){ return [...document.querySelectorAll("#rpStage .rp-bub[data-i]")]; }
+function rpBubbles(){ return [...document.querySelectorAll(`#rpStage .rp-bub[data-g="${stepIdx - 1}"]`)]; }
+function rpFocus(){ const el = document.querySelector(`#rpStage .rp-line.thinking, #rpStage .rp-bub.speaking`) || document.querySelector(`#rpStage .rp-line[data-g="${stepIdx - 1}"]`); if (!el) return; const r = el.getBoundingClientRect(); if (r.top < 90 || r.bottom > innerHeight - 110) el.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); }
 function rpPlay(pos){
   const g = rpG[stepIdx - 1]; if (!g || S.view !== "practice" || !document.getElementById("rpStage")) return;
   clearTimeout(rpT);
   if (pos >= g.lines.length){ rp.done = true; rp.wait = false; rpPaint(); rpBar(); rpAfter(); return; }
   const el = g.lines[pos];
+  if (pos === 0 && g.narrate && !rp.narrated && tts){
+    rp.narrated = true; rp.pos = -1; rpPaint(); rpBar();
+    const nEl = document.querySelector(`#rpStage .rp-narr[data-g="${stepIdx - 1}"]`), run = ++rpRun;
+    if (nEl) nEl.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" });
+    speak([{ text: g.narrate, role: "narrator", lang: "en", el: nEl }], { rate: P.rate || 1 }, stopped => { if (run === rpRun && !stopped) rpPlay(0); });
+    return;
+  }
   if (rpRecall(g, el)){
-    rp.pos = pos; rp.wait = true; rpPaint(); rpBar();
+    rp.pos = pos; rp.wait = true; rpPaint(); rpBar(); rpFocus();
     if (P.rpAuto){ const n = rpText(el).say.length; rpT = setTimeout(() => rpContinue(), Math.min(9000, 1600 + n * 70)); }
     return;
   }
   let end = pos; while (end < g.lines.length && !rpRecall(g, g.lines[end])) end++;
   rp.pos = end - 1; rp.wait = false; rpPaint(); rpBar();
   if (!tts){ rpPlay(end); return; }
+  const fb = document.querySelector(`#rpStage .rp-bub[data-g="${stepIdx - 1}"][data-i="${pos}"]`); if (fb){ const r = fb.getBoundingClientRect(); if (r.top < 90 || r.bottom > innerHeight - 110) fb.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); }
   const run = ++rpRun, els = rpBubbles(), st = document.getElementById("rpStage");
   st.classList.add("speaking");
   speak(g.lines.slice(pos, end).map((x, i) => { const T = rpText(x); return { text: T.say, role: x.dataset.role, lang: T.lang, el: els[pos + i] }; }), { rate: P.rate || 1 }, stopped => {
@@ -2662,7 +2728,7 @@ function rpGo(){
   clearTimeout(rpT); rpRun++; if (speakingEl || S.scene) stopSpeaking(); else try { if (tts && tts.stop) tts.stop(); } catch(e){}
   stepIdx = Math.max(1, Math.min(rpG.length, stepIdx));
   rp = { pos: -1, done: false, wait: false, skip: false };
-  const st = document.getElementById("rpStage"); if (st){ const r = st.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight - 70) st.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); }
+
   rpPlay(0);
 }
 function rpNext(){
@@ -2673,8 +2739,8 @@ function rpNext(){
 }
 function rpShow(){
   const st = document.getElementById("rpStage"); if (!st) return;
-  st.querySelectorAll(".rp-row").forEach(r => r.classList.remove("think-l", "think-r"));
-  st.querySelectorAll(".rp-bub.ghost").forEach((b, i) => { b.classList.remove("ghost"); b.removeAttribute("tabindex"); if (P.rpRole){ b.style.setProperty("--d", i * 90 + "ms"); b.classList.add("pop"); } });
+  st.querySelectorAll(".rp-line.thinking").forEach(r => r.classList.remove("thinking"));
+  rpBubbles().filter(b => b.classList.contains("ghost")).forEach((b, i) => { b.classList.remove("ghost"); b.removeAttribute("tabindex"); if (P.rpRole){ b.style.setProperty("--d", i * 90 + "ms"); b.classList.add("pop"); } });
 }
 function rpReplay(){
   const g = rpG[stepIdx - 1]; const st = document.getElementById("rpStage"); if (!g || !st) return;
@@ -2712,7 +2778,7 @@ function rpAction(el){
   if (d.rp === "auto"){ P.rpAuto = !P.rpAuto; saveP(); clearTimeout(rpT); if (!P.rpAuto){ rpRun++; stopSpeaking(); rpBar(); return; } if (!stepIdx || rp.done){ stepIdx = !stepIdx || stepIdx >= rpG.length ? 1 : stepIdx + 1; rpGo(); } else { rpBar(); if (rp.wait) rpContinue(); } return; }
   if (d.rp === "start"){ stepIdx = 1; rpGo(); return; }
   if (d.rp === "replay"){ if (!stepIdx){ stepIdx = 1; rpGo(); return; } if (rp.done) rpReplay(); else rpGo(); return; }
-  if (d.rp === "line"){ if (el.classList.contains("ghost")) return; const g = rpG[stepIdx - 1]; const x = g && g.lines[+d.i]; if (!x) return; if (el.classList.contains("speaking")){ stopSpeaking(); return; } const T = rpText(x); speak([{ text: T.say, role: x.dataset.role, lang: T.lang, el }], { rate: P.rate || 1 }); return; }
+  if (d.rp === "line"){ const bub = el.classList.contains("rp-bub") ? el : el.closest(".rp-line").querySelector(".rp-bub"); if (bub.classList.contains("ghost")) return; const g = rpG[+d.g]; const x = g && g.lines[+d.i]; if (!x) return; el = bub; if (el.classList.contains("speaking")){ stopSpeaking(); return; } const T = rpText(x); speak([{ text: T.say, role: x.dataset.role, lang: T.lang, el }], { rate: P.rate || 1 }); return; }
   if (d.rp === "lang"){ P.lang = d.v; saveP(); rpRun++; stopSpeaking(); render(); return; }
   if (d.rp === "role"){ const first = stepIdx && rpG[stepIdx - 1] ? rpG[stepIdx - 1].lines[0] : null; P.rpRole = d.v; saveP(); rpG = rpGroups(); if (stepIdx){ const gi = rpG.findIndex(g => g.lines.includes(first)); stepIdx = gi >= 0 ? gi + 1 : 1; rpGo(); } else { rpPaint(); rpBar(); } return; }
   if (d.rp === "rate"){ P.rate = +d.r; saveP(); rpBar(); return; }
