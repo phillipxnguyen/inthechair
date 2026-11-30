@@ -10738,3 +10738,305 @@
 **Pinyin:** Hǎo de. Jīntiān qǐng bié zài gěi tā chī yìngtáng le. Wǒ xiànzài gěi tā māma dǎ diànhuà, yuē míngtiān lái jiǎnchá. Rúguǒ tā liǎn zhǒng le, qǐng gěi wǒmen dǎ diànhuà, huòzhě qù jízhěn.
 **Dịch:** Vâng. Hôm nay xin bà đừng cho cháu ăn kẹo cứng nữa. Tôi gọi cho mẹ cháu ngay, hẹn mai đến khám. Nếu cháu sưng mặt, xin gọi cho chúng tôi, hoặc đi cấp cứu.
 - **别再……了**: đừng… nữa · **约** (yuē): hẹn
+
+## Chương Chỉnh nha · Key phrases A–F
+
+### **give you a range（给您一个大概范围）**：“我可以先给您一个大概范围，具体费用要看您的情况。”
+**Pinyin:** Wǒ kěyǐ xiān gěi nín yí ge dàgài fànwéi, jùtǐ fèiyòng yào kàn nín de qíngkuàng.
+**Dịch:** Tôi có thể cho anh/chị một khoảng giá ước chừng trước, chi phí cụ thể còn tùy tình trạng của anh/chị.
+- **大概范围** (dàgài fànwéi): khoảng ước chừng · **具体** (jùtǐ): cụ thể · **要看……**: còn tùy vào…
+
+### **a written estimate（书面报价）**：“面诊以后会给您一份书面报价。”
+**Pinyin:** Miànzhěn yǐhòu huì gěi nín yí fèn shūmiàn bàojià.
+**Dịch:** Sau buổi khám tư vấn sẽ đưa anh/chị một bản báo giá bằng văn bản.
+- **面诊** (miànzhěn): khám trực tiếp, tư vấn · **书面报价** (shūmiàn bàojià): báo giá bằng văn bản · **份** (fèn): lượng từ cho văn bản
+
+### **no obligation（不强制）**：“面诊免费，看完也不一定要开始。”
+**Pinyin:** Miànzhěn miǎnfèi, kàn wán yě bù yídìng yào kāishǐ.
+**Dịch:** Khám tư vấn miễn phí, khám xong cũng không bắt buộc phải bắt đầu.
+- **不强制** (bù qiángzhì): không bắt buộc · **免费** (miǎnfèi): miễn phí · **不一定要**: không nhất thiết phải
+
+### **spread the cost（分摊费用）**：“大多数人分月付款。”
+**Pinyin:** Dàduōshù rén fēn yuè fùkuǎn.
+**Dịch:** Phần lớn mọi người trả góp theo tháng.
+- **分摊费用** (fēntān fèiyòng): chia nhỏ chi phí · **分月付款** (fēn yuè fùkuǎn): trả theo tháng
+
+### **keep an eye on（定期观察）**：“换牙的过程中我们会定期观察。”
+**Pinyin:** Huàn yá de guòchéng zhōng wǒmen huì dìngqī guānchá.
+**Dịch:** Trong quá trình thay răng chúng tôi sẽ theo dõi định kỳ.
+- **定期观察** (dìngqī guānchá): theo dõi định kỳ · **换牙** (huàn yá): thay răng · **过程中**: trong quá trình
+
+### **a referral letter（转诊信）**：“有转诊信更好，但不是必须的。”
+**Pinyin:** Yǒu zhuǎnzhěnxìn gèng hǎo, dàn bú shì bìxū de.
+**Dịch:** Có thư giới thiệu thì tốt hơn, nhưng không bắt buộc.
+- **转诊信** (zhuǎnzhěnxìn): thư chuyển/giới thiệu · **必须** (bìxū): bắt buộc
+
+### **after-school slots（放学后的时段）**：“我们给孩子留了放学后的时段。”
+**Pinyin:** Wǒmen gěi háizi liú le fàngxué hòu de shíduàn.
+**Dịch:** Chúng tôi dành sẵn các khung giờ sau giờ tan học cho trẻ.
+- **放学后** (fàngxué hòu): sau giờ tan học · **时段** (shíduàn): khung giờ · **留** (liú): để dành
+
+### **move back / relapse（复发、牙齿跑回去）**：“我没戴保持器，牙又跑回去了。”
+**Pinyin:** Wǒ méi dài bǎochíqì, yá yòu pǎo huiqu le.
+**Dịch:** Tôi không đeo hàm duy trì, răng lại chạy về chỗ cũ.
+- **复发** (fùfā): tái phát · **保持器** (bǎochíqì): hàm duy trì · **跑回去** (pǎo huiqu): chạy về (khẩu ngữ)
+
+### **tooth-coloured braces（牙色托槽）**：“我们有金属托槽、牙色托槽和隐形牙套。”
+**Pinyin:** Wǒmen yǒu jīnshǔ tuōcáo, yásè tuōcáo hé yǐnxíng yátào.
+**Dịch:** Chúng tôi có mắc cài kim loại, mắc cài màu răng và khay niềng trong suốt.
+- **托槽** (tuōcáo): mắc cài · **金属** (jīnshǔ): kim loại · **牙色** (yásè): màu răng (sứ) · **隐形牙套** (yǐnxíng yátào): khay trong suốt
+
+### **settle quickly（很快缓解）**：“酸痛一般很快就会缓解。”
+**Pinyin:** Suāntòng yìbān hěn kuài jiù huì huǎnjiě.
+**Dịch:** Ê nhức thường sẽ đỡ nhanh thôi.
+- **酸痛** (suāntòng): ê nhức · **缓解** (huǎnjiě): dịu đi
+
+### **what brings you in（您来是因为什么）**：“是什么让您想来看正畸的？”
+**Pinyin:** Shì shénme ràng nín xiǎng lái kàn zhèngjī de?
+**Dịch:** Điều gì khiến anh/chị muốn đến khám chỉnh nha?
+- **是什么让您……**: điều gì khiến anh/chị… · **正畸** (zhèngjī): chỉnh nha
+
+### **bite together（咬合）**：“请用后牙咬合一下。”
+**Pinyin:** Qǐng yòng hòuyá yǎohé yíxià.
+**Dịch:** Xin cắn khớp răng sau lại.
+- **咬合** (yǎohé): cắn khớp, khớp cắn · **后牙** (hòuyá): răng sau
+
+### **overjet / overbite（覆盖／覆合）**：“上门牙比下门牙往前突出很多，我们叫覆盖过大。”
+**Pinyin:** Shàng ményá bǐ xià ményá wǎng qián tūchū hěn duō, wǒmen jiào fùgài guò dà.
+**Dịch:** Răng cửa trên nhô ra trước nhiều so với răng cửa dưới, chúng tôi gọi là độ cắn chìa quá lớn.
+- **覆盖** (fùgài): độ cắn chìa (overjet) · **覆合** (fùhé): độ cắn phủ (overbite) · **突出** (tūchū): nhô ra · **过大** (guò dà): quá lớn
+
+### **crowding（拥挤）**：“下门牙比较拥挤，空间不够。”
+**Pinyin:** Xià ményá bǐjiào yōngjǐ, kōngjiān bú gòu.
+**Dịch:** Răng cửa dưới khá chen chúc, không đủ chỗ.
+- **拥挤** (yōngjǐ): chen chúc · **空间** (kōngjiān): khoảng trống
+
+### **crossbite（反咬合）**：“她上面的后牙落在下面后牙的里面，这叫反咬合。”
+**Pinyin:** Tā shàngmian de hòuyá luò zài xiàmian hòuyá de lǐmian, zhè jiào fǎnyǎohé.
+**Dịch:** Răng sau hàm trên của cháu rơi vào phía trong răng sau hàm dưới, đó gọi là cắn chéo.
+- **反咬合** (fǎnyǎohé): cắn chéo / cắn ngược · **落在……里面**: nằm phía trong…
+
+### **a medical emergency vs. a choice（医疗急症还是个人选择）**：“这是您的选择，不是医疗急症。”
+**Pinyin:** Zhè shì nín de xuǎnzé, bú shì yīliáo jízhèng.
+**Dịch:** Đây là lựa chọn của anh/chị, không phải cấp cứu y khoa.
+- **医疗急症** (yīliáo jízhèng): cấp cứu y khoa · **个人选择** (gèrén xuǎnzé): lựa chọn cá nhân
+
+### **treat early（早期治疗）**：“这是少数我们通常会早点处理的问题。”
+**Pinyin:** Zhè shì shǎoshù wǒmen tōngcháng huì zǎo diǎn chǔlǐ de wèntí.
+**Dịch:** Đây là một trong số ít vấn đề chúng tôi thường xử lý sớm.
+- **早期治疗** (zǎoqī zhìliáo): điều trị sớm · **少数……的问题**: số ít vấn đề mà…
+
+### **a records appointment（资料采集预约）**：“下一步是采集资料。”
+**Pinyin:** Xià yí bù shì cǎijí zīliào.
+**Dịch:** Bước tiếp theo là lấy hồ sơ.
+- **采集资料** (cǎijí zīliào): lấy hồ sơ (ảnh, phim, scan) · **下一步** (xià yí bù): bước tiếp theo
+
+### **a rough idea（大概判断）**：“我可以给您一个大概判断，但不是承诺。”
+**Pinyin:** Wǒ kěyǐ gěi nín yí ge dàgài pànduàn, dàn bú shì chéngnuò.
+**Dịch:** Tôi có thể cho anh/chị một nhận định sơ bộ, nhưng không phải lời hứa.
+- **判断** (pànduàn): nhận định · **承诺** (chéngnuò): cam kết, lời hứa
+
+### **jaw clicking（下颌弹响）**：“响的时候疼吗？下巴有没有卡住过？”
+**Pinyin:** Xiǎng de shíhou téng ma? Xiàba yǒu méiyǒu qiǎ zhù guo?
+**Dịch:** Lúc kêu có đau không? Hàm có bao giờ bị kẹt không?
+- **下颌弹响** (xiàhé tánxiǎng): khớp hàm kêu lục cục · **响** (xiǎng): kêu · **卡住** (qiǎ zhù): kẹt · **V过**: đã từng
+
+### **take records（采集资料）**：“今天由我给您采集资料。”
+**Pinyin:** Jīntiān yóu wǒ gěi nín cǎijí zīliào.
+**Dịch:** Hôm nay tôi sẽ lấy hồ sơ cho anh/chị.
+- **由我 + V** (yóu wǒ): do tôi phụ trách…
+
+### **lip retractors（开口器）**：“开口器把嘴唇撑开，方便拍牙齿。”
+**Pinyin:** Kāikǒuqì bǎ zuǐchún chēng kāi, fāngbiàn pāi yáchǐ.
+**Dịch:** Banh môi giữ môi mở ra để tiện chụp răng.
+- **开口器** (kāikǒuqì): banh miệng/banh môi · **撑开** (chēng kāi): căng ra · **方便 + V**: để tiện…
+
+### **an intraoral scan（口内扫描）**：“扫描会生成牙齿的三维模型，不用咬印模材料。”
+**Pinyin:** Sǎomiáo huì shēngchéng yáchǐ de sānwéi móxíng, bú yòng yǎo yìnmú cáiliào.
+**Dịch:** Quét sẽ tạo ra mô hình 3D của răng, không phải cắn vật liệu lấy dấu.
+- **口内扫描** (kǒunèi sǎomiáo): quét trong miệng · **生成** (shēngchéng): tạo ra · **三维模型** (sānwéi móxíng): mô hình 3D
+- **印模材料** (yìnmú cáiliào): vật liệu lấy dấu
+
+### **a strong gag reflex（咽反射敏感）**：“我特别容易恶心。”“谢谢告诉我，我们可以中途休息。”
+**Pinyin:** Wǒ tèbié róngyì ěxīn. — Xièxie gàosu wǒ, wǒmen kěyǐ zhōngtú xiūxi.
+**Dịch:** "Tôi rất dễ buồn nôn." — "Cảm ơn đã cho tôi biết, mình có thể nghỉ giữa chừng."
+- **咽反射** (yān fǎnshè): phản xạ nôn · **恶心** (ěxīn): buồn nôn · **中途** (zhōngtú): giữa chừng
+
+### **breathe through your nose（用鼻子呼吸）**：“用鼻子慢慢呼吸。”
+**Pinyin:** Yòng bízi mànmàn hūxī.
+**Dịch:** Thở chậm bằng mũi.
+- **鼻子** (bízi): mũi
+
+### **a panoramic X-ray（全景片）**：“这张能看到所有牙齿和颌骨。”
+**Pinyin:** Zhè zhāng néng kàn dào suǒyǒu yáchǐ hé hégǔ.
+**Dịch:** Phim này thấy được toàn bộ răng và xương hàm.
+- **全景片** (quánjǐngpiàn): phim toàn cảnh · **颌骨** (hégǔ): xương hàm
+
+### **a cephalometric (side) X-ray（头颅侧位片）**：“侧位片能看出上下颌之间的关系。”
+**Pinyin:** Cèwèipiàn néng kàn chū shàng xià hé zhījiān de guānxi.
+**Dịch:** Phim sọ nghiêng cho thấy quan hệ giữa hàm trên và hàm dưới.
+- **头颅侧位片** (tóulú cèwèipiàn): phim sọ nghiêng (cephalometric) · **看出** (kàn chū): nhìn ra · **上下颌** (shàng xià hé): hai hàm
+
+### **any chance you could be pregnant（有没有怀孕的可能）**：“请问您有没有怀孕的可能？”
+**Pinyin:** Qǐngwèn nín yǒu méiyǒu huáiyùn de kěnéng?
+**Dịch:** Xin hỏi chị có khả năng đang mang thai không?
+- **怀孕** (huáiyùn): mang thai · **……的可能**: khả năng…
+
+### **keep very still（保持不动）**：“机器转的时候请保持不动。”
+**Pinyin:** Jīqì zhuàn de shíhou qǐng bǎochí bú dòng.
+**Dịch:** Khi máy quay xin giữ yên.
+- **保持不动** (bǎochí bú dòng): giữ yên · **转** (zhuàn): quay
+
+### **adult teeth still growing（还在长的恒牙）**：“这张片子能看到还在牙龈下面长的恒牙。”
+**Pinyin:** Zhè zhāng piànzi néng kàn dào hái zài yáyín xiàmian zhǎng de héngyá.
+**Dịch:** Phim này thấy được răng vĩnh viễn còn đang mọc dưới nướu.
+- **恒牙** (héngyá): răng vĩnh viễn · **长** (zhǎng): mọc · **片子** (piànzi): phim
+
+### **walk you through（一步一步讲解）**：“我一步一步给您讲我发现的情况。”
+**Pinyin:** Wǒ yí bù yí bù gěi nín jiǎng wǒ fāxiàn de qíngkuàng.
+**Dịch:** Tôi sẽ giải thích từng bước những gì tôi phát hiện.
+- **一步一步** (yí bù yí bù): từng bước · **讲解** (jiǎngjiě): giảng giải
+
+### **midlines don't match（中线不齐）**：“上牙的中线比下牙偏右两毫米。”
+**Pinyin:** Shàng yá de zhōngxiàn bǐ xià yá piān yòu liǎng háomǐ.
+**Dịch:** Đường giữa răng trên lệch phải 2 mm so với răng dưới.
+- **中线** (zhōngxiàn): đường giữa · **不齐** (bù qí): không khớp · **偏右** (piān yòu): lệch phải · **毫米** (háomǐ): mm
+
+### **no jaw surgery needed（不需要正颌手术）**：“只靠移动牙齿就能矫正，不需要正颌手术。”
+**Pinyin:** Zhǐ kào yídòng yáchǐ jiù néng jiǎozhèng, bù xūyào zhènghé shǒushù.
+**Dịch:** Chỉ cần di chuyển răng là chỉnh được, không cần phẫu thuật chỉnh hàm.
+- **只靠……就能** (zhǐ kào): chỉ dựa vào… là có thể · **矫正** (jiǎozhèng): chỉnh · **正颌手术** (zhènghé shǒushù): phẫu thuật chỉnh hàm
+
+### **the catch is（关键在于／问题是）**：“关键是，隐形牙套要戴够时间才有效。”
+**Pinyin:** Guānjiàn shì, yǐnxíng yátào yào dài gòu shíjiān cái yǒuxiào.
+**Dịch:** Điểm mấu chốt là khay trong suốt phải đeo đủ thời gian mới có tác dụng.
+- **关键是** (guānjiàn shì): mấu chốt là · **戴够** (dài gòu): đeo đủ · **才有效** (cái yǒuxiào): mới hiệu quả
+
+### **extraction vs. non-extraction（拔牙与不拔牙）**：“也可以试试不拔牙的方案，但可能没那么稳定。”
+**Pinyin:** Yě kěyǐ shìshi bù báyá de fāng'àn, dàn kěnéng méi nàme wěndìng.
+**Dịch:** Cũng có thể thử phương án không nhổ răng, nhưng có thể không ổn định bằng.
+- **拔牙** (báyá): nhổ răng · **方案** (fāng'àn): phương án · **没那么 + adj**: không… bằng
+
+### **a guide, not a promise（参考，不是保证）**：“二十个月是参考，不是保证。”
+**Pinyin:** Èrshí ge yuè shì cānkǎo, bú shì bǎozhèng.
+**Dịch:** Hai mươi tháng là con số tham khảo, không phải cam kết.
+- **参考** (cānkǎo): tham khảo · **保证** (bǎozhèng): bảo đảm
+
+### **interest-free monthly payments（免息分期）**：“首付以后，分二十个月免息付款。”
+**Pinyin:** Shǒufù yǐhòu, fēn èrshí ge yuè miǎnxī fùkuǎn.
+**Dịch:** Sau khoản trả trước, trả góp 20 tháng không lãi.
+- **首付** (shǒufù): trả trước · **免息** (miǎnxī): miễn lãi · **分期** (fēnqī): trả góp
+
+### **decalcification (white marks)（脱矿，白斑）**：“托槽周围积了牙菌斑，就可能出现白斑。”
+**Pinyin:** Tuōcáo zhōuwéi jī le yájūnbān, jiù kěnéng chūxiàn báibān.
+**Dịch:** Mảng bám tích quanh mắc cài thì có thể xuất hiện đốm trắng.
+- **脱矿** (tuōkuàng): mất khoáng · **白斑** (báibān): đốm trắng · **积** (jī): tích tụ · **牙菌斑** (yájūnbān): mảng bám
+
+### **root resorption（牙根吸收）**：“牙根可能会稍微变短，我们会拍片检查。”
+**Pinyin:** Yágēn kěnéng huì shāowēi biàn duǎn, wǒmen huì pāi piàn jiǎnchá.
+**Dịch:** Chân răng có thể ngắn lại một chút, chúng tôi sẽ chụp phim kiểm tra.
+- **牙根吸收** (yágēn xīshōu): tiêu chân răng · **稍微** (shāowēi): hơi · **拍片** (pāi piàn): chụp phim
+
+### **retainers for life（保持器要戴一辈子）**：“保持器要戴一辈子，至少晚上要戴。”
+**Pinyin:** Bǎochíqì yào dài yíbèizi, zhìshǎo wǎnshang yào dài.
+**Dịch:** Hàm duy trì phải đeo cả đời, ít nhất là đeo ban đêm.
+- **一辈子** (yíbèizi): cả đời · **至少** (zhìshǎo): ít nhất
+
+### **separators / spacers（分牙圈）**：“分牙圈撑出一点空间，方便放带环。”
+**Pinyin:** Fēnyáquān chēng chū yìdiǎn kōngjiān, fāngbiàn fàng dàihuán.
+**Dịch:** Thun tách kẽ tạo ra chút khoảng trống để tiện đặt khâu.
+- **分牙圈** (fēnyáquān): thun tách kẽ · **撑出** (chēng chū): nong ra · **带环** (dàihuán): khâu (band)
+
+### **bond the brackets（粘托槽）**：“今天粘托槽，不用打麻药。”
+**Pinyin:** Jīntiān zhān tuōcáo, bú yòng dǎ máyào.
+**Dịch:** Hôm nay gắn mắc cài, không cần chích thuốc tê.
+- **粘** (zhān): dán, gắn · **打麻药** (dǎ máyào): chích tê
+
+### **a cheek retractor（开口器）**：“开口器帮助保持牙齿干燥。”
+**Pinyin:** Kāikǒuqì bāngzhù bǎochí yáchǐ gānzào.
+**Dịch:** Banh miệng giúp giữ răng khô ráo.
+- **保持干燥** (bǎochí gānzào): giữ khô
+
+### **set the glue with a light（光固化）**：“蓝光把胶固化。”
+**Pinyin:** Lánguāng bǎ jiāo gùhuà.
+**Dịch:** Đèn xanh làm keo đông cứng.
+- **光固化** (guāng gùhuà): chiếu đèn trùng hợp · **胶** (jiāo): keo · **固化** (gùhuà): đông cứng
+
+### **elastic ties / coloured modules（结扎圈／彩色橡皮圈）**：“你想要彩色的还是透明的结扎圈？”
+**Pinyin:** Nǐ xiǎng yào cǎisè de háishi tòumíng de jiézāquān?
+**Dịch:** Em muốn thun buộc màu hay trong suốt?
+- **结扎圈** (jiézāquān): thun buộc (ligature) · **彩色** (cǎisè): màu · **透明** (tòumíng): trong suốt
+
+### **feel tight / sore（觉得紧、酸痛）**：“接下来几天牙齿会觉得紧。”
+**Pinyin:** Jiēxiàlai jǐ tiān yáchǐ huì juéde jǐn.
+**Dịch:** Mấy ngày tới răng sẽ thấy căng.
+- **紧** (jǐn): căng, chặt · **接下来** (jiēxiàlai): sắp tới
+
+### **orthodontic wax（正畸蜡）**：“搓一个小蜡球按在托槽上。”
+**Pinyin:** Cuō yí ge xiǎo là qiú àn zài tuōcáo shang.
+**Dịch:** Vê một viên sáp nhỏ rồi ấn lên mắc cài.
+- **正畸蜡** (zhèngjī là): sáp chỉnh nha · **搓** (cuō): vê, xoa · **按** (àn): ấn
+
+### **toughen up（适应、变得耐磨）**：“一周左右脸颊就会适应。”
+**Pinyin:** Yì zhōu zuǒyòu liǎnjiá jiù huì shìyìng.
+**Dịch:** Khoảng một tuần là má sẽ quen.
+- **适应** (shìyìng): thích nghi · **耐磨** (nàimó): chịu cọ xát · **左右** (zuǒyòu): khoảng
+
+### **interdental brushes（牙间刷）**：“用小刷子清洁托槽之间。”
+**Pinyin:** Yòng xiǎo shuāzi qīngjié tuōcáo zhījiān.
+**Dịch:** Dùng bàn chải nhỏ làm sạch giữa các mắc cài.
+- **牙间刷** (yájiānshuā): bàn chải kẽ · **刷子** (shuāzi): bàn chải
+
+### **a care kit（护理包）**：“这是您的护理包。”
+**Pinyin:** Zhè shì nín de hùlǐbāo.
+**Dịch:** Đây là bộ dụng cụ chăm sóc của anh/chị.
+- **护理包** (hùlǐbāo): bộ chăm sóc
+
+### **nothing hard, nothing sticky（不吃硬的，不吃黏的）**：“规矩就是：太硬的不吃，太黏的不吃。”
+**Pinyin:** Guīju jiù shì: tài yìng de bù chī, tài nián de bù chī.
+**Dịch:** Quy tắc là: không ăn đồ quá cứng, không ăn đồ quá dính.
+- **规矩** (guīju): quy tắc · **硬** (yìng): cứng · **黏** (nián): dính
+
+### **knock a bracket off（把托槽磕掉）**：“直接啃苹果可能会把托槽磕掉。”
+**Pinyin:** Zhíjiē kěn píngguǒ kěnéng huì bǎ tuōcáo kē diào.
+**Dịch:** Gặm táo trực tiếp có thể làm bong mắc cài.
+- **啃** (kěn): gặm · **磕掉** (kē diào): va làm bong ra
+
+### **slice / cut up（切片、切开）**：“苹果切片，披萨切小块。”
+**Pinyin:** Píngguǒ qiē piàn, pīsà qiē xiǎo kuài.
+**Dịch:** Táo cắt lát, pizza cắt miếng nhỏ.
+- **切片** (qiē piàn): cắt lát · **小块** (xiǎo kuài): miếng nhỏ
+
+### **sip all afternoon（一下午小口喝）**：“甜饮料一下午小口小口地喝，危害更大。”
+**Pinyin:** Tián yǐnliào yí xiàwǔ xiǎokǒu xiǎokǒu de hē, wēihài gèng dà.
+**Dịch:** Nhấp đồ uống ngọt từng ngụm suốt buổi chiều thì hại hơn.
+- **饮料** (yǐnliào): đồ uống · **小口小口地** (xiǎokǒu xiǎokǒu de): từng ngụm nhỏ · **危害** (wēihài): tác hại
+
+### **angle the brush（刷头斜对）**：“把刷头斜对着牙龈线。”
+**Pinyin:** Bǎ shuātóu xié duì zhe yáyínxiàn.
+**Dịch:** Đặt đầu bàn chải nghiêng về phía đường viền nướu.
+- **刷头** (shuātóu): đầu bàn chải · **斜对** (xié duì): nghiêng hướng về · **牙龈线** (yáyínxiàn): viền nướu
+
+### **floss threaders / a water flosser（牙线穿引器／冲牙器）**：“用牙线穿引器或冲牙器。”
+**Pinyin:** Yòng yáxiàn chuānyǐnqì huò chōngyáqì.
+**Dịch:** Dùng dụng cụ luồn chỉ hoặc máy tăm nước.
+- **牙线穿引器** (yáxiàn chuānyǐnqì): dụng cụ luồn chỉ · **冲牙器** (chōngyáqì): máy tăm nước
+
+### **disclosing tablets（菌斑显示片）**：“菌斑显示片会把牙菌斑染成粉红色。”
+**Pinyin:** Jūnbān xiǎnshìpiàn huì bǎ yájūnbān rǎn chéng fěnhóngsè.
+**Dịch:** Viên nhuộm mảng bám sẽ nhuộm mảng bám thành màu hồng.
+- **显示片** (xiǎnshìpiàn): viên hiện màu · **染成** (rǎn chéng): nhuộm thành
+
+### **a mouthguard for braces（正畸护齿）**：“戴一个能套在牙套外面的护齿。”
+**Pinyin:** Dài yí ge néng tào zài yátào wàimian de hùchǐ.
+**Dịch:** Đeo một máng bảo vệ có thể chụp ra ngoài niềng.
+- **护齿** (hùchǐ): máng bảo vệ răng · **套** (tào): chụp, trùm
+
+### **ease off（缓解）**：“酸痛一两天就会缓解。”
+**Pinyin:** Suāntòng yì liǎng tiān jiù huì huǎnjiě.
+**Dịch:** Ê nhức một hai ngày là đỡ.
+
+### **warm salt water rinse（温盐水漱口）**：“每天用温盐水漱口两次。”
+**Pinyin:** Měitiān yòng wēn yánshuǐ shùkǒu liǎng cì.
+**Dịch:** Mỗi ngày súc miệng nước muối ấm hai lần.
+- **温盐水** (wēn yánshuǐ): nước muối ấm · **漱口** (shùkǒu): súc miệng
