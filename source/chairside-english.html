@@ -768,6 +768,7 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .editing .pin [data-fx]{cursor:text;border-radius:2px}
 .editing .pin [data-fx]:hover{background:rgba(13,102,108,.07)}
 .editing .pin [data-fx]:focus{outline:2px solid #0E5F64;outline-offset:1px;background:#fff}
+.bk h3.sub .stg{display:inline-block;margin:0 .55em .2em 0;vertical-align:.18em}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1213,7 +1214,7 @@ const Book = (() => {
         if (b.t === "h3" || b.t === "h4"){
           const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)\s*[:.]\s*(.*)$/i); const x = X(tu, mode, lang, b.u, b.text);
           let html;
-          if (m && mode !== "tr"){ html = `<span class="stg">${esc(m[1])}</span><span class="ed-t" data-u="${b.u}" data-l="en" data-pre="${esc(m[1])}: ">${inline(m[2])}</span>${x.sub}`; } else html = x.main + x.sub;
+          if (m && mode !== "tr"){ html = `<span class="stg">${esc(m[1])}</span><span class="ed-t" data-u="${b.u}" data-l="en" data-pre="${esc(m[1])}: ">${inline(m[2])}</span>${x.sub.replace(/(<span class="tr"[^>]*>)\s*(?:[A-Z]\d+[.:：]|第\s*\d+\s*阶段[:：]|\d+\s*단계[:：]|Stage\s+\d+[:.])\s*/, "$1")}`; } else html = x.main + x.sub;
           out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}">${html}</h3>`, keep: true, stage: plain(b.text), sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "p"){
           const x = X(tu, mode, lang, b.u, b.text); const short = plain(b.text).length < 90; const tt = tu && tu[b.u];
