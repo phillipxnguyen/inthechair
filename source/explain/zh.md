@@ -10424,3 +10424,173 @@
 **Pinyin:** Wánquán kěyǐ lǐjiě. Yǒu yíwèn suíshí wèn.
 **Dịch:** Hoàn toàn hiểu được. Có thắc mắc gì cứ hỏi bất cứ lúc nào.
 - **疑问** (yíwèn): thắc mắc · **随时** (suíshí): bất cứ lúc nào
+
+## Chương 4 · Gãy răng cửa · I. Tái khám và biến chứng
+
+### 你好，我是艾米莉。左边那颗牙今晚开始一跳一跳地疼，把我疼醒了。
+**Pinyin:** Nǐ hǎo, wǒ shì Àimǐlì. Zuǒbian nà kē yá jīnwǎn kāishǐ yí tiào yí tiào de téng, bǎ wǒ téng xǐng le.
+**Dịch:** Chào bác sĩ, tôi là Emily. Cái răng bên trái tối nay bắt đầu đau giật từng cơn, đau đến tỉnh cả giấc.
+- **一跳一跳地疼** (yí tiào yí tiào de téng): đau giật giật từng nhịp · **把我疼醒了**: đau làm tôi tỉnh giấc (把 + O + V + bổ ngữ kết quả)
+
+### 谢谢你打电话。牙龈或者脸有肿吗？
+**Pinyin:** Xièxie nǐ dǎ diànhuà. Yáyín huòzhě liǎn yǒu zhǒng ma?
+**Dịch:** Cảm ơn em đã gọi. Nướu hoặc mặt có sưng không?
+
+### 没肿。就是跳着疼。
+**Pinyin:** Méi zhǒng. Jiù shì tiào zhe téng.
+**Dịch:** Không sưng. Chỉ đau giật giật thôi.
+- **V着 + V**: (cách thức) · **跳着疼**: đau theo nhịp giật
+
+### 碰到冷的会更疼吗？疼痛会持续吗？
+**Pinyin:** Pèng dào lěng de huì gèng téng ma? Téngtòng huì chíxù ma?
+**Dịch:** Gặp lạnh có đau hơn không? Cơn đau có kéo dài không?
+- **碰到** (pèng dào): chạm phải, gặp phải · **持续** (chíxù): kéo dài
+
+### 冷的会更疼，对。会持续一会儿。
+**Pinyin:** Lěng de huì gèng téng, duì. Huì chíxù yíhuìr.
+**Dịch:** Lạnh thì đau hơn, đúng vậy. Kéo dài một lúc.
+- **一会儿** (yíhuìr): một lúc
+
+### 这可能说明神经在挣扎。部分牙髓切断术后有些酸疼是正常的，但疼到把你弄醒，我想检查一下。今晚吃你平时吃的止痛药，明天一早过来。如果出现肿胀或发烧，就打急诊电话。
+**Pinyin:** Zhè kěnéng shuōmíng shénjīng zài zhēngzhá. Bùfen yásuǐ qiēduànshù hòu yǒuxiē suānténg shì zhèngcháng de, dàn téng dào bǎ nǐ nòng xǐng, wǒ xiǎng jiǎnchá yíxià. Jīnwǎn chī nǐ píngshí chī de zhǐtòngyào, míngtiān yì zǎo guòlai. Rúguǒ chūxiàn zhǒngzhàng huò fāshāo, jiù dǎ jízhěn diànhuà.
+**Dịch:** Điều này có thể cho thấy dây thần kinh đang vật lộn. Sau lấy tủy buồng một phần hơi ê nhức là bình thường, nhưng đau đến mức làm em tỉnh giấc thì tôi muốn kiểm tra. Tối nay uống thuốc giảm đau em vẫn dùng, sáng sớm mai qua nhé. Nếu bị sưng hoặc sốt thì gọi cấp cứu.
+- **挣扎** (zhēngzhá): vật lộn, giãy giụa · **部分牙髓切断术** (bùfen yásuǐ qiēduànshù): lấy tủy buồng một phần (partial pulpotomy)
+- **酸疼** (suānténg): ê nhức · **疼到……**: đau đến mức… · **弄醒** (nòng xǐng): làm tỉnh dậy
+- **平时** (píngshí): thường ngày · **一早** (yì zǎo): sáng sớm
+
+#### Nên nhớ
+- **这可能说明神经在挣扎。** — cách nói dễ hiểu về tủy viêm sau chấn thương.
+
+### 我右边的门牙在某些光线下看起来有点粉灰色。是不是不好？
+**Pinyin:** Wǒ yòubian de ményá zài mǒuxiē guāngxiàn xià kàn qǐlai yǒudiǎn fěnhuīsè. Shì bu shì bù hǎo?
+**Dịch:** Răng cửa bên phải của tôi dưới một số ánh sáng trông hơi hồng xám. Có phải không tốt không?
+- **门牙** (ményá): răng cửa · **某些** (mǒuxiē): một số · **光线** (guāngxiàn): ánh sáng · **粉灰色** (fěnhuīsè): hồng xám
+
+### 谢谢你注意到了。撞击以后，牙齿可能因为内部出血而变色。有时候几周内会自己褪回去，有时候说明神经在坏死。我们今天测一下，再拍个X光。
+**Pinyin:** Xièxie nǐ zhùyì dào le. Zhuàngjī yǐhòu, yáchǐ kěnéng yīnwèi nèibù chūxiě ér biànsè. Yǒu shíhou jǐ zhōu nèi huì zìjǐ tuì huiqu, yǒu shíhou shuōmíng shénjīng zài huàisǐ. Wǒmen jīntiān cè yíxià, zài pāi ge X guāng.
+**Dịch:** Cảm ơn em đã để ý. Sau va đập, răng có thể đổi màu do chảy máu bên trong. Có khi vài tuần sẽ tự nhạt trở lại, có khi cho thấy tủy đang hoại tử. Hôm nay mình thử tủy, rồi chụp X-quang.
+- **撞击** (zhuàngjī): va đập · **因为A而B**: vì A mà B · **变色** (biànsè): đổi màu · **褪回去** (tuì huiqu): nhạt trở lại
+- **坏死** (huàisǐ): hoại tử · **测** (cè): đo, thử (thử tủy)
+
+#### Nên nhớ
+- **有时候……，有时候说明神经在坏死。** — nói cả hai khả năng, không kết luận vội.
+
+### 如果是在坏死呢？
+**Pinyin:** Rúguǒ shì zài huàisǐ ne?
+**Dịch:** Nếu đúng là đang hoại tử thì sao?
+
+### 那就需要做根管，之后可以做漂白。不过先别想太远。光是颜色变化，还不足以下结论。
+**Pinyin:** Nà jiù xūyào zuò gēnguǎn, zhīhòu kěyǐ zuò piǎobái. Búguò xiān bié xiǎng tài yuǎn. Guāng shì yánsè biànhuà, hái bù zúyǐ xià jiélùn.
+**Dịch:** Thì cần chữa tủy, sau đó có thể tẩy trắng. Nhưng trước mắt đừng nghĩ xa quá. Chỉ riêng chuyện đổi màu thì chưa đủ để kết luận.
+- **漂白** (piǎobái): tẩy trắng · **别想太远**: đừng lo xa · **光是** (guāng shì): chỉ riêng
+- **不足以** (bù zúyǐ): không đủ để · **下结论** (xià jiélùn): kết luận
+
+#### Nên nhớ
+- **先别想太远。光是颜色变化，还不足以下结论。** — giữ bệnh nhân bình tĩnh khi chưa có kết quả.
+
+### 你好，艾米莉，我是艾莎。你错过了八周的复查。蜜月怎么样？
+**Pinyin:** Nǐ hǎo, Àimǐlì, wǒ shì Àishā. Nǐ cuòguò le bā zhōu de fùchá. Mìyuè zěnmeyàng?
+**Dịch:** Chào Emily, tôi là Aisha. Em lỡ buổi tái khám tám tuần rồi. Tuần trăng mật thế nào?
+- **错过** (cuòguò): lỡ, bỏ lỡ · **复查** (fùchá): tái khám · **蜜月** (mìyuè): tuần trăng mật
+
+### 太棒了。不好意思，我完全忘了。
+**Pinyin:** Tài bàng le. Bù hǎoyìsi, wǒ wánquán wàng le.
+**Dịch:** Tuyệt lắm. Xin lỗi, em quên mất hoàn toàn.
+- **太棒了** (tài bàng le): tuyệt vời
+
+### 完全没关系。米勒医生还是希望尽快见你。这些复查能在问题引起疼痛之前发现它。下周能来吗？
+**Pinyin:** Wánquán méi guānxi. Mǐlè yīshēng háishi xīwàng jǐnkuài jiàn nǐ. Zhèxiē fùchá néng zài wèntí yǐnqǐ téngtòng zhīqián fāxiàn tā. Xià zhōu néng lái ma?
+**Dịch:** Hoàn toàn không sao. Bác sĩ Miller vẫn muốn gặp em sớm. Những lần tái khám này có thể phát hiện vấn đề trước khi nó gây đau. Tuần sau em đến được không?
+- **还是希望** (háishi xīwàng): vẫn mong · **尽快** (jǐnkuài): sớm nhất · **在……之前** (zhīqián): trước khi… · **引起** (yǐnqǐ): gây ra
+
+#### Nên nhớ
+- **这些复查能在问题引起疼痛之前发现它。** — giải thích vì sao tái khám dù không đau.
+
+### 能。周二放学后？
+**Pinyin:** Néng. Zhōu'èr fàngxué hòu?
+**Dịch:** Được. Thứ Ba sau giờ tan trường nhé?
+- **放学** (fàngxué): tan học
+
+### 周二4点15分。到时见。
+**Pinyin:** Zhōu'èr sì diǎn shíwǔ fēn. Dào shí jiàn.
+**Dịch:** Thứ Ba 4 giờ 15. Hẹn gặp em.
+- **到时见** (dào shí jiàn): đến lúc đó gặp
+
+### 我喝冷水的时候，沿着那块粘上去的线会有一点"嗖"的感觉。
+**Pinyin:** Wǒ hē lěngshuǐ de shíhou, yánzhe nà kuài zhān shangqu de xiàn huì yǒu yìdiǎn "sōu" de gǎnjué.
+**Dịch:** Khi tôi uống nước lạnh, dọc theo đường mảnh dán vào có cảm giác "buốt" một chút.
+- **沿着** (yánzhe): dọc theo · **粘上去** (zhān shangqu): dán lên · **嗖** (sōu): tiếng vút, cảm giác buốt nhanh
+
+### 如果接缝边缘有个很小的缝隙，就可能这样。很快就能处理。我检查一下边缘，用一点粘接材料封上。十分钟，大多数情况下不用打针。
+**Pinyin:** Rúguǒ jiēfèng biānyuán yǒu ge hěn xiǎo de fèngxì, jiù kěnéng zhèyàng. Hěn kuài jiù néng chǔlǐ. Wǒ jiǎnchá yíxià biānyuán, yòng yìdiǎn zhānjiē cáiliào fēng shang. Shí fēnzhōng, dàduōshù qíngkuàng xià bú yòng dǎzhēn.
+**Dịch:** Nếu ở mép đường nối có một khe rất nhỏ thì có thể như vậy. Xử lý nhanh thôi. Tôi kiểm tra mép, dùng chút vật liệu dán để bịt lại. Mười phút, phần lớn không cần chích tê.
+- **接缝** (jiēfèng): đường nối · **边缘** (biānyuán): mép · **缝隙** (fèngxì): khe hở
+- **粘接材料** (zhānjiē cáiliào): vật liệu dán · **封上** (fēng shang): bịt kín · **打针** (dǎzhēn): tiêm (ở đây: chích tê)
+
+### 已经一年了。一切都好，但近距离拍照能看到那块的接缝线。我现在能做贴面吗？
+**Pinyin:** Yǐjīng yì nián le. Yíqiè dōu hǎo, dàn jìn jùlí pāizhào néng kàn dào nà kuài de jiēfèngxiàn. Wǒ xiànzài néng zuò tiēmiàn ma?
+**Dịch:** Đã một năm rồi. Mọi thứ đều ổn, nhưng chụp ảnh cận thì thấy đường nối của mảnh đó. Giờ tôi làm veneer được không?
+- **近距离** (jìn jùlí): cự ly gần · **拍照** (pāizhào): chụp ảnh · **贴面** (tiēmiàn): mặt dán sứ (veneer)
+
+### 你的一年复查结果非常好。神经健康，X光正常，所以现在考虑是合理的。贴面能让前面的颜色更均匀，但要磨掉一薄层釉质，而且以后总有一天需要更换。另一个选择是把那条线抛光，再在上面加一薄层树脂，更便宜，也能保留更多你自己的牙。
+**Pinyin:** Nǐ de yì nián fùchá jiéguǒ fēicháng hǎo. Shénjīng jiànkāng, X guāng zhèngcháng, suǒyǐ xiànzài kǎolǜ shì hélǐ de. Tiēmiàn néng ràng qiánmian de yánsè gèng jūnyún, dàn yào mó diào yì báo céng yòuzhì, érqiě yǐhòu zǒng yǒu yì tiān xūyào gēnghuàn. Lìng yí ge xuǎnzé shì bǎ nà tiáo xiàn pāoguāng, zài zài shàngmian jiā yì báo céng shùzhī, gèng piányi, yě néng bǎoliú gèng duō nǐ zìjǐ de yá.
+**Dịch:** Kết quả tái khám một năm của em rất tốt. Tủy khỏe, X-quang bình thường, nên giờ cân nhắc là hợp lý. Veneer giúp màu mặt trước đều hơn, nhưng phải mài đi một lớp men mỏng, và sau này đến lúc nào đó sẽ phải thay. Lựa chọn khác là đánh bóng đường đó rồi phủ thêm một lớp nhựa mỏng lên trên, rẻ hơn, lại giữ được nhiều răng thật hơn.
+
+#### 1. 现在考虑是合理的 — giờ cân nhắc là hợp lý
+- **结果** (jiéguǒ): kết quả · **考虑** (kǎolǜ): cân nhắc · **合理** (hélǐ): hợp lý
+
+#### 2. Mặt trái của veneer
+- **均匀** (jūnyún): đều · **磨掉** (mó diào): mài đi · **一薄层釉质** (yì báo céng yòuzhì): một lớp men mỏng
+- **总有一天** (zǒng yǒu yì tiān): rồi sẽ có ngày · **更换** (gēnghuàn): thay
+
+#### 3. Lựa chọn bảo tồn hơn
+- **抛光** (pāoguāng): đánh bóng · **树脂** (shùzhī): nhựa composite · **保留** (bǎoliú): giữ lại
+
+#### Nên nhớ
+- **……更便宜，也能保留更多你自己的牙。** — luôn đưa ra lựa chọn ít xâm lấn hơn.
+
+### 我能两种都看看吗？
+**Pinyin:** Wǒ néng liǎng zhǒng dōu kànkan ma?
+**Dịch:** Tôi xem thử cả hai được không?
+
+### 可以。我拍几张照片，在你嘴里快速做一个模拟，你可以先比较再决定。
+**Pinyin:** Kěyǐ. Wǒ pāi jǐ zhāng zhàopiàn, zài nǐ zuǐ lǐ kuàisù zuò yí ge mónǐ, nǐ kěyǐ xiān bǐjiào zài juédìng.
+**Dịch:** Được. Tôi chụp vài tấm ảnh, làm nhanh một bản mô phỏng trong miệng em, em có thể so sánh trước rồi hãy quyết định.
+- **模拟** (mónǐ): mô phỏng (mock-up) · **先……再……**: trước… rồi mới…
+
+### 罗西太太，您儿子的牙在放进牛奶之前，在嘴外面待了大约四十分钟，是在我们这里重新植回去的。我跟您说实话。离开口腔这么久的牙，以后牙根出问题的风险会更高。
+**Pinyin:** Luóxī tàitai, nín érzi de yá zài fàng jìn niúnǎi zhīqián, zài zuǐ wàimian dāi le dàyuē sìshí fēnzhōng, shì zài wǒmen zhèlǐ chóngxīn zhí huiqu de. Wǒ gēn nín shuō shíhuà. Líkāi kǒuqiāng zhème jiǔ de yá, yǐhòu yágēn chū wèntí de fēngxiǎn huì gèng gāo.
+**Dịch:** Chị Rossi, răng của con trai chị trước khi cho vào sữa đã ở ngoài miệng khoảng bốn mươi phút, và được cắm lại ở chỗ chúng tôi. Tôi nói thật với chị. Răng rời khỏi miệng lâu như vậy, sau này nguy cơ chân răng có vấn đề sẽ cao hơn.
+- **待** (dāi): ở, lưu lại · **重新植回去** (chóngxīn zhí huiqu): cắm lại (tái cấy) · **说实话** (shuō shíhuà): nói thật
+- **离开口腔** (líkāi kǒuqiāng): rời khỏi khoang miệng · **出问题** (chū wèntí): có vấn đề
+
+#### Nên nhớ
+- **我跟您说实话。** — báo trước khi nói tin không vui.
+
+### 这对他意味着什么？
+**Pinyin:** Zhè duì tā yìwèizhe shénme?
+**Dịch:** Điều này có ý nghĩa gì với cháu?
+- **对……意味着** (yìwèizhe): đối với… có nghĩa là
+
+### 几个月或几年里，身体可能会慢慢用骨头取代牙根。我们会定期给他拍X光检查。如果最终这颗牙保不住，对正在长身体的孩子也有很好的办法，我们会和正畸医生一起规划。现在牙齿回到了原位，在他成长期间能让骨头和牙龈保持健康。
+**Pinyin:** Jǐ ge yuè huò jǐ nián lǐ, shēntǐ kěnéng huì mànmàn yòng gǔtou qǔdài yágēn. Wǒmen huì dìngqī gěi tā pāi X guāng jiǎnchá. Rúguǒ zuìzhōng zhè kē yá bǎo bu zhù, duì zhèngzài zhǎng shēntǐ de háizi yě yǒu hěn hǎo de bànfǎ, wǒmen huì hé zhèngjī yīshēng yìqǐ guīhuà. Xiànzài yáchǐ huí dào le yuánwèi, zài tā chéngzhǎng qījiān néng ràng gǔtou hé yáyín bǎochí jiànkāng.
+**Dịch:** Trong vài tháng hoặc vài năm, cơ thể có thể dần thay chân răng bằng xương. Chúng tôi sẽ chụp X-quang kiểm tra định kỳ cho cháu. Nếu cuối cùng không giữ được răng này, với trẻ đang lớn cũng có cách rất tốt, chúng tôi sẽ cùng bác sĩ chỉnh nha lên kế hoạch. Giờ răng đã về chỗ cũ, trong thời gian cháu lớn sẽ giúp xương và nướu khỏe mạnh.
+- **用A取代B** (qǔdài): thay B bằng A (tiêu chân răng thay thế) · **定期** (dìngqī): định kỳ
+- **保不住** (bǎo bu zhù): không giữ được · **长身体** (zhǎng shēntǐ): đang lớn · **正畸医生** (zhèngjī yīshēng): bác sĩ chỉnh nha
+- **规划** (guīhuà): lên kế hoạch · **原位** (yuánwèi): vị trí cũ · **成长期间**: trong thời gian lớn lên
+
+#### Nên nhớ
+- **如果最终这颗牙保不住，……也有很好的办法** — nói rủi ro kèm hướng giải quyết.
+
+### 是我做错了什么吗？
+**Pinyin:** Shì wǒ zuò cuò le shénme ma?
+**Dịch:** Có phải tôi đã làm sai gì không?
+
+### 没有。您找到了牙，保存好了，还把他带过来了。这正是您该做的。下次如果能马上放回去，或者马上放进牛奶里，能节省宝贵的几分钟。但今天您做得很好。
+**Pinyin:** Méiyǒu. Nín zhǎo dào le yá, bǎocún hǎo le, hái bǎ tā dài guòlai le. Zhè zhèng shì nín gāi zuò de. Xià cì rúguǒ néng mǎshàng fàng huiqu, huòzhě mǎshàng fàng jìn niúnǎi lǐ, néng jiéshěng bǎoguì de jǐ fēnzhōng. Dàn jīntiān nín zuò de hěn hǎo.
+**Dịch:** Không đâu. Chị đã tìm được răng, giữ cẩn thận, còn đưa cháu đến đây. Đó chính là điều chị cần làm. Lần sau nếu có thể đặt lại ngay, hoặc cho vào sữa ngay, sẽ tiết kiệm được vài phút quý giá. Nhưng hôm nay chị đã làm rất tốt.
+- **保存** (bǎocún): bảo quản · **正是** (zhèng shì): chính là · **该做的** (gāi zuò de): việc nên làm
+- **节省** (jiéshěng): tiết kiệm · **宝贵** (bǎoguì): quý giá
+
+#### Nên nhớ
+- **这正是您该做的。……但今天您做得很好。** — dạy cho lần sau mà không làm cha mẹ thấy có lỗi.
