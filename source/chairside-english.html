@@ -770,6 +770,7 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .editing .pin [data-fx]:focus{outline:2px solid #0E5F64;outline-offset:1px;background:#fff}
 .bk h3.sub .stg{display:inline-block;margin:0 .55em .2em 0;vertical-align:.18em}
 .rh{font-size:calc(var(--fs) * .72)}
+.k-front .fp-ch b.spt{font-size:2.4em;margin-top:.3em}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1351,6 +1352,16 @@ const Book = (() => {
       queue.unshift(b);
     }
     if (curB.length) pagesOut.push(curB);
+    const hOf = arr => { mPin.innerHTML = arr.map(b => b.html).join(""); const l = mPin.lastElementChild; if (!l) return 0; const st = getComputedStyle(l); return Math.max(mPin.scrollHeight > H + 1 ? mPin.scrollHeight : 0, l.offsetTop - mPin.offsetTop * 0 + l.offsetHeight + (parseFloat(st.marginBottom) || 0)); };
+    for (let i = 1; i < pagesOut.length; i++){
+      const pg = pagesOut[i], prev = pagesOut[i - 1], last = i === pagesOut.length - 1 || (pagesOut[i + 1][0] && pagesOut[i + 1][0].brk);
+      if (!last || !pg.length || pg[0].brk || pg[0].head || prev.length < 3) continue;
+      if (hOf(pg) >= H * 0.3) continue;
+      if (hOf(prev.concat(pg)) <= H * 1.08){ pagesOut[i - 1] = prev.concat(pg); pagesOut.splice(i, 1); i--; continue; }
+      let cur = pg.slice(), pv = prev.slice();
+      while (pv.length > 2 && hOf(cur) < H * 0.3){ const m = [pv.pop()]; while (pv.length > 2 && pv[pv.length - 1].keep) m.unshift(pv.pop()); if (hOf(m.concat(cur)) > H + 1){ pv.push(...m); break; } cur = m.concat(cur); }
+      pagesOut[i - 1] = pv; pagesOut[i] = cur;
+    }
     mPin.innerHTML = "";
     return pagesOut;
   }
@@ -1401,7 +1412,7 @@ const Book = (() => {
     (d ? d.blocks : []).forEach(b => { if (b.t === "dlg"){ const k = b.who.replace(/\s*\(.*\)\s*$/, ""); if (!seen.has(k)) seen.set(k, b.role); } });
     if (!seen.size) return `<div class="orn">❦</div>`;
     const people = [...seen.keys()].slice(0, 5);
-    return `<div class="fp"><div class="fp-ch"><span>Chapter</span><b>${pad(t.number)}</b></div><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet in chapter ${t.number}</p></div>`;
+    return `<div class="fp"><div class="fp-ch">${t.kind === "specialty" ? `<span>Part Two</span><b class="spt">${esc(t.title)}</b>` : `<span>Chapter</span><b>${pad(t.number)}</b>`}</div><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet ${t.kind === "specialty" ? "in " + esc(t.title) : "in chapter " + t.number}</p></div>`;
   }
   function openerHTML(m){
     const spec = m.t.kind === "specialty";
