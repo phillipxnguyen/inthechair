@@ -12240,3 +12240,161 @@
 **Pinyin:** Jíshǐ nàyàng, wǒmen hái yǒu bànfǎ.
 **Dịch:** Dù có như vậy, mình vẫn còn cách.
 - **即使** (jíshǐ): dù cho
+
+## Chương 5 · Trẻ em điều trị lần đầu · H. Cụm từ hay dùng
+
+### **open wide / as wide as a T-rex（张大嘴／像霸王龙那么大）**：“你能把嘴张得像霸王龙那么大吗？”
+**Pinyin:** Nǐ néng bǎ zuǐ zhāng de xiàng bàwánglóng nàme dà ma?
+**Dịch:** Con há miệng to như khủng long bạo chúa được không?
+- **霸王龙** (bàwánglóng): khủng long T-rex · **像……那么 + adj**: … như…
+
+### **count your teeth（数牙）**：“我要数一数你的牙。”
+**Pinyin:** Wǒ yào shǔ yi shǔ nǐ de yá.
+**Dịch:** Chú sẽ đếm răng của con.
+- **数** (shǔ): đếm · **数一数**: đếm thử
+
+### **hold still / be a statue（别动／当木头人）**：“你能像雕像一样一动不动吗？”
+**Pinyin:** Nǐ néng xiàng diāoxiàng yíyàng yí dòng bú dòng ma?
+**Dịch:** Con có thể đứng yên như tượng không?
+- **木头人** (mùtourén): trò "người gỗ" · **雕像** (diāoxiàng): tượng · **一动不动**: không nhúc nhích
+
+### **put your hand up to stop（举手就停）**：“如果你想让我停，就举手。”
+**Pinyin:** Rúguǒ nǐ xiǎng ràng wǒ tíng, jiù jǔ shǒu.
+**Dịch:** Nếu con muốn chú dừng thì giơ tay nhé.
+
+### **you're the boss（你做主）**：“你的嘴巴你做主。”
+**Pinyin:** Nǐ de zuǐba nǐ zuò zhǔ.
+**Dịch:** Miệng của con, con làm chủ.
+- **做主** (zuò zhǔ): làm chủ, quyết định
+
+### **tell-show-do（说—看—做）**：“我先告诉你，再给你看，然后再做。”
+**Pinyin:** Wǒ xiān gàosu nǐ, zài gěi nǐ kàn, ránhòu zài zuò.
+**Dịch:** Chú nói cho con trước, rồi cho con xem, sau đó mới làm.
+- **先……再……然后**: trước… rồi… sau đó
+
+#### Nên nhớ
+- Kỹ thuật "nói – cho xem – làm" với trẻ em.
+
+### **sugar bugs（糖虫）**：“糖虫打了一个洞。”
+**Pinyin:** Tángchóng dǎ le yí ge dòng.
+**Dịch:** Con sâu đường đục một cái lỗ.
+- **糖虫** (tángchóng): "sâu đường" (cách nói với trẻ) · **打洞** (dǎ dòng): đục lỗ
+
+### **tooth pictures（牙齿照片）**：“我们来拍几张牙齿照片。”
+**Pinyin:** Wǒmen lái pāi jǐ zhāng yáchǐ zhàopiàn.
+**Dịch:** Mình chụp vài tấm ảnh răng nhé.
+
+### **the wind tickler / the air blower（吹风小棒）**：“我要在你牙上吹一点风。”
+**Pinyin:** Wǒ yào zài nǐ yá shang chuī yìdiǎn fēng.
+**Dịch:** Chú sẽ thổi chút gió lên răng con.
+- **吹风** (chuī fēng): thổi gió · **小棒** (xiǎo bàng): que nhỏ
+
+### **a raincoat for your teeth（牙齿的雨衣）**：“窝沟封闭就像给牙齿穿雨衣。”
+**Pinyin:** Wōgōu fēngbì jiù xiàng gěi yáchǐ chuān yǔyī.
+**Dịch:** Trám bít hố rãnh giống như mặc áo mưa cho răng.
+- **雨衣** (yǔyī): áo mưa · **穿** (chuān): mặc
+
+### **a squeezy feeling（挤挤的感觉）**：“可能会有一下挤挤的感觉。”
+**Pinyin:** Kěnéng huì yǒu yíxià jǐjǐ de gǎnjué.
+**Dịch:** Có thể sẽ có cảm giác hơi bóp chặt một chút.
+- **挤** (jǐ): ép, bóp
+
+### **a robot tooth（机器人牙齿）**：“你会有一颗亮晶晶的机器人牙齿。”
+**Pinyin:** Nǐ huì yǒu yì kē liàngjīngjīng de jīqìrén yáchǐ.
+**Dịch:** Con sẽ có một chiếc răng rô-bốt sáng lấp lánh.
+- **亮晶晶** (liàngjīngjīng): sáng lấp lánh
+
+### **baby tooth / primary tooth（乳牙）**：“这颗乳牙要留到十二岁左右。”
+**Pinyin:** Zhè kē rǔyá yào liú dào shí'èr suì zuǒyòu.
+**Dịch:** Răng sữa này còn phải ở lại đến khoảng 12 tuổi.
+- **乳牙** (rǔyá): răng sữa · **留到** (liú dào): giữ đến
+
+### **hold the space（占住位置）**：“乳牙替大人牙占着位置。”
+**Pinyin:** Rǔyá tì dàrén yá zhàn zhe wèizhi.
+**Dịch:** Răng sữa giữ chỗ cho răng người lớn.
+- **替** (tì): thay cho · **占** (zhàn): chiếm
+
+### **early decay / an early cavity（早期龋／早期龋洞）**：“这些是早期的洞，也许能让它们停下来。”
+**Pinyin:** Zhèxiē shì zǎoqī de dòng, yěxǔ néng ràng tāmen tíng xialai.
+**Dịch:** Đây là các lỗ sâu giai đoạn sớm, có thể làm chúng ngừng lại.
+- **早期** (zǎoqī): giai đoạn sớm · **停下来** (tíng xialai): dừng lại
+
+### **seal the decay in（把龋坏封在里面）**：“牙冠把龋坏封在里面，它就不会再长。”
+**Pinyin:** Yáguān bǎ qǔhuài fēng zài lǐmian, tā jiù bú huì zài zhǎng.
+**Dịch:** Mão răng bịt chỗ sâu ở bên trong, nó sẽ không lan thêm nữa.
+- **封在里面**: bịt ở bên trong
+
+### **six-year-old molars（六龄牙）**：“他的六龄牙正在长出来。”
+**Pinyin:** Tā de liùlíngyá zhèngzài zhǎng chūlai.
+**Dịch:** Răng hàm 6 tuổi của cháu đang mọc.
+- **六龄牙** (liùlíngyá): răng hàm lớn thứ nhất (mọc lúc 6 tuổi) · **正在** (zhèngzài): đang
+
+### **spit, don't rinse（吐掉，不漱口）**：“刷完牙吐掉，但不要漱口。”
+**Pinyin:** Shuā wán yá tǔ diào, dàn bú yào shùkǒu.
+**Dịch:** Đánh răng xong thì nhổ đi, nhưng đừng súc miệng.
+- **吐掉** (tǔ diào): nhổ đi
+
+### **a pea-sized amount（豌豆大小）**：“用豌豆大小的牙膏。”
+**Pinyin:** Yòng wāndòu dàxiǎo de yágāo.
+**Dịch:** Dùng lượng kem đánh răng bằng hạt đậu.
+- **豌豆** (wāndòu): đậu Hà Lan · **大小** (dàxiǎo): kích cỡ
+
+### **check his brushing（检查他刷牙）**：“请检查他刷牙，一直到八岁左右。”
+**Pinyin:** Qǐng jiǎnchá tā shuāyá, yìzhí dào bā suì zuǒyòu.
+**Dịch:** Hãy kiểm tra cháu đánh răng, cho đến khoảng 8 tuổi.
+- **一直到** (yìzhí dào): cho đến tận
+
+### **sugar at mealtimes only（甜食只在正餐时吃）**：“甜食只在吃饭的时候吃。”
+**Pinyin:** Tiánshí zhǐ zài chī fàn de shíhou chī.
+**Dịch:** Đồ ngọt chỉ ăn trong bữa ăn.
+- **甜食** (tiánshí): đồ ngọt · **正餐** (zhèngcān): bữa chính
+
+### **fluoride varnish（氟保护漆）**：“我们每三个月涂一次氟保护漆。”
+**Pinyin:** Wǒmen měi sān ge yuè tú yí cì fú bǎohùqī.
+**Dịch:** Ba tháng chúng tôi bôi vecni fluor một lần.
+
+### **fissure sealants（窝沟封闭）**：“窝沟封闭能保护新磨牙上的小沟。”
+**Pinyin:** Wōgōu fēngbì néng bǎohù xīn móyá shang de xiǎo gōu.
+**Dịch:** Trám bít hố rãnh bảo vệ những rãnh nhỏ trên răng hàm mới mọc.
+- **沟** (gōu): rãnh
+
+### **one parent can consent（一位家长可以同意）**：“普通治疗一位家长同意就可以。”
+**Pinyin:** Pǔtōng zhìliáo yí wèi jiāzhǎng tóngyì jiù kěyǐ.
+**Dịch:** Điều trị thông thường chỉ cần một phụ huynh đồng ý là được.
+- **家长** (jiāzhǎng): phụ huynh · **同意** (tóngyì): đồng ý
+
+### **take time to decide（慢慢决定）**：“您可以慢慢考虑。”
+**Pinyin:** Nín kěyǐ mànmàn kǎolǜ.
+**Dịch:** Chị cứ từ từ cân nhắc.
+
+### **include the other parent（让另一位家长参与）**：“我们很乐意打电话把他爸爸也叫上。”
+**Pinyin:** Wǒmen hěn lèyì dǎ diànhuà bǎ tā bàba yě jiào shang.
+**Dịch:** Chúng tôi rất sẵn lòng gọi điện mời cả bố cháu cùng tham gia.
+- **参与** (cānyù): tham gia · **叫上** (jiào shang): gọi cùng
+
+### **ask the child's agreement（征求孩子的同意）**：“阿宝，你觉得可以吗？”
+**Pinyin:** Ābǎo, nǐ juéde kěyǐ ma?
+**Dịch:** Bảo ơi, con thấy được không?
+- **征求** (zhēngqiú): hỏi ý kiến
+
+### “这是儿童最常见的疾病。”
+**Pinyin:** Zhè shì értóng zuì chángjiàn de jíbìng.
+**Dịch:** Đây là bệnh thường gặp nhất ở trẻ em.
+- **儿童** (értóng): trẻ em · **疾病** (jíbìng): bệnh
+
+### “您发现了，还带他来了。这完全是对的。”
+**Pinyin:** Nín fāxiàn le, hái dài tā lái le. Zhè wánquán shì duì de.
+**Dịch:** Chị đã phát hiện ra, lại còn đưa cháu đến. Như vậy là hoàn toàn đúng.
+
+#### Nên nhớ
+- Khen cha mẹ trước để giảm cảm giác có lỗi.
+
+### “孩子常常会模仿我们的情绪。您慢慢呼吸，他也会。”
+**Pinyin:** Háizi chángcháng huì mófǎng wǒmen de qíngxù. Nín mànmàn hūxī, tā yě huì.
+**Dịch:** Trẻ thường bắt chước cảm xúc của người lớn. Chị thở chậm lại, cháu cũng sẽ thế.
+- **模仿** (mófǎng): bắt chước · **情绪** (qíngxù): cảm xúc
+
+### “哭和勇敢可以同时发生。”
+**Pinyin:** Kū hé yǒnggǎn kěyǐ tóngshí fāshēng.
+**Dịch:** Khóc và dũng cảm có thể cùng lúc xảy ra.
+- **勇敢** (yǒnggǎn): dũng cảm · **同时** (tóngshí): đồng thời
