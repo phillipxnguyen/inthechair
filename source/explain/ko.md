@@ -7754,3 +7754,146 @@
 ### 충분히 그럴 수 있어요. 궁금하면 언제든 물어보세요.
 **Dịch:** Hoàn toàn có thể như vậy. Thắc mắc gì cứ hỏi bất cứ lúc nào.
 - **궁금하다**: thắc mắc · **물어보다**: hỏi
+
+## Chương 4 · Gãy răng cửa · I. Tái khám và biến chứng
+
+### 안녕하세요, 에밀리예요. 오늘 밤부터 왼쪽 이가 욱신거려요. 아파서 깼어요.
+**Dịch:** Chào bác sĩ, tôi là Emily. Từ tối nay răng bên trái đau nhức giật giật. Đau quá nên tỉnh giấc.
+- **욱신거리다**: đau nhức giật giật · **깨다**: tỉnh giấc · **-아/어서**: vì… nên
+
+### 전화 주셔서 감사해요. 잇몸이나 얼굴이 붓진 않았어요?
+**Dịch:** Cảm ơn em đã gọi. Nướu hoặc mặt không sưng chứ?
+- **붓진** (= 붓지는) **않았어요?**: không sưng chứ?
+
+### 안 부었어요. 그냥 욱신거려요.
+**Dịch:** Không sưng. Chỉ đau giật thôi.
+
+### 찬 거에 더 아프고, 통증이 오래가요?
+**Dịch:** Đồ lạnh có đau hơn không, và cơn đau có kéo dài không?
+- **찬 거** (= 찬 것): đồ lạnh · **N에 아프다**: đau khi gặp N · **오래가다**: kéo dài
+
+### 네, 찬 거에 더 아파요. 좀 오래가요.
+**Dịch:** Vâng, đồ lạnh đau hơn. Kéo dài một chút.
+
+### 신경이 힘들어하고 있다는 뜻일 수 있어요. 부분 치수 절단술 후에 좀 아픈 건 정상이지만, 깰 정도로 욱신거리면 확인하고 싶어요. 오늘 밤엔 평소 드시는 진통제를 드시고, 내일 아침 일찍 오세요. 붓거나 열이 나면 응급 번호로 전화하세요.
+**Dịch:** Có thể nghĩa là dây thần kinh đang chật vật. Sau lấy tủy buồng một phần hơi đau là bình thường, nhưng đau giật đến mức tỉnh giấc thì tôi muốn kiểm tra. Tối nay em uống thuốc giảm đau vẫn dùng, sáng mai đến sớm nhé. Nếu sưng hay sốt thì gọi số cấp cứu.
+- **힘들어하다**: thấy vất vả (người thứ ba) · **-다는 뜻일 수 있다**: có thể có nghĩa là
+- **부분 치수 절단술** (部分齒髓切斷術): lấy tủy buồng một phần · **-(으)ㄹ 정도로**: đến mức… · **평소** (平素): thường ngày
+- **응급 번호** (應急番號): số cấp cứu
+
+#### Nên nhớ
+- **신경이 힘들어하고 있다는 뜻일 수 있어요.** — cách nói dễ hiểu về tủy viêm.
+
+### 오른쪽 앞니가 어떤 조명에선 좀 분홍빛 도는 회색으로 보여요. 안 좋은 거예요?
+**Dịch:** Răng cửa bên phải dưới một số ánh đèn trông hơi xám ánh hồng. Có phải không tốt không ạ?
+- **조명** (照明, chiếu minh): ánh đèn · **-에선** (= -에서는) · **분홍빛 돌다**: ánh hồng · **회색** (灰色): xám
+- **N(으)로 보이다**: trông như N
+
+### 알아채 주셔서 감사해요. 부딪힌 뒤에 안에서 출혈이 생겨서 이 색이 변할 수 있어요. 몇 주에 걸쳐 저절로 돌아올 때도 있고, 신경이 죽어 가고 있다는 뜻일 때도 있어요. 오늘 검사하고 X선을 찍어 봐요.
+**Dịch:** Cảm ơn em đã để ý. Sau va đập, bên trong chảy máu nên màu răng có thể thay đổi. Có khi trong vài tuần tự trở lại, có khi nghĩa là tủy đang chết dần. Hôm nay mình kiểm tra và chụp X-quang.
+- **알아채다**: nhận ra · **부딪히다**: va đập · **출혈** (出血, xuất huyết): chảy máu · **변하다** (變): đổi
+- **저절로**: tự nhiên, tự nó · **죽어 가다**: đang chết dần · **-(으)ㄹ 때도 있다**: cũng có lúc
+
+#### Nên nhớ
+- **저절로 돌아올 때도 있고, … 뜻일 때도 있어요.** — nói cả hai khả năng.
+
+### 죽어 가는 거면요?
+**Dịch:** Nếu đang chết dần thì sao ạ?
+
+### 그럼 신경 치료가 필요하고, 그 후에 미백할 수 있어요. 그래도 너무 앞서가지 말아요. 색 변화만으로는 판단하기 부족해요.
+**Dịch:** Thì cần chữa tủy, sau đó có thể tẩy trắng. Nhưng đừng lo xa quá. Chỉ riêng đổi màu thì chưa đủ để kết luận.
+- **미백** (美白, mỹ bạch): tẩy trắng · **앞서가다**: đi trước, lo xa · **-지 말아요**: đừng…
+- **N만으로는**: chỉ với N thì · **판단** (判斷, phán đoán) · **부족하다** (不足): không đủ
+
+#### Nên nhớ
+- **너무 앞서가지 말아요.** — giữ bệnh nhân bình tĩnh khi chưa có kết quả.
+
+### 안녕하세요, 에밀리 님. 아이샤예요. 8주 검사를 놓치셨어요. 신혼여행은 어떠셨어요?
+**Dịch:** Chào chị Emily. Tôi là Aisha. Chị đã lỡ buổi kiểm tra 8 tuần. Tuần trăng mật thế nào ạ?
+- **놓치다**: bỏ lỡ · **신혼여행** (新婚旅行): tuần trăng mật · **어떠셨어요?**: thế nào ạ? (quá khứ, kính ngữ)
+
+### 최고였어요. 죄송해요, 완전히 잊어버렸어요.
+**Dịch:** Tuyệt nhất luôn. Xin lỗi, tôi quên mất hoàn toàn.
+- **최고** (最高): tuyệt nhất · **잊어버리다**: quên mất
+
+### 전혀 괜찮아요. 그래도 밀러 선생님이 빨리 뵙고 싶어 하세요. 이런 검사는 아프기 전에 문제를 찾아내거든요. 다음 주에 오실 수 있어요?
+**Dịch:** Hoàn toàn không sao. Nhưng bác sĩ Miller muốn gặp chị sớm. Vì những buổi kiểm tra này tìm ra vấn đề trước khi đau. Tuần sau chị đến được không?
+- **전혀** (全혀): hoàn toàn · **-고 싶어 하다**: muốn (ngôi thứ ba) · **-기 전에**: trước khi · **찾아내다**: tìm ra
+
+#### Nên nhớ
+- **이런 검사는 아프기 전에 문제를 찾아내거든요.** — vì sao cần tái khám dù không đau.
+
+### 네. 화요일 수업 끝나고요?
+**Dịch:** Vâng. Thứ Ba sau giờ dạy được không?
+- **수업** (授業): giờ học, giờ dạy · **끝나고**: xong rồi
+
+### 화요일 4시 15분이요. 그때 뵐게요.
+**Dịch:** Thứ Ba 4 giờ 15. Hẹn gặp chị lúc đó.
+- **뵙다** → **뵐게요**: sẽ gặp (khiêm nhường)
+
+### 찬물 마시면 조각 붙인 선을 따라 살짝 찡해요.
+**Dịch:** Uống nước lạnh thì dọc theo đường dán mảnh răng hơi ê buốt.
+- **조각**: mảnh · **붙이다**: dán · **선** (線): đường · **N을/를 따라**: dọc theo N · **찡하다**: ê buốt
+
+### 붙인 경계에 아주 작은 틈이 있으면 그럴 수 있어요. 금방 고쳐요. 경계를 확인하고 본딩 재료로 조금 막아 드릴게요. 10분이면 되고, 대부분 주사도 필요 없어요.
+**Dịch:** Nếu ở ranh giới chỗ dán có khe rất nhỏ thì có thể vậy. Sửa nhanh thôi. Tôi kiểm tra ranh giới rồi bịt lại bằng chút vật liệu dán. 10 phút là xong, phần lớn cũng không cần chích.
+- **경계** (境界, cảnh giới): ranh giới, mép · **틈**: khe · **본딩 재료**: vật liệu dán (bonding) · **막다**: bịt
+- **주사** (注射, chú xạ): tiêm, chích
+
+### 1년 됐어요. 다 괜찮은데 가까이서 찍은 사진에 조각 선이 보여요. 이제 라미네이트 해도 돼요?
+**Dịch:** Được 1 năm rồi. Mọi thứ đều ổn nhưng ảnh chụp gần thì thấy đường nối mảnh. Giờ làm veneer được chưa ạ?
+- **가까이서**: từ gần · **라미네이트**: mặt dán sứ (veneer, cách gọi ở Hàn) · **-아/어도 돼요?**: … được không?
+
+### 1년 검사 결과가 아주 좋아요. 신경도 건강하고 X선도 정상이라 지금 고려하기 적당한 때예요. 라미네이트를 하면 앞면 색이 고르게 되지만, 법랑질을 얇게 깎아야 하고 언젠가는 교체해야 해요. 다른 방법은 그 선을 연마하고 위에 얇은 레진층을 덧입히는 건데, 더 저렴하고 본인 이를 더 많이 지킬 수 있어요.
+**Dịch:** Kết quả kiểm tra 1 năm rất tốt. Tủy khỏe, X-quang bình thường nên đây là lúc thích hợp để cân nhắc. Làm veneer thì màu mặt trước sẽ đều, nhưng phải mài mỏng men răng và một ngày nào đó phải thay. Cách khác là đánh bóng đường đó rồi phủ thêm một lớp nhựa mỏng lên trên, rẻ hơn và giữ được nhiều răng thật hơn.
+
+#### 1. 지금 고려하기 적당한 때예요 — lúc thích hợp để cân nhắc
+- **결과** (結果, kết quả) · **고려** (考慮, khảo lự): cân nhắc · **적당하다** (適當): thích hợp
+
+#### 2. Mặt trái của veneer
+- **고르다** → **고르게**: đều · **법랑질** (琺瑯質, pháp lang chất): men răng · **깎다**: mài, gọt · **언젠가는**: một ngày nào đó · **교체** (交替, giao thế): thay
+
+#### 3. Lựa chọn bảo tồn
+- **연마** (硏磨, nghiên ma): đánh bóng · **레진층** (-層): lớp nhựa · **덧입히다**: phủ thêm · **저렴하다** (低廉): rẻ · **지키다**: giữ
+
+#### Nên nhớ
+- **더 저렴하고 본인 이를 더 많이 지킬 수 있어요.** — đưa ra lựa chọn ít xâm lấn hơn.
+
+### 두 가지 다 볼 수 있어요?
+**Dịch:** Tôi xem thử cả hai được không?
+
+### 네. 사진을 찍고 입안에 간단한 모형을 만들어서, 결정하시기 전에 비교해 보실 수 있게 할게요.
+**Dịch:** Được. Tôi chụp ảnh và làm một mẫu đơn giản trong miệng, để chị so sánh trước khi quyết định.
+- **모형** (模型, mô hình): mẫu (mock-up) · **-기 전에**: trước khi · **-(으)ㄹ 수 있게 하다**: làm cho có thể…
+
+### 로시 씨, 아드님 이가 우유에 들어가기 전에 40분 정도 입 밖에 있었고, 여기서 다시 심었어요. 솔직하게 말씀드릴게요. 그렇게 오래 빠져 있던 이는 시간이 지나면서 뿌리에 문제가 생길 위험이 더 높아요.
+**Dịch:** Chị Rossi, răng của cháu đã ở ngoài miệng khoảng 40 phút trước khi được cho vào sữa, và được cắm lại ở đây. Tôi xin nói thật. Răng rơi ra lâu như vậy thì theo thời gian nguy cơ chân răng có vấn đề sẽ cao hơn.
+- **아드님**: con trai (người khác, kính ngữ) · **입 밖**: ngoài miệng · **심다**: trồng, cắm lại
+- **빠져 있던**: đã bị rơi ra (trạng thái, hồi tưởng) · **-(으)면서**: theo cùng · **위험** (危險): nguy cơ
+
+#### Nên nhớ
+- **솔직하게 말씀드릴게요.** — báo trước khi nói tin không vui.
+
+### 그게 아이한테 어떤 의미예요?
+**Dịch:** Điều đó có ý nghĩa gì với cháu?
+- **의미** (意味, ý vị): ý nghĩa · **N한테**: với N
+
+### 몇 달이나 몇 년에 걸쳐 몸이 뿌리를 천천히 뼈로 바꿀 수 있어요. X선으로 정기적으로 확인할 거예요. 결국 이를 지키지 못하게 되더라도 자라는 아이에게 맞는 좋은 방법들이 있고, 교정 선생님과 같이 계획할 거예요. 지금은 이가 제자리에 돌아왔고, 그게 자라는 동안 뼈와 잇몸을 건강하게 지켜 줘요.
+**Dịch:** Trong vài tháng hoặc vài năm, cơ thể có thể từ từ biến chân răng thành xương. Chúng tôi sẽ kiểm tra định kỳ bằng X-quang. Dù cuối cùng không giữ được răng, vẫn có những cách tốt phù hợp với trẻ đang lớn, và chúng tôi sẽ cùng bác sĩ chỉnh nha lên kế hoạch. Giờ răng đã về chỗ cũ, điều đó giữ cho xương và nướu khỏe trong lúc cháu lớn.
+- **N에 걸쳐**: kéo dài qua N · **A를 B로 바꾸다**: đổi A thành B · **결국** (結局): cuối cùng
+- **-더라도**: dù cho · **자라다**: lớn lên · **맞다**: phù hợp · **교정** (矯正): chỉnh nha · **계획** (計劃): kế hoạch
+- **제자리**: đúng chỗ cũ · **-는 동안**: trong khi
+
+#### Nên nhớ
+- **결국 이를 지키지 못하게 되더라도 … 좋은 방법들이 있고** — nói rủi ro kèm hướng giải quyết.
+
+### 제가 뭘 잘못한 거예요?
+**Dịch:** Có phải tôi đã làm sai gì không?
+
+### 아니요. 이를 찾아서 보관하시고 아이를 데려오셨어요. 딱 해야 할 일을 하신 거예요. 다음엔 바로 다시 끼우거나 바로 우유에 넣으시면 소중한 몇 분을 아낄 수 있어요. 그래도 오늘 정말 잘하셨어요.
+**Dịch:** Không đâu. Chị đã tìm răng, giữ gìn và đưa cháu đến. Chị đã làm đúng việc cần làm. Lần sau nếu đặt lại ngay hoặc cho vào sữa ngay thì sẽ tiết kiệm được vài phút quý giá. Dù vậy hôm nay chị làm thật sự rất tốt.
+- **보관** (保管, bảo quản) · **데려오다**: dẫn đến · **딱**: đúng · **끼우다**: lắp vào
+- **소중하다** (所重): quý giá · **아끼다**: tiết kiệm
+
+#### Nên nhớ
+- **딱 해야 할 일을 하신 거예요.** — trấn an cha mẹ trước khi dạy cho lần sau.
