@@ -2492,7 +2492,7 @@ function applyStep(advance){
   stepIdx = Math.max(0, Math.min(total, stepIdx));
   const bar = document.getElementById("stepbar"); bar.hidden = false;
   document.getElementById("stepTools").innerHTML = rpTools();
-  document.getElementById("stepCount").textContent = stepIdx ? `Line ${stepIdx} of ${total}` : `${total} lines`;
+  document.getElementById("stepCount").textContent = stepIdx ? `Line ${stepIdx} of ${total}` : "";
   document.getElementById("stepHint").textContent = stepIdx >= total ? "End of this part." : "";
   document.getElementById("stepNext").disabled = stepIdx >= total;
   document.getElementById("stepBack").disabled = stepIdx <= 1;
