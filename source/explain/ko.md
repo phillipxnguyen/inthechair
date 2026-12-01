@@ -2368,7 +2368,7 @@
 ### 정말 다행이에요. 아이샤가 2주 뒤쯤으로 다음 예약 잡아 드릴 거예요.
 **Dịch:** Thật may quá. Aisha sẽ đặt hẹn tiếp theo cho anh khoảng hai tuần sau.
 
-### 루카스 님, 다시 뵈니 반갑네요. 그동안 어떠셨어요?
+### 페헤이라 님, 다시 뵈니 반갑네요. 그동안 어떠셨어요?
 **Dịch:** Anh Lucas, gặp lại anh vui quá. Thời gian qua anh thế nào?
 - **뵈니**: gặp lại (khiêm nhường) thì… · **반갑다**: vui mừng (khi gặp) · **그동안**: thời gian qua
 
@@ -2435,7 +2435,7 @@
 **Dịch:** Tôi xem rồi. Bảo hiểm xếp điều trị tủy vào "điều trị lớn" chứ không phải "cơ bản". Báo giá của chúng tôi có ghi cả hai số tiền và có ghi chú, nhưng có vẻ chưa đủ rõ. Tôi mời bác sĩ Miller ra nhé?
 - **분류** (分類, phân loại) · **적혀 있다**: được ghi · **모셔 오다**: mời đến (kính ngữ)
 
-### 루카스 님, 안녕하세요. 아이샤한테 얘기 들었어요. 우선 헷갈리게 해 드려서 정말 죄송해요. 생각하신 금액이랑 다르게 나오면 정말 짜증 나시죠.
+### 페헤이라 님, 안녕하세요. 아이샤한테 얘기 들었어요. 우선 헷갈리게 해 드려서 정말 죄송해요. 생각하신 금액이랑 다르게 나오면 정말 짜증 나시죠.
 **Dịch:** Chào anh Lucas. Tôi nghe Aisha kể rồi. Trước hết thật xin lỗi đã làm anh rối. Số tiền khác với mình nghĩ thì thật sự bực mình.
 - **헷갈리다**: bối rối · **짜증 나다**: bực mình
 
@@ -2845,7 +2845,7 @@
 **Dịch:** Chỉ trả phần làm hôm nay: khám cấp cứu, X-quang, và đặt thuốc. Không phải toàn bộ chi phí điều trị tủy. Số tiền chính xác Aisha sẽ cho anh xem. Tôi xếp anh giờ đầu tiên sáng thứ Năm, lúc tôi khỏe nhất và thong thả nhất.
 - **컨디션**: thể trạng · **여유** (餘裕, dư dụ): thong thả
 
-### 루카스 님, 잠깐 멈추고 의자를 세워 드릴게요. 보여 드려야 할 게 있어서요. 괜찮으세요?
+### 페헤이라 님, 잠깐 멈추고 의자를 세워 드릴게요. 보여 드려야 할 게 있어서요. 괜찮으세요?
 **Dịch:** Anh Lucas, tôi dừng một chút và dựng ghế lên. Vì có thứ tôi phải cho anh xem. Được không?
 
 ### 어이쿠. 뭔데요?
@@ -7190,7 +7190,7 @@
 - **급성 악화로 보여요.** — gọi tên đợt bùng phát sau chữa tủy.
 - **약보다 그게 더 효과 있을 때가 많아요.** — giải thích vì sao cần đến khám.
 
-### 그리고 루카스 님, 그 전에 붓기가 빨리 퍼지거나, 삼키기나 숨쉬기가 힘들거나, 몸이 많이 안 좋으면 저 기다리지 마시고 바로 응급실로 가세요.
+### 그리고 페헤이라 님, 그 전에 붓기가 빨리 퍼지거나, 삼키기나 숨쉬기가 힘들거나, 몸이 많이 안 좋으면 저 기다리지 마시고 바로 응급실로 가세요.
 **Dịch:** Và anh Lucas, trước lúc đó nếu sưng lan nhanh, khó nuốt hay khó thở, hoặc người rất mệt, thì đừng đợi tôi, đi thẳng phòng cấp cứu.
 - **퍼지다**: lan rộng · **-기가 힘들다**: khó mà… · **몸이 안 좋다**: người không khỏe
 - **-지 마시고**: đừng… mà · **응급실** (應急室, ứng cấp thất): phòng cấp cứu
