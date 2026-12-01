@@ -1691,18 +1691,21 @@
 #### Nên nhớ
 - **성함이 어떻게 되세요?** — cách hỏi tên lịch sự nhất.
 
-### 감사합니다, 루카스 님. 저희 치과는 처음이세요?
-**Dịch:** Cảm ơn anh Lucas. Anh đến nha khoa chúng tôi lần đầu ạ?
-- **님**: (hậu tố kính ngữ sau tên) · **처음이세요?**: lần đầu ạ?
+### 네, 페헤이라 님. 저희 치과는 처음 오시는 거예요?
+**Dịch:** Vâng, anh Ferreira. Anh đến nha khoa chúng tôi lần đầu ạ?
+- **성 + 님**: gọi người nước ngoài bằng họ + 님 · **처음 오시다**: lần đầu đến (kính ngữ) · **-는 거예요?**: có phải là… không?
 
 ### 네, 처음이에요. 직장 동료가 추천해 줬어요.
 **Dịch:** Vâng, lần đầu. Đồng nghiệp giới thiệu cho tôi.
 - **직장 동료** (職場同僚, chức trường đồng liêu): đồng nghiệp · **추천** (推薦, thôi tiến): giới thiệu
 
-### 그러셨군요, 환영합니다. 얼마나 급한지 알아야 해서 몇 가지만 여쭤볼게요. 얼굴이나 턱이 붓지는 않았나요? 삼키거나 숨 쉬는 게 힘들거나, 열이 나지는 않으세요?
-**Dịch:** Vậy ạ, chào mừng anh. Tôi cần biết mức độ khẩn cấp nên xin hỏi vài câu. Mặt hoặc hàm có sưng không ạ? Nuốt hay thở có khó không, có sốt không ạ?
-- **환영** (歡迎, hoan nghênh) · **급하다** (急): gấp · **-아/어야 해서**: vì cần phải…
-- **붓다**: sưng · **삼키다**: nuốt · **숨 쉬다**: thở · **열이 나다**: sốt
+### 아, 그러셨구나. 얼마나 급한지 봐야 해서 몇 가지만 여쭤볼게요. 얼굴이나 턱이 붓진 않았어요? 삼키거나 숨 쉬기 불편하진 않으시고요? 열은요?
+**Dịch:** À, ra vậy. Tôi cần xem gấp tới mức nào nên xin hỏi vài câu. Mặt hay hàm có sưng không? Nuốt hay thở không khó chịu chứ? Còn sốt thì sao?
+- **그러셨구나**: ra là vậy (nói nhỏ, đồng cảm) · **-아/어야 해서**: vì phải… · **여쭤보다**: hỏi (khiêm nhường)
+- **붓진** (= 붓지는) · **숨 쉬기**: việc thở · **불편하다** (不便): khó chịu · **N은요?**: còn N thì sao?
+
+#### Nên nhớ
+- **얼굴이나 턱이 붓진 않았어요? … 열은요?** — ba câu sàng lọc cấp cứu nói kiểu tự nhiên.
 
 #### Nên nhớ
 - **붓지는 않았나요? 삼키거나 숨 쉬는 게 힘들거나, 열이 나지는 않으세요?** — ba câu sàng lọc cấp cứu.
@@ -1715,35 +1718,41 @@
 **Dịch:** Vâng, tôi hiểu rồi. Mỗi ngày chúng tôi đều để trống vài suất khám cấp cứu. Hôm nay bác sĩ Miller có thể khám lúc 11 giờ 40 sáng, cũng có 4 giờ 15 chiều.
 - **응급** (應急, ứng cấp): cấp cứu · **자리**: chỗ, suất · **비워 두다**: để trống sẵn
 
-### 11시 40분이요. 꼭이요. 이 상태로는 일을 못 하겠어요.
-**Dịch:** 11 giờ 40. Nhất định ạ. Tình trạng thế này tôi không làm việc nổi.
-- **꼭이요**: nhất định (xin) · **상태** (狀態, trạng thái) · **못 하겠어요**: không làm nổi
+### 11시 40분으로 해 주세요. 이대로는 일을 못 하겠어요.
+**Dịch:** Cho tôi 11 giờ 40 ạ. Thế này tôi không làm việc được.
+- **N(으)로 해 주세요**: chọn N giúp tôi · **이대로는**: cứ thế này thì · **-겠어요**: (phỏng đoán chủ quan) chắc không…
 
-### 예약해 드렸어요. 서류 작성하셔야 하니까 15분 정도 일찍 와 주시겠어요? 그리고 치과 보험이 있으시면 보험 카드랑 사진 있는 신분증도 가져와 주세요.
-**Dịch:** Tôi đã đặt hẹn cho anh. Vì anh phải điền giấy tờ nên anh đến sớm khoảng 15 phút được không? Và nếu có bảo hiểm nha khoa thì mang theo thẻ bảo hiểm và giấy tờ tùy thân có ảnh.
-- **서류** (書類, thư loại): giấy tờ · **작성** (作成, tác thành): điền, soạn · **일찍**: sớm
-- **보험** (保險, bảo hiểm) · **신분증** (身分證, thân phận chứng): giấy tờ tùy thân
+### 예약 잡아 드렸어요. 작성하실 서류가 있어서 15분 정도 일찍 와 주시겠어요? 신분증이랑 보험 카드 있으시면 챙겨 오시고요.
+**Dịch:** Tôi đặt lịch cho anh rồi. Có giấy tờ cần điền nên anh đến sớm khoảng 15 phút được không? Có giấy tờ tùy thân và thẻ bảo hiểm thì mang theo nhé.
+- **예약(을) 잡다**: đặt lịch · **작성하다** (作成): điền · **서류** (書類): giấy tờ · **신분증** (身分證): giấy tờ tùy thân
+- **챙겨 오다**: mang theo · **-고요**: còn… nữa (bổ sung)
 
 ### 네. 가기 전에 진통제 같은 거 먹어도 될까요?
 **Dịch:** Vâng. Trước khi đi tôi uống thuốc giảm đau gì đó được không?
 - **-기 전에**: trước khi · **진통제** (鎭痛劑): thuốc giảm đau · **-아/어도 될까요?**: … được không?
 
-### 전화로는 제가 의학적인 조언을 드릴 수가 없어요. 이미 드시고 있는 약이 있으면 설명서대로 드시고, 무엇을 언제 드셨는지 적어 오세요. 선생님이 물어보실 거예요. 그 전에 붓기 시작하거나 몸이 안 좋아지면 바로 저희한테 전화 주시거나 응급실로 가세요.
-**Dịch:** Qua điện thoại tôi không thể đưa ra lời khuyên y khoa. Nếu anh đang dùng thuốc thì cứ uống theo hướng dẫn, và ghi lại đã uống gì, lúc nào. Bác sĩ sẽ hỏi. Trước giờ hẹn nếu bắt đầu sưng hoặc người mệt đi, xin gọi ngay cho chúng tôi hoặc đến phòng cấp cứu.
-- **의학적** (醫學的, y học đích): mang tính y khoa · **조언** (助言, trợ ngôn): lời khuyên
-- **설명서** (說明書, thuyết minh thư): tờ hướng dẫn · **N대로**: theo N · **적다**: ghi
-- **응급실** (應急室): phòng cấp cứu
+### 약은 제가 전화로 말씀드리기가 좀 어려워요. 이미 드시는 게 있으면 설명서대로만 드시고, 뭘 몇 시에 드셨는지 적어 와 주세요. 원장님이 물어보실 거예요. 오시기 전에 붓거나 몸이 안 좋아지면 바로 전화 주시거나 응급실로 가세요.
+**Dịch:** Chuyện thuốc thì tôi khó nói qua điện thoại. Nếu anh đang uống gì rồi thì chỉ uống đúng theo hướng dẫn, và ghi lại uống gì lúc mấy giờ mang đến nhé. Bác sĩ sẽ hỏi đấy. Trước khi đến mà sưng hay người không khỏe thì gọi ngay hoặc đến phòng cấp cứu.
+
+#### 1. 말씀드리기가 좀 어려워요 — khó nói (từ chối mềm)
+- **-기가 어렵다**: khó mà… · **좀**: hơi (làm mềm câu)
+
+#### 2. 설명서대로만 — chỉ đúng theo hướng dẫn
+- **N대로**: theo N · **-만**: chỉ · **적어 오다**: ghi lại mang đến · **원장님** (院長): bác sĩ trưởng (cách gọi nha sĩ ở phòng khám Hàn)
+
+#### Nên nhớ
+- **약은 제가 전화로 말씀드리기가 좀 어려워요.** — cách lễ tân từ chối khuyên thuốc rất Hàn.
 
 #### Nên nhớ
 - **전화로는 제가 의학적인 조언을 드릴 수가 없어요.** — giới hạn vai trò lễ tân.
 
-### 별말씀을요. 이따 뵐게요, 루카스 님.
-**Dịch:** Không có gì ạ. Lát nữa gặp anh, anh Lucas.
-- **별말씀을요**: không có gì (đáp lời cảm ơn) · **이따**: lát nữa · **뵙다**: gặp (khiêm nhường)
+### 네, 이따 뵙겠습니다.
+**Dịch:** Vâng, lát nữa gặp anh ạ.
+- **뵙다**: gặp (khiêm nhường) · **-겠습니다**: (trang trọng, ý định)
 
-### 안녕하세요! 루카스 님이시죠?
-**Dịch:** Xin chào! Anh là anh Lucas phải không ạ?
-- **-(이)시죠?**: là… phải không ạ? (kính ngữ, xác nhận)
+### 안녕하세요! 페헤이라 님 맞으시죠?
+**Dịch:** Xin chào! Anh Ferreira đúng không ạ?
+- **맞으시죠?**: đúng phải không ạ? (xác nhận)
 
 ### 네, 맞아요. 죄송해요, 너무 일찍 왔나요?
 **Dịch:** Vâng, đúng rồi. Xin lỗi, tôi đến sớm quá à?
@@ -1753,13 +1762,13 @@
 - **등록** (登錄, đăng lục): đăng ký · **병력** (病歷, bệnh lịch): bệnh sử · **문진표** (問診票, vấn chẩn phiếu): phiếu hỏi bệnh
 - **-는 데까지**: đến mức… · **최대한** (最大限): tối đa
 
-### 네… "Next of kin"이요. 비상 연락처랑 같은 건가요?
-**Dịch:** Vâng… "Next of kin". Có giống người liên hệ khẩn cấp không ạ?
-- **비상 연락처** (非常連絡處, phi thường liên lạc xứ): liên hệ khẩn cấp
+### 네… 여기 '보호자 연락처'는 누구 적으면 돼요?
+**Dịch:** Vâng… chỗ "liên hệ người bảo hộ" này thì ghi ai được ạ?
+- **보호자** (保護者): người bảo hộ, người nhà (cách ghi trên đơn ở Hàn) · **연락처** (連絡處): số liên hệ · **-(으)면 돼요?**: … thì được không?
 
-### 네, 같은 거예요. 혹시 필요할 때 저희가 연락드릴 수 있는 분이요.
-**Dịch:** Vâng, giống nhau. Là người chúng tôi có thể liên lạc khi cần.
-- **연락드리다**: liên lạc (khiêm nhường) · **분**: người (kính ngữ)
+### 가족분이나 가까운 분이면 돼요. 혹시 무슨 일 있을 때 연락드릴 분이요.
+**Dịch:** Người nhà hay người thân thiết là được. Người mà khi có chuyện gì chúng tôi liên lạc được ạ.
+- **가족분** (家族-): người nhà (kính ngữ) · **가까운 분**: người thân thiết · **혹시**: lỡ khi · **연락드리다**: liên lạc (kính ngữ)
 
 ### 그럼 아내로 할게요. 그리고 여기 보험 카드요. 솔직히 뭐가 보장되는지 하나도 몰라요.
 **Dịch:** Vậy tôi ghi vợ tôi. Và đây là thẻ bảo hiểm. Nói thật tôi không biết chút gì về việc nó chi trả những gì.
@@ -1786,13 +1795,16 @@
 **Dịch:** Cảm ơn anh. Anh ngồi chờ một chút, bác sĩ Miller sẽ gọi ngay.
 - **앉아 계시다**: ngồi (kính ngữ) · **곧**: sắp, ngay · **부르다**: gọi
 
-### 루카스 님? 안녕하세요, 밀러입니다. 들어오세요. 앉으세요. 이야기하는 동안은 의자를 세워 둘게요.
-**Dịch:** Anh Lucas? Xin chào, tôi là Miller. Mời vào. Mời ngồi. Trong lúc nói chuyện tôi để ghế dựng thẳng.
-- **-는 동안**: trong lúc · **세워 두다**: để dựng đứng
+### 페헤이라 님? 안녕하세요, 원장 밀러입니다. 이쪽으로 오세요. 앉으세요. 얘기 나누는 동안은 의자 그대로 둘게요.
+**Dịch:** Anh Ferreira? Xin chào, tôi là bác sĩ Miller. Mời anh qua đây. Mời ngồi. Trong lúc nói chuyện tôi để ghế nguyên như vậy.
+- **원장** (院長): bác sĩ trưởng (tự giới thiệu ở phòng khám Hàn) · **이쪽으로**: về phía này · **얘기(를) 나누다**: trò chuyện · **그대로 두다**: để nguyên
 
-### 네. 죄송한데 좀 긴장돼요. 저랑 치과는… 사이가 별로 안 좋아서요.
-**Dịch:** Vâng. Xin lỗi, tôi hơi căng thẳng. Tôi với nha khoa thì… quan hệ không tốt lắm.
-- **긴장되다** (緊張): căng thẳng · **사이가 안 좋다**: quan hệ không tốt
+### 네. 죄송한데 좀 긴장되네요. 치과만 오면 겁이 나서요.
+**Dịch:** Vâng. Xin lỗi, tôi hơi hồi hộp. Cứ đến nha khoa là tôi sợ.
+- **긴장되다** (緊張): căng thẳng · **N만 오면**: hễ đến N là · **겁이 나다** (怯): sợ
+
+#### Nên nhớ
+- **치과만 오면 겁이 나서요.** — cách người Hàn nói sợ nha sĩ.
 
 ### 그런 분들 정말 많아요. 말씀해 주셔서 오히려 좋아요. 저는 이렇게 진료해요. 뭘 하든 먼저 설명드리고 시작해요. 언제든 멈추고 싶으시면 왼손을 드세요. 바로 멈출게요. 괜찮으세요?
 **Dịch:** Nhiều người như vậy lắm. Anh nói ra như vậy lại càng tốt. Tôi khám thế này: làm gì tôi cũng giải thích trước rồi mới bắt đầu. Bất cứ lúc nào muốn dừng thì giơ tay trái lên. Tôi sẽ dừng ngay. Được không ạ?
@@ -1829,9 +1841,9 @@
 **Dịch:** Hồi tuổi teen. Toàn thân nổi mẩn đỏ, ngứa kinh khủng. Mề đay. Nhưng thở thì không sao.
 - **온몸**: toàn thân · **올라오다**: nổi lên · **가렵다**: ngứa · **두드러기**: mề đay
 
-### 그런 자세한 정보가 정말 도움이 돼요. 감사해요. 다른 약이나 비타민, 영양제는요? 이 이 때문에 드신 약이 있어요?
-**Dịch:** Thông tin chi tiết như vậy thật sự có ích. Cảm ơn anh. Còn thuốc khác, vitamin, thực phẩm bổ sung thì sao? Anh có uống thuốc gì vì cái răng này không?
-- **자세하다** (仔細): chi tiết · **영양제** (營養劑, doanh dưỡng tễ): thực phẩm bổ sung · **이 이**: cái răng này
+### 그렇게 기억하시면 큰 도움이 돼요. 감사합니다. 다른 드시는 약이나 비타민, 영양제 있으세요? 이 때문에 드신 약은요?
+**Dịch:** Anh nhớ được như vậy thì giúp ích nhiều lắm. Cảm ơn anh. Anh có đang uống thuốc khác, vitamin, thực phẩm bổ sung không? Còn thuốc đã uống vì cái răng này?
+- **기억하다** (記憶): nhớ · **도움이 되다**: có ích · **영양제** (營養劑): thực phẩm bổ sung · **N 때문에**: vì N
 
 ### 이부프로펜이요. 어젯밤에 세 번, 한 번에 400씩요. 그리고 오늘 아침 7시에 한 알 더 먹었어요.
 **Dịch:** Ibuprofen. Tối qua ba lần, mỗi lần 400. Và 7 giờ sáng nay uống thêm một viên.
@@ -9798,3 +9810,14 @@
 ### 예방: 8세 무렵까지 보호자가 양치해 주거나 확인, 1450ppm 불소 치약, 뱉되 헹구지 않기, 단 것은 식사 때만, 주스 대신 물.
 **Dịch:** Phòng ngừa: đến khoảng 8 tuổi người lớn chải giúp hoặc kiểm tra, kem 1450 ppm fluor, nhổ ra nhưng không súc, đồ ngọt chỉ trong bữa ăn, nước lọc thay nước ép.
 - **무렵**: khoảng (thời điểm) · **-되**: nhưng · **N 대신**: thay cho N
+
+### 루카스 페헤이라예요. 외국 이름이라 헷갈리시죠? 가서 여권 보여 드릴게요.
+**Dịch:** Lucas Ferreira ạ. Tên nước ngoài nên dễ nhầm phải không? Lúc đến tôi đưa hộ chiếu cho chị xem.
+- **헷갈리다**: lẫn lộn, nhầm · **-시죠?**: … phải không ạ? · **여권** (旅券, lữ khoán): hộ chiếu · **보여 드리다**: cho xem (kính ngữ)
+
+#### Nên nhớ
+- Người Hàn không đánh vần tên từng chữ cái; người nước ngoài thường đưa hộ chiếu khi đến.
+
+### 다 했어요.
+**Dịch:** Xong rồi ạ.
+- **다**: hết, xong
