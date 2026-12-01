@@ -2687,6 +2687,7 @@ function viewImport(){
 function render(){
   document.querySelectorAll("nav.views button").forEach(b => b.setAttribute("aria-current", b.dataset.view === S.view ? "page" : "false"));
   document.getElementById("stepbar").hidden = true;
+  if (S.view !== "practice" && typeof CALL !== "undefined" && CALL.on) callEnd();
   if (!S.loaded){
     if (!S.failed && S.view === "book"){ app.className = "deskwrap"; if (!Book.isMounted()) Book.mount(app); return; }
     if (S.failed){ app.className = "wrap"; app.innerHTML = `<div class="empty"><p class="eyebrow">Library unavailable</p><h2>The book couldn't be fetched</h2><p class="hint">Sign in to claude.ai and reopen this page. The chapters are stored with the artifact, not in this browser.</p></div>`; }
@@ -2867,7 +2868,7 @@ function applyStep(advance){
 document.getElementById("stepNext").addEventListener("click", rpNext);
 document.getElementById("stepBack").addEventListener("click", rpBack);
 document.addEventListener("keydown", e => {
-  if (S.view !== "practice" || document.getElementById("stepbar").hidden) return;
+  if (S.view !== "practice" || document.getElementById("stepbar").hidden || CALL.on) return;
   if (e.target.closest("input,textarea,select,[contenteditable]")) return;
   if (e.target.closest("button") && !e.target.closest("#rpStage,#stepbar")) return;
   if (e.metaKey || e.ctrlKey || e.altKey) return;
@@ -2913,7 +2914,8 @@ function callLog(el, text, extra){
   d.innerHTML = text + (extra || ""); log.appendChild(d); log.scrollTop = log.scrollHeight;
 }
 function callState(t, cls){ const s = document.getElementById("clState"), st = document.getElementById("clStage"); if (s) s.textContent = t; if (st){ st.classList.toggle("talk", cls === "talk"); st.classList.toggle("listen", cls === "listen"); } }
-function callTone(el){ const st = document.getElementById("clStage"); if (!st || !el) return; st.dataset.tone = rpTone(el); const pic = document.getElementById("clPic"), av = el.querySelector(".who .avt"); if (pic && av && pic.dataset.k !== el.dataset.key){ pic.dataset.k = el.dataset.key; pic.innerHTML = av.outerHTML; pic.classList.remove("swap"); void pic.offsetWidth; pic.classList.add("swap"); } }
+function callTone(el){ const st = document.getElementById("clStage"); if (!st || !el) return; st.dataset.tone = rpTone(el);
+  if (!rpMine(el)){ const w = callUI().querySelector(".cl-who"), av = el.querySelector(".who .avt"), tr = el.querySelector(".who .nm .tr"), lang = rpText(el).lang; if (w) w.innerHTML = `${av ? av.outerHTML : ""}<b lang="${lang}">${esc(lang !== "en" && tr ? tr.textContent : (el.querySelector(".who") || {}).title || "")}</b>`; } const pic = document.getElementById("clPic"), av = el.querySelector(".who .avt"); if (pic && av && pic.dataset.k !== el.dataset.key){ pic.dataset.k = el.dataset.key; pic.innerHTML = av.outerHTML; pic.classList.remove("swap"); void pic.offsetWidth; pic.classList.add("swap"); } }
 function callMood(m){ const st = document.getElementById("clStage"); if (!st || !m) return; st.classList.remove("yay", "hmm"); void st.offsetWidth; st.classList.add(m); clearTimeout(callMood._t); callMood._t = setTimeout(() => st.classList.remove(m), 1400); }
 function callCap(html){ const c = document.getElementById("clCap"); if (c){ c.innerHTML = html || ""; c.classList.remove("in"); void c.offsetWidth; if (html) c.classList.add("in"); } }
 function callStart(){
@@ -3009,7 +3011,8 @@ app.addEventListener("click", async e => {
   if (d.go){ go(d.go); return; }
   if (d.sec){ S.sec = d.sec; stepIdx = 0; render(); window.scrollTo(0, 0); return; }
   if (d.rp) return rpAction(el);
-  if (d.jump){ const t = document.getElementById(d.jump); if (t){ if (S.view === "practice"){ const gi = rpG.findIndex(g => g.lines.some(x => t.compareDocumentPosition(x) & Node.DOCUMENT_POSITION_FOLLOWING)); if (gi >= 0){ stepIdx = gi + 1; rpGo(); } return; } t.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" }); } return; }
+  if (d.jump){ const t = document.getElementById(d.jump); if (t){ if (S.view === "practice" && P.rpRole){ const ln = [...app.querySelectorAll("#rpStage .rp-line, #rpStage .rp-scene")].find(x => x.textContent.trim() && x.classList.contains("rp-scene") && t.textContent.includes(x.textContent.trim().slice(0, 12))); (ln || t).scrollIntoView({ block: "start", behavior: reduced() ? "auto" : "smooth" }); return; }
+    if (S.view === "practice"){ const gi = rpG.findIndex(g => g.lines.some(x => t.compareDocumentPosition(x) & Node.DOCUMENT_POSITION_FOLLOWING)); if (gi >= 0){ stepIdx = gi + 1; rpGo(); } return; } t.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" }); } return; }
   if (d.lang !== undefined){ P.lang = d.lang; saveP(); render(); return; }
   if (d.del){ if (S.armDelete !== d.del){ S.armDelete = d.del; render(); setTimeout(() => { if (S.armDelete === d.del){ S.armDelete = null; if (S.view === "manuscript") render(); } }, 5000); return; } S.armDelete = null; return removeTopic(d.del); }
   if (el.classList.contains("play")){ const dl = el.closest(".dlg"); if (dl.classList.contains("speaking")){ stopSpeaking(); return; } speak([{ text: d.say, role: dl.dataset.role, el: dl }], { rate: P.rate || 1 }); return; }
