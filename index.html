@@ -2947,7 +2947,7 @@ document.getElementById("rpCall").addEventListener("click", e => {
   if (a === "hint" && el && rpMine(el)){ const T = rpText(el), live = document.getElementById("clLive"); if (live && !CALL.heard) live.innerHTML = `<span class="cl-hint">${T.main}</span>`; return; }
   if (a === "mic"){ CALL.muted = !CALL.muted; b.classList.toggle("muted", CALL.muted); b.querySelector(".ic").innerHTML = CALL.muted ? CI.micOff : CI.mic; b.querySelector(".lb").textContent = CALL.muted ? "Unmute" : "Mute"; if (el && rpMine(el)){ if (CALL.muted){ callRecStop(); callState("Microphone off", "listen"); } else callListen(el); } return; }
   if (a === "cc"){ CALL.cc = !CALL.cc; b.classList.toggle("on", CALL.cc); document.getElementById("clLog").classList.toggle("off", !CALL.cc); return; }
-  if (a === "orb"){ if (el && rpMine(el)){ if (CALL.heard) callDone(); return; } }
+  if (a === "orb"){ if (el && rpMine(el)){ if (CALL.heard || CALL.muted || !(window.SpeechRecognition || window.webkitSpeechRecognition)) callDone(); return; } }
   if (a === "orb" || a === "skip"){ CALL.run++; callRecStop(); stopSpeaking(); CALL.run++; if (el){ if (rpMine(el)){ CALL.heard = ""; callDone(); } else { const T = rpText(el); callLog(el, `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`); CALL.i++; callStep(); } } }
 });
 document.addEventListener("keydown", e => {
