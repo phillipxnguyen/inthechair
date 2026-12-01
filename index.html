@@ -945,6 +945,49 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .rpst .rp-line.l .think::before{left:12px;bottom:-8px;width:8px;height:8px}.rpst .rp-line.l .think::after{left:8px;bottom:-14px;width:4px;height:4px}
 .rpst .rp-line.r .think::before{right:12px;bottom:-8px;width:8px;height:8px}.rpst .rp-line.r .think::after{right:8px;bottom:-14px;width:4px;height:4px}
 .rpst .rp-line .think{top:-46px}
+
+.rpcall{position:fixed;inset:0;z-index:80;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto auto;background:radial-gradient(120% 80% at 50% 0%,#1d4b50 0%,#0c1c1f 55%,#070f11 100%);color:#eef6f5;padding:14px 18px calc(18px + env(safe-area-inset-bottom,0px));font:15px/1.5 var(--display)}
+.rpcall[hidden]{display:none}
+body.calling{overflow:hidden}
+.rpcall .cl-top{display:flex;align-items:center;gap:12px;max-width:720px;width:100%;margin:0 auto}
+.rpcall .cl-lang{font:600 14px var(--cjk);padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.1)}
+.rpcall .cl-time{font:500 13px var(--mono);opacity:.7;margin-right:auto}
+.rpcall .cl-x{width:40px;height:40px;border-radius:50%;border:0;background:#d0453f;color:#fff;font-size:16px;cursor:pointer}
+.rpcall .cl-stage{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 0 10px}
+.rpcall .cl-orb{position:relative;width:132px;height:132px;display:grid;place-items:center}
+.rpcall .cl-orb .avt{position:relative;z-index:1;width:104px;height:104px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.15)}
+.rpcall .cl-orb i{position:absolute;inset:14px;border-radius:50%;background:var(--c,#5cc0c3);opacity:0}
+.rpcall .cl-stage.talk .cl-orb i{animation:clRing 1.8s ease-out infinite}
+.rpcall .cl-stage.talk .cl-orb i:nth-child(2){animation-delay:.6s}.rpcall .cl-stage.talk .cl-orb i:nth-child(3){animation-delay:1.2s}
+@keyframes clRing{0%{transform:scale(.8);opacity:.55}100%{transform:scale(1.7);opacity:0}}
+.rpcall .cl-stage.dentist{--c:#5cc0c3}.rpcall .cl-stage.staff{--c:#d8b65a}.rpcall .cl-stage.patient{--c:#ec8c9e}.rpcall .cl-stage.fam{--c:#a98be0}
+.rpcall .cl-name{font:600 18px var(--cjk)}
+.rpcall .cl-state{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+.rpcall .cl-log{overflow:auto;display:flex;flex-direction:column;gap:10px;max-width:720px;width:100%;margin:0 auto;padding:6px 2px;mask-image:linear-gradient(transparent 0,#000 24px)}
+.rpcall .cl-msg{max-width:84%;padding:10px 14px;border-radius:16px;background:rgba(255,255,255,.08);animation:rpPop .4s cubic-bezier(.2,.9,.3,1.25) both}
+.rpcall .cl-msg.them{align-self:flex-start;border-bottom-left-radius:4px}
+.rpcall .cl-msg.me{align-self:flex-end;border-bottom-right-radius:4px;background:rgba(92,192,195,.18)}
+.rpcall .cl-msg.sys{align-self:center;font-style:italic;opacity:.8;background:none;text-align:center}
+.rpcall .cl-msg .main{display:block;font:17px/1.5 var(--book)}
+.rpcall .cl-msg .main:lang(zh),.rpcall .cl-msg .main:lang(ko){font-family:var(--cjk)}
+.rpcall .cl-msg .sub{display:block;margin-top:4px;font-size:13px;opacity:.6}
+.rpcall .cl-msg .said{display:block;font-size:13px;opacity:.75;margin-bottom:4px}
+.rpcall .cl-msg .said::before{content:"🎙 "}
+.rpcall .cl-sc{display:inline-block;margin-top:6px;font:600 12px var(--mono);padding:2px 8px;border-radius:999px}
+.rpcall .cl-sc.hi{background:#2f8f6a}.rpcall .cl-sc.mid{background:#a7801f}.rpcall .cl-sc.lo{background:#b0443f}
+.rpcall .cl-live{min-height:52px;max-width:720px;width:100%;margin:8px auto 0;text-align:center;font:18px/1.45 var(--cjk);opacity:.95}
+.rpcall .cl-hint{opacity:.55;font-size:15px}
+.rpcall .cl-ctrl{display:flex;align-items:center;justify-content:center;gap:28px;padding-top:10px}
+.rpcall .cl-b{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;height:64px;justify-content:center;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:20px;cursor:pointer}
+.rpcall .cl-b span{font:500 10px var(--display);opacity:.7}
+.rpcall .cl-mic{position:relative;width:88px;height:88px;border-radius:50%;border:0;background:#fff;color:#0c1c1f;display:grid;place-items:center;cursor:pointer}
+.rpcall .cl-mic .avt{display:none}
+.rpcall .cl-mic svg{width:34px;height:34px}
+.rpcall .cl-mic .cl-ring{position:absolute;inset:-6px;border-radius:50%;border:3px solid #5cc0c3;opacity:0}
+.rpcall .cl-mic.on{background:#5cc0c3;color:#fff}
+.rpcall .cl-mic.on .cl-ring{animation:clMic 1.4s ease-out infinite}
+@keyframes clMic{0%{transform:scale(.95);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){.rpcall .cl-stage.talk .cl-orb i,.rpcall .cl-mic.on .cl-ring,.rpcall .cl-msg{animation:none}}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -959,6 +1002,7 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 </div></header>
 <main class="wrap" id="app">
 </main>
+<div class="rpcall" id="rpCall" hidden></div>
 <div class="stepbar" id="stepbar" hidden><div class="wrap"><span class="num" id="stepCount"></span><span class="grow hint" id="stepHint"></span><span class="rp-tools" id="stepTools"></span><button class="btn" id="stepBack">◂ Back</button><button class="btn primary" id="stepNext">Next ▸</button></div></div>
 <div class="toast" id="toast" hidden></div>
 
@@ -1164,7 +1208,7 @@ function renderBlocks(blocks, ctx){
 
 const VIEWS = ["book","practice","phrases","manuscript","import"];
 function go(view, tid, sec){
-  try { clearTimeout(rpT); rpRun++; } catch(e){}
+  try { clearTimeout(rpT); rpRun++; if (CALL.on) callEnd(); } catch(e){}
   if (speakingEl || S.scene || Book.reading()) stopSpeaking();
   S.view = view; if (tid !== undefined) S.tid = tid; if (sec !== undefined) S.sec = sec;
   stepIdx = 0;
@@ -2781,6 +2825,7 @@ function applyStep(advance){
   stepIdx = Math.max(0, Math.min(rpG.length, stepIdx));
   if (advance && stepIdx){ rpGo(); return; }
   clearTimeout(rpT); rpRun++; if (speakingEl) stopSpeaking();
+  if (CALL.on) callEnd();
   rp = { pos: -1, done: !!stepIdx, wait: false };
   rpPaint(); rpBar();
 }
@@ -2796,10 +2841,104 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowLeft"){ e.preventDefault(); rpBack(); }
 });
 
+
+const CALL = { on: false, i: 0, lines: [], run: 0, rec: null, t0: 0, tick: null, heard: "", sil: null, tries: 0 };
+const REC_LANG = { en: "en-US", zh: "zh-CN", ko: "ko-KR", vi: "vi-VN" };
+const callUI = () => document.getElementById("rpCall");
+function callNorm(t, lang){ const x = String(t || "").toLowerCase().replace(/<[^>]+>/g, "").replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").trim(); return lang === "zh" || lang === "ko" ? [...x.replace(/\s/g, "")] : x.split(" ").filter(Boolean); }
+function callScore(said, want, lang){
+  const a = callNorm(said, lang), b = callNorm(want, lang); if (!b.length) return 1; if (!a.length) return 0;
+  const dp = Array(a.length + 1).fill(0).map(() => Array(b.length + 1).fill(0));
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+  return Math.min(1, dp[a.length][b.length] / b.length);
+}
+function callShell(){
+  const lines = CALL.lines, partner = lines.find(x => !rpMine(x)), me = lines.find(x => rpMine(x));
+  const pav = partner ? partner.querySelector(".who .avt") : null, mav = me ? me.querySelector(".who .avt") : null;
+  const lang = rpText(lines[0]).lang, lg = RPL[lang];
+  const nm = el => { if (!el) return ""; const tr = el.querySelector(".who .nm .tr"); return lang !== "en" && tr ? tr.textContent : (el.querySelector(".who") || {}).title || ""; };
+  callUI().innerHTML = `<div class="cl-top"><span class="cl-lang" lang="${lang}">${esc(lg[0])}</span><span class="cl-time" id="clTime">00:00</span><button class="cl-x" data-cl="end" aria-label="End">✕</button></div>
+    <div class="cl-stage ${partner ? rpTone(partner) : ""}" id="clStage"><div class="cl-orb"><i></i><i></i><i></i>${pav ? pav.outerHTML : ""}</div><div class="cl-name" lang="${lang}">${esc(nm(partner))}</div><div class="cl-state" id="clState">Connecting…</div></div>
+    <div class="cl-log" id="clLog"></div>
+    <div class="cl-live" id="clLive" lang="${lang}"></div>
+    <div class="cl-ctrl"><button class="cl-b" data-cl="hint" title="Show my line">💡<span>Hint</span></button><button class="cl-mic ${me ? rpTone(me) : ""}" data-cl="mic" id="clMic" aria-label="Microphone">${mav ? mav.outerHTML : ""}<span class="cl-ring"></span>${MIC_ICON}</button><button class="cl-b" data-cl="skip" title="Next">⏭<span>Skip</span></button></div>`;
+}
+function callLog(el, text, extra){
+  const log = document.getElementById("clLog"); if (!log) return;
+  const d = document.createElement("div"); d.className = `cl-msg ${el ? (rpMine(el) ? "me" : "them") + " " + rpTone(el) : "sys"}`;
+  d.innerHTML = text + (extra || ""); log.appendChild(d); log.scrollTop = log.scrollHeight;
+}
+function callState(t, cls){ const s = document.getElementById("clState"), st = document.getElementById("clStage"); if (s) s.textContent = t; if (st){ st.classList.toggle("talk", cls === "talk"); } const m = document.getElementById("clMic"); if (m) m.classList.toggle("on", cls === "listen"); }
+function callStart(){
+  const lines = [...app.querySelectorAll(".md .dlg[data-seq]")]; if (!lines.length) return;
+  if (stepIdx){ rpRun++; stopSpeaking(); }
+  Object.assign(CALL, { on: true, i: 0, lines, run: CALL.run + 1, t0: Date.now(), heard: "", tries: 0 });
+  const ui = callUI(); ui.hidden = false; document.body.classList.add("calling"); callShell();
+  clearInterval(CALL.tick); CALL.tick = setInterval(() => { const e = document.getElementById("clTime"); if (!e) return; const s = Math.floor((Date.now() - CALL.t0) / 1000); e.textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); }, 1000);
+  const g = rpG[0];
+  if (g && g.narrate){ callLog(null, esc(g.narrate)); callState("…", "talk"); const run = CALL.run; speak([{ text: g.narrate, role: "narrator", lang: "en" }], { rate: P.rate || 1 }, stopped => { if (run === CALL.run && !stopped) callStep(); }); return; }
+  setTimeout(() => callStep(), 500);
+}
+function callStep(){
+  if (!CALL.on) return;
+  const el = CALL.lines[CALL.i];
+  if (!el){ callState("Well done!", ""); callLog(null, "Conversation complete. ✓"); return; }
+  if (rpMine(el)) callListen(el); else callTalk(el);
+}
+function callTalk(el){
+  const T = rpText(el), run = CALL.run;
+  callState("Speaking…", "talk");
+  const next = () => { if (run !== CALL.run || !CALL.on) return; callLog(el, `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`); CALL.i++; setTimeout(callStep, 350); };
+  if (!tts){ next(); return; }
+  speak([{ text: T.say, role: el.dataset.role, lang: T.lang }], { rate: P.rate || 1 }, stopped => { if (!stopped) next(); });
+}
+function callRecStop(){ clearTimeout(CALL.sil); if (CALL.rec){ const r = CALL.rec; CALL.rec = null; try { r.onend = null; r.stop(); } catch(e){} } }
+function callListen(el){
+  const T = rpText(el), live = document.getElementById("clLive");
+  CALL.heard = ""; if (live) live.innerHTML = "";
+  callState("Your turn…", "listen");
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR){ if (live) live.innerHTML = `<span class="cl-hint">Say your line, then tap the microphone.</span>`; return; }
+  callRecStop();
+  const r = new SR(); CALL.rec = r; r.lang = REC_LANG[T.lang] || "en-US"; r.interimResults = true; r.continuous = true;
+  r.onresult = e => { let t = ""; for (const res of e.results) t += res[0].transcript; CALL.heard = t; if (live) live.textContent = t; clearTimeout(CALL.sil); CALL.sil = setTimeout(() => callDone(), 1600); };
+  r.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed"){ toast("Allow the microphone to talk, or tap the microphone when you have said your line."); callRecStop(); } };
+  r.onend = () => { if (CALL.rec === r && CALL.on){ try { r.start(); } catch(e){} } };
+  try { r.start(); } catch(e){}
+}
+function callDone(){
+  const el = CALL.lines[CALL.i]; if (!el || !rpMine(el)) return;
+  callRecStop();
+  const T = rpText(el), heard = CALL.heard.trim(), sc = heard ? callScore(heard, T.say, T.lang) : null;
+  const live = document.getElementById("clLive"); if (live) live.innerHTML = "";
+  const pct = sc == null ? "" : Math.round(sc * 100);
+  const badge = sc == null ? "" : `<b class="cl-sc ${sc >= .8 ? "hi" : sc >= .5 ? "mid" : "lo"}">${pct}%</b>`;
+  callLog(el, `${heard ? `<span class="said">${esc(heard)}</span>` : ""}<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`, badge);
+  if (sc != null && sc < .5 && CALL.tries < 1){ CALL.tries++; callState("Once more?", ""); const run = CALL.run; setTimeout(() => { if (run === CALL.run) callListen(el); }, 1400); return; }
+  CALL.tries = 0; CALL.i++; setTimeout(callStep, 700);
+}
+function callEnd(){
+  CALL.on = false; CALL.run++; callRecStop(); clearInterval(CALL.tick); rpRun++; stopSpeaking();
+  const ui = callUI(); ui.hidden = true; ui.innerHTML = ""; document.body.classList.remove("calling");
+}
+document.getElementById("rpCall").addEventListener("click", e => {
+  const b = e.target.closest("[data-cl]"); if (!b) return; const a = b.dataset.cl;
+  if (a === "end"){ callEnd(); return; }
+  const el = CALL.lines[CALL.i];
+  if (a === "hint" && el && rpMine(el)){ const T = rpText(el), live = document.getElementById("clLive"); if (live && !CALL.heard) live.innerHTML = `<span class="cl-hint">${T.main}</span>`; return; }
+  if (a === "mic"){ if (el && rpMine(el)){ if (CALL.rec || !(window.SpeechRecognition || window.webkitSpeechRecognition)) callDone(); else callListen(el); } return; }
+  if (a === "skip"){ CALL.run++; callRecStop(); stopSpeaking(); CALL.run++; if (el){ if (rpMine(el)){ CALL.heard = ""; callDone(); } else { const T = rpText(el); callLog(el, `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`); CALL.i++; callStep(); } } }
+});
+document.addEventListener("keydown", e => {
+  if (!CALL.on) return;
+  if (e.key === "Escape"){ e.preventDefault(); callEnd(); }
+  else if (e.key === " " && !e.target.closest("input,textarea")){ e.preventDefault(); const el = CALL.lines[CALL.i]; if (el && rpMine(el)) callDone(); }
+}, true);
+
 function rpAction(el){
   const d = el.dataset;
   if (d.rp === "auto"){ P.rpAuto = !P.rpAuto; saveP(); clearTimeout(rpT); if (!P.rpAuto){ rpRun++; stopSpeaking(); rpBar(); return; } if (!stepIdx || rp.done){ stepIdx = !stepIdx || stepIdx >= rpG.length ? 1 : stepIdx + 1; rpGo(); } else { rpBar(); if (rp.wait) rpContinue(); } return; }
-  if (d.rp === "start"){ stepIdx = 1; rpGo(); return; }
+  if (d.rp === "start"){ if (P.rpRole){ callStart(); return; } stepIdx = 1; rpGo(); return; }
   if (d.rp === "replay"){ if (!stepIdx){ stepIdx = 1; rpGo(); return; } if (rp.done) rpReplay(); else rpGo(); return; }
   if (d.rp === "line"){ const bub = el.classList.contains("rp-bub") ? el : el.closest(".rp-line").querySelector(".rp-bub"); if (bub.classList.contains("ghost")) return; const g = rpG[+d.g]; const x = g && g.lines[+d.i]; if (!x) return; el = bub; if (el.classList.contains("speaking")){ stopSpeaking(); return; } const T = rpText(x); speak([{ text: T.say, role: x.dataset.role, lang: T.lang, el }], { rate: P.rate || 1 }); return; }
   if (d.rp === "lang"){ P.lang = d.v; saveP(); rpRun++; stopSpeaking(); render(); return; }
