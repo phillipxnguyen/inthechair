@@ -1011,6 +1011,12 @@ body.calling{overflow:hidden}
 .rpcall .cl-ctrl{padding-top:8px}
 @media (max-width:640px){.rpcall .cl-orb{width:120px;height:120px}.rpcall .cl-face .halo,.rpcall .cl-face .rip i{inset:10px}.rpcall .cl-face .pic{inset:19px}}
 @media (max-height:700px){.rpcall .cl-orb{width:110px;height:110px}.rpcall .cl-face .halo,.rpcall .cl-face .rip i{inset:9px}.rpcall .cl-face .pic{inset:17px}}
+
+.rpst .rp-start.call .rp-go{background:#21a06f;box-shadow:0 10px 24px -10px #21a06f;animation:callNudge 2.4s ease-in-out infinite}
+.rpst .rp-start.call .rp-go svg{margin:0;width:36px;height:36px}
+@keyframes callNudge{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-12deg)}92%{transform:rotate(12deg)}95%{transform:rotate(-8deg)}}
+.rpst .rp-start.call .rp-how b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.rpst .rp-start.call .rp-go{animation:none}}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -2729,21 +2735,23 @@ function rpGroups(){
     const who = (f.lines[0].querySelector(".who") || {}).title || "clinic";
     const other = lines.find(x => !rpMine(x)); const ow = other ? ((other.querySelector(".who") || {}).title || "") : "";
     const sc = rpSceneOf(f.lines[0]).replace(/^(Stage\s+\d+|[A-Z]\d+)[.:]\s*/i, "").replace(/\s*\(.*?\)\s*/g, " ").trim();
-    f.narrate = `${sc ? sc + ". " : ""}You are the ${who.toLowerCase()}${ow ? `, and the ${ow.toLowerCase()} is here` : ""}. You speak first.`.replace(/\.\./g, ".");
+    const phone = /phone|call/i.test(rpSceneOf(f.lines[0]));
+    f.narrate = phone ? `The phone rings at the clinic. You are the ${who.toLowerCase()}. Answer it.` : `${sc ? sc + ". " : ""}You are the ${who.toLowerCase()}${ow ? ` and the ${ow.toLowerCase()} has just come in` : ""}. You speak first.`;
   }
   return gs;
 }
 const rpRecall = (g, el) => rpMine(el) && !g.said.has(el);
 function rpPaint(){
   const st = document.getElementById("rpStage"); if (!st) return;
-  const gi = stepIdx - 1, g = rpG[gi], listen = !P.rpRole;
+  const gi = P.rpRole ? -1 : stepIdx - 1, g = rpG[gi], listen = true;
   const langs = [["", "English"], ...Object.entries(LANGS).map(([k, Lg]) => [k, Lg.name])];
   const roles = [["", "Just listen"], ["clinic", "I'm the clinic"], ["patient", "I'm the patient"]];
   let h = `<div class="rp-top"><div class="grp"><span class="lbl">Speak</span><div class="seg lng" role="group" aria-label="Language">${langs.map(([k, n]) => `<button data-rp="lang" data-v="${k}" aria-pressed="${(P.lang || "") === k}">${esc(n)}</button>`).join("")}</div></div><div class="grp"><span class="lbl">Role</span><div class="seg" role="group" aria-label="Your role">${roles.map(([k, n]) => `<button data-rp="role" data-v="${k}" aria-pressed="${(P.rpRole || "") === k}">${n}</button>`).join("")}</div></div></div><div class="rp-body">`;
   if (!g){
     const lg = RPL[P.lang && app.querySelector(".md .dlg .body .tr") ? P.lang : "en"];
+    if (P.rpRole) h += `<div class="rp-start call"><button class="rp-go" data-rp="start" aria-label="Start the call">${CI.phone}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how"><b>Start the call</b>: the other side speaks, then you answer out loud from memory. The whole conversation is below to read first.</p></div>`; else {
     const side = P.rpRole === "patient" ? "patient" : P.rpRole === "clinic" ? "clinic" : "";
-    h += `<div class="rp-start"><button class="rp-go" data-rp="start" aria-label="Start">${PLAY_BIG}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how">${side ? `Listen to the other side, then say the ${side} lines from memory.` : "Listen and read along."}</p></div>`;
+    h += `<div class="rp-start"><button class="rp-go" data-rp="start" aria-label="Start">${PLAY_BIG}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how">${side ? `Listen to the other side, then say the ${side} lines from memory.` : "Listen and read along."}</p></div>`; }
   }
   let scene = "", prevWho = "";
   h += `<div class="rp-list">`;
@@ -2769,6 +2777,8 @@ function rpPaint(){
 }
 function rpBar(){
   const bar = document.getElementById("stepbar"); bar.hidden = false;
+  if (P.rpRole){ document.getElementById("stepTools").innerHTML = ""; document.getElementById("stepCount").textContent = ""; document.getElementById("stepHint").textContent = ""; const nx = document.getElementById("stepNext"); nx.disabled = false; nx.textContent = "Start the call ▸"; document.getElementById("stepBack").hidden = true; return; }
+  document.getElementById("stepNext").textContent = "Next ▸"; document.getElementById("stepBack").hidden = false;
   document.getElementById("stepTools").innerHTML = rpTools();
   document.getElementById("stepCount").textContent = stepIdx ? `Exchange ${stepIdx} of ${rpG.length}` : "";
   document.getElementById("stepHint").textContent = "";
@@ -2822,6 +2832,7 @@ function rpGo(){
   rpPlay(0);
 }
 function rpNext(){
+  if (P.rpRole){ callStart(); return; }
   if (!stepIdx){ stepIdx = 1; rpGo(); return; }
   if (rp.wait){ rpContinue(); return; }
   if (!rp.done){ clearTimeout(rpT); const st = document.getElementById("rpStage"); if (st && st.classList.contains("speaking")){ rp.done = true; rp.skip = true; rpShow(); } else { rp.done = true; rpPaint(); } rpBar(); return; }
@@ -2842,6 +2853,7 @@ function rpReplay(){
 function rpRate(dir){ const rates = [0.8, 1, 1.2]; const i = rates.indexOf(P.rate || 1); const n = rates[Math.max(0, Math.min(rates.length - 1, (i < 0 ? 1 : i) + dir))]; if (n !== (P.rate || 1)){ P.rate = n; saveP(); rpBar(); toast(`Speed ${n}×`); } }
 function rpBack(){ if (stepIdx > 1){ stepIdx--; rpGo(); } else if (stepIdx === 1) rpGo(); }
 function applyStep(advance){
+  if (P.rpRole && advance){ advance = false; }
   const st = document.getElementById("rpStage"); if (!st) return;
   rpG = rpGroups(); if (!rpG.length) return;
   try { if (window.speechSynthesis) speechSynthesis.getVoices(); } catch(e){}
@@ -2881,6 +2893,7 @@ const CI = {
   micOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15.5 10V6.5a3.5 3.5 0 0 0-6.6-1.6M8.5 9v2.5a3.5 3.5 0 0 0 5.6 2.8M5 11a7 7 0 0 0 11.3 5.5M19 11a7 7 0 0 1-.6 2.8M12 18v3M3 3l18 18"/></svg>',
   cc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 10.2a2.4 2.4 0 1 0 0 3.6M16.5 10.2a2.4 2.4 0 1 0 0 3.6" stroke-linecap="round"/></svg>',
   hint: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg>',
+  phone: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>',
   end: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 9c-3.3 0-6.3 1-8.5 2.7-.6.5-.7 1.3-.3 2l1.3 2c.4.6 1.2.8 1.9.5l2.5-1.1c.6-.3.9-.9.9-1.5v-1.5a12 12 0 0 1 4.4 0v1.5c0 .6.3 1.2.9 1.5l2.5 1.1c.7.3 1.5.1 1.9-.5l1.3-2c.4-.7.3-1.5-.3-2C18.3 10 15.3 9 12 9z"/></svg>'
 };
 function callShell(){
@@ -2981,6 +2994,7 @@ function rpAction(el){
   if (d.rp === "replay"){ if (!stepIdx){ stepIdx = 1; rpGo(); return; } if (rp.done) rpReplay(); else rpGo(); return; }
   if (d.rp === "line"){ const bub = el.classList.contains("rp-bub") ? el : el.closest(".rp-line").querySelector(".rp-bub"); if (bub.classList.contains("ghost")) return; const g = rpG[+d.g]; const x = g && g.lines[+d.i]; if (!x) return; el = bub; if (el.classList.contains("speaking")){ stopSpeaking(); return; } const T = rpText(x); speak([{ text: T.say, role: x.dataset.role, lang: T.lang, el }], { rate: P.rate || 1 }); return; }
   if (d.rp === "lang"){ P.lang = d.v; saveP(); rpRun++; stopSpeaking(); render(); return; }
+  if (d.rp === "role" && d.v){ P.rpRole = d.v; saveP(); stepIdx = 0; rpG = rpGroups(); rpRun++; stopSpeaking(); rpPaint(); rpBar(); return; }
   if (d.rp === "role"){ const first = stepIdx && rpG[stepIdx - 1] ? rpG[stepIdx - 1].lines[0] : null; P.rpRole = d.v; saveP(); rpG = rpGroups(); if (stepIdx){ const gi = rpG.findIndex(g => g.lines.includes(first)); stepIdx = gi >= 0 ? gi + 1 : 1; rpGo(); } else { rpPaint(); rpBar(); } return; }
   if (d.rp === "rate"){ P.rate = +d.r; saveP(); rpBar(); return; }
   if (d.rp === "restart"){ clearTimeout(rpT); rpRun++; stopSpeaking(); P.rpAuto = false; saveP(); stepIdx = 0; rp = { pos: -1, done: false, wait: false }; rpPaint(); rpBar(); window.scrollTo(0, 0); return; }
