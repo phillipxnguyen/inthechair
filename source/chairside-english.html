@@ -934,17 +934,49 @@ body.calling{overflow:hidden}
 .rpcall .cl-time{font:500 13px var(--mono);color:#6b7385}
 .rpcall .cl-lang{font:600 13px var(--cjk);padding:3px 10px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px #d6dbe6}
 .rpcall .cl-stage{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 0 8px}
-.rpcall .cl-orb{position:relative;width:170px;height:170px;border:0;padding:0;background:none;cursor:pointer;border-radius:50%;transition:transform .5s cubic-bezier(.2,.9,.3,1.2)}
-.rpcall .cl-orb span{position:absolute;inset:0;border-radius:50%;filter:blur(2px);opacity:.9;animation:clSpin 9s linear infinite}
-.rpcall .cl-orb .b1{background:radial-gradient(circle at 30% 30%,#7fd3ff 0,#4a7dff 45%,transparent 70%)}
-.rpcall .cl-orb .b2{background:radial-gradient(circle at 70% 40%,#c39bff 0,#8a5cff 40%,transparent 70%);animation-duration:12s;animation-direction:reverse}
-.rpcall .cl-orb .b3{background:radial-gradient(circle at 50% 75%,#6ff0d2 0,#22b8a5 40%,transparent 70%);animation-duration:15s}
-.rpcall .cl-orb::after{content:"";position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(255,255,255,.85),rgba(255,255,255,0) 60%)}
-@keyframes clSpin{0%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.06)}100%{transform:rotate(360deg) scale(1)}}
-.rpcall .cl-stage.talk .cl-orb{animation:clTalk .9s ease-in-out infinite}
-@keyframes clTalk{0%,100%{transform:scale(1)}30%{transform:scale(1.12)}60%{transform:scale(.97)}}
-.rpcall .cl-stage.listen .cl-orb{transform:scale(.82)}
-.rpcall .cl-stage.listen .cl-orb span{animation-duration:4s}
+.rpcall .cl-orb{position:relative;width:190px;height:190px;border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.rpcall .cl-stage{--c:#0e6f73;--t2:#d9f0ef}
+.rpcall .cl-stage[data-tone="dentist"]{--c:#0e6f73;--t2:#d3eeec}.rpcall .cl-stage[data-tone="staff"]{--c:#a07914;--t2:#f6ead0}.rpcall .cl-stage[data-tone="patient"]{--c:#b23a55;--t2:#f8dbe2}.rpcall .cl-stage[data-tone="fam"]{--c:#6b4fa0;--t2:#e6ddf6}
+.rpcall .toothy{width:100%;height:100%;overflow:visible}
+.rpcall .toothy .tooth{fill:url(#tyG);stroke:var(--c);stroke-width:1.5;stroke-linejoin:round;transition:stroke .4s}
+.rpcall .toothy .gloss{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round}
+.rpcall .toothy .eyes ellipse{fill:#17202c;transform-box:fill-box;transform-origin:center;animation:tyBlink 4.2s infinite}
+.rpcall .toothy .cheek{fill:var(--c);opacity:.22}
+.rpcall .toothy .smile{fill:none;stroke:#17202c;stroke-width:1.3;stroke-linecap:round}
+.rpcall .toothy .talkm{fill:#17202c;opacity:0;transform-box:fill-box;transform-origin:center}
+.rpcall .toothy .shadow{fill:#17202c;opacity:.08;transform-box:fill-box;transform-origin:center;animation:tyShadow 3.2s ease-in-out infinite}
+.rpcall .toothy .bod{transform-origin:32px 40px;animation:tyFloat 3.2s ease-in-out infinite}
+.rpcall .toothy .rip path{fill:none;stroke:var(--c);stroke-width:1;opacity:0;transform-origin:32px 34px}
+.rpcall .toothy .orbit{transform-origin:32px 33px;opacity:0;transition:opacity .4s}
+.rpcall .toothy .orbit circle{fill:var(--c)}
+.rpcall .toothy .spark path{fill:#f2b822;opacity:0;transform-box:fill-box;transform-origin:center}
+@keyframes tyBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes tyFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes tyShadow{0%,100%{transform:scaleX(1);opacity:.08}50%{transform:scaleX(.85);opacity:.05}}
+.rpcall .cl-stage.talk .toothy .smile{opacity:0}
+.rpcall .cl-stage.talk .toothy .talkm{opacity:1;animation:tyTalk .22s ease-in-out infinite alternate}
+@keyframes tyTalk{from{transform:scale(.7,.35)}to{transform:scale(1,1.15)}}
+.rpcall .cl-stage.talk .toothy .bod{animation:tyBob .44s ease-in-out infinite alternate}
+@keyframes tyBob{from{transform:translateY(0) rotate(-1.5deg)}to{transform:translateY(-1.5px) rotate(1.5deg)}}
+.rpcall .cl-stage.talk .toothy .rip path{animation:tyRip 1.8s ease-out infinite}
+.rpcall .cl-stage.talk .toothy .rip path:nth-child(2){animation-delay:.6s}.rpcall .cl-stage.talk .toothy .rip path:nth-child(3){animation-delay:1.2s}
+@keyframes tyRip{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.75);opacity:0}}
+.rpcall .cl-stage.listen .toothy .bod{animation:tyTilt 2.4s ease-in-out infinite}
+@keyframes tyTilt{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(-2deg) translateY(-1px)}}
+.rpcall .cl-stage.listen .toothy .eyes ellipse{animation:tyLook 2.4s ease-in-out infinite}
+@keyframes tyLook{0%,100%{transform:translate(-.6px,-.4px)}50%{transform:translate(.4px,-.8px)}}
+.rpcall .cl-stage.listen .toothy .orbit{opacity:1;animation:tySpin 3.6s linear infinite}
+@keyframes tySpin{to{transform:rotate(360deg)}}
+.rpcall .cl-stage.yay .toothy .bod{animation:tyJump .7s cubic-bezier(.3,1.6,.5,1) 2}
+@keyframes tyJump{0%,100%{transform:translateY(0) scale(1)}40%{transform:translateY(-7px) scale(1.04,.96)}}
+.rpcall .cl-stage.yay .toothy .spark path{animation:tySpark .9s ease-out 2}
+.rpcall .cl-stage.yay .toothy .spark path:nth-child(2){animation-delay:.15s}.rpcall .cl-stage.yay .toothy .spark path:nth-child(3){animation-delay:.3s}
+@keyframes tySpark{0%{opacity:0;transform:scale(.3) rotate(0)}40%{opacity:1;transform:scale(1.2) rotate(45deg)}100%{opacity:0;transform:scale(.6) rotate(90deg)}}
+.rpcall .cl-stage.yay .toothy .eyes ellipse{transform:scaleY(.35)}
+.rpcall .cl-stage.hmm .toothy .bod{animation:tyShake .5s ease-in-out 2}
+@keyframes tyShake{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
+.rpcall .cl-stage.hmm .toothy .smile{d:path("M29.4 36q2.6 -1.6 5.2 0")}
+.rpcall .cl-orb:active .toothy .bod{transform:scale(.95)}
 .rpcall .cl-state{min-height:22px;font:500 14px var(--cjk);color:#6b7385}
 .rpcall .cl-cap{max-width:620px;min-height:28px;text-align:center;font:19px/1.5 var(--cjk);color:#151a22;opacity:0}
 .rpcall .cl-cap.in{animation:clCap .5s ease forwards}
@@ -974,8 +1006,8 @@ body.calling{overflow:hidden}
 .rpcall .cl-b.on .ic{background:#dfe7ff;color:#3d6bff}
 .rpcall .cl-b.end .ic{background:#f0443a;color:#fff}
 .rpcall .cl-b.end .ic svg{width:30px;height:30px}
-@media (prefers-reduced-motion:reduce){.rpcall .cl-orb,.rpcall .cl-orb span,.rpcall .cl-msg,.rpcall .cl-cap.in{animation:none!important}.rpcall .cl-cap{opacity:1}}
-@media (max-width:640px){.rpcall .cl-orb{width:140px;height:140px}.rpcall .cl-ctrl{gap:14px}.rpcall .cl-b .ic{width:54px;height:54px}}
+@media (prefers-reduced-motion:reduce){.rpcall .toothy *,.rpcall .cl-msg,.rpcall .cl-cap.in{animation:none!important}.rpcall .cl-cap{opacity:1}}
+@media (max-width:640px){.rpcall .cl-orb{width:150px;height:150px}.rpcall .cl-ctrl{gap:14px}.rpcall .cl-b .ic{width:54px;height:54px}}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1116,7 +1148,7 @@ function castOf(t, who){
 }
 const SEC_COLOR = { A: "#0E5F64", B: "#0E5F64", C: "#0E5F64", D: "#9C3047", E: "#9C3047", F: "#9C3047", G: "#B0651A", H: "#3D4E9A", I: "#2F7A4F" };
 const secColor = k => SEC_COLOR[k] || "#8C6A2A";
-const TOOTH = `<svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><circle cx="32" cy="32" r="29" stroke-opacity=".55"/><circle cx="32" cy="32" r="25.5" stroke-opacity=".3"/><path d="M20 19c4.6-3 8.1-1.7 12 0 4.4-1.7 7.7-3 12 0 4.6 3.2 4.4 10.3 1.5 16.6-1.8 4.2-1.7 8.8-3.1 13.4-1.1 3-4.4 3-4.8 0l-1.7-7.6c-.7-2.9-3.9-2.9-4.6 0l-1.7 7.6c-.4 3-3.7 3-4.8 0-1.4-4.6-1.3-9.2-3.1-13.4-2.9-6.3-3.1-13.4 1.6-16.6z"/><path d="M26 24c2 .9 4 .9 6 0 2 .9 4 .9 6 0" stroke-opacity=".6"/></g></svg>`;
+const TOOTH = `<svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><circle cx="32" cy="32" r="29" stroke-opacity=".55"/><circle cx="32" cy="32" r="25.5" stroke-opacity=".3"/><path d="M20 19c4.6-3 8.1-1.7 12 0 4.4-1.7 7.7-3 12 0 4.6 3.2 4.4 10.3 1.5 16.6-1.8 4.2-1.7 8.8-3.1 13.4-1.1 3-4.4 3-4.8 0l-1.7-7.6c-.7-2.9-3.9-2.9-4.6 0l-1.7 7.6c-.4 3-3.7 3-4.8 0-1.4-4.6-1.3-9.2-3.1-13.4-2.9-6.3-5.1-14.4-1.7-16.6z"/><path d="M26 24c2 .9 4 .9 6 0 2 .9 4 .9 6 0" stroke-opacity=".6"/></g></svg>`;
 
 function dlgMatch(line, inDlg){
   let m = line.match(/^\*\*([^*]{1,48}?)\s*:\s*\*\*\s*(.*)$/) || line.match(/^\*\*([^*:]{1,48})\*\*\s*:\s*(.*)$/);
@@ -2840,6 +2872,7 @@ function callScore(said, want, lang){
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
   return Math.min(1, dp[a.length][b.length] / b.length);
 }
+const TOOTHY = `<svg class="toothy" viewBox="6 6 52 52" aria-hidden="true"><defs><linearGradient id="tyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#fff"/><stop offset="1" style="stop-color:var(--t2)"/></linearGradient></defs><ellipse class="shadow" cx="32" cy="58" rx="11" ry="2.2"/><g class="rip"><path d="M20 19c4.6-3 8.1-1.7 12 0 4.4-1.7 7.7-3 12 0 4.6 3.2 4.4 10.3 1.5 16.6-1.8 4.2-1.7 8.8-3.1 13.4-1.1 3-4.4 3-4.8 0l-1.7-7.6c-.7-2.9-3.9-2.9-4.6 0l-1.7 7.6c-.4 3-3.7 3-4.8 0-1.4-4.6-1.3-9.2-3.1-13.4-2.9-6.3-5.1-14.4-1.7-16.6z"/><path d="M20 19c4.6-3 8.1-1.7 12 0 4.4-1.7 7.7-3 12 0 4.6 3.2 4.4 10.3 1.5 16.6-1.8 4.2-1.7 8.8-3.1 13.4-1.1 3-4.4 3-4.8 0l-1.7-7.6c-.7-2.9-3.9-2.9-4.6 0l-1.7 7.6c-.4 3-3.7 3-4.8 0-1.4-4.6-1.3-9.2-3.1-13.4-2.9-6.3-5.1-14.4-1.7-16.6z"/><path d="M20 19c4.6-3 8.1-1.7 12 0 4.4-1.7 7.7-3 12 0 4.6 3.2 4.4 10.3 1.5 16.6-1.8 4.2-1.7 8.8-3.1 13.4-1.1 3-4.4 3-4.8 0l-1.7-7.6c-.7-2.9-3.9-2.9-4.6 0l-1.7 7.6c-.4 3-3.7 3-4.8 0-1.4-4.6-1.3-9.2-3.1-13.4-2.9-6.3-5.1-14.4-1.7-16.6z"/></g><g class="orbit"><circle cx="32" cy="5" r="1.6"/><circle cx="56" cy="34" r="1.3"/><circle cx="9" cy="40" r="1.1"/></g><g class="bod"><path class="tooth" d="M20 19c4.6-3 8.1-1.7 12 0 4.4-1.7 7.7-3 12 0 4.6 3.2 4.4 10.3 1.5 16.6-1.8 4.2-1.7 8.8-3.1 13.4-1.1 3-4.4 3-4.8 0l-1.7-7.6c-.7-2.9-3.9-2.9-4.6 0l-1.7 7.6c-.4 3-3.7 3-4.8 0-1.4-4.6-1.3-9.2-3.1-13.4-2.9-6.3-5.1-14.4-1.7-16.6z"/><path class="gloss" d="M24.6 23.6c1.4-1.1 3-1.3 4.5-.7"/><g class="eyes"><ellipse cx="27" cy="29.5" rx="1.5" ry="2"/><ellipse cx="37" cy="29.5" rx="1.5" ry="2"/></g><circle class="cheek" cx="24.6" cy="33.6" r="1.7"/><circle class="cheek" cx="39.4" cy="33.6" r="1.7"/><path class="smile" d="M29.2 34.6q2.8 2.4 5.6 0"/><ellipse class="talkm" cx="32" cy="35.6" rx="2.1" ry="1.5"/></g><g class="spark"><path d="M50 12l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/><path d="M13 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/><path d="M53 44l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></g></svg>`;
 const CI = {
   mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8.5" y="3" width="7" height="12" rx="3.5"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
   micOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15.5 10V6.5a3.5 3.5 0 0 0-6.6-1.6M8.5 9v2.5a3.5 3.5 0 0 0 5.6 2.8M5 11a7 7 0 0 0 11.3 5.5M19 11a7 7 0 0 1-.6 2.8M12 18v3M3 3l18 18"/></svg>',
@@ -2853,7 +2886,7 @@ function callShell(){
   const nm = el => { if (!el) return ""; const tr = el.querySelector(".who .nm .tr"); return lang !== "en" && tr ? tr.textContent : (el.querySelector(".who") || {}).title || ""; };
   const pav = partner ? partner.querySelector(".who .avt") : null;
   callUI().innerHTML = `<div class="cl-top"><span class="cl-who">${pav ? pav.outerHTML : ""}<b lang="${lang}">${esc(nm(partner))}</b></span><span class="cl-time" id="clTime">00:00</span><span class="cl-lang" lang="${lang}">${esc(lg[0])}</span></div>
-    <div class="cl-stage" id="clStage"><button class="cl-orb" data-cl="orb" aria-label="Interrupt"><span class="b1"></span><span class="b2"></span><span class="b3"></span></button><div class="cl-state" id="clState" lang="${lang}"></div><div class="cl-cap" id="clCap" lang="${lang}"></div></div>
+    <div class="cl-stage" id="clStage"><button class="cl-orb" data-cl="orb" aria-label="Interrupt">${TOOTHY}</button><div class="cl-state" id="clState" lang="${lang}"></div><div class="cl-cap" id="clCap" lang="${lang}"></div></div>
     <div class="cl-log${CALL.cc ? "" : " off"}" id="clLog"></div>
     <div class="cl-live" id="clLive" lang="${lang}"></div>
     <div class="cl-ctrl"><button class="cl-b${CALL.muted ? " muted" : ""}" data-cl="mic" id="clMic"><span class="ic">${CALL.muted ? CI.micOff : CI.mic}</span><span class="lb">${CALL.muted ? "Unmute" : "Mute"}</span></button><button class="cl-b${CALL.cc ? " on" : ""}" data-cl="cc" id="clCc"><span class="ic">${CI.cc}</span><span class="lb">Captions</span></button><button class="cl-b" data-cl="hint"><span class="ic">${CI.hint}</span><span class="lb">Hint</span></button><button class="cl-b end" data-cl="end"><span class="ic">${CI.end}</span><span class="lb">Hang up</span></button></div>`;
@@ -2864,6 +2897,8 @@ function callLog(el, text, extra){
   d.innerHTML = text + (extra || ""); log.appendChild(d); log.scrollTop = log.scrollHeight;
 }
 function callState(t, cls){ const s = document.getElementById("clState"), st = document.getElementById("clStage"); if (s) s.textContent = t; if (st){ st.classList.toggle("talk", cls === "talk"); st.classList.toggle("listen", cls === "listen"); } }
+function callTone(el){ const st = document.getElementById("clStage"); if (st && el) st.dataset.tone = rpTone(el); }
+function callMood(m){ const st = document.getElementById("clStage"); if (!st || !m) return; st.classList.remove("yay", "hmm"); void st.offsetWidth; st.classList.add(m); clearTimeout(callMood._t); callMood._t = setTimeout(() => st.classList.remove(m), 1400); }
 function callCap(html){ const c = document.getElementById("clCap"); if (c){ c.innerHTML = html || ""; c.classList.remove("in"); void c.offsetWidth; if (html) c.classList.add("in"); } }
 function callStart(){
   const lines = [...app.querySelectorAll(".md .dlg[data-seq]")]; if (!lines.length) return;
@@ -2883,7 +2918,7 @@ function callStep(){
 }
 function callTalk(el){
   const T = rpText(el), run = CALL.run;
-  callState("", "talk"); callCap("");
+  callState("", "talk"); callCap(""); callTone(el);
   const next = () => { if (run !== CALL.run || !CALL.on) return; callCap(`<span class="main">${T.main}</span>`); callLog(el, `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`); CALL.i++; setTimeout(callStep, 350); };
   if (!tts){ next(); return; }
   speak([{ text: T.say, role: el.dataset.role, lang: T.lang }], { rate: P.rate || 1 }, stopped => { if (!stopped) next(); });
@@ -2891,7 +2926,7 @@ function callTalk(el){
 function callRecStop(){ clearTimeout(CALL.sil); if (CALL.rec){ const r = CALL.rec; CALL.rec = null; try { r.onend = null; r.stop(); } catch(e){} } }
 function callListen(el){
   const T = rpText(el), live = document.getElementById("clLive");
-  CALL.heard = ""; if (live) live.innerHTML = "";
+  CALL.heard = ""; if (live) live.innerHTML = ""; callTone(el);
   callState(CALL.muted ? "Microphone off" : { zh: "请说，我在听", ko: "말씀하세요, 듣고 있어요", vi: "Bạn nói đi, tôi đang nghe" }[T.lang] || "Go ahead, I'm listening", "listen");
   if (CALL.muted) return;
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -2910,6 +2945,7 @@ function callDone(){
   const live = document.getElementById("clLive"); if (live) live.innerHTML = "";
   const pct = sc == null ? "" : Math.round(sc * 100);
   const badge = sc == null ? "" : `<b class="cl-sc ${sc >= .8 ? "hi" : sc >= .5 ? "mid" : "lo"}">${pct}%</b>`;
+  if (sc != null) callMood(sc >= .8 ? "yay" : sc < .5 ? "hmm" : "");
   callLog(el, `${heard ? `<span class="said">${esc(heard)}</span>` : ""}<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`, badge);
   if (sc != null && sc < .5 && CALL.tries < 1){ CALL.tries++; callState("Once more?", ""); const run = CALL.run; setTimeout(() => { if (run === CALL.run) callListen(el); }, 1400); return; }
   CALL.tries = 0; CALL.i++; setTimeout(callStep, 700);
