@@ -955,7 +955,8 @@ body.calling{overflow:hidden}
 .rpcall .sd-row.r{align-self:flex-end;flex-direction:row-reverse}
 .rpcall .sd-row.past{opacity:.55}
 .rpcall .sd-row.dentist{--c:#0e6f73;--bs:#e1f1f0}.rpcall .sd-row.staff{--c:#a07914;--bs:#f7eed8}.rpcall .sd-row.patient{--c:#b23a55;--bs:#f9e3e8}.rpcall .sd-row.fam{--c:#6b4fa0;--bs:#ece5f8}
-.rpcall .sd-av{flex:none;width:40px;height:40px}
+.rpcall .sd-av{flex:none;width:40px;height:40px;cursor:pointer}
+.rpcall .sd-t{user-select:text;-webkit-user-select:text;cursor:text}
 .rpcall .sd-av .avt{width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--c)}
 .rpcall .sd-b{position:relative;min-width:80px;padding:12px 16px;border-radius:20px;background:#fff;box-shadow:0 1px 3px rgba(20,30,50,.07);overflow:hidden;transition:box-shadow .5s}
 .rpcall .sd-row.l .sd-b{border-bottom-left-radius:5px}
@@ -3011,7 +3012,7 @@ function callEnd(){
 document.getElementById("rpCall").addEventListener("click", e => {
   const row = e.target.closest(".sd-row");
   const b = e.target.closest("[data-st]");
-  if (!b && row){ const bb = row.querySelector(".sd-b"); if (bb.classList.contains("typing")) { if (row.classList.contains("me")) stShow(); return; } stStop(); const run = ++CALL.run; stRead([row], run, () => {}); return; }
+  if (!b && row){ const bb = row.querySelector(".sd-b"); if (bb.classList.contains("typing")) { if (row.classList.contains("me")) stShow(); return; } if (!e.target.closest(".sd-av")) return; stStop(); const run = ++CALL.run; stRead([row], run, () => {}); return; }
   if (!b) return; const a = b.dataset.st;
   if (a === "end") callEnd();
   else if (a === "show") stToggle();
