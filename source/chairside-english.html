@@ -924,99 +924,68 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .rpst .rp-line.r .think::before{right:12px;bottom:-8px;width:8px;height:8px}.rpst .rp-line.r .think::after{right:8px;bottom:-14px;width:4px;height:4px}
 .rpst .rp-line .think{top:-46px}
 
-.rpcall{position:fixed;inset:0;z-index:80;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto auto;background:linear-gradient(180deg,#f3f6fb 0%,#eef1f8 55%,#e7ecf6 100%);color:#151a22;padding:14px 18px calc(22px + env(safe-area-inset-bottom,0px));font:15px/1.5 var(--display)}
-.rpcall[hidden]{display:none}
-body.calling{overflow:hidden}
-.rpcall .cl-top{display:flex;align-items:center;gap:12px;max-width:720px;width:100%;margin:0 auto}
-.rpcall .cl-who{display:flex;align-items:center;gap:8px;margin-right:auto}
-.rpcall .cl-who .avt{width:32px;height:32px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px #d6dbe6}
-.rpcall .cl-who b{font:600 15px var(--cjk)}
-.rpcall .cl-time{font:500 13px var(--mono);color:#6b7385}
-.rpcall .cl-lang{font:600 13px var(--cjk);padding:3px 10px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px #d6dbe6}
-.rpcall .cl-stage{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 0 8px}
-.rpcall .cl-orb{position:relative;width:190px;height:190px;border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.rpcall .cl-stage{--c:#0e6f73;--t2:#d9f0ef}
-.rpcall .cl-stage[data-tone="dentist"]{--c:#0e6f73;--t2:#d3eeec}.rpcall .cl-stage[data-tone="staff"]{--c:#a07914;--t2:#f6ead0}.rpcall .cl-stage[data-tone="patient"]{--c:#b23a55;--t2:#f8dbe2}.rpcall .cl-stage[data-tone="fam"]{--c:#6b4fa0;--t2:#e6ddf6}
-.rpcall .cl-face{position:absolute;inset:0;display:block}
-.rpcall .cl-face .halo{position:absolute;inset:16px;border-radius:50%;border:2px solid var(--c);box-shadow:0 0 0 7px #fff,0 0 0 8.5px var(--c),0 18px 36px -18px var(--c);background:#fff;transition:border-color .4s,box-shadow .4s}
-.rpcall .cl-face .pic{position:absolute;inset:30px;border-radius:50%;overflow:hidden;display:grid;place-items:center;animation:fcFloat 3.2s ease-in-out infinite}
-.rpcall .cl-face .pic .avt{width:100%;height:100%;border-radius:50%;box-shadow:none;background:none}
-.rpcall .cl-face .pic.swap{animation:fcSwap .45s cubic-bezier(.2,.9,.3,1.3),fcFloat 3.2s ease-in-out .45s infinite}
-@keyframes fcSwap{from{opacity:0;transform:scale(.7) rotate(-8deg)}to{opacity:1;transform:none}}
-@keyframes fcFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-.rpcall .cl-face .rip i{position:absolute;inset:16px;border-radius:50%;border:2px solid var(--c);opacity:0}
-.rpcall .cl-face .orbit{position:absolute;inset:4px;border-radius:50%;opacity:0;transition:opacity .4s}
-.rpcall .cl-face .orbit i{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--c);left:50%;top:0;margin-left:-4.5px}
-.rpcall .cl-face .orbit i:nth-child(2){top:auto;bottom:16%;left:8%;width:7px;height:7px}
-.rpcall .cl-face .orbit i:nth-child(3){top:28%;left:auto;right:2%;width:6px;height:6px}
-.rpcall .cl-face .spark{position:absolute;inset:0;pointer-events:none}
-.rpcall .cl-face .spark i{position:absolute;font-style:normal;color:#f2b822;font-size:22px;opacity:0}
-.rpcall .cl-face .spark i:nth-child(1){top:6%;right:10%}.rpcall .cl-face .spark i:nth-child(2){top:18%;left:4%;font-size:16px}.rpcall .cl-face .spark i:nth-child(3){bottom:12%;right:4%;font-size:14px}
-.rpcall .cl-stage.talk .cl-face .rip i{animation:fcRip 1.8s ease-out infinite}
-.rpcall .cl-stage.talk .cl-face .rip i:nth-child(2){animation-delay:.6s}.rpcall .cl-stage.talk .cl-face .rip i:nth-child(3){animation-delay:1.2s}
-@keyframes fcRip{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.55);opacity:0}}
-.rpcall .cl-stage.talk .cl-face .pic{animation:fcTalk .5s ease-in-out infinite alternate}
-@keyframes fcTalk{from{transform:translateY(0) rotate(-1.5deg)}to{transform:translateY(-2px) rotate(1.5deg) scale(1.02)}}
-.rpcall .cl-stage.listen .cl-face .orbit{opacity:1;animation:fcSpin 3.6s linear infinite}
-@keyframes fcSpin{to{transform:rotate(360deg)}}
-.rpcall .cl-stage.listen .cl-face .pic{animation:fcTilt 2.4s ease-in-out infinite}
-@keyframes fcTilt{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(-1deg) translateY(-2px)}}
-.rpcall .cl-stage.yay .cl-face{animation:fcJump .7s cubic-bezier(.3,1.6,.5,1) 2}
-@keyframes fcJump{0%,100%{transform:translateY(0) scale(1)}40%{transform:translateY(-9px) scale(1.03,.97)}}
-.rpcall .cl-stage.yay .cl-face .spark i{animation:fcSpark .9s ease-out 2}
-.rpcall .cl-stage.yay .cl-face .spark i:nth-child(2){animation-delay:.15s}.rpcall .cl-stage.yay .cl-face .spark i:nth-child(3){animation-delay:.3s}
-@keyframes fcSpark{0%{opacity:0;transform:scale(.3) rotate(0)}40%{opacity:1;transform:scale(1.2) rotate(40deg)}100%{opacity:0;transform:scale(.6) rotate(90deg)}}
-.rpcall .cl-stage.hmm .cl-face{animation:fcShake .5s ease-in-out 2}
-@keyframes fcShake{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
-.rpcall .cl-orb:active .cl-face{transform:scale(.96)}
-.rpcall .cl-state{min-height:22px;font:500 14px var(--cjk);color:#6b7385}
-.rpcall .cl-cap{max-width:620px;min-height:28px;text-align:center;font:19px/1.5 var(--cjk);color:#151a22;opacity:0}
-.rpcall .cl-cap.in{animation:clCap .5s ease forwards}
-@keyframes clCap{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.rpcall .cl-log{overflow:auto;display:flex;flex-direction:column;gap:10px;max-width:720px;width:100%;margin:0 auto;padding:6px 2px;mask-image:linear-gradient(transparent 0,#000 28px)}
-.rpcall .cl-log.off{visibility:hidden}
-.rpcall .cl-msg{max-width:84%;padding:10px 14px;border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(20,30,50,.06);animation:rpPop .4s cubic-bezier(.2,.9,.3,1.25) both}
-.rpcall .cl-msg.them{align-self:flex-start;border-bottom-left-radius:4px}
-.rpcall .cl-msg.me{align-self:flex-end;border-bottom-right-radius:4px;background:#3d6bff;color:#fff}
-.rpcall .cl-msg.sys{align-self:center;font-style:italic;color:#6b7385;background:none;box-shadow:none;text-align:center}
-.rpcall .cl-msg .main{display:block;font:17px/1.5 var(--book)}
-.rpcall .cl-msg .main:lang(zh),.rpcall .cl-msg .main:lang(ko){font-family:var(--cjk)}
-.rpcall .cl-msg .sub{display:block;margin-top:4px;font-size:13px;opacity:.65}
-.rpcall .cl-msg .said{display:block;font-size:13px;opacity:.8;margin-bottom:4px}
-.rpcall .cl-msg .said::before{content:"🎙 "}
-.rpcall .cl-sc{display:inline-block;margin-top:6px;font:600 12px var(--mono);padding:2px 8px;border-radius:999px;color:#fff}
-.rpcall .cl-sc.hi{background:#21a06f}.rpcall .cl-sc.mid{background:#d39a1f}.rpcall .cl-sc.lo{background:#d4483f}
-.rpcall .cl-live{min-height:52px;max-width:720px;width:100%;margin:8px auto 0;text-align:center;font:18px/1.45 var(--cjk);color:#3d6bff}
-.rpcall .cl-hint{color:#8a92a3;font-size:15px}
-.rpcall .cl-ctrl{display:flex;align-items:flex-start;justify-content:center;gap:22px;padding-top:12px}
-.rpcall .cl-b{display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:none;color:#151a22;cursor:pointer;font:500 11px var(--display)}
-.rpcall .cl-b .ic{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 2px 8px rgba(20,30,50,.08);transition:background .2s,transform .2s}
-.rpcall .cl-b:active .ic{transform:scale(.94)}
-.rpcall .cl-b .ic svg{width:26px;height:26px}
-.rpcall .cl-b .lb{color:#6b7385}
-.rpcall .cl-b.muted .ic{background:#151a22;color:#fff}
-.rpcall .cl-b.on .ic{background:#dfe7ff;color:#3d6bff}
-.rpcall .cl-b.end .ic{background:#f0443a;color:#fff}
-.rpcall .cl-b.end .ic svg{width:30px;height:30px}
-@media (prefers-reduced-motion:reduce){.rpcall .cl-face,.rpcall .cl-face *,.rpcall .cl-msg,.rpcall .cl-cap.in{animation:none!important}.rpcall .cl-cap{opacity:1}}
-@media (max-width:640px){.rpcall .cl-orb{width:150px;height:150px}.rpcall .cl-ctrl{gap:14px}.rpcall .cl-b .ic{width:54px;height:54px}}
 
-.rpcall .cl-stage{padding:8px 0 4px;gap:4px}
-.rpcall .cl-orb{width:150px;height:150px}
-.rpcall .cl-face .halo{inset:13px}.rpcall .cl-face .rip i{inset:13px}.rpcall .cl-face .pic{inset:24px}
-.rpcall .cl-cap{display:none}
-.rpcall .cl-log,.rpcall .cl-live{max-width:840px}
-.rpcall .cl-live{min-height:0;margin-top:4px}
-.rpcall .cl-live:empty{display:none}
-.rpcall .cl-ctrl{padding-top:8px}
-@media (max-width:640px){.rpcall .cl-orb{width:120px;height:120px}.rpcall .cl-face .halo,.rpcall .cl-face .rip i{inset:10px}.rpcall .cl-face .pic{inset:19px}}
-@media (max-height:700px){.rpcall .cl-orb{width:110px;height:110px}.rpcall .cl-face .halo,.rpcall .cl-face .rip i{inset:9px}.rpcall .cl-face .pic{inset:17px}}
 
 .rpst .rp-start.call .rp-go{background:#21a06f;box-shadow:0 10px 24px -10px #21a06f;animation:callNudge 2.4s ease-in-out infinite}
 .rpst .rp-start.call .rp-go svg{margin:0;width:36px;height:36px}
 @keyframes callNudge{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-12deg)}92%{transform:rotate(12deg)}95%{transform:rotate(-8deg)}}
 .rpst .rp-start.call .rp-how b{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.rpst .rp-start.call .rp-go{animation:none}}
+
+.rpcall{position:fixed;inset:0;z-index:80;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;background:linear-gradient(180deg,#f3f6fb 0%,#eef1f8 60%,#e7ecf6 100%);color:#151a22;font:15px/1.5 var(--display)}
+.rpcall[hidden]{display:none}
+body.calling{overflow:hidden}
+.rpcall .sd-top{display:flex;align-items:center;gap:12px;padding:12px 18px;max-width:1100px;width:100%;margin:0 auto}
+.rpcall .sd-x{width:38px;height:38px;border-radius:50%;border:0;background:#fff;box-shadow:0 1px 4px rgba(20,30,50,.1);font-size:15px;cursor:pointer}
+.rpcall .sd-title{font:600 15px var(--book);margin-right:auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rpcall .sd-title em{font:500 12px var(--mono);font-style:normal;color:#6b7385;margin-left:6px}
+.rpcall .sd-n{font:600 13px var(--mono);color:#3d6bff}
+.rpcall .sd-lang{font:600 13px var(--cjk);padding:3px 10px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px #d6dbe6}
+.rpcall .sd-rate button{padding:4px 8px}
+.rpcall .sd-snd{position:relative;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 1px 4px rgba(20,30,50,.1);display:grid;place-items:center;cursor:pointer;color:#151a22}
+.rpcall .sd-snd>svg:not(.ring){width:22px;height:22px}
+.rpcall .sd-snd .ring{position:absolute;inset:0;width:44px;height:44px;transform:rotate(-90deg);pointer-events:none}
+.rpcall .sd-snd .ring circle{fill:none;stroke:#3d6bff;stroke-width:3;stroke-dasharray:126;stroke-dashoffset:126;opacity:0;transition:opacity .4s}
+.rpcall .sd-snd.on .ring circle{opacity:1}
+.rpcall .sd-snd .ring.run circle{animation:sdRing var(--d) linear forwards}
+@keyframes sdRing{from{stroke-dashoffset:0}to{stroke-dashoffset:126}}
+.rpcall .sd-chat{overflow:auto;display:flex;flex-direction:column;gap:12px;width:100%;max-width:1040px;margin:0 auto;padding:24px 18px 18px;mask-image:linear-gradient(transparent 0,#000 40px)}
+.rpcall .sd-chat>:first-child{margin-top:auto}
+.rpcall .sd-row{display:flex;align-items:flex-end;gap:10px;max-width:80%;transition:opacity .4s}
+.rpcall .sd-row.r{align-self:flex-end;flex-direction:row-reverse}
+.rpcall .sd-row.past{opacity:.55}
+.rpcall .sd-row.dentist{--c:#0e6f73;--bs:#e1f1f0}.rpcall .sd-row.staff{--c:#a07914;--bs:#f7eed8}.rpcall .sd-row.patient{--c:#b23a55;--bs:#f9e3e8}.rpcall .sd-row.fam{--c:#6b4fa0;--bs:#ece5f8}
+.rpcall .sd-av{flex:none;width:40px;height:40px}
+.rpcall .sd-av .avt{width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--c)}
+.rpcall .sd-b{position:relative;min-width:80px;padding:12px 16px;border-radius:20px;background:#fff;box-shadow:0 1px 3px rgba(20,30,50,.07);overflow:hidden;transition:box-shadow .5s}
+.rpcall .sd-row.l .sd-b{border-bottom-left-radius:5px}
+.rpcall .sd-row.r .sd-b{border-bottom-right-radius:5px;background:var(--bs)}
+.rpcall .sd-b .dots{display:none;gap:5px;align-items:center;justify-content:center;height:30px}
+.rpcall .sd-b .dots i{width:7px;height:7px;border-radius:50%;background:var(--c);opacity:.35;animation:sdDot 1.2s ease-in-out infinite}
+.rpcall .sd-b .dots i:nth-child(2){animation-delay:.2s}.rpcall .sd-b .dots i:nth-child(3){animation-delay:.4s}
+@keyframes sdDot{0%,80%,100%{opacity:.35;transform:none}40%{opacity:1;transform:translateY(-3px)}}
+.rpcall .sd-b.typing{width:80px}
+.rpcall .sd-b.typing .dots{display:flex}
+.rpcall .sd-b.typing .sd-t{display:none}
+.rpcall .sd-b.wait{cursor:pointer}
+.rpcall .sd-b.opening .sd-t{width:max-content;max-width:min(760px,calc(80vw - 90px))}
+.rpcall .sd-t .main{display:block;font:20px/1.5 var(--book)}
+.rpcall .sd-t .main:lang(zh),.rpcall .sd-t .main:lang(ko){font-family:var(--cjk)}
+.rpcall .sd-t .sub{display:block;margin-top:4px;font-size:14px;color:#6b7385}
+.rpcall .sd-t .k{font-style:normal;transition:color .2s}
+.rpcall .sd-b.reading .k{color:#9aa1ae}
+.rpcall .sd-b.reading .k.on{color:#151a22}
+.rpcall .sd-b.reading{box-shadow:inset 0 0 0 2px var(--c),0 0 0 6px color-mix(in srgb,var(--c) 14%,transparent)}
+.rpcall .sd-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;padding:12px 18px calc(16px + env(safe-area-inset-bottom,0px));max-width:1100px;width:100%;margin:0 auto}
+.rpcall .sd-segs{display:flex;gap:10px}
+.rpcall .sd-mode,.rpcall .sd-me{background:#fff}
+.rpcall .sd-pos{font:500 13px var(--mono);color:#6b7385;margin-left:auto}
+.rpcall .sd-nav{width:46px;height:46px;border-radius:50%;border:0;background:#fff;box-shadow:0 1px 4px rgba(20,30,50,.1);font-size:16px;cursor:pointer}
+.rpcall .sd-show{min-width:120px;height:52px;padding:0 22px;border-radius:26px;border:0;background:#3d6bff;color:#fff;font:600 16px var(--display);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 20px -10px #3d6bff}
+.rpcall .sd-show svg{width:24px;height:24px}
+.rpcall .seg{flex-wrap:nowrap}.rpcall .seg button{white-space:nowrap}
+@media (max-width:640px){.rpcall .sd-rate,.rpcall .sd-lang{display:none}.rpcall .sd-top{padding:10px 16px}.rpcall .sd-title{font-size:14px}.rpcall .sd-mode button,.rpcall .sd-me button{flex:1;padding:6px 4px;font-size:12px}.rpcall .sd-mode,.rpcall .sd-me{display:flex}.rpcall .sd-chat{padding:16px 16px 12px}.rpcall .sd-av,.rpcall .sd-av .avt{width:32px;height:32px}.rpcall .sd-row{max-width:92%}.rpcall .sd-t .main{font-size:18px}.rpcall .sd-bar{display:grid;grid-template-columns:48px 46px minmax(0,1fr) 46px;grid-template-areas:"g g g g" "p b s n";gap:10px 8px}.rpcall .sd-segs{grid-area:g;display:grid;grid-template-columns:1fr 1fr;gap:8px}.rpcall .sd-mode,.rpcall .sd-me{min-width:0}.rpcall .sd-pos{grid-area:p;margin:0;font-size:12px}.rpcall [data-st="back"]{grid-area:b}.rpcall .sd-show{grid-area:s;min-width:0}.rpcall [data-st="next"]{grid-area:n}}
+@media (prefers-reduced-motion:reduce){.rpcall .sd-b .dots i{animation:none}.rpcall .sd-snd .ring.run circle{animation:none}}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -2744,15 +2713,13 @@ function rpGroups(){
 const rpRecall = (g, el) => rpMine(el) && !g.said.has(el);
 function rpPaint(){
   const st = document.getElementById("rpStage"); if (!st) return;
-  const gi = P.rpRole ? -1 : stepIdx - 1, g = rpG[gi], listen = true;
+  const gi = -1, g = rpG[gi], listen = true;
   const langs = [["", "English"], ...Object.entries(LANGS).map(([k, Lg]) => [k, Lg.name])];
   const roles = [["", "Just listen"], ["clinic", "I'm the clinic"], ["patient", "I'm the patient"]];
-  let h = `<div class="rp-top"><div class="grp"><span class="lbl">Speak</span><div class="seg lng" role="group" aria-label="Language">${langs.map(([k, n]) => `<button data-rp="lang" data-v="${k}" aria-pressed="${(P.lang || "") === k}">${esc(n)}</button>`).join("")}</div></div><div class="grp"><span class="lbl">Role</span><div class="seg" role="group" aria-label="Your role">${roles.map(([k, n]) => `<button data-rp="role" data-v="${k}" aria-pressed="${(P.rpRole || "") === k}">${n}</button>`).join("")}</div></div></div><div class="rp-body">`;
+  let h = `<div class="rp-top"><div class="grp"><span class="lbl">Speak</span><div class="seg lng" role="group" aria-label="Language">${langs.map(([k, n]) => `<button data-rp="lang" data-v="${k}" aria-pressed="${(P.lang || "") === k}">${esc(n)}</button>`).join("")}</div></div></div><div class="rp-body">`;
   if (!g){
     const lg = RPL[P.lang && app.querySelector(".md .dlg .body .tr") ? P.lang : "en"];
-    if (P.rpRole) h += `<div class="rp-start call"><button class="rp-go" data-rp="start" aria-label="Start the call">${CI.phone}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how"><b>Start the call</b>: the other side speaks, then you answer out loud from memory. The whole conversation is below to read first.</p></div>`; else {
-    const side = P.rpRole === "patient" ? "patient" : P.rpRole === "clinic" ? "clinic" : "";
-    h += `<div class="rp-start"><button class="rp-go" data-rp="start" aria-label="Start">${PLAY_BIG}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how">${side ? `Listen to the other side, then say the ${side} lines from memory.` : "Listen and read along."}</p></div>`; }
+    h += `<div class="rp-start call"><button class="rp-go" data-rp="start" aria-label="Start">${PLAY_BIG}</button><div class="rp-lang" lang="${esc(P.lang || "en")}">${esc(lg[0])}${lg[1] ? `<small>${lg[1]}</small>` : ""}</div><p class="rp-how">Read it through below, then <b>Start</b> to practise it as a chat: line by line, or exchange by exchange with your side to say first.</p></div>`;
   }
   let scene = "", prevWho = "";
   h += `<div class="rp-list">`;
@@ -2778,7 +2745,7 @@ function rpPaint(){
 }
 function rpBar(){
   const bar = document.getElementById("stepbar"); bar.hidden = false;
-  if (P.rpRole){ document.getElementById("stepTools").innerHTML = ""; document.getElementById("stepCount").textContent = ""; document.getElementById("stepHint").textContent = ""; const nx = document.getElementById("stepNext"); nx.disabled = false; nx.textContent = "Start the call ▸"; document.getElementById("stepBack").hidden = true; return; }
+  { document.getElementById("stepTools").innerHTML = ""; document.getElementById("stepCount").textContent = ""; document.getElementById("stepHint").textContent = ""; const nx = document.getElementById("stepNext"); nx.disabled = false; nx.textContent = "Start ▸"; document.getElementById("stepBack").hidden = true; return; }
   document.getElementById("stepNext").textContent = "Next ▸"; document.getElementById("stepBack").hidden = false;
   document.getElementById("stepTools").innerHTML = rpTools();
   document.getElementById("stepCount").textContent = stepIdx ? `Exchange ${stepIdx} of ${rpG.length}` : "";
@@ -2833,7 +2800,7 @@ function rpGo(){
   rpPlay(0);
 }
 function rpNext(){
-  if (P.rpRole){ callStart(); return; }
+  { callStart(); return; }
   if (!stepIdx){ stepIdx = 1; rpGo(); return; }
   if (rp.wait){ rpContinue(); return; }
   if (!rp.done){ clearTimeout(rpT); const st = document.getElementById("rpStage"); if (st && st.classList.contains("speaking")){ rp.done = true; rp.skip = true; rpShow(); } else { rp.done = true; rpPaint(); } rpBar(); return; }
@@ -2854,7 +2821,7 @@ function rpReplay(){
 function rpRate(dir){ const rates = [0.8, 1, 1.2]; const i = rates.indexOf(P.rate || 1); const n = rates[Math.max(0, Math.min(rates.length - 1, (i < 0 ? 1 : i) + dir))]; if (n !== (P.rate || 1)){ P.rate = n; saveP(); rpBar(); toast(`Speed ${n}×`); } }
 function rpBack(){ if (stepIdx > 1){ stepIdx--; rpGo(); } else if (stepIdx === 1) rpGo(); }
 function applyStep(advance){
-  if (P.rpRole && advance){ advance = false; }
+  P.rpRole = ""; advance = false;
   const st = document.getElementById("rpStage"); if (!st) return;
   rpG = rpGroups(); if (!rpG.length) return;
   try { if (window.speechSynthesis) speechSynthesis.getVoices(); } catch(e){}
@@ -2878,121 +2845,198 @@ document.addEventListener("keydown", e => {
 });
 
 
-const CALL = { on: false, i: 0, lines: [], run: 0, rec: null, t0: 0, tick: null, heard: "", sil: null, tries: 0, muted: false, cc: true };
-const REC_LANG = { en: "en-US", zh: "zh-CN", ko: "ko-KR", vi: "vi-VN" };
-const callUI = () => document.getElementById("rpCall");
-function callNorm(t, lang){ const x = String(t || "").toLowerCase().replace(/<[^>]+>/g, "").replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").trim(); return lang === "zh" || lang === "ko" ? [...x.replace(/\s/g, "")] : x.split(" ").filter(Boolean); }
-function callScore(said, want, lang){
-  const a = callNorm(said, lang), b = callNorm(want, lang); if (!b.length) return 1; if (!a.length) return 0;
-  const dp = Array(a.length + 1).fill(0).map(() => Array(b.length + 1).fill(0));
-  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
-  return Math.min(1, dp[a.length][b.length] / b.length);
-}
-const FACE = `<span class="cl-face"><span class="rip"><i></i><i></i><i></i></span><span class="orbit"><i></i><i></i><i></i></span><span class="halo"></span><span class="pic" id="clPic"></span><span class="spark"><i>✦</i><i>✦</i><i>✦</i></span></span>`;
-const CI = {
-  mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8.5" y="3" width="7" height="12" rx="3.5"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
-  micOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15.5 10V6.5a3.5 3.5 0 0 0-6.6-1.6M8.5 9v2.5a3.5 3.5 0 0 0 5.6 2.8M5 11a7 7 0 0 0 11.3 5.5M19 11a7 7 0 0 1-.6 2.8M12 18v3M3 3l18 18"/></svg>',
-  cc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 10.2a2.4 2.4 0 1 0 0 3.6M16.5 10.2a2.4 2.4 0 1 0 0 3.6" stroke-linecap="round"/></svg>',
-  hint: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg>',
-  phone: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>',
-  end: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 9c-3.3 0-6.3 1-8.5 2.7-.6.5-.7 1.3-.3 2l1.3 2c.4.6 1.2.8 1.9.5l2.5-1.1c.6-.3.9-.9.9-1.5v-1.5a12 12 0 0 1 4.4 0v1.5c0 .6.3 1.2.9 1.5l2.5 1.1c.7.3 1.5.1 1.9-.5l1.3-2c.4-.7.3-1.5-.3-2C18.3 10 15.3 9 12 9z"/></svg>'
+const CALL = { on: false, mode: "line", lines: [], groups: [], i: 0, run: 0, shown: false, playing: false, t: null, kar: null };
+const SD_RATE = { zh: 230, ko: 190, ja: 210, en: 330, vi: 290 };
+const SD = {
+  snd: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>'
 };
-function callShell(){
-  const lines = CALL.lines, partner = lines.find(x => !rpMine(x));
-  const lang = rpText(lines[0]).lang, lg = RPL[lang];
-  const nm = el => { if (!el) return ""; const tr = el.querySelector(".who .nm .tr"); return lang !== "en" && tr ? tr.textContent : (el.querySelector(".who") || {}).title || ""; };
-  const pav = partner ? partner.querySelector(".who .avt") : null;
-  callUI().innerHTML = `<div class="cl-top"><span class="cl-who">${pav ? pav.outerHTML : ""}<b lang="${lang}">${esc(nm(partner))}</b></span><span class="cl-time" id="clTime">00:00</span><span class="cl-lang" lang="${lang}">${esc(lg[0])}</span></div>
-    <div class="cl-stage" id="clStage"><button class="cl-orb" data-cl="orb" aria-label="Interrupt">${FACE}</button><div class="cl-state" id="clState" lang="${lang}"></div><div class="cl-cap" id="clCap" lang="${lang}"></div></div>
-    <div class="cl-log${CALL.cc ? "" : " off"}" id="clLog"></div>
-    <div class="cl-live" id="clLive" lang="${lang}"></div>
-    <div class="cl-ctrl"><button class="cl-b${CALL.muted ? " muted" : ""}" data-cl="mic" id="clMic"><span class="ic">${CALL.muted ? CI.micOff : CI.mic}</span><span class="lb">${CALL.muted ? "Unmute" : "Mute"}</span></button><button class="cl-b${CALL.cc ? " on" : ""}" data-cl="cc" id="clCc"><span class="ic">${CI.cc}</span><span class="lb">Captions</span></button><button class="cl-b" data-cl="hint"><span class="ic">${CI.hint}</span><span class="lb">Hint</span></button><button class="cl-b end" data-cl="end"><span class="ic">${CI.end}</span><span class="lb">Hang up</span></button></div>`;
+const callUI = () => document.getElementById("rpCall");
+const stSide = el => el.dataset.role === "patient" ? "r" : "l";
+const stMine = el => (P.stMe || "clinic") === "patient" ? stSide(el) === "r" : stSide(el) === "l";
+function stGroups(){ const gs = []; let g = null; CALL.lines.forEach((el, k) => { const last = g && g.lines[g.lines.length - 1]; if (!g || (!stMine(el) && last && stMine(last))){ g = { lines: [], from: k }; gs.push(g); } g.lines.push(el); }); return gs; }
+function stTokens(text, lang){
+  const t = esc(text);
+  if (lang === "zh" || lang === "ko" || lang === "ja") return [...text].map(c => /[\p{L}\p{N}]/u.test(c) ? `<i class="k">${esc(c)}</i>` : esc(c)).join("");
+  return text.split(/(\s+)/).map(w => /\S/.test(w) ? `<i class="k">${esc(w)}</i>` : w).join("") || t;
 }
-function callLog(el, text, extra){
-  const log = document.getElementById("clLog"); if (!log) return;
-  const d = document.createElement("div"); d.className = `cl-msg ${el ? (rpMine(el) ? "me" : "them") + " " + rpTone(el) : "sys"}`;
-  d.innerHTML = text + (extra || ""); log.appendChild(d); log.scrollTop = log.scrollHeight;
+function stName(el, lang){ const tr = el.querySelector(".who .nm .tr"); return lang !== "en" && tr ? tr.textContent : (el.querySelector(".who") || {}).title || ""; }
+function stRow(el, k, wait){
+  const T = rpText(el), sd = stSide(el), av = el.querySelector(".who .avt");
+  const tmp = document.createElement("div"); tmp.innerHTML = T.main; const plainMain = tmp.textContent; tmp.innerHTML = T.sub; const plainSub = tmp.textContent;
+  const row = document.createElement("div");
+  row.className = `sd-row ${sd} ${rpTone(el)}${stMine(el) ? " me" : ""}`; row.dataset.k = k;
+  row.innerHTML = `<span class="sd-av" title="${esc(stName(el, T.lang))}">${av ? av.outerHTML : ""}</span><div class="sd-b typing${wait ? " wait" : ""}"><span class="dots"><i></i><i></i><i></i></span><div class="sd-t"><span class="main" lang="${T.lang}">${stTokens(plainMain, T.lang)}</span>${plainSub ? `<span class="sub">${esc(plainSub)}</span>` : ""}</div></div>`;
+  row._say = T.say; row._lang = T.lang; row._role = el.dataset.role;
+  return row;
 }
-function callState(t, cls){ const s = document.getElementById("clState"), st = document.getElementById("clStage"); if (s) s.textContent = t; if (st){ st.classList.toggle("talk", cls === "talk"); st.classList.toggle("listen", cls === "listen"); } }
-function callTone(el){ const st = document.getElementById("clStage"); if (!st || !el) return; st.dataset.tone = rpTone(el);
-  if (!rpMine(el)){ const w = callUI().querySelector(".cl-who"), av = el.querySelector(".who .avt"), tr = el.querySelector(".who .nm .tr"), lang = rpText(el).lang; if (w) w.innerHTML = `${av ? av.outerHTML : ""}<b lang="${lang}">${esc(lang !== "en" && tr ? tr.textContent : (el.querySelector(".who") || {}).title || "")}</b>`; } const pic = document.getElementById("clPic"), av = el.querySelector(".who .avt"); if (pic && av && pic.dataset.k !== el.dataset.key){ pic.dataset.k = el.dataset.key; pic.innerHTML = av.outerHTML; pic.classList.remove("swap"); void pic.offsetWidth; pic.classList.add("swap"); } }
-function callMood(m){ const st = document.getElementById("clStage"); if (!st || !m) return; st.classList.remove("yay", "hmm"); void st.offsetWidth; st.classList.add(m); clearTimeout(callMood._t); callMood._t = setTimeout(() => st.classList.remove(m), 1400); }
-function callCap(html){ const c = document.getElementById("clCap"); if (c){ c.innerHTML = html || ""; c.classList.remove("in"); void c.offsetWidth; if (html) c.classList.add("in"); } }
+function stAppend(row){ const c = document.getElementById("sdChat"); if (!c) return; c.appendChild(row); requestAnimationFrame(() => { c.scrollTop = c.scrollHeight; }); }
+function stOpen(row, done){
+  const b = row.querySelector(".sd-b"); if (!b || !b.classList.contains("typing")){ if (done) done(); return; }
+  const r0 = b.getBoundingClientRect();
+  b.classList.remove("typing", "wait"); b.classList.add("opening");
+  const r1 = b.getBoundingClientRect();
+  b.style.width = r0.width + "px"; b.style.height = r0.height + "px";
+  void b.offsetWidth;
+  b.style.transition = "width .42s cubic-bezier(.2,.8,.2,1),height .42s cubic-bezier(.2,.8,.2,1)";
+  b.style.width = r1.width + "px"; b.style.height = r1.height + "px";
+  const c = document.getElementById("sdChat");
+  const fin = () => { b.style.width = b.style.height = b.style.transition = ""; b.classList.remove("opening"); if (c) c.scrollTop = c.scrollHeight; if (done) done(); };
+  let ok = false; b.addEventListener("transitionend", function te(e){ if (e.propertyName !== "height" || ok) return; ok = true; b.removeEventListener("transitionend", te); fin(); });
+  setTimeout(() => { if (!ok){ ok = true; fin(); } }, 600);
+  const tick = () => { if (c && !ok){ c.scrollTop = c.scrollHeight; requestAnimationFrame(tick); } }; tick();
+}
+function stSound(on, ms){
+  const b = callUI().querySelector(".sd-snd"); if (!b) return;
+  b.classList.toggle("on", !!on); b.style.setProperty("--d", (ms || 1000) + "ms");
+  const r = b.querySelector(".ring"); if (r){ r.classList.remove("run"); void r.offsetWidth; if (on) r.classList.add("run"); }
+  const sb = callUI().querySelector(".sd-show"); if (sb && CALL.shown) sb.innerHTML = (on || CALL.playing ? SD.pause : SD.play);
+}
+function stRead(rows, run, done){
+  let n = 0;
+  const one = () => {
+    if (run !== CALL.run || !CALL.on) return;
+    if (n >= rows.length){ stSound(false); if (done) done(); return; }
+    const row = rows[n++], b = row.querySelector(".sd-b"), ks = [...row.querySelectorAll(".k")];
+    ks.forEach(k => k.classList.remove("on"));
+    const per = (SD_RATE[row._lang] || 300) / (P.rate || 1), est = Math.max(900, ks.length * per);
+    stSound(true, est);
+    clearInterval(CALL.kar); let j = 0;
+    const startK = () => { clearInterval(CALL.kar); CALL.kar = setInterval(() => { if (j < ks.length) ks[j++].classList.add("on"); else clearInterval(CALL.kar); }, per); };
+    const go = () => { b.classList.add("reading"); };
+    go();
+    if (!tts){ startK(); setTimeout(() => { b.classList.remove("reading"); ks.forEach(k => k.classList.add("on")); one(); }, est); return; }
+    setTimeout(startK, 120);
+    speak([{ text: row._say, role: row._role, lang: row._lang }], { rate: P.rate || 1 }, stopped => {
+      clearInterval(CALL.kar); b.classList.remove("reading");
+      if (run !== CALL.run) return; ks.forEach(k => k.classList.add("on"));
+      if (!stopped) setTimeout(one, 260);
+    });
+  };
+  one();
+}
+function stLoop(rows){
+  const run = CALL.run; CALL.playing = true; stSound(false);
+  const again = () => { if (run !== CALL.run || !CALL.on || !CALL.playing) return; stRead(rows, run, () => { if (run !== CALL.run || !CALL.playing) return; CALL.loops = (CALL.loops || 0) + 1; stCount(); CALL.t = setTimeout(again, 1100); }); };
+  again();
+}
+function stCount(){ const c = callUI().querySelector(".sd-n"); if (c) c.textContent = CALL.loops ? `🎧 ${CALL.loops}` : ""; }
+function stStop(){ CALL.run++; CALL.playing = false; clearTimeout(CALL.t); clearInterval(CALL.kar); stopSpeaking(); callUI().querySelectorAll(".sd-b.reading").forEach(b => b.classList.remove("reading")); stSound(false); }
+function stCur(){ const c = document.getElementById("sdChat"); return c ? [...c.querySelectorAll(".sd-row.cur")] : []; }
+function stMark(rows){ const c = document.getElementById("sdChat"); if (!c) return; c.querySelectorAll(".sd-row.cur").forEach(r => r.classList.remove("cur")); rows.forEach(r => r.classList.add("cur")); }
+function stStep(){
+  stStop(); CALL.loops = 0; stCount();
+  const run = ++CALL.run, sb = callUI().querySelector(".sd-show");
+  const pos = callUI().querySelector(".sd-pos");
+  if (CALL.mode === "line"){
+    const el = CALL.lines[CALL.i]; if (!el) return;
+    if (pos) pos.textContent = `${CALL.i + 1} / ${CALL.lines.length}`;
+    CALL.shown = true; if (sb) sb.innerHTML = SD.pause;
+    const row = stRow(el, CALL.i, false); stAppend(row); stMark([row]);
+    setTimeout(() => { if (run !== CALL.run) return; stOpen(row, () => { if (run === CALL.run) stLoop([row]); }); }, 520);
+    return;
+  }
+  const g = CALL.groups[CALL.i]; if (!g) return;
+  if (pos) pos.textContent = `${CALL.i + 1} / ${CALL.groups.length}`;
+  CALL.shown = false; if (sb) sb.textContent = "Show";
+  const rows = g.lines.map((el, n) => stRow(el, g.from + n, stMine(el)));
+  stMark(rows);
+  const theirs = rows.filter((r, n) => !stMine(g.lines[n])), mine = rows.filter((r, n) => stMine(g.lines[n]));
+  let n = 0;
+  const nextTheirs = () => {
+    if (run !== CALL.run) return;
+    if (n >= theirs.length){ mine.forEach(r => stAppend(r)); return; }
+    const r = theirs[n++]; stAppend(r);
+    setTimeout(() => { if (run !== CALL.run) return; stOpen(r, () => stRead([r], run, () => setTimeout(nextTheirs, 200))); }, 520);
+  };
+  if (!theirs.length){ mine.forEach(r => stAppend(r)); return; }
+  nextTheirs();
+}
+function stShow(){
+  if (CALL.mode !== "pair" || CALL.shown) return;
+  stStop(); const run = ++CALL.run; CALL.shown = true;
+  const rows = stCur(), mine = rows.filter(r => r.querySelector(".sd-b.typing"));
+  rows.filter(r => !r.isConnected).forEach(r => stAppend(r));
+  const sb = callUI().querySelector(".sd-show"); if (sb) sb.innerHTML = SD.pause;
+  let n = 0;
+  const nx = () => { if (run !== CALL.run) return; if (n >= mine.length){ CALL.t = setTimeout(() => { if (run === CALL.run) stLoop(rows); }, 700); return; } const r = mine[n++]; stOpen(r, () => stRead([r], run, () => setTimeout(nx, 200))); };
+  if (!mine.length){ stLoop(rows); return; }
+  CALL.playing = true; nx();
+}
+function stToggle(){
+  if (CALL.mode === "pair" && !CALL.shown){ stShow(); return; }
+  if (CALL.playing){ stStop(); const sb = callUI().querySelector(".sd-show"); if (sb) sb.innerHTML = SD.play; return; }
+  CALL.run++; stLoop(stCur());
+}
+function stNext(){
+  if (CALL.mode === "pair" && !CALL.shown){ stShow(); return; }
+  const max = CALL.mode === "line" ? CALL.lines.length : CALL.groups.length;
+  if (CALL.i >= max - 1){ stStop(); toast("End of this part. ✓"); return; }
+  stCur().forEach(r => { r.classList.add("past"); if (!r.isConnected) stAppend(r); const bb = r.querySelector(".sd-b"); bb.classList.remove("typing", "wait", "opening"); bb.style.width = bb.style.height = bb.style.transition = ""; r.querySelectorAll(".k").forEach(k => k.classList.add("on")); }); CALL.i++; stStep();
+}
+function stRebuild(){
+  const c = document.getElementById("sdChat"); if (!c) return; c.innerHTML = "";
+  const upto = CALL.mode === "line" ? CALL.i : (CALL.groups[CALL.i] || { from: 0 }).from;
+  CALL.lines.slice(0, upto).forEach((el, k) => { const r = stRow(el, k, false); r.querySelector(".sd-b").classList.remove("typing", "wait"); r.classList.add("past"); c.appendChild(r); });
+  c.scrollTop = c.scrollHeight;
+}
+function stBack(){ if (CALL.i <= 0) { stRebuild(); stStep(); return; } CALL.i--; stRebuild(); stStep(); }
+function stSetMode(m){
+  const line = CALL.mode === "line" ? CALL.i : (CALL.groups[CALL.i] || { from: 0 }).from;
+  CALL.mode = P.stMode = m; saveP();
+  CALL.groups = stGroups();
+  CALL.i = m === "line" ? line : Math.max(0, CALL.groups.findIndex(g => g.from <= line && line < g.from + g.lines.length));
+  stShell(); stRebuild(); stStep();
+}
+function stShell(){
+  const lang = rpText(CALL.lines[0]).lang, lg = RPL[lang], rates = [0.8, 1, 1.2];
+  const t = current();
+  callUI().innerHTML = `<div class="sd-top"><button class="sd-x" data-st="end" aria-label="Close">✕</button><span class="sd-title">${esc(t ? t.title : "")}</span><span class="sd-n"></span><span class="sd-lang" lang="${lang}">${esc(lg[0])}</span><span class="seg sd-rate">${rates.map(r => `<button data-st="rate" data-r="${r}" aria-pressed="${(P.rate || 1) === r}">${r}×</button>`).join("")}</span><button class="sd-snd" data-st="sound" title="Play / stop (Space)" aria-label="Play or stop"><svg class="ring" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20"/></svg>${SD.snd}</button></div>
+    <div class="sd-chat" id="sdChat"></div>
+    <div class="sd-bar"><div class="sd-segs"><div class="seg sd-mode" role="group" aria-label="Practice">${[["line", "Line by line"], ["pair", "Exchanges"]].map(([k, n]) => `<button data-st="mode" data-v="${k}" aria-pressed="${CALL.mode === k}">${n}</button>`).join("")}</div><div class="seg sd-me" role="group" aria-label="You are">${[["clinic", "I'm the clinic"], ["patient", "I'm the patient"]].map(([k, n]) => `<button data-st="me" data-v="${k}" aria-pressed="${(P.stMe || "clinic") === k}">${n}</button>`).join("")}</div></div><span class="sd-pos"></span><button class="sd-nav" data-st="back" aria-label="Back">◂</button><button class="sd-show" data-st="show">Show</button><button class="sd-nav" data-st="next" aria-label="Next">▸</button></div>`;
+}
 function callStart(){
   const lines = [...app.querySelectorAll(".md .dlg[data-seq]")]; if (!lines.length) return;
-  if (stepIdx){ rpRun++; stopSpeaking(); }
-  Object.assign(CALL, { on: true, i: 0, lines, run: CALL.run + 1, t0: Date.now(), heard: "", tries: 0 });
-  const ui = callUI(); ui.hidden = false; document.body.classList.add("calling"); callShell();
-  clearInterval(CALL.tick); CALL.tick = setInterval(() => { const e = document.getElementById("clTime"); if (!e) return; const s = Math.floor((Date.now() - CALL.t0) / 1000); e.textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); }, 1000);
-  const g = rpG[0];
-  if (g && g.narrate){ callLog(null, esc(g.narrate)); callState("…", "talk"); const run = CALL.run; speak([{ text: g.narrate, role: "narrator", lang: "en" }], { rate: P.rate || 1 }, stopped => { if (run === CALL.run && !stopped) callStep(); }); return; }
-  setTimeout(() => callStep(), 500);
-}
-function callStep(){
-  if (!CALL.on) return;
-  const el = CALL.lines[CALL.i];
-  if (!el){ callState("Well done!", ""); callLog(null, "Conversation complete. ✓"); return; }
-  if (rpMine(el)) callListen(el); else callTalk(el);
-}
-function callTalk(el){
-  const T = rpText(el), run = CALL.run;
-  callState("", "talk"); callCap(""); callTone(el);
-  const next = () => { if (run !== CALL.run || !CALL.on) return; callCap(`<span class="main">${T.main}</span>`); callLog(el, `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`); CALL.i++; setTimeout(callStep, 350); };
-  if (!tts){ next(); return; }
-  speak([{ text: T.say, role: el.dataset.role, lang: T.lang }], { rate: P.rate || 1 }, stopped => { if (!stopped) next(); });
-}
-function callRecStop(){ clearTimeout(CALL.sil); if (CALL.rec){ const r = CALL.rec; CALL.rec = null; try { r.onend = null; r.stop(); } catch(e){} } }
-function callListen(el){
-  const T = rpText(el), live = document.getElementById("clLive");
-  CALL.heard = ""; if (live) live.innerHTML = ""; callTone(el);
-  callState(CALL.muted ? "Microphone off" : { zh: "请说，我在听", ko: "말씀하세요, 듣고 있어요", vi: "Bạn nói đi, tôi đang nghe" }[T.lang] || "Go ahead, I'm listening", "listen");
-  if (CALL.muted) return;
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR){ if (live) live.innerHTML = `<span class="cl-hint">Say your line, then tap the microphone.</span>`; return; }
-  callRecStop();
-  const r = new SR(); CALL.rec = r; r.lang = REC_LANG[T.lang] || "en-US"; r.interimResults = true; r.continuous = true;
-  r.onresult = e => { let t = ""; for (const res of e.results) t += res[0].transcript; CALL.heard = t; if (live) live.textContent = t; clearTimeout(CALL.sil); CALL.sil = setTimeout(() => callDone(), 1600); };
-  r.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed"){ toast("Allow the microphone to talk, or tap the microphone when you have said your line."); callRecStop(); } };
-  r.onend = () => { if (CALL.rec === r && CALL.on){ try { r.start(); } catch(e){} } };
-  try { r.start(); } catch(e){}
-}
-function callDone(){
-  const el = CALL.lines[CALL.i]; if (!el || !rpMine(el)) return;
-  callRecStop();
-  const T = rpText(el), heard = CALL.heard.trim(), sc = heard ? callScore(heard, T.say, T.lang) : null;
-  const live = document.getElementById("clLive"); if (live) live.innerHTML = "";
-  const pct = sc == null ? "" : Math.round(sc * 100);
-  const badge = sc == null ? "" : `<b class="cl-sc ${sc >= .8 ? "hi" : sc >= .5 ? "mid" : "lo"}">${pct}%</b>`;
-  if (sc != null) callMood(sc >= .8 ? "yay" : sc < .5 ? "hmm" : "");
-  callLog(el, `${heard ? `<span class="said">${esc(heard)}</span>` : ""}<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`, badge);
-  if (sc != null && sc < .5 && CALL.tries < 1){ CALL.tries++; callState("Once more?", ""); const run = CALL.run; setTimeout(() => { if (run === CALL.run) callListen(el); }, 1400); return; }
-  CALL.tries = 0; CALL.i++; setTimeout(callStep, 700);
+  rpRun++; stopSpeaking();
+  Object.assign(CALL, { on: true, lines, mode: P.stMode === "pair" ? "pair" : "line", i: 0, loops: 0 });
+  CALL.groups = stGroups();
+  const ui = callUI(); ui.hidden = false; document.body.classList.add("calling");
+  stShell(); stStep();
 }
 function callEnd(){
-  CALL.on = false; CALL.run++; callRecStop(); clearInterval(CALL.tick); rpRun++; stopSpeaking();
+  stStop(); CALL.on = false;
   const ui = callUI(); ui.hidden = true; ui.innerHTML = ""; document.body.classList.remove("calling");
 }
 document.getElementById("rpCall").addEventListener("click", e => {
-  const b = e.target.closest("[data-cl]"); if (!b) return; const a = b.dataset.cl;
-  if (a === "end"){ callEnd(); return; }
-  const el = CALL.lines[CALL.i];
-  if (a === "hint" && el && rpMine(el)){ const T = rpText(el), live = document.getElementById("clLive"); if (live && !CALL.heard) live.innerHTML = `<span class="cl-hint">${T.main}</span>`; return; }
-  if (a === "mic"){ CALL.muted = !CALL.muted; b.classList.toggle("muted", CALL.muted); b.querySelector(".ic").innerHTML = CALL.muted ? CI.micOff : CI.mic; b.querySelector(".lb").textContent = CALL.muted ? "Unmute" : "Mute"; if (el && rpMine(el)){ if (CALL.muted){ callRecStop(); callState("Microphone off", "listen"); } else callListen(el); } return; }
-  if (a === "cc"){ CALL.cc = !CALL.cc; b.classList.toggle("on", CALL.cc); document.getElementById("clLog").classList.toggle("off", !CALL.cc); return; }
-  if (a === "orb"){ if (el && rpMine(el)){ if (CALL.heard || CALL.muted || !(window.SpeechRecognition || window.webkitSpeechRecognition)) callDone(); return; } }
-  if (a === "orb" || a === "skip"){ CALL.run++; callRecStop(); stopSpeaking(); CALL.run++; if (el){ if (rpMine(el)){ CALL.heard = ""; callDone(); } else { const T = rpText(el); callLog(el, `<span class="main" lang="${T.lang}">${T.main}</span>${T.sub ? `<span class="sub">${T.sub}</span>` : ""}`); CALL.i++; callStep(); } } }
+  const row = e.target.closest(".sd-row");
+  const b = e.target.closest("[data-st]");
+  if (!b && row){ const bb = row.querySelector(".sd-b"); if (bb.classList.contains("typing")) { if (row.classList.contains("me")) stShow(); return; } stStop(); const run = ++CALL.run; stRead([row], run, () => {}); return; }
+  if (!b) return; const a = b.dataset.st;
+  if (a === "end") callEnd();
+  else if (a === "show") stToggle();
+  else if (a === "sound") stToggle();
+  else if (a === "next") stNext();
+  else if (a === "back") stBack();
+  else if (a === "mode"){ if (b.dataset.v !== CALL.mode) stSetMode(b.dataset.v); }
+  else if (a === "me"){ if (b.dataset.v !== (P.stMe || "clinic")){ P.stMe = b.dataset.v; saveP(); const m = CALL.mode; CALL.mode = m === "line" ? "pair" : "line"; stSetMode(m); } }
+  else if (a === "rate"){ P.rate = +b.dataset.r; saveP(); callUI().querySelectorAll('[data-st="rate"]').forEach(x => x.setAttribute("aria-pressed", String(+x.dataset.r === P.rate))); }
 });
 document.addEventListener("keydown", e => {
   if (!CALL.on) return;
-  if (e.key === "Escape"){ e.preventDefault(); callEnd(); }
-  else if (e.key === "m" || e.key === "M"){ e.preventDefault(); const m = document.getElementById("clMic"); if (m) m.click(); }
-  else if (e.key === " " && !e.target.closest("input,textarea")){ e.preventDefault(); const el = CALL.lines[CALL.i]; if (el && rpMine(el)) callDone(); }
+  if (e.target.closest("input,textarea,select,[contenteditable]")) return;
+  const k = e.key;
+  if (k === "Escape"){ e.preventDefault(); callEnd(); }
+  else if (k === " " || k === "s" || k === "S"){ e.preventDefault(); stToggle(); }
+  else if (k === "ArrowRight" || k === "Enter"){ e.preventDefault(); stNext(); }
+  else if (k === "ArrowLeft"){ e.preventDefault(); stBack(); }
+  else if (k === "[" || k === "]"){ e.preventDefault(); const rates = [0.8, 1, 1.2]; const i = rates.indexOf(P.rate || 1); P.rate = rates[Math.max(0, Math.min(2, (i < 0 ? 1 : i) + (k === "]" ? 1 : -1)))]; saveP(); callUI().querySelectorAll('[data-st="rate"]').forEach(x => x.setAttribute("aria-pressed", String(+x.dataset.r === P.rate))); }
 }, true);
 
 function rpAction(el){
   const d = el.dataset;
   if (d.rp === "auto"){ P.rpAuto = !P.rpAuto; saveP(); clearTimeout(rpT); if (!P.rpAuto){ rpRun++; stopSpeaking(); rpBar(); return; } if (!stepIdx || rp.done){ stepIdx = !stepIdx || stepIdx >= rpG.length ? 1 : stepIdx + 1; rpGo(); } else { rpBar(); if (rp.wait) rpContinue(); } return; }
-  if (d.rp === "start"){ if (P.rpRole){ callStart(); return; } stepIdx = 1; rpGo(); return; }
+  if (d.rp === "start"){ callStart(); return; }
   if (d.rp === "replay"){ if (!stepIdx){ stepIdx = 1; rpGo(); return; } if (rp.done) rpReplay(); else rpGo(); return; }
   if (d.rp === "line"){ const bub = el.classList.contains("rp-bub") ? el : el.closest(".rp-line").querySelector(".rp-bub"); if (bub.classList.contains("ghost")) return; const g = rpG[+d.g]; const x = g && g.lines[+d.i]; if (!x) return; el = bub; if (el.classList.contains("speaking")){ stopSpeaking(); return; } const T = rpText(x); speak([{ text: T.say, role: x.dataset.role, lang: T.lang, el }], { rate: P.rate || 1 }); return; }
   if (d.rp === "lang"){ P.lang = d.v; saveP(); rpRun++; stopSpeaking(); render(); return; }
@@ -3011,7 +3055,7 @@ app.addEventListener("click", async e => {
   if (d.go){ go(d.go); return; }
   if (d.sec){ S.sec = d.sec; stepIdx = 0; render(); window.scrollTo(0, 0); return; }
   if (d.rp) return rpAction(el);
-  if (d.jump){ const t = document.getElementById(d.jump); if (t){ if (S.view === "practice" && P.rpRole){ const ln = [...app.querySelectorAll("#rpStage .rp-line, #rpStage .rp-scene")].find(x => x.textContent.trim() && x.classList.contains("rp-scene") && t.textContent.includes(x.textContent.trim().slice(0, 12))); (ln || t).scrollIntoView({ block: "start", behavior: reduced() ? "auto" : "smooth" }); return; }
+  if (d.jump){ const t = document.getElementById(d.jump); if (t){ if (S.view === "practice"){ const ln = [...app.querySelectorAll("#rpStage .rp-line, #rpStage .rp-scene")].find(x => x.textContent.trim() && x.classList.contains("rp-scene") && t.textContent.includes(x.textContent.trim().slice(0, 12))); (ln || t).scrollIntoView({ block: "start", behavior: reduced() ? "auto" : "smooth" }); return; }
     if (S.view === "practice"){ const gi = rpG.findIndex(g => g.lines.some(x => t.compareDocumentPosition(x) & Node.DOCUMENT_POSITION_FOLLOWING)); if (gi >= 0){ stepIdx = gi + 1; rpGo(); } return; } t.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" }); } return; }
   if (d.lang !== undefined){ P.lang = d.lang; saveP(); render(); return; }
   if (d.del){ if (S.armDelete !== d.del){ S.armDelete = d.del; render(); setTimeout(() => { if (S.armDelete === d.del){ S.armDelete = null; if (S.view === "manuscript") render(); } }, 5000); return; } S.armDelete = null; return removeTopic(d.del); }
