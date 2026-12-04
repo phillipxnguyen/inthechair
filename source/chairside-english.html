@@ -987,6 +987,24 @@ body.calling{overflow:hidden}
 .rpcall .seg{flex-wrap:nowrap}.rpcall .seg button{white-space:nowrap}
 @media (max-width:640px){.rpcall .sd-rate,.rpcall .sd-lang{display:none}.rpcall .sd-top{padding:10px 16px}.rpcall .sd-title{font-size:14px}.rpcall .sd-mode button,.rpcall .sd-me button{flex:1;padding:6px 4px;font-size:12px}.rpcall .sd-mode,.rpcall .sd-me{display:flex}.rpcall .sd-chat{padding:16px 16px 12px}.rpcall .sd-av,.rpcall .sd-av .avt{width:32px;height:32px}.rpcall .sd-row{max-width:92%}.rpcall .sd-t .main{font-size:18px}.rpcall .sd-bar{display:grid;grid-template-columns:48px 46px minmax(0,1fr) 46px;grid-template-areas:"g g g g" "p b s n";gap:10px 8px}.rpcall .sd-segs{grid-area:g;display:grid;grid-template-columns:1fr 1fr;gap:8px}.rpcall .sd-mode,.rpcall .sd-me{min-width:0}.rpcall .sd-pos{grid-area:p;margin:0;font-size:12px}.rpcall [data-st="back"]{grid-area:b}.rpcall .sd-show{grid-area:s;min-width:0}.rpcall [data-st="next"]{grid-area:n}}
 @media (prefers-reduced-motion:reduce){.rpcall .sd-b .dots i{animation:none}.rpcall .sd-snd .ring.run circle{animation:none}}
+
+/* Book dialogue as in a printed textbook: the speaker's name runs in before the line, no bubbles; portraits stay in the cast row at the start of each scene */
+.bk .dlg,.bk .dlg.patient{display:block;margin:0 0 .38em;padding:0 0 0 1.3em;text-indent:-1.3em;background:none}
+.bk .dlg.cont{margin-top:-.38em;text-indent:0}
+.bk .dlg>.avt{display:none}
+.bk .dlg .who{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;display:inline;margin:0 .55em 0 0;padding:0;font:700 .74em/1 var(--read);letter-spacing:.07em;text-transform:uppercase;text-align:left}
+.bk .dlg.fam .who{color:#6B4FA0}
+.bk .dlg .who .trw{display:inline;font:400 1.2em/1 var(--cjk);letter-spacing:0;text-transform:none;margin:0 0 0 .4em}
+.bk .dlg>.say,.bk .dlg.patient>.say{display:inline;background:none;border-radius:0;padding:0;position:relative}
+.bk .dlg .say p.main{display:inline;margin:0}
+.bk .dlg .say .tr{display:block;text-indent:0;margin-top:.08em}
+.bk .pin>h2.sec:not(:first-child){margin-top:1.7em}
+.bk .gd .spec .dlg,.gd .spec .dlg{display:block;margin:0 0 .4em}
+.wb-dentist .bk .dlg.dentist:not(.rv),.wb-patient .bk .dlg.patient:not(.rv),.wb-staff .bk .dlg.staff:not(.rv){display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.55em;align-items:baseline;padding-left:0;text-indent:0}
+.wb-dentist .bk .dlg.dentist:not(.rv) .who,.wb-patient .bk .dlg.patient:not(.rv) .who,.wb-staff .bk .dlg.staff:not(.rv) .who{margin:0;grid-column:1;grid-row:1}
+.wb-dentist .bk .dlg.dentist:not(.rv)>.say,.wb-patient .bk .dlg.patient:not(.rv)>.say,.wb-staff .bk .dlg.staff:not(.rv)>.say{display:block;grid-column:2;grid-row:1}
+.wb-dentist .bk .dlg.dentist:not(.rv) .say p.main,.wb-patient .bk .dlg.patient:not(.rv) .say p.main,.wb-staff .bk .dlg.staff:not(.rv) .say p.main{display:block}
+.wb-dentist .bk .dlg.dentist.cont:not(.rv),.wb-patient .bk .dlg.patient.cont:not(.rv),.wb-staff .bk .dlg.staff.cont:not(.rv){display:block;padding-left:1.3em}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -1357,7 +1375,7 @@ const Book = (() => {
     const out = [];
     for (const s of B.secs){
       const st = X(tu, mode, lang, s.u, s.title);
-      out.push({ html: `<h2 class="sec" style="--sc:${secColor(s.key)}"><span class="lt">${esc(s.key)}</span><span><span class="kk">${esc(t.kind === "specialty" ? t.title : family(s.key))}</span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true, brk: true });
+      out.push({ html: `<h2 class="sec" style="--sc:${secColor(s.key)}"><span class="lt">${esc(s.key)}</span><span><span class="kk">${esc(t.kind === "specialty" ? t.title : family(s.key))}</span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true, brk: false });
       let n = 0, castDone = false;
       for (const [bi, b] of s.blocks.entries()){
         n++; const a = `${t.id}:${s.key}:${n}`;
@@ -1445,7 +1463,7 @@ const Book = (() => {
       const bl = cbs.get(t.id).blocks.filter(b => b.sec === "D" && u.stages.includes(b.sn));
       if (!bl.length) return; scenes++;
       const nm = patientName(t);
-      out.push({ html: `<h2 class="sec scene" style="--sc:${u.c}"><span class="lt av">${avatar(castOf(t, "Patient"), "hd")}</span><span><span class="kk">Chapter ${t.number}${nm ? " · " + esc(nm) : ""}</span>${esc(t.title)}</span></h2>`, keep: true, head: true, brk: true, sec: "S", secTitle: t.title, tid: t.id, anchor: `u:${u.id}:${t.id}` });
+      out.push({ html: `<h2 class="sec scene" style="--sc:${u.c}"><span class="lt av">${avatar(castOf(t, "Patient"), "hd")}</span><span><span class="kk">Chapter ${t.number}${nm ? " · " + esc(nm) : ""}</span>${esc(t.title)}</span></h2>`, keep: true, head: true, sec: "S", secTitle: t.title, tid: t.id, anchor: `u:${u.id}:${t.id}`, brk: false });
       bl.forEach(b => out.push(Object.assign({}, b, { secTitle: t.title })));
     });
     return { blocks: out, scenes, kp: kp.length };
@@ -1580,14 +1598,14 @@ const Book = (() => {
     const row = (spec, title, text) => `<div class="gr"><div class="spec">${spec}</div><div class="call"><h5>${title}</h5><p>${text}</p></div></div>`;
     const p1 = `<div class="gd"><div class="gk">Guide to this book · 1</div><h2>The parts of a chapter</h2><p class="gi">Every chapter is built the same way, so you always know where you are. The book has three parts: Part One follows a visit through the clinic, Part Two covers a specialty, and Part Three keeps each case whole.</p>
       ${row(`<div class="mini-op"><div class="mc"><span class="cn">01</span><span class="ck">Chapter</span></div><div class="mt">Toothache at an International Dental Clinic</div><div class="mbx">In this chapter · A Scenario · B Patient · C Background · E Other responses · F Branches · G Difficult moments · I Follow-up</div></div>`, "Chapter opener", "The first page of each chapter names the <b>case</b>, shows the patient's first words and lists the <b>sections</b> with their page numbers. A coloured page before it shows <b>who you will meet</b>.")}
-      ${row(`<h2 class="sec" style="--sc:${secColor("E")}"><span class="lt">E</span><span><span class="kk">The conversation</span>Alternative Patient Responses</span></h2>`, "Section heading", "Each section starts on a <b>new page</b> under a coloured band with its letter. Teal: the case. Red: the conversation. Orange: difficult moments. Blue: language. Green: after the visit.")}
+      ${row(`<h2 class="sec" style="--sc:${secColor("E")}"><span class="lt">E</span><span><span class="kk">The conversation</span>Alternative Patient Responses</span></h2>`, "Section heading", "Each section opens under a <b>coloured band</b> with its letter. Teal: the case. Red: the conversation. Orange: difficult moments. Blue: language. Green: after the visit.")}
       ${row(`<h3 class="sub" style="--sc:${secColor("D")};border:0;padding:0;margin:0"><span class="stg">Stage 7</span>Explaining the Findings</h3>`, "Stage", "A visit is told in <b>fifteen stages</b>, from the first phone call to a complaint. Each stage is set off by a rule and a coloured label.")}
       </div>`;
     const p2 = `<div class="gd"><div class="gk">Guide to this book · 2</div><h2>Reading a conversation</h2><p class="gi">The conversations are the heart of the book. They are written as people really speak in a clinic, with the patient's worries, interruptions and questions.</p>
-      ${row(`<div class="cast-in"><span class="cm staff">${av("Receptionist")}<span class="cn">Receptionist</span></span><span class="cm patient">${av("Patient")}<span class="cn">Patient</span></span></div>`, "Who is speaking", "At the start of each scene the <b>speakers are named once</b>, with their faces. After that each line shows only the face.")}
-      ${row(`<div class="dlg staff"><span class="avt-w">${av("Receptionist")}</span><div class="say"><p class="main">Good morning, Lingua Dental, Aisha speaking.</p></div></div><div class="dlg patient"><span class="avt-w">${av("Patient")}</span><div class="say"><p class="main">Hi, yes, um… I have a really bad toothache.</p></div></div>`, "Colours", "The ring round each face shows the role: <b style=\"color:var(--pg-dentist)\">teal</b> dentist, <b style=\"color:var(--pg-patient)\">red</b> patient, <b style=\"color:#6B4FA0\">purple</b> family, <b style=\"color:var(--pg-staff)\">gold</b> clinic staff.")}
-      ${row(`<div class="dlg staff"><span class="avt-w">${av("Receptionist")}</span><div class="say"><p class="main">Good morning, Lingua Dental, Aisha speaking. How can I help you?</p><span class="tr" lang="ko">안녕하세요, 링구아 치과 아이샤입니다. 무엇을 도와드릴까요?</span></div></div>`, "Two languages", "Choose an <b>edition</b>: English, English with 中文 or 한국어 under each line, or the translation alone. Translations are written by hand, line by line.")}
-      ${row(`<div class="dlg patient"><span class="avt-w">${av("Patient")}</span><div class="say"><p class="ruled">&nbsp;</p><p class="ruled">&nbsp;</p></div></div>`, "Workbook", "Turn on <b>Workbook</b> and pick your role: your lines become ruled blanks. Say the line aloud, then tap it to check.")}</div>`;
+      ${row(`<div class="cast-in"><span class="cm staff">${av("Receptionist")}<span class="cn">Receptionist</span></span><span class="cm patient">${av("Patient")}<span class="cn">Patient</span></span></div>`, "Who is speaking", "At the start of each scene the <b>speakers are named once</b>, with their faces. After that each line starts with the speaker's name, as in a printed script.")}
+      ${row(`<div class="dlg staff"><span class="who">Receptionist</span><div class="say"><p class="main">Good morning, Lingua Dental, Aisha speaking.</p></div></div><div class="dlg patient"><span class="who">Patient</span><div class="say"><p class="main">Hi, yes, um… I have a really bad toothache.</p></div></div>`, "Colours", "The colour of each name, and the ring round each face, shows the role: <b style=\"color:var(--pg-dentist)\">teal</b> dentist, <b style=\"color:var(--pg-patient)\">red</b> patient, <b style=\"color:#6B4FA0\">purple</b> family, <b style=\"color:var(--pg-staff)\">gold</b> clinic staff.")}
+      ${row(`<div class="dlg staff"><span class="who">Receptionist</span><div class="say"><p class="main">Good morning, Lingua Dental, Aisha speaking. How can I help you?</p><span class="tr" lang="ko">안녕하세요, 링구아 치과 아이샤입니다. 무엇을 도와드릴까요?</span></div></div>`, "Two languages", "Choose an <b>edition</b>: English, English with 中文 or 한국어 under each line, or the translation alone. Translations are written by hand, line by line.")}
+      ${row(`<div class="dlg patient"><span class="who">Patient</span><div class="say"><p class="ruled">&nbsp;</p><p class="ruled">&nbsp;</p></div></div>`, "Workbook", "Turn on <b>Workbook</b> and pick your role: your lines become ruled blanks. Say the line aloud, then tap it to check.")}</div>`;
     const p3 = `<div class="gd"><div class="gk">Guide to this book · 3</div><h2>Language and study tools</h2><p class="gi">Each chapter gathers the language you need and the moments that are hard to get right. In the app, more tools sit around the page.</p>
       ${row(`<div class="voc first last"><span class="term">feel sick / dizzy</span><span class="ex">"Have you felt sick or dizzy since the fall?"</span></div>`, "Key phrases", "Useful phrases with a real example from the conversations. In Part One they are gathered <b>by place</b> in the clinic.")}
       ${row(`<h3 class="sub gcard" style="--sc:${secColor("G")};margin:0"><span class="stg">G2</span>The patient who says "yes" to everything</h3>`, "Difficult moments", "Short scenes for the conversations that go wrong: fear, anger, cost, family, consent. Read them as models for what to say.")}
@@ -1684,7 +1702,7 @@ const Book = (() => {
         const start = pages.length; pages.push({ kind: "opener", html: "", anchors: ["opener:" + c.t.id], tid: c.t.id });
         const secStart = {};
         const pIdx = [];
-        c.pages.forEach((cp, pi) => { if (cp.secHead && pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); const idx = pages.length; pIdx[pi] = idx; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: c.t.kind === "specialty" ? `Part Two · ${c.t.title}` : `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR, tid: c.t.id, sec: cp.sec, stage: cp.stage }); });
+        c.pages.forEach((cp, pi) => { const idx = pages.length; pIdx[pi] = idx; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: c.t.kind === "specialty" ? `Part Two · ${c.t.title}` : `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR, tid: c.t.id, sec: cp.sec, stage: cp.stage }); });
         metas.push({ spec: c.t.kind === "specialty", t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: pIdx[x.pi] }, x)), translated: c.translated, wanted: c.wanted });
       }
       if (!chapters.length) pages.push({ kind: "note", html: `<p class="c"><em>The first chapter will appear here as soon as it is written. Ask Claude for a topic, or bring one in from another AI on the Import page.</em></p>`, anchors: ["empty"] });
