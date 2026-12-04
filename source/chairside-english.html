@@ -1338,17 +1338,21 @@ const Book = (() => {
     single = Wb < 640 || kSpread * pw < 300;
     fitK = single ? Math.min(Hb / ph, Wb / pw, 2.2) : kSpread;
     if (single && fitK * pw < Math.min(Wb, 300)) fitK = Math.min(Wb, 300) / pw;
+    // On a short or narrow window the whole page would be shrunk until its text is too small to read: show one page at a
+    // readable size instead (about 13.5 px text, or the full width on a phone) and let it scroll up and down.
+    if (fitK * fs < 9.5){ single = true; fitK = Math.min(Wb / pw, 13.5 / fs); }
     K = fitK * Z;
-    desk.style.paddingRight = NW ? NW + 28 + "px" : ""; desk.style.paddingBottom = NH ? NH + 12 + "px" : ""; desk.classList.toggle("zoomed", Z > 1.01);
-    desk.style.height = Z > 1.01 ? (NH ? H - NH - 8 + 10 + NH + 12 : H + 10) + "px" : "";
-    bookEl.style.touchAction = Z > 1.01 ? "pan-x pan-y" : "pan-y";
+    const zoomed = Z > 1.01 || ph * K > Hb + 2;
+    desk.style.paddingRight = NW ? NW + 28 + "px" : ""; desk.style.paddingBottom = NH ? NH + 12 + "px" : ""; desk.classList.toggle("zoomed", zoomed);
+    desk.style.height = zoomed ? (NH ? H - NH - 8 + 10 + NH + 12 : H + 10) + "px" : "";
+    bookEl.style.touchAction = zoomed ? "pan-x pan-y" : "pan-y";
     const ne = desk.querySelector("#bbNotes"); if (ne){ ne.hidden = !P.notesOpen; if (!ne.hidden) placeNotes(ne); }
     syncZoom();
     L = { pw, ph, fs, mt: 52, mb: 56, mo: 50, mi: 38, ms: 44 };
     const st = desk.style;
     st.setProperty("--pw", pw + "px"); st.setProperty("--ph", ph + "px"); st.setProperty("--fs", fs.toFixed(2) + "px");
     for (const k of ["mt","mb","mo","mi","ms"]) st.setProperty("--" + k, L[k] + "px");
-    st.minHeight = Z > 1.01 ? "" : Math.ceil(ph * K + 18) + "px";
+    st.minHeight = zoomed ? "" : Math.ceil(ph * K + 18) + "px";
     const bw = desk.querySelector("#bwrap"), bs = desk.querySelector("#bscale");
     bw.style.width = Math.round((single ? pw : 2 * pw) * K) + "px"; bw.style.height = Math.round(ph * K) + "px";
     bs.style.width = (single ? pw : 2 * pw) + "px"; bs.style.height = ph + "px"; bs.style.transform = `scale(${K.toFixed(4)})`;
@@ -2273,6 +2277,7 @@ const Book = (() => {
     if (busy || !opened) return;
     to = spreadOf(Math.max(0, Math.min(single ? pages.length - 1 : pages.length - 1, to)));
     if (to === cur) return;
+    if (Z <= 1.01 && desk.classList.contains("zoomed")) desk.scrollTo({ top: 0, behavior: fast ? "auto" : "smooth" });
     const f = prepare(to > cur ? 1 : -1, to); sound();
     run(f, 1, fast ? 520 : 760, () => finish(f));
   }
