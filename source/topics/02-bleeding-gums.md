@@ -125,6 +125,16 @@
 
 **Receptionist:** Treatment for the gums. Different insurers group it differently, so I'd rather check now than surprise you later.
 
+**Patient:** *(handing back the forms)* Is Dr. Miller running on time? I have a meeting at nine-thirty.
+
+**Receptionist:** He's about five minutes behind, I'm sorry. A first visit with a full gum check takes about an hour, so I'd let them know you might be a little late.
+
+**Patient:** Wonderful. Is there Wi-Fi? Then at least I can answer some emails.
+
+**Receptionist:** Yes, the password is on the card on the table. And there's coffee and water by the window.
+
+**Patient:** Just water. Thank you.
+
 ### Stage 3: Medical and Dental History
 
 **Dentist:** Hannah? Good morning, I'm Dr. Brian Miller. Come in. Please have a seat.
@@ -236,6 +246,24 @@
 **Patient:** How many?
 
 **Dentist:** Four small ones today. It's a very low dose, about the same as a few days of natural background radiation.
+
+**Patient:** Fine.
+
+**Dentist:** Before we take them, I ask everyone this: is there any chance you could be pregnant?
+
+**Patient:** At forty-seven? No. Definitely not.
+
+**Dentist:** Thank you. Tom will take them.
+
+**Hygienist:** Bite gently on this tab for me. It may feel a bit big at the back. Breathe through your nose and keep still… *(beep)* That's one.
+
+**Patient:** That edge is digging into my gum.
+
+**Hygienist:** Sorry. Let me angle it a little. Better?
+
+**Patient:** Better.
+
+**Hygienist:** Three more, and they're quick… *(beep)* All done. You can rinse if you like.
 
 ### Stage 7: Explaining Clinical Findings
 
@@ -434,6 +462,22 @@
 **Patient:** Understood. Same again next week for the left side?
 
 **Dentist:** Exactly. Aisha has you booked for Thursday at 7:45.
+
+**Receptionist:** All done, Ms. Weber? So, today was the deep cleaning on the right side, that's two quarters of the mouth. That's 560 dollars. Your plan covers 60%, so your part is 224.
+
+**Patient:** And the left side next week is the same?
+
+**Receptionist:** The same, 224.
+
+**Patient:** My insurer wants me to submit the claims myself through the company portal. Can I have an itemized receipt, with the treatment codes?
+
+**Receptionist:** Of course. Here it is, with the codes for each quarter, and here's the written estimate for the whole treatment. Card?
+
+**Patient:** Card. Contactless.
+
+**Receptionist:** Perfect, it's gone through. We'll send you a reminder the day before Thursday.
+
+**Patient:** Seven forty-five, before work. Good.
 
 ### Stage 14: Follow-Up Appointment (Re-Evaluation, Ten Weeks Later)
 

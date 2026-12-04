@@ -113,6 +113,16 @@
 
 **Patient:** Okay. Ben, can you do the insurance bit? My hands are shaking.
 
+**Receptionist:** That's fine. Emily, you sit here and just breathe. Dr. Miller is just finishing with another patient, and then you're next. Five minutes at the most.
+
+**Patient's partner:** "Date and time of the accident." Today… what time was it, Em?
+
+**Patient:** Twenty to eight. I looked at my watch when I got up off the road.
+
+**Receptionist:** While you're waiting, if you feel dizzy or sick, or get a bad headache, tell me straight away, okay?
+
+**Patient:** Okay. I just feel shaky.
+
 ### Stage 3: Medical and Dental History
 
 **Dentist:** Emily, hi, I'm Dr. Brian Miller. Aisha told me about the wedding. Let's take care of you. First, how are you feeling right now, apart from the tooth?
@@ -220,6 +230,22 @@
 **Patient:** The broken one feels it. The other one, hmm, only a tiny bit.
 
 **Dentist:** That's common right after a knock. A tooth can be "stunned" and respond weakly for weeks, then recover. I'd like a few X-rays from different angles to check the roots.
+
+**Patient:** Okay.
+
+**Dentist:** Before we take them, is there any chance you could be pregnant?
+
+**Patient:** Oh. Um, no. I don't think so. We're waiting until after the wedding.
+
+**Dentist:** That's fine. Dental X-rays are a very small dose, and they're safe in pregnancy if they're needed, but I always ask. I'll put the holder in very gently behind your front teeth. Don't bite hard. Just close slowly until you feel it.
+
+**Patient:** It's pressing on the sore one.
+
+**Dentist:** I'll switch to a smaller one. Is that better?
+
+**Patient:** Yeah, that's okay.
+
+**Dentist:** Three pictures from slightly different angles. Keep still… *(beep)* Two more… *(beep)* … *(beep)* All done.
 
 ### Stage 7: Explaining Clinical Findings
 
@@ -396,6 +422,26 @@
 **Patient:** Got it. And contact sports? Not that I play any.
 
 **Dentist:** Then just cycling. Maybe take a taxi to the wedding.
+
+**Receptionist:** Emily, how are you doing?
+
+**Patient:** Better. I can actually smile. So what do I owe you?
+
+**Receptionist:** Today comes to 760 dollars: the assessment and X-rays, the treatment on the nerve, and reattaching the piece. Your insurance pays you back, so this receipt is important. And this is the accident report form. It has to reach your insurer within thirty days, with the receipt.
+
+**Patient:** Thirty days. Ben, can you put that in your bag?
+
+**Patient's partner:** Got it.
+
+**Patient:** Honestly, the wedding has eaten all our money. Do I have to pay all of it today?
+
+**Receptionist:** No, we can split it into two payments, today and next month, at no extra cost. Would that help?
+
+**Patient:** Heaps. Thank you.
+
+**Receptionist:** And Dr. Miller wants to see you in two weeks. That's just after the wedding. Does Monday afternoon work?
+
+**Patient:** Monday's fine. I'll be a married woman by then!
 
 ### Stage 14: Follow-Up Appointment (Two Weeks Later, Just After the Wedding)
 

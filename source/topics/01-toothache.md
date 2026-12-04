@@ -126,6 +126,16 @@
 
 **Receptionist:** Perfect. Have a seat, and Dr. Miller will come and get you shortly.
 
+**Patient:** *(a few minutes later, back at the desk)* Sorry. Here it asks what medicines I take. The blood pressure tablet, I don't remember the dose.
+
+**Receptionist:** Just write the name. If you have the box or a photo of it on your phone, even better. Dr. Miller will go through it with you anyway.
+
+**Patient:** Amlodipine… I think five. And how long is the wait, more or less?
+
+**Receptionist:** He's just finishing with someone. Ten minutes, maybe fifteen. If it's going to be longer, I'll come and tell you.
+
+**Patient:** Okay, no problem. I'll wait over there.
+
 ### Stage 3: Medical and Dental History
 
 **Dentist:** Lucas? Hi, I'm Dr. Brian Miller. Come on through. Have a seat. We'll keep the chair upright for now while we talk.
@@ -255,6 +265,14 @@
 **Patient:** That one… a bit sore. But all of them the same. Not sharp.
 
 **Dentist:** Okay. That fits with the tooth being inflamed more than cracked, although I can't fully rule out a crack until the old filling is out. Now I'll measure the gums around the tooth. You'll feel a little poke. All normal, which is good. And finally a small X-ray. It's a very low dose. Bite on this holder for me.
+
+**Patient:** No heavy apron? In Brazil they always put one on me.
+
+**Dentist:** Our machine sends a very narrow beam just to this tooth, so the rest of your body gets almost nothing. Current guidance says the apron isn't needed any more. But if you'd feel better with one, I'm happy to put it on.
+
+**Patient:** No, it's fine. I trust you.
+
+**Dentist:** Okay. Bite gently and keep still for me… *(beep)* Done. You can open. It'll be on the screen in a second.
 
 ### Stage 7: Explaining Clinical Findings
 
@@ -441,6 +459,24 @@
 **Patient:** Okay. Thank you, doctor. Honestly, it was not as bad as I thought.
 
 **Dentist:** I'm really glad. Aisha will book your next visit for about two weeks from now.
+
+**Receptionist:** How did it go, Lucas?
+
+**Patient:** Better than I thought, honestly. So, what do I pay today?
+
+**Receptionist:** Today is the emergency exam and the X-ray, 120 dollars. The root canal is charged when it's finished, at your next visit. Your plan covers 70% of today, so your part is 36 dollars. We'll send the claim to your insurer for the rest.
+
+**Patient:** Can I tap my card?
+
+**Receptionist:** Of course. Here's your receipt, and this is the printed estimate for the root canal and the crown. If your insurer ends up paying a different amount, we'll send you a statement with the difference.
+
+**Patient:** Okay. And the next appointment?
+
+**Receptionist:** Two weeks from today is Tuesday the 18th. Is 8:30 in the morning okay, before work?
+
+**Patient:** Perfect.
+
+**Receptionist:** You're booked. We'll send you a text reminder the day before. Feel better!
 
 ### Stage 14: Follow-Up Appointment (Two Weeks Later)
 

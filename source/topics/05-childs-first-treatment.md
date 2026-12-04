@@ -109,6 +109,16 @@
 
 **Receptionist:** Perfect. Children's check-ups are usually fully covered. I'll check what it says for treatment while you're in.
 
+**Patient:** *(looking at the door)* Is the drill in there?
+
+**Receptionist:** Today Dr. Brian is just counting your teeth and looking at them. Do you want to choose a book while you wait? There's one about a crocodile who goes to the dentist.
+
+**Patient:** Crocodiles have the most teeth.
+
+**Patient's mother:** *(filling in the form)* How long will we wait? He has school at one o'clock.
+
+**Receptionist:** Not long. About ten minutes, and the check-up takes about half an hour. You'll be fine for school.
+
 ### Stage 3: Medical and Dental History
 
 **Dentist:** Hi, Bao! I'm Dr. Brian. And you must be Mum. Bao, do you want to ride in my special chair? It goes up and down like a spaceship.
@@ -204,6 +214,20 @@
 **Dentist:** Good. Now I'd like to take two little pictures of your teeth with my special camera. You bite on this, like a cracker, and the camera says "beep". You have to be as still as a statue. Can you do statue?
 
 **Patient:** I'm the best at statue.
+
+**Dentist:** I can see that. Open wide like a crocodile… Now bite down on the cracker. Statue!
+
+**Patient:** *(mumbling)* It's tickly.
+
+**Dentist:** *(beep)* Perfect statue! One more on the other side.
+
+**Patient's mother:** Is the X-ray safe for him? He is so small.
+
+**Dentist:** It's a very small dose, about the same as a day or two of natural background radiation, and the machine is set for children. We only take X-rays when they change what we do. These show me whether the holes between his back teeth go deep.
+
+**Patient's mother:** Okay. I understand.
+
+**Dentist:** Ready, Bao? Statue… *(beep)* Two beeps, all done. Best statue I've seen all week.
 
 ### Stage 7: Explaining Clinical Findings
 
@@ -388,6 +412,22 @@
 **Dentist:** Maybe Grandma could have a special "treat time" after dinner, when she gives Bao his sweets. She still gets to spoil him, and his teeth get a break the rest of the day. Grandmas usually like having an important job.
 
 **Patient's mother:** *(laughs)* That is a good idea. She likes to be in charge.
+
+**Receptionist:** Bao! Dr. Brian says you were a superstar. Do you want to choose a sticker?
+
+**Patient:** The T-rex one!
+
+**Receptionist:** Good choice. Mum, today is the crown, 220 dollars. Your plan pays 60%, so your part is 88. The rubber rings were last week, and the fluoride varnish is covered.
+
+**Patient's mother:** Okay, by card. Can I have a letter for his school, please? He missed the morning.
+
+**Receptionist:** Of course, I'll print one now. And Dr. Brian would like to see Bao again in three weeks for the sealants. After school, at 3:30?
+
+**Patient's mother:** 3:30 is good. Will you send a reminder?
+
+**Receptionist:** Yes, a text two days before. Bye, Bao!
+
+**Patient:** Bye! *(showing the sticker)* Rawr!
 
 ### Stage 14: Follow-Up Appointment (Three Weeks Later, Sealants)
 

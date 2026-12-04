@@ -129,6 +129,16 @@
 
 **Receptionist:** Of course. Dr. Miller will go through everything with you.
 
+**Patient:** *(a few minutes later)* Excuse me. I took ibuprofen at eight o'clock. Can I take one more now? It hurts.
+
+**Receptionist:** Please write down what you took and what time on the form, and ask Dr. Miller. He'll tell you what's safe. You'll be in very soon, about five minutes.
+
+**Patient:** Okay. Yes. Five minutes.
+
+**Receptionist:** There's water there if you'd like some. And if the pain gets much worse while you're waiting, or you start to feel unwell, come and tell me straight away. Don't just sit there with it, okay?
+
+**Patient:** Okay. Thank you.
+
 ### Stage 3: Medical and Dental History
 
 **Dentist:** Ji-ho? Hi, I'm Dr. Miller. Come in and sit down. I can see that's sore. Your cheek is a bit swollen on the right.
@@ -242,6 +252,20 @@
 **Dentist:** I'm also checking under your tongue and the floor of your mouth. That's soft and normal, which is good. And your throat looks okay. I'd like to take a panoramic X-ray. It's the big one where the machine goes around your head. It shows all your teeth and the nerve in your jaw.
 
 **Patient:** Okay.
+
+**Dentist:** Could you take off your glasses and your necklace for me? Anything metal shows up on the X-ray as a shadow.
+
+**Patient:** *(takes them off)* Okay.
+
+**Dentist:** Stand here and hold these two handles. Now bite on this plastic block with your front teeth, in the little groove. Can you open enough for that?
+
+**Patient:** It hurts a bit. But… okay.
+
+**Dentist:** Good. Chin on the rest, lips together, and press your tongue up against the roof of your mouth. The machine will go around your head for about fifteen seconds. It comes quite close to your face, but it won't touch you. Keep completely still.
+
+**Patient:** *(nods)*
+
+**Dentist:** Here it goes… All done. You can let go and come back to the chair.
 
 ### Stage 7: Explaining Clinical Findings
 
@@ -432,6 +456,24 @@
 **Patient:** Neck swelling, under the tongue, can't swallow or breathe, can't open, high fever. Go to emergency.
 
 **Dentist:** Perfect. I'd like to see you again in two days to check it's improving. And Aisha will book the 3D scan for about two weeks from now.
+
+**Receptionist:** Ji-ho, how are you feeling?
+
+**Patient:** Still sore. But a little better, I think.
+
+**Receptionist:** Good. Today is 150 for the visit and 90 for the X-ray. Your plan covers 80% of emergency care, so you pay 48 dollars today. Keep this receipt. Your insurer might ask for it.
+
+**Patient:** Okay. And the medicine, where can I buy it?
+
+**Receptionist:** The pharmacy next door is open until nine. Just show them the prescription. Now, Dr. Miller wants to see you again in two days. Friday, morning or afternoon?
+
+**Patient:** Afternoon, please. In the morning I have a study group.
+
+**Receptionist:** Friday at 2:15. And the 3D scan in two weeks, after your exams. Shall I write the dates down for you?
+
+**Patient:** Yes, please. Thank you very much.
+
+**Receptionist:** Here you go. And good luck with your exams!
 
 ### Stage 14: Follow-Up Appointment (Two Days Later, then Surgery Planning)
 
