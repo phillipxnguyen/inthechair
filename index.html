@@ -756,7 +756,7 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .coverart .frame{padding:8% 7%}
 .ct{font-size:calc(var(--fs) * 2.5);max-width:100%}
 .cs{max-width:100%}
-.coverart{--fs:15px}
+.coverart{--fs:calc(15px * var(--u,1))}
 .k-title .pin.bk{font-size:calc(var(--fs) * 1.45)}
 
 .bk .dlg{grid-template-columns:2.05em minmax(0,1fr);column-gap:.5em;margin:0 12% .5em 0;--bub:#EAF3F3}
@@ -1346,10 +1346,21 @@ const Book = (() => {
   }
   const isMounted = () => !!(bookEl && bookEl.isConnected);
 
+  let unitU = 0;
+  function pageUnit(){
+    if (unitU) return unitU;
+    const probe = px => { const e = document.createElement("span"); e.style.cssText = `position:absolute;visibility:hidden;white-space:nowrap;font:${px}px/1 Arial,sans-serif`; e.textContent = "mmmmmmmmmmmmmmmmmmmm"; document.body.appendChild(e); const w = e.getBoundingClientRect().width; e.remove(); return w; };
+    const real = 100 * probe(6) / (probe(100) || 1);
+    unitU = real > 6.5 ? Math.ceil(real / 5.5 * 4) / 4 : 1;
+    return unitU;
+  }
   function layout(){
     const hdr = document.querySelector("header.bar").offsetHeight;
     const barH = (bar && bar.parentElement ? bar.parentElement.offsetHeight : 66), W = Math.max(280, document.documentElement.clientWidth - 24), H = Math.max(360, window.innerHeight - hdr - barH - 20);
-    const pw = 480, ph = 686, fs = 10.5;
+    // A browser with a minimum font size (Edge or Chrome: Settings › Appearance › Fonts) would enlarge the book's small type
+    // before the page is scaled to the window, so every page would overflow and the book would gain hundreds of pages.
+    // Lay the page out larger by the factor U instead and scale it down by the same amount: it looks the same everywhere.
+    const U = pageUnit(), pw = 480 * U, ph = 686 * U, fs = 10.5 * U;
     if (P.notesOpen === undefined || !mountedOnce){ P.notesOpen = false; mountedOnce = true; }
     const dockOn = P.notesOpen && (P.notesMode || "dock") === "dock";
     dockSide = !dockOn ? "" : W >= 900 ? "right" : "bottom";
@@ -1370,9 +1381,9 @@ const Book = (() => {
     bookEl.style.touchAction = zoomed ? "pan-x pan-y" : "pan-y";
     const ne = desk.querySelector("#bbNotes"); if (ne){ ne.hidden = !P.notesOpen; if (!ne.hidden) placeNotes(ne); }
     syncZoom();
-    L = { pw, ph, fs, mt: 52, mb: 56, mo: 50, mi: 38, ms: 44 };
+    L = { pw, ph, fs, mt: 52 * U, mb: 56 * U, mo: 50 * U, mi: 38 * U, ms: 44 * U };
     const st = desk.style;
-    st.setProperty("--pw", pw + "px"); st.setProperty("--ph", ph + "px"); st.setProperty("--fs", fs.toFixed(2) + "px");
+    st.setProperty("--pw", pw + "px"); st.setProperty("--ph", ph + "px"); st.setProperty("--fs", fs.toFixed(2) + "px"); st.setProperty("--u", String(U));
     for (const k of ["mt","mb","mo","mi","ms"]) st.setProperty("--" + k, L[k] + "px");
     st.minHeight = zoomed ? "" : Math.ceil(ph * K + 18) + "px";
     const bw = desk.querySelector("#bwrap"), bs = desk.querySelector("#bscale");
