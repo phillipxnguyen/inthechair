@@ -1282,7 +1282,7 @@ const Book = (() => {
             ${[["", "Off"], ["dentist", "I'm the dentist"], ["patient", "I'm the patient"], ["staff", "I'm the receptionist"]].map(([v, n]) => `<button data-wb="${v}" role="menuitemradio" aria-checked="${P.wb === v}">${esc(n)}</button>`).join("")}
             <div class="msep"></div>
             <button id="bbSound" role="menuitemcheckbox" aria-checked="${!!P.sound}">Page-turn sound</button>
-            <button id="bbPdf">Export PDF to print…</button>
+            <button id="bbPdf">Download the book (PDF)</button>
             <div class="mh">Vocabulary for wikiPhidia</div>
             <button id="bbVocSec">Send this section</button>
             <button id="bbVocCh">Send this chapter</button>
@@ -1743,8 +1743,20 @@ const Book = (() => {
     return `<div class="sheet ${side} k-${p.kind}">${head}<div class="pin bk"${p.fit && p.fit < 1 ? ` style="font-size:${(L.fs * p.fit).toFixed(2)}px"` : ""}>${p.html || ""}</div>${fo}</div>`;
   }
 
-  function printBook(){
-    if (!pages.length) return;
+  // The book as a file: the PDFs in pdf/ are made from these same pages by source/make_pdf.js.
+  const PDFS = { "en": "what-patients-need-english.pdf", "bi-zh": "what-patients-need-english-chinese.pdf", "bi-ko": "what-patients-need-english-korean.pdf" };
+  function downloadPdf(){
+    const ed = P.ed && PDFS[P.ed] ? P.ed : (!P.ed || P.ed === "en" ? "en" : "");
+    if (!ed || !/^https?:/.test(location.protocol)){ printBook(); return; }
+    const url = "pdf/" + PDFS[ed];
+    fetch(url, { method: "HEAD", cache: "no-store" }).then(r => {
+      if (!r.ok) throw 0;
+      const a = document.createElement("a"); a.href = url; a.download = PDFS[ed]; document.body.appendChild(a); a.click(); a.remove();
+      toast("Downloading the book as a PDF (7 × 10 in pages).");
+    }).catch(() => printBook());
+  }
+  window.chairsideBook = { ready: () => pages.length > 20, preparePrint: () => buildPrint() };
+  function buildPrint(){
     let box = document.getElementById("printBook"); if (box) box.remove();
     box = document.createElement("div"); box.id = "printBook";
     const ed = edition(); box.className = "printbook" + (ed.mode === "bi" ? " ed-bi" : ed.mode === "tr" ? " ed-tr" : "");
@@ -1753,6 +1765,11 @@ const Book = (() => {
     let h = "";
     for (let i = 1; i < pages.length; i++){ if (pages[i].kind === "endpaper") continue; h += `<div class="pp">${sheetHTML(i, i % 2 ? "r" : "l")}</div>`; }
     box.innerHTML = h; document.body.appendChild(box);
+    return box;
+  }
+  function printBook(){
+    if (!pages.length) return;
+    const box = buildPrint();
     const done = () => { box.remove(); window.removeEventListener("afterprint", done); };
     window.addEventListener("afterprint", done);
     toast("In the print window choose “Save as PDF”, or your printer. Page size 7 × 10 in; set margins to None.");
@@ -2391,7 +2408,7 @@ const Book = (() => {
         case "bbPrev": prev(); break;
         case "bbNext": next(); break;
         case "bbClose": close(); break;
-        case "bbPdf": printBook(); break;
+        case "bbPdf": downloadPdf(); break;
         case "bbVocSec": exportHereVocab("section"); break;
         case "bbVocCh": exportHereVocab("chapter"); break;
         case "bbSound": P.sound = !P.sound; saveP(); updateUI(); if (P.sound) sound(); break;
