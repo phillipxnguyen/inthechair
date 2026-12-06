@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Patients Need — Content editor</title>
+<style>
+:root{--ink:#1f1d1a;--mut:#7a746b;--line:#e6e0d4;--bg:#f4f1ea;--paper:#fffdf8;--acc:#0b6e69;--ed:#fff1a8;--ins:#dcf5df;--mov:#dbe8ff;--del:#c0392b;--fs:16px}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button{font:inherit;cursor:pointer}
+#top{position:fixed;inset:0 0 auto 0;height:52px;display:flex;align-items:center;gap:8px;padding:0 14px;background:#fff;border-bottom:1px solid var(--line);z-index:20}
+#top h1{font:600 15px Georgia,serif;margin:0 10px 0 0;white-space:nowrap}
+#top .b{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 10px;font-size:13.5px;white-space:nowrap}
+#top .b:disabled{opacity:.4;cursor:default}
+#top .b[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#top input{border:1px solid var(--line);border-radius:8px;padding:5px 10px;width:200px;font:inherit;font-size:13.5px}
+#top .sp{flex:1}
+#saved{font-size:12px;color:var(--mut);white-space:nowrap}
+#side,#hist{position:fixed;top:52px;bottom:0;overflow:auto;background:#fbf9f4;z-index:10}
+#side{left:0;width:270px;border-right:1px solid var(--line);padding:10px 8px 40px}
+#hist{right:0;width:300px;border-left:1px solid var(--line);padding:0 0 40px}
+#main{margin:52px 300px 0 270px;padding:28px 40px 50vh;min-height:100%}
+#doc{max-width:860px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:40px 56px 80px;font-size:var(--fs)}
+.sh{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:6px 8px 8px;display:flex;justify-content:space-between;align-items:center}
+.ol{display:block;width:100%;text-align:left;border:0;background:none;border-radius:6px;padding:3px 8px;color:var(--ink);font-size:13px;line-height:1.35;border-left:3px solid transparent}
+.ol:hover{background:#efeadf}
+.ol.l1{font-weight:700;margin-top:8px}.ol.l2{font-weight:600;padding-left:14px}.ol.l3{padding-left:26px;color:#4a463f;font-size:12.5px}
+.ol.chg{border-left-color:#f2c94c}.ol.dl{text-decoration:line-through;color:#b55}
+.ol.dragover{background:#d8e6ff}
+/* blocks */
+.bl{position:relative;display:flex;gap:6px;align-items:flex-start;margin:0 -44px 0 -44px;padding:2px 44px 2px 44px;border-radius:6px}
+.bl:hover{background:#faf6ec}
+.bl .g{position:absolute;left:4px;top:3px;display:flex;gap:1px;opacity:0;transition:opacity .1s}
+.bl:hover .g,.bl.sel .g{opacity:1}
+.g button{border:0;background:none;color:#9a9286;width:18px;height:22px;padding:0;border-radius:4px;font-size:13px;line-height:22px}
+.g button:hover{background:#ece6da;color:var(--ink)}
+.g .hd{cursor:grab}
+.bl.sel{background:#e3ecff}
+.bx{flex:1;min-width:0}
+[contenteditable]{outline:none;border-radius:3px}
+[contenteditable]:focus{box-shadow:0 0 0 2px #9cc3ff;background:#fff}
+[contenteditable]:empty::before{content:attr(data-ph);color:#bbb}
+.k-h1 .bx{font:700 1.75em/1.25 Georgia,serif;margin:1.4em 0 .4em}
+.k-tpart .bx{font:700 1.1em Georgia,serif;margin:.8em 0 .2em;color:#5a4a2a}
+.k-h2 .bx{font:700 1.4em/1.3 Georgia,serif;margin:1.2em 0 .3em}
+.k-h3 .bx{font:700 1.12em/1.35 Georgia,serif;margin:1em 0 .2em;color:#20343a}
+.k-h4 .bx{font-weight:700;margin:.7em 0 .1em;font-size:.95em;color:#5d564b;text-transform:uppercase;letter-spacing:.04em}
+.k-p .bx{margin:.3em 0}
+.k-s .bx{font-size:.9em;color:#5d564b}
+.k-li .bx{padding-left:1.2em;position:relative}.k-li .bx::before{content:"•";position:absolute;left:.2em;color:#9a9286}
+.k-toc .bx{display:flex;gap:12px}.k-toc .n{color:var(--mut);margin-left:auto}
+.k-dlg .bx{display:flex;gap:10px;margin:.2em 0}
+.who{flex:none;width:9.5em;font-weight:600;font-size:.85em;color:#6a3d4a;padding-top:.15em;text-align:right}
+.who.d{color:#0b5560}.who.r{color:#7a5a12}
+.say{flex:1}
+.k-phrase .bx{margin:.25em 0}.term{font-weight:700}.ex{color:#4a463f;font-style:italic;display:block}
+.k-row .bx{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;border-bottom:1px solid var(--line);padding:3px 0}
+.pgm{display:flex;align-items:center;gap:8px;color:#b4ab9c;font-size:11px;margin:14px 0 4px;user-select:none}
+.pgm::before,.pgm::after{content:"";flex:1;border-top:1px dashed #e3dccd}
+/* marks */
+.bl.ed{background:var(--ed)}
+.bl.ins{background:var(--ins)}
+.bl.mv{box-shadow:inset 3px 0 0 #4a7bd8}
+.bl.dl .bx{text-decoration:line-through;text-decoration-color:var(--del);color:#a29b90}
+.bl.dl{background:#fdeceb}
+.tag{position:absolute;right:6px;top:4px;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:0 5px;border-radius:4px;color:#fff;pointer-events:none}
+.tag.ed{background:#c99a06}.tag.ins{background:#2f8a45}.tag.mv{background:#4a7bd8}.tag.dl{background:var(--del)}
+.was{font-size:.82em;color:#9a5b52;text-decoration:line-through;margin:1px 0 3px;white-space:pre-wrap}
+.note{margin:3px 0 6px;font-size:.85em;background:#fff6d9;border:1px solid #f0d98a;border-radius:6px;padding:4px 8px;white-space:pre-wrap}
+.note b{color:#a3720a}
+body.hidedel .bl.dl{display:none}
+body.only .bl:not(.ed):not(.ins):not(.mv):not(.dl):not(.nt){display:none}
+body.only .pgm{display:none}
+body.noorig .was{display:none}
+.drop-b{box-shadow:0 -3px 0 #2f6fe0 !important}.drop-a{box-shadow:0 3px 0 #2f6fe0 !important}
+.hit{background:#ffe08a !important}
+/* history */
+#hist .hh{position:sticky;top:0;background:#fbf9f4;padding:10px 12px 8px;border-bottom:1px solid var(--line);z-index:1}
+.hi{padding:7px 12px;border-bottom:1px solid #eee7da;font-size:12.5px;cursor:pointer}
+.hi:hover{background:#f3eee3}
+.hi.off{opacity:.45}
+.hi .ht{display:flex;justify-content:space-between;color:var(--mut);font-size:11px}
+.hi .hk{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.hi .hk.edit{color:#a37a00}.hi .hk.ins{color:#2f8a45}.hi .hk.del{color:var(--del)}.hi .hk.move{color:#3a66c4}.hi .hk.note{color:#a3720a}
+.hi .hx{color:#4a463f;margin-top:2px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.hi .hx s{color:#a0574e}.hi .hx ins{text-decoration:none;background:#e3f6e5}
+.hi .hb{margin-top:3px}
+.hi .hb button{border:0;background:none;color:var(--acc);padding:0;font-size:12px;margin-right:10px}
+#menu{position:fixed;z-index:40;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px -10px rgba(0,0,0,.3);padding:5px;min-width:170px}
+#menu button{display:block;width:100%;text-align:left;border:0;background:none;padding:6px 10px;border-radius:6px;font-size:13.5px}
+#menu button:hover{background:#f1ece2}
+#menu hr{border:0;border-top:1px solid var(--line);margin:4px 0}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 14px;border-radius:10px;font-size:13.5px;z-index:50}
+#help{font-size:12px;color:var(--mut);padding:8px 12px}
+@media (max-width:1100px){#hist{display:none}#main{margin-right:0}body.showhist #hist{display:block;width:min(340px,90vw);box-shadow:-10px 0 30px -10px rgba(0,0,0,.25)}}
+@media (max-width:800px){#side{display:none}#main{margin-left:0;padding:16px 8px 50vh}#doc{padding:20px 22px 60px}body.showside #side{display:block;width:min(300px,86vw);box-shadow:10px 0 30px -10px rgba(0,0,0,.25)}#top input{width:110px}#top h1{display:none}.who{width:6.5em}}
+</style>
+</head>
+<body>
+<div id="top">
+  <h1>What Patients Need · content</h1>
+  <button class="b" id="bSide" title="Contents">☰</button>
+  <button class="b" id="bUndo" title="Undo (Ctrl+Z)">↶ Undo</button>
+  <button class="b" id="bRedo" title="Redo (Ctrl+Shift+Z)">↷ Redo</button>
+  <input id="q" type="search" placeholder="Find in the book…">
+  <button class="b" id="bOnly" aria-pressed="false" title="Show only what you changed">Changes only</button>
+  <button class="b" id="bDel" aria-pressed="true" title="Show deleted lines (struck through)">Deleted</button>
+  <button class="b" id="bOrig" aria-pressed="true" title="Show the old wording under changed lines">Old wording</button>
+  <button class="b" id="bZm" title="Text size">A−</button><button class="b" id="bZp" title="Text size">A+</button>
+  <span class="sp"></span>
+  <span id="saved"></span>
+  <button class="b" id="bHist" title="History">History</button>
+</div>
+<nav id="side"><div class="sh">Contents <span id="nch"></span></div><div id="ol"></div></nav>
+<main id="main"><div id="doc"></div></main>
+<aside id="hist"><div class="hh"><div class="sh" style="margin:0 0 6px">History <span id="nops"></span></div>
+</div>
+  <div id="hl"></div>
+  <div id="help">Click any text to change it. Enter adds a new line below; Backspace on an empty line removes it. Drag ⋮⋮ (or a heading in Contents) to move lines or whole sections. Shift-click ⋮⋮ to pick several lines. Every change is listed here and can be undone.</div>
+</aside>
+<div id="toast" hidden></div>
+<script src="book.js"></script>
+<script>
+"use strict";
+const BASE = window.BOOK || [];
+const byBase = Object.fromEntries(BASE.map(b => [b.id, b]));
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const $ = id => document.getElementById(id);
+const FIELDS = { dlg: ["who", "t"], phrase: ["t", "ex"], toc: ["t", "n"] };
+const fieldsOf = b => b.k === "row" ? (b.cells || []).map((_, i) => "c" + i) : (FIELDS[b.k] || ["t"]);
+const getF = (b, f) => f[0] === "c" && b.cells ? b.cells[+f.slice(1)] : b[f];
+const setF = (b, f, v) => { if (f[0] === "c" && b.cells){ b.cells = b.cells.slice(); b.cells[+f.slice(1)] = v; } else b[f] = v; };
+const isHead = b => /^(h1|h2|h3|tpart)$/.test(b.k);
+const lvl = b => b.k === "h1" || b.k === "tpart" ? 1 : b.k === "h2" ? 2 : b.k === "h3" ? 3 : 9;
+
+// ---------- history: a list of operations; the book is the base plus the first `head` of them ----------
+let OPS = [], head = 0, seq = 0;
+try { const s = JSON.parse(localStorage.getItem("wpn.editor") || "null"); if (s){ OPS = s.ops || []; head = s.head || 0; seq = s.seq || OPS.length; } } catch (e) {}
+let ST; // { order, blocks, flags }
+function compute(){
+  const blocks = {}, flags = {}; BASE.forEach(b => blocks[b.id] = b);
+  let order = BASE.map(b => b.id);
+  const F = id => flags[id] || (flags[id] = {});
+  const insertAfter = (ids, after) => { order = order.filter(x => !ids.includes(x)); const i = after ? order.indexOf(after) + 1 : 0; order.splice(i < 0 ? order.length : i, 0, ...ids); };
+  for (let i = 0; i < head; i++){
+    const o = OPS[i];
+    if (o.type === "edit"){ const b = blocks[o.id]; if (!b) continue; const c = Object.assign({}, b); setF(c, o.f, o.to); blocks[o.id] = c; F(o.id).ed = true; }
+    else if (o.type === "ins"){ blocks[o.id] = Object.assign({}, o.block, { id: o.id }); insertAfter([o.id], o.after); F(o.id).ins = true; }
+    else if (o.type === "del"){ o.ids.forEach(id => F(id).dl = true); }
+    else if (o.type === "undel"){ o.ids.forEach(id => F(id).dl = false); }
+    else if (o.type === "move"){ insertAfter(o.ids, o.to); o.ids.forEach(id => F(id).mv = true); }
+    else if (o.type === "note"){ F(o.id).note = o.to; }
+  }
+  // an edit that returns to the original wording is not a change
+  for (const id in flags){ const b0 = byBase[id], b = blocks[id]; if (flags[id].ed && b0 && fieldsOf(b0).every(f => (getF(b0, f) || "") === (getF(b, f) || ""))) flags[id].ed = false; }
+  ST = { order, blocks, flags };
+}
+let db = null, dbReady = false;
+function persist(){
+  try { localStorage.setItem("wpn.editor", JSON.stringify({ ops: OPS, head, seq })); } catch (e) {}
+}
+function push(o){
+  o.n = ++seq; o.at = new Date().toISOString();
+  const dropped = OPS.slice(head); OPS = OPS.slice(0, head); OPS.push(o); head = OPS.length;
+  persist(); compute(); render(); savedMsg();
+  if (db){ dropped.forEach(d => db.doc("ops/" + d.n).delete().catch(() => {})); db.doc("ops/" + o.n).set(o).then(savedMsg).catch(() => savedMsg("Not saved to the shared copy")); db.doc("meta/head").set({ head, n: o.n }).catch(() => {}); }
+}
+function setHead(h){
+  head = Math.max(0, Math.min(OPS.length, h)); persist(); compute(); render(); savedMsg();
+  if (db) db.doc("meta/head").set({ head, n: head ? OPS[head - 1].n : 0 }).catch(() => {});
+}
+const undo = () => { if (head > 0){ const o = OPS[head - 1]; setHead(head - 1); flash(o); } };
+const redo = () => { if (head < OPS.length){ setHead(head + 1); flash(OPS[head - 1]); } };
+function flash(o){ const id = o.id || (o.ids && o.ids[0]); const el = id && document.querySelector(`.bl[data-id="${id}"]`); if (el){ el.scrollIntoView({ block: "center", behavior: "smooth" }); el.classList.add("hit"); setTimeout(() => el.classList.remove("hit"), 900); } }
+function savedMsg(t){ $("saved").textContent = t || (db ? `Saved · ${head} change${head === 1 ? "" : "s"}` : `Saved in this browser · ${head} change${head === 1 ? "" : "s"}`); }
+
+// ---------- render ----------
+let SEL = new Set();
+function blockHTML(b, fl){
+  const ce = (f, cls, ph) => `<span class="${cls || ""}" contenteditable="plaintext-only" spellcheck="true" data-f="${f}" data-ph="${ph || ""}">${esc(getF(b, f) || "")}</span>`;
+  let inner;
+  if (b.k === "dlg"){ const w = (b.who || "").toLowerCase(), wc = /dentist|dr|surgeon|hygien|orthod/.test(w) ? "d" : /recept|nurse|assistant|staff/.test(w) ? "r" : ""; inner = `<span class="who ${wc}">${ce("who", "", "Speaker")}</span><span class="say">${ce("t", "", "What they say")}</span>`; }
+  else if (b.k === "phrase") inner = `<div>${ce("t", "term", "Phrase")}${ce("ex", "ex", "Example")}</div>`;
+  else if (b.k === "toc") inner = `${ce("t", "", "")}<span class="n">${esc(b.n || "")}</span>`;
+  else if (b.k === "row") inner = (b.cells || []).map((_, i) => ce("c" + i)).join("");
+  else inner = ce("t", "", "Type here");
+  const b0 = byBase[b.id];
+  const was = fl.ed && b0 ? fieldsOf(b0).filter(f => (getF(b0, f) || "") !== (getF(b, f) || "")).map(f => esc(getF(b0, f) || "")).join(" · ") : "";
+  const cls = ["bl", "k-" + b.k, fl.ed ? "ed" : "", fl.ins ? "ins" : "", fl.mv ? "mv" : "", fl.dl ? "dl" : "", fl.note ? "nt" : "", SEL.has(b.id) ? "sel" : ""].join(" ");
+  const tag = fl.dl ? "dl\">deleted" : fl.ins ? "ins\">new" : fl.ed ? "ed\">changed" : fl.mv ? "mv\">moved" : "";
+  return `<div class="${cls}" data-id="${b.id}"><span class="g"><button class="hd" draggable="true" title="Drag to move · Shift-click to select">⋮⋮</button><button class="mn" title="More">＋</button></span><div class="bx">${inner}</div>${tag ? `<span class="tag ${tag}</span>` : ""}</div>${was ? `<div class="was" data-for="${b.id}">${was}</div>` : ""}${fl.note ? `<div class="note" data-for="${b.id}"><b>Note:</b> ${esc(fl.note)}</div>` : ""}`;
+}
+function render(){
+  const keep = document.activeElement && document.activeElement.closest && document.activeElement.closest(".bl");
+  const focusId = keep && keep.dataset.id, focusF = focusId && document.activeElement.dataset.f;
+  const y = $("main").scrollTop, wy = window.scrollY;
+  let html = "", lastPg = null;
+  for (const id of ST.order){
+    const b = ST.blocks[id], fl = ST.flags[id] || {};
+    const pg = b.pg != null ? b.pg : "";
+    if (pg !== lastPg && !fl.ins){ if (pg) html += `<div class="pgm">p. ${esc(pg)}</div>`; lastPg = pg; }
+    html += blockHTML(b, fl);
+  }
+  $("doc").innerHTML = html;
+  window.scrollTo(0, wy);
+  if (focusId){ const el = document.querySelector(`.bl[data-id="${focusId}"] [data-f="${focusF}"]`); if (el) el.focus({ preventScroll: true }); }
+  renderOutline(); renderHist();
+  $("bUndo").disabled = head === 0; $("bRedo").disabled = head >= OPS.length;
+}
+function renderOutline(){
+  let h = ""; let changed = 0;
+  // mark a heading if anything in its section changed
+  const secChg = {}; let cur = [];
+  for (const id of ST.order){ const b = ST.blocks[id], fl = ST.flags[id] || {}; if (isHead(b)){ cur = cur.filter(x => lvl(ST.blocks[x]) < lvl(b)); cur.push(id); } if (fl.ed || fl.ins || fl.mv || fl.dl || fl.note){ changed++; cur.forEach(x => secChg[x] = true); } }
+  for (const id of ST.order){ const b = ST.blocks[id]; if (!isHead(b)) continue; const fl = ST.flags[id] || {};
+    h += `<button class="ol l${lvl(b)}${secChg[id] ? " chg" : ""}${fl.dl ? " dl" : ""}" data-id="${id}" draggable="true">${esc(b.t || "(untitled)")}</button>`; }
+  $("ol").innerHTML = h; $("nch").textContent = changed ? changed + " changed" : "";
+}
+const short = s => { s = String(s || ""); return s.length > 90 ? s.slice(0, 87) + "…" : s; };
+function opText(o){
+  const B = id => ST.blocks[id] || byBase[id] || {};
+  if (o.type === "edit") return `<s>${esc(short(o.from))}</s> → <ins>${esc(short(o.to))}</ins>`;
+  if (o.type === "ins") return `<ins>${esc(short(o.block.t || o.block.who || "(new line)"))}</ins>`;
+  if (o.type === "del" || o.type === "undel") return esc(o.ids.length > 1 ? `${o.ids.length} lines: ` : "") + esc(short(B(o.ids[0]).t || B(o.ids[0]).who));
+  if (o.type === "move") return esc((o.ids.length > 1 ? `${o.ids.length} lines, ` : "") + "“" + short(B(o.ids[0]).t) + "” to after “" + short(o.to ? B(o.to).t : "the start") + "”");
+  if (o.type === "note") return esc(short(o.to || "(note removed)"));
+  return "";
+}
+const KN = { edit: "changed", ins: "added", del: "deleted", undel: "restored", move: "moved", note: "note" };
+function renderHist(){
+  const items = OPS.map((o, i) => ({ o, i })).reverse();
+  $("hl").innerHTML = items.length ? items.map(({ o, i }) => { const t = new Date(o.at); const page = (ST.blocks[o.id || o.ids[0]] || {}).pg; return `<div class="hi${i >= head ? " off" : ""}" data-i="${i}"><div class="ht"><span class="hk ${o.type === "undel" ? "ins" : o.type}">${KN[o.type]}${page ? " · p. " + esc(page) : ""}</span><span>${t.toLocaleDateString()} ${t.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}</span></div><div class="hx">${opText(o)}</div><div class="hb">${i < head ? `<button data-h="to" title="Undo this and every change after it">Undo back to here</button>` : `<button data-h="redo" title="Redo up to this change">Redo up to here</button>`}</div></div>`; }).join("") : `<div class="hi" style="cursor:default;color:var(--mut)">No changes yet.</div>`;
+  $("nops").textContent = head ? head + "" : "";
+}
+
+// ---------- editing ----------
+let before = null;
+document.addEventListener("focusin", e => { const f = e.target.dataset && e.target.dataset.f; if (f){ before = e.target.textContent; } });
+document.addEventListener("focusout", e => { const el = e.target; if (!el.dataset || !el.dataset.f) return; const r = e.relatedTarget, rb = r && r.dataset && r.dataset.f && r.closest(".bl"); commit(el); if (rb && !rb.isConnected){ const n = document.querySelector(`.bl[data-id="${rb.dataset.id}"] [data-f="${r.dataset.f}"]`); if (n) n.focus({ preventScroll: true }); } });
+function commit(el){
+  const bl = el.closest(".bl"); if (!bl) return; const id = bl.dataset.id, f = el.dataset.f, b = ST.blocks[id];
+  const v = el.textContent.replace(/ /g, " ").replace(/\s+$/,"").replace(/^\s+/, ""), old = getF(b, f) || "";
+  if (v !== old) push({ type: "edit", id, f, from: old, to: v });
+  before = null;
+}
+const newId = () => "n" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+function addAfter(id, kind, extra){
+  const b = ST.blocks[id]; const k = kind || (b && /^(h1|h2|h3|h4|tpart|toc)$/.test(b.k) ? "p" : b ? b.k : "p");
+  const nb = Object.assign({ k, t: "", pg: b ? b.pg : "" }, k === "dlg" ? { who: b && b.k === "dlg" ? b.who : "" } : {}, k === "phrase" ? { ex: "" } : {}, extra || {});
+  const nid = newId(); push({ type: "ins", id: nid, after: id, block: nb });
+  const el = document.querySelector(`.bl[data-id="${nid}"] [data-f="${k === "dlg" && !nb.who ? "who" : "t"}"]`); if (el){ el.focus(); }
+}
+document.addEventListener("keydown", e => {
+  const mod = e.metaKey || e.ctrlKey;
+  const ed = e.target.dataset && e.target.dataset.f;
+  if (mod && e.key.toLowerCase() === "z"){ if (ed) e.target.blur(); e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
+  if (mod && e.key.toLowerCase() === "y"){ e.preventDefault(); redo(); return; }
+  if (ed){
+    const bl = e.target.closest(".bl"), id = bl.dataset.id;
+    if (e.key === "Escape"){ e.target.textContent = before != null ? before : e.target.textContent; e.target.blur(); }
+    else if (e.key === "Tab"){ e.preventDefault(); const all = [...document.querySelectorAll("#doc [data-f]")], i = all.indexOf(e.target), nx = all[i + (e.shiftKey ? -1 : 1)]; if (!nx) return; const nid = nx.closest(".bl").dataset.id, nf = nx.dataset.f; e.target.blur(); const n = document.querySelector(`.bl[data-id="${nid}"] [data-f="${nf}"]`); if (n) n.focus(); }
+    else if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); e.target.blur(); addAfter(id); }
+    else if (e.key === "Backspace" && !e.target.textContent && ![...bl.querySelectorAll("[data-f]")].some(x => x.textContent)){ e.preventDefault(); const prev = ST.order[ST.order.indexOf(id) - 1]; e.target.blur(); push({ type: "del", ids: [id] }); const p = prev && document.querySelector(`.bl[data-id="${prev}"] [data-f]:last-of-type`); if (p) p.focus(); }
+    return;
+  }
+  if ((e.key === "Delete" || e.key === "Backspace") && SEL.size){ e.preventDefault(); delSel(); }
+  if (e.key === "Escape" && SEL.size){ SEL.clear(); render(); }
+});
+function delSel(){ const ids = ST.order.filter(id => SEL.has(id)); if (!ids.length) return; const allDel = ids.every(id => (ST.flags[id] || {}).dl); SEL.clear(); push({ type: allDel ? "undel" : "del", ids }); }
+
+// block buttons
+let lastSel = null;
+$("doc").addEventListener("click", e => {
+  const bl = e.target.closest(".bl"); if (!bl) return; const id = bl.dataset.id;
+  if (e.target.closest(".hd")){
+    if (e.shiftKey && lastSel){ const a = ST.order.indexOf(lastSel), b = ST.order.indexOf(id); ST.order.slice(Math.min(a, b), Math.max(a, b) + 1).forEach(x => SEL.add(x)); }
+    else if (e.metaKey || e.ctrlKey || e.shiftKey){ SEL.has(id) ? SEL.delete(id) : SEL.add(id); }
+    else { if (SEL.size === 1 && SEL.has(id)) SEL.clear(); else { SEL.clear(); SEL.add(id); } }
+    lastSel = id; render(); return;
+  }
+  if (e.target.closest(".mn")){ menu(e.target.closest(".mn"), id); return; }
+  if (bl.classList.contains("dl") && !e.target.closest("[data-f]")) return;
+});
+function menu(btn, id){
+  closeMenu(); const fl = ST.flags[id] || {}, b = ST.blocks[id];
+  const m = document.createElement("div"); m.id = "menu";
+  const many = SEL.size > 1 && SEL.has(id);
+  m.innerHTML = `<button data-m="p">＋ Paragraph below</button><button data-m="dlg">＋ Dialogue line below</button><button data-m="h3">＋ Heading below</button><button data-m="li">＋ List item below</button><button data-m="phrase">＋ Key phrase below</button><hr>
+    <button data-m="note">${fl.note ? "Edit note" : "Add a note (what should change)"}</button>
+    <button data-m="up">Move up</button><button data-m="down">Move down</button>
+    <button data-m="del">${fl.dl ? "Restore" : many ? `Delete ${SEL.size} lines` : "Delete"}</button>${isHead(b) ? `<button data-m="delsec">${fl.dl ? "Restore" : "Delete"} the whole section</button>` : ""}`;
+  document.body.appendChild(m); const r = btn.getBoundingClientRect(); m.style.left = Math.min(r.left, innerWidth - 200) + "px"; m.style.top = Math.min(r.bottom + 4, innerHeight - m.offsetHeight - 8) + "px";
+  m.addEventListener("click", ev => { const a = ev.target.closest("[data-m]"); if (!a) return; closeMenu(); const k = a.dataset.m;
+    if (["p", "dlg", "h3", "li", "phrase"].includes(k)) addAfter(id, k);
+    else if (k === "note"){ const v = prompt("Note for this line (what should change):", fl.note || ""); if (v != null && v.trim() !== (fl.note || "")) push({ type: "note", id, from: fl.note || "", to: v.trim() }); }
+    else if (k === "up" || k === "down"){ const ids = many ? ST.order.filter(x => SEL.has(x)) : [id]; moveBy(ids, k === "up" ? -1 : 1); }
+    else if (k === "del"){ if (many) delSel(); else push({ type: fl.dl ? "undel" : "del", ids: [id] }); }
+    else if (k === "delsec"){ push({ type: fl.dl ? "undel" : "del", ids: sectionOf(id) }); }
+  });
+}
+function closeMenu(){ const m = $("menu"); if (m) m.remove(); }
+document.addEventListener("pointerdown", e => { if (!e.target.closest("#menu,.mn")) closeMenu(); });
+function sectionOf(id){ const i = ST.order.indexOf(id), L = lvl(ST.blocks[id]); let j = i + 1; while (j < ST.order.length && !(isHead(ST.blocks[ST.order[j]]) && lvl(ST.blocks[ST.order[j]]) <= L)) j++; return ST.order.slice(i, j); }
+function moveBy(ids, dir){
+  const rest = ST.order.filter(x => !ids.includes(x)); const first = ST.order.indexOf(ids[0]); const prevIdx = rest.indexOf(ST.order[first - 1]);
+  const to = dir < 0 ? rest[prevIdx - 1] || null : rest[prevIdx + 1] || rest[prevIdx]; if (dir < 0 && prevIdx < 0) return;
+  push({ type: "move", ids, from: ST.order[first - 1] || null, to: to === undefined ? null : to });
+}
+
+// drag and drop: lines in the page, sections in Contents
+let drag = null;
+document.addEventListener("dragstart", e => {
+  const h = e.target.closest && e.target.closest(".hd, .ol"); if (!h){ return; }
+  const id = h.closest(".bl") ? h.closest(".bl").dataset.id : h.dataset.id;
+  const ids = h.classList.contains("ol") ? sectionOf(id) : SEL.has(id) && SEL.size > 1 ? ST.order.filter(x => SEL.has(x)) : [id];
+  drag = { ids }; e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", ids.join(","));
+  if (h.closest(".bl")) e.dataTransfer.setDragImage(h.closest(".bl"), 20, 12);
+});
+function clearDrop(){ document.querySelectorAll(".drop-b,.drop-a,.dragover").forEach(x => x.classList.remove("drop-b", "drop-a", "dragover")); }
+document.addEventListener("dragover", e => {
+  if (!drag) return; const t = e.target.closest && e.target.closest(".bl, .ol"); clearDrop(); if (!t) return; e.preventDefault();
+  if (t.classList.contains("ol")){ t.classList.add("dragover"); return; }
+  const r = t.getBoundingClientRect(); t.classList.add(e.clientY < r.top + r.height / 2 ? "drop-b" : "drop-a");
+});
+document.addEventListener("drop", e => {
+  if (!drag) return; e.preventDefault(); const t = e.target.closest && e.target.closest(".bl, .ol"); const ids = drag.ids; drag = null; clearDrop(); if (!t) return;
+  let to;
+  if (t.classList.contains("ol")){ const sec = sectionOf(t.dataset.id); to = sec[sec.length - 1]; if (ids.includes(t.dataset.id)) return; }
+  else { const id = t.dataset.id; if (ids.includes(id)) return; const r = t.getBoundingClientRect(); to = e.clientY < r.top + r.height / 2 ? (ST.order.filter(x => !ids.includes(x))[ST.order.filter(x => !ids.includes(x)).indexOf(id) - 1] || null) : id; }
+  const from = ST.order[ST.order.indexOf(ids[0]) - 1] || null; if (from === to) return;
+  push({ type: "move", ids, from, to }); SEL.clear(); render();
+});
+document.addEventListener("dragend", () => { drag = null; clearDrop(); });
+
+// contents and history clicks
+$("ol").addEventListener("click", e => { const b = e.target.closest(".ol"); if (!b) return; const el = document.querySelector(`.bl[data-id="${b.dataset.id}"]`); if (el){ el.scrollIntoView({ block: "start" }); window.scrollBy(0, -64); } document.body.classList.remove("showside"); });
+$("hl").addEventListener("click", e => {
+  const it = e.target.closest(".hi"); if (!it || it.dataset.i == null) return; const i = +it.dataset.i, bt = e.target.closest("[data-h]");
+  if (bt){ if (bt.dataset.h === "to") setHead(i); else setHead(i + 1); return; }
+  flash(OPS[i]);
+});
+// toolbar
+$("bUndo").onclick = undo; $("bRedo").onclick = redo;
+const tog = (btn, cls, invert) => { btn.onclick = () => { const on = btn.getAttribute("aria-pressed") !== "true"; btn.setAttribute("aria-pressed", String(on)); document.body.classList.toggle(cls, invert ? !on : on); }; };
+tog($("bOnly"), "only"); tog($("bDel"), "hidedel", true); tog($("bOrig"), "noorig", true);
+$("bSide").onclick = () => document.body.classList.toggle("showside"); $("bHist").onclick = () => document.body.classList.toggle("showhist");
+let FS = +(localStorage.getItem("wpn.fs") || 16); const setFS = v => { FS = Math.max(12, Math.min(24, v)); document.documentElement.style.setProperty("--fs", FS + "px"); localStorage.setItem("wpn.fs", FS); }; setFS(FS);
+$("bZm").onclick = () => setFS(FS - 1); $("bZp").onclick = () => setFS(FS + 1);
+let qi = 0, qlast = "";
+$("q").addEventListener("keydown", e => { if (e.key !== "Enter") return; const q = $("q").value.trim().toLowerCase(); if (!q) return; if (q !== qlast){ qi = 0; qlast = q; }
+  const hits = ST.order.filter(id => { const b = ST.blocks[id]; return fieldsOf(b).some(f => String(getF(b, f) || "").toLowerCase().includes(q)); });
+  if (!hits.length){ toast("Not found"); return; } const id = hits[qi % hits.length]; qi++; flash({ id }); toast(`${(qi - 1) % hits.length + 1} of ${hits.length}`); });
+function toast(t){ const el = $("toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 1800); }
+
+compute(); render(); savedMsg();
+// shared copy on claude.ai: changes are kept in this artifact, where Claude reads them
+(async () => {
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const d = await window.claude.use("db"); if (!d) return;
+    const got = await new Promise((res, rej) => { const t = setTimeout(() => rej(new Error("timeout")), 10000); let un = null;
+      un = d.collection("ops").onSnapshot(s => { clearTimeout(t); res(s.docs.filter(x => x.exists).map(x => x.data())); if (un) un(); }, er => { clearTimeout(t); rej(er); }); });
+    const h = await new Promise(res => { const t = setTimeout(() => res(null), 10000); let un = null; un = d.doc("meta/head").onSnapshot(s => { clearTimeout(t); res(s.exists ? s.data() : null); if (un) un(); }, () => res(null)); });
+    db = d;
+    const remote = got.sort((a, b) => a.n - b.n);
+    if (remote.length){ OPS = remote; seq = Math.max(seq, remote[remote.length - 1].n); head = h ? Math.min(h.head, OPS.length) : OPS.length; persist(); compute(); render(); }
+    else if (OPS.length){ for (const o of OPS) await d.doc("ops/" + o.n).set(o); await d.doc("meta/head").set({ head, n: head ? OPS[head - 1].n : 0 }); }
+    savedMsg();
+  } catch (e) { savedMsg(); }
+})();
+</script>
+</body>
+</html>
