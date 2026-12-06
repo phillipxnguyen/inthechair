@@ -1845,8 +1845,10 @@ const Book = (() => {
   const mkList = () => Object.values(MK.map).sort((a, b) => a.idx - b.idx || a.blk - b.blk || (a.at < b.at ? -1 : 1));
   const mkShown = () => !opened ? [] : single ? [cur] : [cur, cur + 1];
   function mkConnect(){
-    const plat = window.claudePlatform;
+    if (MK.db || MK.wait) return;
+    const plat = window.claudePlatform || (window.claude && window.claude !== window.claudeLocal ? window.claude : null);
     if (!plat || !plat.use) return;
+    MK.wait = true;
     plat.use("db").then(db => {
       if (!db) return; MK.db = db;
       db.collection("marks").onSnapshot(snap => {
@@ -1877,6 +1879,7 @@ const Book = (() => {
   function mkWhere(i){ const p = pages[i] || {}; return [p.rhL, p.rhR].filter(Boolean).join(" · ") || (p.kind === "toc" ? "Contents" : p.kind || ""); }
   function mkToggle(force){
     MK.on = force != null ? !!force : !MK.on;
+    if (MK.on) mkConnect();
     if (MK.on && P.notesOpen){ P.notesOpen = false; const ne = desk.querySelector("#bbNotes"); if (ne) ne.hidden = true; }
     desk.classList.toggle("mk-on", MK.on); mkClose();
     const b = bar && bar.querySelector("#bbMarkBtn"); if (b) b.setAttribute("aria-pressed", String(MK.on));
@@ -3454,7 +3457,9 @@ async function exportBook(kind){
 fromHash();
 render();
 (async () => {
-  if (!window.claude || !window.claude.use){ S.failed = true; render(); return; }
+  // the book's own data (claude-local.js); on claude.ai the platform's window.claude cannot be replaced
+  const claude = window.claudeLocal || window.claude;
+  if (!claude || !claude.use){ S.failed = true; render(); return; }
   const timer = setTimeout(() => { if (!S.loaded){ S.failed = true; render(); } }, 10000);
   const later = () => { if (S.loaded && S.view !== "book") rerenderKeepFocus(); };
   claude.use("tts").then(t => { tts = t; later(); }).catch(() => {});

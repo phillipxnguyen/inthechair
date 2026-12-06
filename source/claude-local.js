@@ -171,5 +171,6 @@
   const services = { db, tts, downloads, user, sample: null };
   // Keep the artifact platform (if this page runs as a claude.ai artifact) for mark-up notes.
   window.claudePlatform = window.claude && window.claude.use ? window.claude : null;
-  window.claude = window.claudeLocal = { use: name => Promise.resolve(Object.prototype.hasOwnProperty.call(services, name) ? services[name] : null) };
+  window.claudeLocal = { use: name => Promise.resolve(Object.prototype.hasOwnProperty.call(services, name) ? services[name] : null) };
+  try { window.claude = window.claudeLocal; } catch (e) { /* on claude.ai window.claude is the platform's and stays */ }
 })();
