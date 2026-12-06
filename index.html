@@ -647,45 +647,40 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .k-front .fp .avt{background:#fff;border-radius:50%;border-bottom:0;padding:.3em;max-width:4.6em}
 .k-front .fp figcaption,.k-front .fp-cap{color:rgba(255,255,255,.82)}
 .bk>h3.sub:first-child{border-top:0;padding-top:0;margin-top:0}
-/* Edit mode */
-.bk .dlg.edited>.say,.bk .tr.edited,.bk p.edited,.bk h3.edited,.bk .li.edited,.bk .voc.edited{background:#FFF0A8!important;box-shadow:0 0 0 .18em #FFF0A8}
-.bk .dlg.edited>.say{box-shadow:inset 0 0 0 1.5px #E2B400}
-.ed-on .book [data-eu]{cursor:text}
-.ed-on .book .dlg[data-eu]:hover>.say,.ed-on .book p[data-eu]:hover,.ed-on .book h3[data-eu]:hover,.ed-on .book .li[data-eu]:hover,.ed-on .book .voc[data-eu]:hover,.ed-on .book .tr[data-eu]:hover{outline:1.5px dashed #C99A00;outline-offset:2px}
-#edBanner{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:12px;padding:8px 10px 8px 16px;border-radius:999px;background:#1F2A2C;color:#fff;font:13px/1.3 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:calc(100vw - 24px)}
-#edBanner span{opacity:.8}
-#edBanner button{font:600 12px system-ui,sans-serif;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
-#edBanner button.pri{background:#FFD84D;color:#1F2A2C;border-color:#FFD84D}
-@media (max-width:760px){#edBanner span{display:none}}
-#edPop{position:fixed;z-index:95;background:#fff;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.28);padding:12px;font:14px/1.4 system-ui,sans-serif;color:#1F2A2C}
-#edPop .eh,#edPanel .eh{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:12px;color:#5B6B6E}
-#edPop .eh span{flex:1}
-#edPop .eh button,#edPanel .eh button{border:0;background:none;font-size:16px;cursor:pointer;color:#5B6B6E}
-#edPop .eo{font-size:12.5px;color:#7A6A2E;background:#FFF8D6;border-radius:8px;padding:6px 8px;margin-bottom:8px}
-#edPop .eo span{display:block;font:600 10px system-ui;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
-#edPop textarea{width:100%;box-sizing:border-box;border:1.5px solid #C9D3D4;border-radius:8px;padding:8px 10px;font:15px/1.45 "Nunito Sans",system-ui,sans-serif;resize:vertical}
-#edPop textarea:focus{outline:none;border-color:#0E5F64}
-#edPop .eb{display:flex;gap:8px;align-items:center;margin-top:8px}
-#edPop .eb .sp{flex:1}
-#edPop .eb button,#edPanel .ef button{font:600 13px system-ui,sans-serif;border:1px solid #C9D3D4;background:#fff;border-radius:8px;padding:7px 12px;cursor:pointer}
-#edPop .eb button.pri{background:#0E5F64;border-color:#0E5F64;color:#fff}
-#edPop .ek{margin-top:6px;font-size:11px;color:#8A9799}
-#edPanel{position:fixed;inset:0;z-index:94;background:rgba(20,30,32,.35);display:flex;align-items:center;justify-content:center;padding:16px}
-#edPanel[hidden]{display:none}
-#edPanel .ep{background:#fff;border-radius:14px;width:min(760px,100%);max-height:calc(100vh - 32px);display:flex;flex-direction:column;font:14px/1.45 system-ui,sans-serif;color:#1F2A2C;box-shadow:0 16px 48px rgba(0,0,0,.3)}
-#edPanel .eh{padding:14px 16px 0}
-#edPanel .eh b{font-size:16px;color:#1F2A2C}
-#edPanel .eh span{flex:1}
-#edPanel .el{overflow:auto;padding:4px 16px 12px}
-#edPanel h4{margin:14px 0 6px;font:600 12px system-ui;letter-spacing:.06em;text-transform:uppercase;color:#0E5F64}
-#edPanel .ei{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:10px;align-items:start;padding:8px 0;border-top:1px solid #EEF1F1}
-#edPanel .ei .lg{font-size:11px;color:#8A9799;padding-top:2px}
-#edPanel .ei del{display:block;color:#A1453F;text-decoration:line-through;text-decoration-color:rgba(161,69,63,.5)}
-#edPanel .ei ins{display:block;color:#1E6B3A;text-decoration:none;background:#EAF6EE;border-radius:4px;padding:1px 4px;margin-top:3px}
-#edPanel .ei button{font:600 12px system-ui;border:1px solid #C9D3D4;background:#fff;border-radius:8px;padding:5px 10px;cursor:pointer}
-#edPanel .none{color:#5B6B6E;padding:16px 0}
-#edPanel .ef{display:flex;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid #EEF1F1;font-size:12.5px;color:#5B6B6E}
-#edPanel .ef span{flex:1}
+/* mark-up notes */
+.mk-on .book .page .sheet{cursor:text}
+.mk-on .book .page .sheet *{user-select:text;-webkit-user-select:text}
+.book .mk{position:relative;background-color:#FFF0A8 !important;box-shadow:0 0 0 2px #F2C94C;border-radius:4px}
+.book .mk::after{content:attr(data-mk);position:absolute;right:-3px;top:-7px;transform:translateX(100%);min-width:1.5em;padding:0 .35em;border-radius:99px;background:#D9480F;color:#fff;font:700 calc(var(--fs) * .8)/1.5 var(--ui, system-ui);text-align:center;z-index:3}
+.book mark.mkq{background:#FFD43B;color:inherit;border-radius:2px}
+#mkPanel{position:fixed;z-index:60;display:flex;flex-direction:column;background:#FFFDF5;border:1px solid #E9D98A;border-radius:14px;box-shadow:0 10px 30px -14px rgba(0,0,0,.35);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#2b2b2b;overflow:hidden}
+#mkPanel[hidden]{display:none}
+#mkPanel .mkhd{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid #EFE3A8}
+#mkPanel .mkc{font-size:12px;background:#F2C94C;border-radius:99px;padding:0 8px}
+#mkPanel .mktabs{margin-left:auto;display:flex;gap:2px;background:#F3ECCB;border-radius:8px;padding:2px}
+#mkPanel .mktabs button{border:0;background:none;padding:3px 9px;border-radius:6px;font:inherit;font-size:12.5px;cursor:pointer}
+#mkPanel .mktabs button[aria-pressed="true"]{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+#mkPanel .mkx{border:0;background:none;font-size:22px;line-height:1;cursor:pointer;padding:0 4px;color:#777}
+#mkPanel .mkl{flex:1;overflow:auto;padding:8px 12px}
+#mkPanel .mki{padding:9px 0;border-bottom:1px dashed #E9DFB4}
+#mkPanel .mkh{display:flex;align-items:center;gap:6px;font-size:12px;color:#777}
+#mkPanel .mkn{background:#D9480F;color:#fff;border-radius:99px;min-width:20px;text-align:center;font-size:12px;padding:0 5px}
+#mkPanel .mkp{white-space:nowrap;flex:none;border:0;background:none;padding:0;font:700 12px system-ui,sans-serif;color:#0B6E69;cursor:pointer;text-decoration:underline}
+#mkPanel .mkw{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#mkPanel .mkqt,#mkPop .mkqt{font-style:italic;color:#666;font-size:12.5px;margin:4px 0;border-left:3px solid #F2C94C;padding-left:7px}
+#mkPanel .mkt{white-space:pre-wrap}
+#mkPanel .mkb{display:flex;gap:10px;margin-top:3px}
+#mkPanel .mkb button,#mkPanel .mkf button{border:0;background:none;padding:0;font:inherit;font-size:12px;color:#0B6E69;cursor:pointer}
+#mkPanel .mke{color:#777;font-size:13px;margin:10px 0}
+#mkPanel .mkf{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-top:1px solid #EFE3A8;font-size:12px;color:#777}
+#mkPop{position:fixed;z-index:70;background:#fff;border-radius:12px;box-shadow:0 14px 40px -12px rgba(0,0,0,.4);border:1px solid #E9D98A;padding:10px 12px;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#2b2b2b}
+#mkPop .mkph{font-size:12px;color:#777}
+#mkPop textarea{width:100%;box-sizing:border-box;font:inherit;border:1px solid #ccc;border-radius:8px;padding:7px 9px;resize:vertical;margin-top:4px}
+#mkPop .mkpb{display:flex;gap:8px;align-items:center;margin-top:8px}
+#mkPop .mkpb span{flex:1}
+#mkPop .mkpb button{border:1px solid #ccc;background:#fff;border-radius:8px;padding:5px 12px;font:inherit;cursor:pointer}
+#mkPop .mkpb .pri{background:#0B6E69;border-color:#0B6E69;color:#fff}
+@media print{#mkPanel,#mkPop{display:none !important}.book .mk{background:none !important;box-shadow:none}.book .mk::after{display:none}}
 #printBook{display:none}
 @media print{
   @page{size:7in 10in;margin:0}
@@ -1268,6 +1263,7 @@ function renderBlocks(blocks, ctx){
 
 const VIEWS = ["book","practice","phrases","manuscript","import"];
 function go(view, tid, sec){
+  { const mp = document.getElementById("mkPanel"), pp = document.getElementById("mkPop"); if (pp) pp.remove(); if (mp && view !== "book") mp.hidden = true; }
   try { clearTimeout(rpT); rpRun++; if (CALL.on) callEnd(); } catch(e){}
   if (speakingEl || S.scene || Book.reading()) stopSpeaking();
   S.view = view; if (tid !== undefined) S.tid = tid; if (sec !== undefined) S.sec = sec;
@@ -1335,6 +1331,7 @@ const Book = (() => {
         </div>
         <div class="more edsel"><button id="bbEd" class="edbtn" aria-haspopup="true" aria-expanded="false" title="Edition"><span>${esc((EDITIONS().find(([k]) => k === P.ed) || EDITIONS()[0])[1])}</span></button><div class="menu" id="bbEdMenu" hidden><div class="mh">Edition</div>${EDITIONS().map(([k, n]) => `<button data-ed="${k}" role="menuitemradio" aria-checked="${P.ed === k}">${esc(n)}</button>`).join("")}</div></div>
         <div class="zoom"><button id="bbZout" class="ic" title="Zoom out (Ctrl −)" aria-label="Zoom out">−</button><button id="bbZfit" class="zpct" title="Fit the page to the window (Ctrl 0)">100%</button><button id="bbZin" class="ic" title="Zoom in (Ctrl +)" aria-label="Zoom in">+</button></div>
+        <button id="bbMarkBtn" class="ic" aria-pressed="false" title="Notes for changes: select words or click a line, write what should change (M)" aria-label="Notes for changes"><b style="font:700 15px var(--book)">✎</b></button>
         <button id="bbNotesBtn" class="ic" aria-pressed="false" title="Notes: words and explanations (N)" aria-label="Notes"><b style="font:700 14px var(--book)">Aa</b></button>
         <button id="bbMark" class="ic" aria-pressed="false" title="Bookmark this page (B)" aria-label="Bookmark">${ICON.mark}</button>
         <div class="more"><button id="bbMore" class="ic" aria-haspopup="true" aria-expanded="false" aria-label="More">${ICON.dots}</button>
@@ -1344,9 +1341,6 @@ const Book = (() => {
             <div class="msep"></div>
             <button id="bbSound" role="menuitemcheckbox" aria-checked="${!!P.sound}">Page-turn sound</button>
             <button id="bbPdf">Download the book (PDF)</button>
-            <div class="mh">Edit</div>
-            <button id="bbEdit" role="menuitemcheckbox" aria-checked="${ED.on}">Edit mode: change lines in place</button>
-            <button id="bbEdits">Edits…</button>
             <div class="mh">Vocabulary for wikiPhidia</div>
             <button id="bbVocSec">Send this section</button>
             <button id="bbVocCh">Send this chapter</button>
@@ -1386,7 +1380,7 @@ const Book = (() => {
     // Lay the page out larger by the factor U instead and scale it down by the same amount: it looks the same everywhere.
     const U = pageUnit(), pw = 480 * U, ph = 686 * U, fs = 10.5 * U;
     if (P.notesOpen === undefined || !mountedOnce){ P.notesOpen = false; mountedOnce = true; }
-    const dockOn = P.notesOpen && (P.notesMode || "dock") === "dock";
+    const dockOn = MK.on || (P.notesOpen && (P.notesMode || "dock") === "dock");
     dockSide = !dockOn ? "" : W >= 900 ? "right" : "bottom";
     NW = dockSide === "right" ? Math.round(Math.max(300, Math.min(400, W * 0.28))) : 0;
     NH = dockSide === "bottom" ? Math.round(Math.max(200, Math.min(H - 240, H * 0.42))) : 0;
@@ -1404,6 +1398,7 @@ const Book = (() => {
     desk.style.height = zoomed ? (NH ? H - NH - 8 + 10 + NH + 12 : H + 10) + "px" : "";
     bookEl.style.touchAction = zoomed ? "pan-x pan-y" : "pan-y";
     const ne = desk.querySelector("#bbNotes"); if (ne){ ne.hidden = !P.notesOpen; if (!ne.hidden) placeNotes(ne); }
+    mkRender();
     syncZoom();
     L = { pw, ph, fs, mt: 52 * U, mb: 56 * U, mo: 50 * U, mi: 38 * U, ms: 44 * U };
     const st = desk.style;
@@ -1430,67 +1425,12 @@ const Book = (() => {
     const mk = (a, b, first) => render(mainS.slice(Math.min(a, nm), Math.min(b, nm)).join(gl(mainHow)), subS.slice(Math.max(0, a - nm), Math.max(0, b - nm)).join(gl(how)), first);
     return { n, mk };
   }
-  // ---------- Edit mode: change any line in place; edits are marked and kept until they are put into the book ----------
-  // An edit is { tid, lang, u, orig, text, at }: unit u of topic tid in "en" or a translation language. Kept in this browser
-  // and, when the page runs as a claude.ai artifact with a database, in its "edits" collection, where Claude reads them.
-  const ED = { on: false, map: {}, db: null, synced: false };
-  const edKey = (tid, lang, u) => `${tid}~${lang}~${u}`;
-  try { ED.map = JSON.parse(localStorage.getItem("chairside.edits") || "{}"); } catch (e) { ED.map = {}; }
-  const edSaveLocal = () => { try { localStorage.setItem("chairside.edits", JSON.stringify(ED.map)); } catch (e) {} };
-  const edFor = (tid, lang) => Object.values(ED.map).filter(e => e.tid === tid && e.lang === lang);
-  function edConnect(){
-    const plat = window.claudePlatform || (window.claude && window.claude !== window.claudeLocal ? window.claude : null);
-    if (!plat || !plat.use) return;
-    plat.use("db").then(db => {
-      if (!db) return; ED.db = db;
-      db.collection("edits").onSnapshot(snap => {
-        const next = {}; snap.docs.forEach(d => { if (d.exists){ const v = d.data(); if (v && v.tid) next[d.id] = v; } });
-        // edits made here before the database answered are sent up once
-        if (!ED.synced){ ED.synced = true; for (const k in ED.map) if (!next[k]){ next[k] = ED.map[k]; db.doc("edits/" + k).set(ED.map[k]).catch(() => {}); } }
-        ED.map = next; edSaveLocal(); edChanged();
-      }, () => {});
-    }).catch(() => {});
-  }
-  edConnect();
-  function edOrig(tid, lang, u){
-    if (lang === "en"){ const t = S.topics.find(x => x.id === tid); return t ? (build(t).units[u] || "") : ""; }
-    const d = S.tr[tid + "-" + lang]; return d && d.units ? (d.units[u] || "") : "";
-  }
-  function edPut(tid, lang, u, text){
-    const k = edKey(tid, lang, u), orig = ED.map[k] ? ED.map[k].orig : edOrig(tid, lang, u);
-    if (text.trim() === orig.trim()){ edDrop(k); return; }
-    ED.map[k] = { tid, lang, u, orig, text: text.trim(), at: new Date().toISOString() }; edSaveLocal();
-    if (ED.db) ED.db.doc("edits/" + k).set(ED.map[k]).catch(() => toast("Saved in this browser only: the shared copy did not answer."));
-    edChanged();
-  }
-  function edDrop(k){
-    if (!ED.map[k]) return; delete ED.map[k]; edSaveLocal();
-    if (ED.db) ED.db.doc("edits/" + k).delete().catch(() => {});
-    edChanged();
-  }
-  // Put the edits into a topic before it is laid out
-  function edApplyEn(t, B){
-    const es = edFor(t.id, "en"); if (!es.length) return B;
-    const C = JSON.parse(JSON.stringify(B)), byU = Object.fromEntries(es.map(e => [e.u, e.text]));
-    C.secs.forEach(s => s.blocks.forEach(b => {
-      if (b.t === "dlg" && byU[b.u + 1] != null) b.say = byU[b.u + 1];
-      else if ((b.t === "p" || b.t === "h3" || b.t === "h4") && byU[b.u] != null) b.text = byU[b.u];
-      else if ((b.t === "ul" || b.t === "ol") && b.items) b.items = b.items.map((x, i) => byU[b.u + i] != null ? byU[b.u + i] : x);
-    }));
-    if (C.units) es.forEach(e => { C.units[e.u] = e.text; });
-    return C;
-  }
-  function edApplyTr(t, lang, tu){
-    if (!tu) return tu; const es = edFor(t.id, lang); if (!es.length) return tu;
-    const c = tu.slice(); es.forEach(e => { c[e.u] = e.text; }); return c;
-  }
-  function X(tu, mode, lang, u, en, tid){ const t = tu && tu[u]; if (mode === "tr" && t) return { main: inline(t), sub: "" }; if (mode === "bi" && t) return { main: inline(en), sub: `<span class="tr" lang="${lang}"${tid ? ` data-eu="${edKey(tid, lang, u)}"` : ""}>${inline(t)}</span>` }; return { main: inline(en), sub: "" }; }
+  function X(tu, mode, lang, u, en){ const t = tu && tu[u]; if (mode === "tr" && t) return { main: inline(t), sub: "" }; if (mode === "bi" && t) return { main: inline(en), sub: `<span class="tr" lang="${lang}">${inline(t)}</span>` }; return { main: inline(en), sub: "" }; }
   function chapterBlocks(t){
-    const B = edApplyEn(t, build(t)), ed = edition(), trr = trFor(t, ed.lang), tu = edApplyTr(t, ed.lang, trr && !trr.stale ? trr.units : null), mode = tu ? ed.mode : "en", lang = ed.lang;
-    const EU = u => ` data-eu="${edKey(t.id, mode === "tr" && tu && tu[u] ? lang : "en", u)}"`, ET = u => ` data-eu="${edKey(t.id, lang, u)}"`, XT = (u, en) => X(tu, mode, lang, u, en, t.id);
+    const B = build(t), ed = edition(), trr = trFor(t, ed.lang), tu = trr && !trr.stale ? trr.units : null, mode = tu ? ed.mode : "en", lang = ed.lang;
     const out = [];
     for (const s of B.secs){
-      const st = XT(s.u, s.title);
+      const st = X(tu, mode, lang, s.u, s.title);
       out.push({ html: `<h2 class="sec" style="--sc:${secColor(s.key)}"><span class="lt">${esc(s.key)}</span><span><span class="kk">${esc(t.kind === "specialty" ? t.title : family(s.key))}</span>${st.main}${st.sub}</span></h2>`, keep: true, sec: s.key, secTitle: s.title, anchor: `${t.id}:${s.key}:h`, head: true, brk: true });
       let n = 0, castDone = false;
       for (const [bi, b] of s.blocks.entries()){
@@ -1503,31 +1443,31 @@ const Book = (() => {
           out.push({ html: `<div class="cast-in">${[...seen.values()].map(d => `<span class="cm ${d.role}${/^patient['’]s\b/i.test(d.who) ? " fam" : ""}">${avatar(castOf(t, d.who), "hd")}<span class="cn">${nm(d)}</span></span>`).join("")}</div>`, keep: true, sec: s.key, secTitle: s.title, anchor: null });
         }
         if (b.t === "h3" || b.t === "h4"){
-          const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)\s*[:.]\s*(.*)$/i); const x = XT(b.u, b.text);
+          const m = b.text.match(/^(Stage\s+\d+|[A-Z]\d+)\s*[:.]\s*(.*)$/i); const x = X(tu, mode, lang, b.u, b.text);
           let html;
           if (m && mode !== "tr"){ html = `<span class="stg">${esc(m[1])}</span>${inline(m[2])}${x.sub.replace(/(<span class="tr"[^>]*>)\s*(?:[A-Z]\d+[.:：]|第\s*\d+\s*阶段[:：]|\d+\s*단계[:：]|Stage\s+\d+[:.])\s*/, "$1")}`; } else html = x.main + x.sub;
-          out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}"${EU(b.u)}>${html}</h3>`, keep: true, stage: plain(b.text), sec: s.key, secTitle: s.title, anchor: a });
+          out.push({ html: `<h3 class="sub${s.key === "G" ? " gcard" : ""}" style="--sc:${secColor(s.key)}">${html}</h3>`, keep: true, stage: plain(b.text), sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "p"){
-          const x = XT(b.u, b.text); const short = plain(b.text).length < 90; const tt = tu && tu[b.u];
-          const sp = splitter(mode === "tr" && tt ? tt : b.text, mode === "bi" && tt ? tt : "", lang, mode, (m, sb, first) => `<p class="${short ? "c" : ""} main${first ? "" : " cont"}"${EU(b.u)}>${inline(m)}${sb ? `<span class="tr" lang="${lang}"${ET(b.u)}>${inline(sb)}</span>` : ""}</p>`);
-          out.push({ html: `<p class="${short ? "c" : ""} main"${EU(b.u)}>${x.main}${x.sub}</p>`, split: sp, sec: s.key, secTitle: s.title, anchor: a });
+          const x = X(tu, mode, lang, b.u, b.text); const short = plain(b.text).length < 90; const tt = tu && tu[b.u];
+          const sp = splitter(mode === "tr" && tt ? tt : b.text, mode === "bi" && tt ? tt : "", lang, mode, (m, sb, first) => `<p class="${short ? "c" : ""} main${first ? "" : " cont"}">${inline(m)}${sb ? `<span class="tr" lang="${lang}">${inline(sb)}</span>` : ""}</p>`);
+          out.push({ html: `<p class="${short ? "c" : ""} main">${x.main}${x.sub}</p>`, split: sp, sec: s.key, secTitle: s.title, anchor: a });
         } else if (b.t === "ul" || b.t === "ol"){
-          if (s.key === "H" || b.items.every(it => /^\*\*.+?\*\*\s*[:：]/.test(it))){ b.items.forEach((it, i) => { const src = mode === "tr" && tu && tu[b.u + i] ? tu[b.u + i] : it; const x = XT(b.u + i, it); const m = src.match(/^\*\*(.+?)\*\*\s*[:：]\s*(.*)$/); const body = m ? `<span class="term">${inline(m[1])}</span><span class="ex">${inline(m[2])}</span>` : `<span class="ex">${x.main}</span>`; out.push({ html: `<div class="voc main${i === 0 ? " first" : ""}${i === b.items.length - 1 ? " last" : ""}"${EU(b.u + i)}>${body}${x.sub}</div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); }); continue; }
-          b.items.forEach((it, i) => { const x = XT(b.u + i, it); out.push({ html: `<div class="li${i === b.items.length - 1 ? " last" : ""}"${EU(b.u + i)}><span class="mk">${b.t === "ol" ? (i + 1) + "." : "–"}</span><span class="main">${x.main}${x.sub}</span></div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); });
+          if (s.key === "H" || b.items.every(it => /^\*\*.+?\*\*\s*[:：]/.test(it))){ b.items.forEach((it, i) => { const src = mode === "tr" && tu && tu[b.u + i] ? tu[b.u + i] : it; const x = X(tu, mode, lang, b.u + i, it); const m = src.match(/^\*\*(.+?)\*\*\s*[:：]\s*(.*)$/); const body = m ? `<span class="term">${inline(m[1])}</span><span class="ex">${inline(m[2])}</span>` : `<span class="ex">${x.main}</span>`; out.push({ html: `<div class="voc main${i === 0 ? " first" : ""}${i === b.items.length - 1 ? " last" : ""}">${body}${x.sub}</div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); }); continue; }
+          b.items.forEach((it, i) => { const x = X(tu, mode, lang, b.u + i, it); out.push({ html: `<div class="li${i === b.items.length - 1 ? " last" : ""}"><span class="mk">${b.t === "ol" ? (i + 1) + "." : "–"}</span><span class="main">${x.main}${x.sub}</span></div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + i }); });
         } else if (b.t === "table"){
           const hdrRow = b.rows.length > 1 && b.rows[0].every(c => c && !/\*\*/.test(c)) && b.rows[0].length === 2 && /treatment|item|fee|cost|治疗|치료/i.test(b.rows[0].join(" "));
           b.rows.forEach((r, ri) => {
-            const cells = r.map((c, ci) => c ? XT(b.cells[ri][ci], c) : { main: "", sub: "" });
+            const cells = r.map((c, ci) => c ? X(tu, mode, lang, b.cells[ri][ci], c) : { main: "", sub: "" });
             const cls = ["row2", ri === 0 ? "first" : "", ri === b.rows.length - 1 ? "lastrow" : "", hdrRow && ri === 0 ? "th" : ""].join(" ");
             out.push({ html: `<div class="${cls}"><span class="k">${cells[0].main}${cells[0].sub}</span><span class="v main">${cells.slice(1).map(c => c.main + c.sub).join(" ")}</span></div>`, sec: s.key, secTitle: s.title, anchor: a + ":" + ri });
           });
         } else if (b.t === "dlg"){
-          const w = XT(b.u, b.who), y = XT(b.u + 1, b.say);
+          const w = X(tu, mode, lang, b.u, b.who), y = X(tu, mode, lang, b.u + 1, b.say);
           const whoMain = mode === "tr" && tu && tu[b.u] ? esc(tu[b.u]) : esc(b.who);
           const whoSub = mode === "bi" && tu && tu[b.u] ? `<span class="trw" lang="${lang}">${esc(tu[b.u])}</span>` : "";
           const hint = mode === "en" ? `<span class="hint" aria-hidden="true">${letters(b.say)}</span>` : "";
           const tt = tu && tu[b.u + 1];
-          const sp = splitter(mode === "tr" && tt ? tt : b.say, mode === "bi" && tt ? tt : "", lang, mode, (m, sb, first) => `<div class="dlg ${b.role}${/^patient['’]s\b/i.test(b.who) ? " fam" : ""}${first ? "" : " cont"}" data-k="${a}" data-role="${b.role}"${EU(b.u + 1)}>${first ? `${avatar(castOf(t, b.who), "hd")}<span class="who" title="Listen">${whoMain}${whoSub}</span>` : ""}<div class="say">${m ? `<p class="main">${inline(m)}</p>` : ""}${m && mode === "en" ? `<span class="hint" aria-hidden="true">${letters(m)}</span>` : ""}${sb ? `<span class="tr" lang="${lang}"${ET(b.u + 1)}>${inline(sb)}</span>` : ""}</div></div>`);
+          const sp = splitter(mode === "tr" && tt ? tt : b.say, mode === "bi" && tt ? tt : "", lang, mode, (m, sb, first) => `<div class="dlg ${b.role}${/^patient['’]s\b/i.test(b.who) ? " fam" : ""}${first ? "" : " cont"}" data-k="${a}" data-role="${b.role}">${first ? `${avatar(castOf(t, b.who), "hd")}<span class="who" title="Listen">${whoMain}${whoSub}</span>` : ""}<div class="say">${m ? `<p class="main">${inline(m)}</p>` : ""}${m && mode === "en" ? `<span class="hint" aria-hidden="true">${letters(m)}</span>` : ""}${sb ? `<span class="tr" lang="${lang}">${inline(sb)}</span>` : ""}</div></div>`);
           out.push({ html: sp.mk(0, sp.n, true), split: sp, sec: s.key, secTitle: s.title, anchor: a });
         }
       }
@@ -1894,83 +1834,128 @@ const Book = (() => {
     toast("In the print window choose “Save as PDF”, or your printer. Page size 7 × 10 in; set margins to None.");
     (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(() => window.print(), 300));
   }
-  // ---------- Edit mode: the page side ----------
-  const edTitle = tid => { const t = S.topics.find(x => x.id === tid); return t ? (t.kind === "specialty" ? t.title : `Ch ${t.number} · ${t.title}`) : tid; };
-  const edLangName = l => l === "en" ? "English" : (LANGS[l] ? LANGS[l].name : l);
-  let edTimer = null;
-  function edChanged(){
-    edBanner();
-    const pn = document.getElementById("edPanel"); if (pn && !pn.hidden) edPanel(true);
-    clearTimeout(edTimer); edTimer = setTimeout(() => { if (isMounted()) refresh(true); }, 60);
+  // Mark-up notes: the author selects text (or clicks a line) on a page and writes a note beside it. Notes are marked on
+  // the page and listed beside the book with their page numbers. They are kept in this browser and, when the page runs
+  // as a claude.ai artifact with a database, in its "marks" collection, where Claude reads them to make the changes.
+  const MK = { on: false, map: {}, db: null, synced: false, all: false };
+  const MK_BLK = "p, li, .li, .voc, h1, h2, h3, h4, h5, td, th, .row2, .dlg, figure, .ilb";
+  try { MK.map = JSON.parse(localStorage.getItem("chairside.marks") || "{}"); } catch (e) { MK.map = {}; }
+  const mkSave = () => { try { localStorage.setItem("chairside.marks", JSON.stringify(MK.map)); } catch (e) {} };
+  const mkEd = () => P.ed || "en";
+  const mkList = () => Object.values(MK.map).sort((a, b) => a.idx - b.idx || a.blk - b.blk || (a.at < b.at ? -1 : 1));
+  const mkShown = () => !opened ? [] : single ? [cur] : [cur, cur + 1];
+  function mkConnect(){
+    const plat = window.claudePlatform;
+    if (!plat || !plat.use) return;
+    plat.use("db").then(db => {
+      if (!db) return; MK.db = db;
+      db.collection("marks").onSnapshot(snap => {
+        const next = {}; snap.docs.forEach(d => { if (d.exists){ const v = d.data(); if (v && v.id) next[d.id] = v; } });
+        if (!MK.synced){ MK.synced = true; for (const k in MK.map) if (!next[k]){ next[k] = MK.map[k]; db.doc("marks/" + k).set(MK.map[k]).catch(() => {}); } }
+        MK.map = next; mkSave(); mkRefresh();
+      }, () => {});
+    }).catch(() => {});
   }
-  function edMark(root){
-    root.querySelectorAll("[data-eu]").forEach(el => {
-      const e = ED.map[el.dataset.eu]; el.classList.toggle("edited", !!e);
-      if (e) el.title = "Was: " + e.orig.replace(/\*\*?/g, ""); else if (el.title && el.title.startsWith("Was: ")) el.removeAttribute("title");
+  mkConnect();
+  function mkPut(n){ MK.map[n.id] = n; mkSave(); if (MK.db) MK.db.doc("marks/" + n.id).set(n).catch(() => toast("Saved in this browser only: the shared copy did not answer.")); mkRefresh(); }
+  function mkDel(id){ delete MK.map[id]; mkSave(); if (MK.db) MK.db.doc("marks/" + id).delete().catch(() => {}); mkRefresh(); }
+  function mkRefresh(){ if (!isMounted()) return; [pL, pR].forEach(el => { if (el && el.dataset.i != null) mkMark(el, +el.dataset.i); }); mkRender(); }
+  // numbers follow the order of the notes on the pages in view
+  function mkNums(){ const vis = new Set(mkShown()), m = {}; let k = 0; mkList().forEach(n => { if (n.ed === mkEd() && vis.has(n.idx)) m[n.id] = ++k; }); return m; }
+  function mkMark(el, i){
+    el.querySelectorAll(".mk").forEach(x => { x.classList.remove("mk"); x.removeAttribute("data-mk"); });
+    el.querySelectorAll("mark.mkq").forEach(m => m.replaceWith(...m.childNodes));
+    if (!Object.keys(MK.map).length) return;
+    const nums = mkNums(), blocks = [...el.querySelectorAll(MK_BLK)].filter(b => b.closest(".sheet"));
+    mkList().filter(n => n.ed === mkEd() && n.idx === i).forEach(n => {
+      const q = (n.quote || "").trim(), has = b => b && (!q || b.textContent.replace(/\s+/g, " ").includes(q.slice(0, 40)));
+      let b = blocks[n.blk]; if (!has(b)) b = blocks.find(has) || b; if (!b) return;
+      b.classList.add("mk"); b.setAttribute("data-mk", (b.getAttribute("data-mk") ? b.getAttribute("data-mk") + "," : "") + (nums[n.id] || "•"));
+      if (n.sel && q){ const w = document.createTreeWalker(b, NodeFilter.SHOW_TEXT); let t; while ((t = w.nextNode())){ const at = t.data.indexOf(q); if (at >= 0){ const r = document.createRange(); r.setStart(t, at); r.setEnd(t, at + q.length); const m = document.createElement("mark"); m.className = "mkq"; r.surroundContents(m); break; } } }
     });
   }
-  function edBanner(){
-    let b = document.getElementById("edBanner");
-    if (!ED.on){ if (b) b.remove(); document.documentElement.classList.remove("ed-on"); return; }
-    document.documentElement.classList.add("ed-on");
-    if (!b){ b = document.createElement("div"); b.id = "edBanner"; document.body.appendChild(b);
-      b.addEventListener("click", e => { const x = e.target.closest("button"); if (!x) return; if (x.dataset.a === "list") edPanel(); if (x.dataset.a === "done"){ ED.on = false; edBanner(); updateUI(); } }); }
-    const n = Object.keys(ED.map).length;
-    b.innerHTML = `<b>✎ Edit mode</b><span>Click any line on the page to change it. Changed lines are marked in yellow.</span><button data-a="list">${n} edit${n === 1 ? "" : "s"}</button><button data-a="done" class="pri">Done</button>`;
+  function mkWhere(i){ const p = pages[i] || {}; return [p.rhL, p.rhR].filter(Boolean).join(" · ") || (p.kind === "toc" ? "Contents" : p.kind || ""); }
+  function mkToggle(force){
+    MK.on = force != null ? !!force : !MK.on;
+    if (MK.on && P.notesOpen){ P.notesOpen = false; const ne = desk.querySelector("#bbNotes"); if (ne) ne.hidden = true; }
+    desk.classList.toggle("mk-on", MK.on); mkClose();
+    const b = bar && bar.querySelector("#bbMarkBtn"); if (b) b.setAttribute("aria-pressed", String(MK.on));
+    layout(); if (opened) paintAll(); else mkRender();
+    if (MK.on && !opened) open();
   }
-  function edClose(){ const p = document.getElementById("edPop"); if (p) p.remove(); }
-  function edOpen(el){
-    const [tid, lang, us] = el.dataset.eu.split("~"), u = +us, k = el.dataset.eu, cur = ED.map[k];
-    const orig = cur ? cur.orig : edOrig(tid, lang, u), now = cur ? cur.text : orig;
-    edClose();
-    const p = document.createElement("div"); p.id = "edPop";
-    p.innerHTML = `<div class="eh"><span>${esc(edTitle(tid))} · ${esc(edLangName(lang))}</span><button data-a="x" aria-label="Close">✕</button></div>
-      ${cur ? `<div class="eo"><span>Original</span>${esc(orig)}</div>` : ""}
-      <textarea spellcheck="true" lang="${lang === "en" ? "en" : lang}"></textarea>
-      <div class="eb">${cur ? `<button data-a="undo">Restore original</button>` : ""}<span class="sp"></span><button data-a="x">Cancel</button><button data-a="ok" class="pri">Save</button></div>
-      <div class="ek">⌘/Ctrl + Enter saves · Esc cancels · **bold** and *italic* as in the manuscript</div>`;
-    document.body.appendChild(p);
-    const ta = p.querySelector("textarea"); ta.value = now;
-    const r = el.getBoundingClientRect(), W = Math.min(520, innerWidth - 24);
-    p.style.width = W + "px"; p.style.left = Math.max(12, Math.min(innerWidth - W - 12, r.left)) + "px";
-    const h = p.offsetHeight; p.style.top = (r.bottom + 8 + h < innerHeight ? r.bottom + 8 : Math.max(12, r.top - h - 8)) + "px";
-    ta.style.height = Math.min(260, Math.max(70, ta.scrollHeight + 4)) + "px"; ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length);
-    const save = () => { edPut(tid, lang, u, ta.value); edClose(); };
-    p.addEventListener("click", e => { const x = e.target.closest("button"); if (!x) return; if (x.dataset.a === "ok") save(); else if (x.dataset.a === "undo"){ edDrop(k); edClose(); } else edClose(); });
-    p.addEventListener("keydown", e => { e.stopPropagation(); if (e.key === "Escape") edClose(); if (e.key === "Enter" && (e.metaKey || e.ctrlKey)){ e.preventDefault(); save(); } });
+  function mkPanelEl(){ let p = document.getElementById("mkPanel"); if (!p){ p = document.createElement("aside"); p.id = "mkPanel"; p.setAttribute("aria-label", "Mark-up notes"); document.body.appendChild(p);
+    p.addEventListener("click", e => {
+      const a = e.target.closest("[data-mka]"); if (!a) return; const id = a.dataset.id, n = MK.map[id];
+      switch (a.dataset.mka){
+        case "close": mkToggle(false); break;
+        case "view": MK.all = a.dataset.v === "all"; mkRender(); break;
+        case "go": if (n){ if (n.ed !== mkEd()){ P.ed = n.ed; saveP(); refresh(true); } setTimeout(() => turnTo(n.idx, true), 50); } break;
+        case "edit": if (n) mkOpen(n, a.getBoundingClientRect()); break;
+        case "del": if (n && confirm("Delete this note?")) mkDel(id); break;
+        case "dl": mkDownload(); break;
+      }
+    }); }
+    return p; }
+  function mkRender(){
+    const p = mkPanelEl(); p.hidden = !MK.on || !isMounted(); if (p.hidden) return;
+    const vw = document.documentElement.clientWidth, vh = window.innerHeight, top = Math.round(document.querySelector("header.bar").getBoundingClientRect().bottom + 8), bb = bar ? bar.parentElement.getBoundingClientRect() : null, bot = bb ? Math.round(vh - bb.top + 4) : 80;
+    if (dockSide === "right") Object.assign(p.style, { left: vw - NW - 12 + "px", top: top + "px", width: NW + "px", height: Math.max(200, vh - top - bot) + "px" });
+    else Object.assign(p.style, { left: "12px", top: vh - bot - NH + "px", width: vw - 24 + "px", height: NH + "px" });
+    const all = mkList(), nums = mkNums(), vis = new Set(mkShown());
+    const list = MK.all ? all : all.filter(n => n.ed === mkEd() && vis.has(n.idx));
+    const item = n => `<div class="mki"><div class="mkh">${!MK.all && nums[n.id] ? `<b class="mkn">${nums[n.id]}</b>` : ""}<button class="mkp" data-mka="go" data-id="${esc(n.id)}">p. ${esc(n.page)}</button><span class="mkw">${esc(n.where || "")}</span></div>${n.quote ? `<div class="mkqt">“${esc(n.quote.length > 160 ? n.quote.slice(0, 157) + "…" : n.quote)}”</div>` : ""}<div class="mkt">${esc(n.note)}</div><div class="mkb"><button data-mka="edit" data-id="${esc(n.id)}">Edit</button><button data-mka="del" data-id="${esc(n.id)}">Delete</button></div></div>`;
+    p.innerHTML = `<div class="mkhd"><b>✎ Notes</b><span class="mkc">${all.length}</span><span class="mktabs"><button data-mka="view" data-v="here" aria-pressed="${!MK.all}">These pages</button><button data-mka="view" data-v="all" aria-pressed="${MK.all}">All</button></span><button class="mkx" data-mka="close" aria-label="Stop taking notes" title="Done">×</button></div>
+      <div class="mkl">${list.length ? list.map(item).join("") : `<p class="mke">${MK.all ? "No notes yet." : "No notes on these pages."}<br>Select words or click a line on the page, then write what should change.</p>`}</div>
+      <div class="mkf"><span>${MK.db ? "Saved in this copy. Tell Claude when you are done." : "Saved in this browser."}</span>${all.length ? `<button data-mka="dl">Download</button>` : ""}</div>`;
   }
-  function edPanel(keep){
-    let p = document.getElementById("edPanel");
-    if (!p){ p = document.createElement("div"); p.id = "edPanel"; document.body.appendChild(p);
-      p.addEventListener("click", e => { if (e.target === p){ p.hidden = true; return; } const x = e.target.closest("button"); if (!x) return;
-        if (x.dataset.a === "x") p.hidden = true;
-        if (x.dataset.undo) edDrop(x.dataset.undo);
-        if (x.dataset.a === "dl"){ const blob = new Blob([JSON.stringify(Object.values(ED.map), null, 2)], { type: "application/json" }); const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "what-patients-need-edits.json"; a.click(); }
-      }); }
-    else if (!keep) p.hidden = false;
-    const es = Object.values(ED.map).sort((a, b) => a.tid.localeCompare(b.tid) || a.lang.localeCompare(b.lang) || a.u - b.u);
-    const groups = {}; es.forEach(e => { (groups[e.tid] = groups[e.tid] || []).push(e); });
-    p.innerHTML = `<div class="ep"><div class="eh"><b>Edits</b><span>${es.length} change${es.length === 1 ? "" : "s"} waiting to go into the book</span><button data-a="x" aria-label="Close">✕</button></div>
-      <div class="el">${es.length ? Object.entries(groups).map(([tid, list]) => `<h4>${esc(edTitle(tid))}</h4>${list.map(e => `<div class="ei"><div class="lg">${esc(edLangName(e.lang))}</div><div class="tx"><del>${esc(e.orig)}</del><ins>${esc(e.text)}</ins></div><button data-undo="${esc(edKey(e.tid, e.lang, e.u))}" title="Restore the original line">Undo</button></div>`).join("")}`).join("") : `<p class="none">No edits yet. Turn on Edit mode and click a line on the page.</p>`}</div>
-      <div class="ef"><span>${ED.db ? "Saved in this artifact. Tell Claude when you are done and it puts them into the book." : "Saved in this browser. Download them and send the file to Claude to put them into the book."}</span><button data-a="dl">Download edits</button></div></div>`;
+  function mkDownload(){
+    const txt = mkList().map(n => `p. ${n.page} (${n.ed}) · ${n.where}\n  “${n.quote || ""}”\n  → ${n.note}\n`).join("\n");
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], { type: "text/plain" })); a.download = "book-notes.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   }
-  document.addEventListener("click", e => {
-    if (!ED.on || e.target.closest("#edPop,#edPanel,#edBanner,.bookbar")) return;
-    const el = e.target.closest(".book [data-eu]"); if (!el) return;
-    e.preventDefault(); e.stopPropagation(); edOpen(el);
-  }, true);
+  function mkClose(){ const p = document.getElementById("mkPop"); if (p) p.remove(); }
+  function mkOpen(n, rect){
+    mkClose();
+    const pop = document.createElement("div"); pop.id = "mkPop";
+    pop.innerHTML = `<div class="mkph">p. ${esc(n.page)}${n.where ? " · " + esc(n.where) : ""}</div>${n.quote ? `<div class="mkqt">“${esc(n.quote.length > 220 ? n.quote.slice(0, 217) + "…" : n.quote)}”</div>` : ""}<textarea rows="3" placeholder="What should change here?">${esc(n.note || "")}</textarea><div class="mkpb">${MK.map[n.id] ? `<button data-x="del">Delete</button>` : ""}<span></span><button data-x="cancel">Cancel</button><button data-x="save" class="pri">Save note</button></div>`;
+    document.body.appendChild(pop);
+    const vw = document.documentElement.clientWidth, vh = window.innerHeight, w = Math.min(360, vw - 16);
+    pop.style.width = w + "px";
+    const h = pop.offsetHeight; let x = Math.max(8, Math.min(rect.left, vw - w - 8)), y = rect.bottom + 8; if (y + h > vh - 8) y = Math.max(8, rect.top - h - 8);
+    pop.style.left = x + "px"; pop.style.top = y + "px";
+    const ta = pop.querySelector("textarea"); ta.focus();
+    const save = () => { const v = ta.value.trim(); if (!v){ if (MK.map[n.id]) mkDel(n.id); mkClose(); return; } mkPut(Object.assign({}, n, { note: v, at: new Date().toISOString() })); mkClose(); window.getSelection().removeAllRanges(); };
+    pop.addEventListener("click", e => { const b = e.target.closest("[data-x]"); if (!b) return; if (b.dataset.x === "save") save(); else if (b.dataset.x === "del"){ mkDel(n.id); mkClose(); } else mkClose(); });
+    pop.addEventListener("keydown", e => { e.stopPropagation(); if (e.key === "Enter" && (e.metaKey || e.ctrlKey)){ e.preventDefault(); save(); } else if (e.key === "Escape") mkClose(); });
+  }
+  // a note on what was selected, or on the line that was clicked
+  function mkPick(e){
+    const pg = e.target.closest("#pL, #pR"); if (!pg || pg.dataset.i == null) return false;
+    const i = +pg.dataset.i, sel = window.getSelection(), qs = sel && !sel.isCollapsed ? sel.toString().replace(/\s+/g, " ").trim() : "";
+    let node = qs && sel.rangeCount ? sel.getRangeAt(0).startContainer : e.target; if (node.nodeType === 3) node = node.parentElement;
+    if (!pg.contains(node)) return false;
+    const mk = e.target.closest(".mk");
+    if (!qs && mk){ const nums = mkNums(), first = (mk.getAttribute("data-mk") || "").split(",")[0], hit = Object.keys(nums).find(id => String(nums[id]) === first); if (hit){ mkOpen(MK.map[hit], mk.getBoundingClientRect()); return true; } }
+    const blocks = [...pg.querySelectorAll(MK_BLK)].filter(b => b.closest(".sheet"));
+    let b = node.closest(MK_BLK); if (b && b.matches(".dlg") && !qs){ const inner = e.target.closest("p"); if (inner && b.contains(inner)) b = inner; }
+    const blk = b ? blocks.indexOf(b) : -1;
+    const quote = qs || (b ? b.textContent.replace(/\s+/g, " ").trim() : "");
+    const p = pages[i] || {};
+    const n = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), idx: i, page: p.folio != null ? String(p.folio) : String(i + 1), where: mkWhere(i), ed: mkEd(), tid: p.tid || "", blk, sel: !!qs, quote: quote.slice(0, 600), note: "", at: "" };
+    const r = qs && sel.rangeCount ? sel.getRangeAt(0).getBoundingClientRect() : (b || pg).getBoundingClientRect();
+    mkOpen(n, r); return true;
+  }
   function paint(el, i, side){
     el.innerHTML = sheetHTML(i, side) + `<div class="fx"></div>`; el.dataset.i = i;
     const pin = el.querySelector(".pin"); if (pin && pin.scrollHeight > pin.clientHeight + 1){ let f = parseFloat(getComputedStyle(pin).fontSize) || L.fs; for (let k = 0; k < 14 && pin.scrollHeight > pin.clientHeight + 1; k++){ f *= 0.97; pin.style.fontSize = f.toFixed(2) + "px"; } }
     el.querySelectorAll(".dlg[data-k]").forEach(d => { if (S.reveal.has(d.dataset.k)) d.classList.add("rv"); });
-    edMark(el);
+    mkMark(el, i);
   }
   function paintAll(){
     openWord = "";
     if (single){ paint(pR, cur, "r"); }
     else { paint(pL, cur, "l"); paint(pR, cur + 1, "r"); }
     notesLine = null;
-    updateUI(); renderNotes();
+    updateUI(); renderNotes(); mkRender();
   }
   function paintCover(){
     const m = S.meta; const last = P.last ? findAnchor(P.last) : -1; const langs = availableLangs();
@@ -2330,6 +2315,7 @@ const Book = (() => {
   function focusLine(el){ desk.querySelectorAll(".nfocus").forEach(x => x.classList.remove("nfocus")); notesLine = el; el.classList.add("nfocus"); if (!P.notesOpen){ P.notesOpen = true; saveP(); layout(); const dl = el.closest(".dlg"), k = dl && dl.dataset.k, sub = dl && dl !== el, txt = el.textContent; paintAll(); let again = k ? desk.querySelector(`#pL .dlg[data-k="${k}"], #pR .dlg[data-k="${k}"]`) : null; if (again && sub) again = [...again.querySelectorAll("p.main")].find(x => x.textContent === txt) || again; if (!again) again = [...desk.querySelectorAll("#pL .pin p.main, #pR .pin p.main, #pL .pin .voc, #pR .pin .voc, #pL .pin .li, #pR .pin .li, #pL .pin .row2, #pR .pin .row2, #pL .pin h3.sub, #pR .pin h3.sub")].find(x => x.textContent === txt) || null; if (again){ notesLine = again; again.classList.add("nfocus"); } } renderNotes(); }
   function toggleNotes(force){
     P.notesOpen = force != null ? force : !P.notesOpen; saveP();
+    if (P.notesOpen && MK.on){ MK.on = false; desk.classList.remove("mk-on"); mkClose(); const mb = bar && bar.querySelector("#bbMarkBtn"); if (mb) mb.setAttribute("aria-pressed", "false"); }
     const ne = desk.querySelector("#bbNotes"); layout(); if (opened) paintAll(); else renderNotes();
     const b = bar && bar.querySelector("#bbNotesBtn"); if (b) b.setAttribute("aria-pressed", String(!ne.hidden));
   }
@@ -2525,7 +2511,7 @@ const Book = (() => {
     bookEl.addEventListener("pointerdown", e => {
       if (busy || e.button !== 0 || pinch || touches.size > 1) return;
       if (e.target.closest("button,a,[data-goto],[data-practice],[data-cover]")) return;
-      if (ED.on && e.target.closest("[data-eu]")) return;
+      if (MK.on) return;
       const r = bookEl.getBoundingClientRect();
       const onText = e.pointerType === "mouse" && opened && !!e.target.closest(".page .sheet .pin") && !e.target.classList.contains("pin");
       ds = { onText, x: e.clientX, y: e.clientY, t: performance.now(), side: single ? "r" : ((e.clientX - r.left) / K < L.pw ? "l" : "r"), relX: (e.clientX - r.left) / K - (single ? 0 : ((e.clientX - r.left) / K < L.pw ? 0 : L.pw)), drag: false, id: e.pointerId };
@@ -2571,6 +2557,9 @@ const Book = (() => {
     };
     desk.addEventListener("click", e => { if (!P.notesOpen || !opened) return; if (e.target.closest("#theBook,#bbNotes,.drawer,button,a,input,select")) return; notesLine = null; toggleNotes(false); });
     bookEl.addEventListener("pointerup", up); bookEl.addEventListener("pointercancel", e => { if (ds && ds.drag && flip){ const f = flip; run(f, 0, 300, () => cancel(f)); } ds = null; });
+    // mark-up notes: a note on the selection or the clicked line, instead of the page's own click actions
+    bookEl.addEventListener("pointerup", e => { if (!MK.on || e.button !== 0 || e.target.closest("button,a,[data-goto],[data-cover]")) return; setTimeout(() => mkPick(e), 0); }, true);
+    bookEl.addEventListener("click", e => { if (MK.on && e.target.closest("#pL, #pR") && !e.target.closest("[data-goto]")){ e.stopPropagation(); e.preventDefault(); } }, true);
     bookEl.addEventListener("click", e => {
       const g = e.target.closest("[data-goto]"); if (g){ e.preventDefault(); turnTo(+g.dataset.goto, true); return; }
       const pr = e.target.closest("[data-practice]"); if (pr){ go("practice", pr.dataset.practice, "D"); return; }
@@ -2587,6 +2576,7 @@ const Book = (() => {
       if (b.id === "bbMore") bar.querySelector("#bbEdMenu").hidden = true;
       if (b.id === "bbToc"){ toggleDrawer(); return; }
       if (b.id === "bbNotesBtn"){ toggleNotes(); return; }
+      if (b.id === "bbMarkBtn"){ mkToggle(); return; }
       if (b.id === "bbZin"){ zoomTo(zStep(1)); return; }
       if (b.id === "bbZout"){ zoomTo(zStep(-1)); return; }
       if (b.id === "bbZfit"){ zoomTo(1); return; }
@@ -2595,8 +2585,6 @@ const Book = (() => {
         case "bbNext": next(); break;
         case "bbClose": close(); break;
         case "bbPdf": downloadPdf(); break;
-        case "bbEdit": ED.on = !ED.on; edClose(); edBanner(); { const m = bar.querySelector("#bbEdit"); if (m) m.setAttribute("aria-checked", String(ED.on)); } if (ED.on) toast("Edit mode: click any line on the page to change it."); break;
-        case "bbEdits": edPanel(); break;
         case "bbVocSec": exportHereVocab("section"); break;
         case "bbVocCh": exportHereVocab("chapter"); break;
         case "bbSound": P.sound = !P.sound; saveP(); updateUI(); if (P.sound) sound(); break;
@@ -2669,6 +2657,7 @@ const Book = (() => {
     else if ((e.key === "c" || e.key === "C") && !e.metaKey && !e.ctrlKey){ e.preventDefault(); toggleDrawer(); }
     else if ((e.key === "b" || e.key === "B") && !e.metaKey && !e.ctrlKey){ e.preventDefault(); bar.querySelector("#bbMark").click(); }
     else if ((e.key === "n" || e.key === "N") && !e.metaKey && !e.ctrlKey){ e.preventDefault(); toggleNotes(); }
+    else if ((e.key === "m" || e.key === "M") && !e.metaKey && !e.ctrlKey){ e.preventDefault(); mkToggle(); }
     else if (e.key === "Escape" && [...bar.querySelectorAll(".menu")].some(m => !m.hidden)){ bar.querySelectorAll(".menu").forEach(m => m.hidden = true); bar.querySelectorAll("[aria-expanded]").forEach(x => x.setAttribute("aria-expanded", "false")); }
     else if (e.key === "Escape" && notesLine){ notesLine = null; renderNotes(); }
     else if (e.key === "Escape" && drawerOpen){ toggleDrawer(false); }
