@@ -169,5 +169,7 @@
   window.chairsideReset = function () { localStorage.removeItem(KEY); location.reload(); };
 
   const services = { db, tts, downloads, user, sample: null };
-  window.claude = { use: name => Promise.resolve(Object.prototype.hasOwnProperty.call(services, name) ? services[name] : null) };
+  // Keep the artifact platform (if this page runs as a claude.ai artifact) for edit mode's shared store.
+  window.claudePlatform = window.claude && window.claude.use ? window.claude : null;
+  window.claude = window.claudeLocal = { use: name => Promise.resolve(Object.prototype.hasOwnProperty.call(services, name) ? services[name] : null) };
 })();
