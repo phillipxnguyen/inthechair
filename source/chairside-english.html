@@ -262,7 +262,7 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .op .scene .bub .q{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .k-front .pin{display:flex;align-items:center}
 .fp{width:100%;text-align:center}
-.fp-panel{display:flex;justify-content:center;align-items:flex-start;gap:0;padding:0}
+.fp-panel{display:flex;justify-content:center;align-items:flex-end;gap:0;padding:0}
 .fp figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:.5em;flex:1 1 0;min-width:0;max-width:7em}
 .fp .avt{width:100%;aspect-ratio:1;height:auto;max-width:6em;border-bottom:2px solid var(--pg-ink);box-sizing:content-box;padding:0 .5em}
 .fp figcaption{text-align:center;font:600 .56em/1.3 var(--read);letter-spacing:.14em;text-transform:uppercase;color:var(--pg-soft)}
@@ -724,6 +724,21 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .bk .apx-k{font:600 .58em/1 var(--read);letter-spacing:.24em;text-transform:uppercase;color:var(--pg-gold);margin:0 0 .6em}
 .bk .apx-see{display:block;font-style:normal;font-size:.86em;color:var(--pg-soft);margin-top:.15em}
 .bk .apx-src{font-size:.78em;color:var(--pg-soft);font-style:italic;margin-left:.3em;font-weight:400}
+.bk .apx-fig{margin:.3em auto .9em;padding:0}
+.bk .apx-fig svg{display:block;width:100%;height:auto}
+.bk .apx-fig.mouth{max-width:78%}
+.bk .apx-fig.tooth{max-width:84%}
+.bk .ins-row{display:grid;grid-template-columns:1fr 1fr;gap:0 1.4em;padding:.35em 0;border-bottom:1px dotted var(--pg-rule)}
+.bk .ins-c svg{display:block;width:88%;height:auto;margin:0 0 .15em}
+.bk .ins-c b{display:block;font-weight:600;font-size:.86em;color:#3D4E9A}
+.bk .ins-c i{display:block;font-size:.8em;color:var(--pg-soft)}
+.bk .who{display:grid;grid-template-columns:repeat(4,1fr);gap:.6em .8em;margin-top:.4em}
+.bk .who span{display:grid;grid-template-columns:2.2em 1fr;column-gap:.45em;align-items:center;font-size:.74em;line-height:1.25}
+.bk .who .avt{grid-row:span 2;width:2.2em;height:2.2em}
+.bk .who b{font-weight:600}
+.bk .who i{color:var(--pg-soft)}
+.fp .fig{display:block;width:100%;max-width:5.8em;border-bottom:1.5px solid rgba(255,255,255,.7);padding:0 .4em .1em}
+.fp .fig svg{display:block;width:100%;height:auto}
 .bk .ix{columns:2;column-gap:1.6em;font-size:.72em;line-height:1.32;margin-bottom:.4em}
 .bk .ix .ixe{break-inside:avoid;padding-left:1.1em;text-indent:-1.1em;margin:0 0 .16em}
 .bk .ix .ixe b{font-weight:600;color:var(--pg-soft)}
@@ -1071,7 +1086,7 @@ const pad = n => String(n).padStart(2, "0");
 const roman = n => { const m = [[10,"x"],[9,"ix"],[5,"v"],[4,"iv"],[1,"i"]]; let r = ""; for (const [v, s] of m) while (n >= v){ r += s; n -= v; } return r; };
 function toast(msg){ const t = document.getElementById("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 2800); }
 const SPEAKER = /^(dentist|dr\b|dr\.|doctor|patient|receptionist|nurse|hygienist|assistant|dental assistant|dental nurse|practice manager|manager|interpreter|parent|mother|father|mum|mom|dad|child|son|daughter|partner|wife|husband|caller|specialist|periodontist|orthodontist|endodontist|surgeon|oral surgeon|pharmacist|guardian|carer|caregiver|staff|front desk)\b/i;
-function roleOf(name){ const n = name.toLowerCase().trim(); if (/^(dentist|dr\b|dr\.|doctor|specialist|periodontist|orthodontist|endodontist|surgeon|oral surgeon)/.test(n)) return "dentist"; if (/^(receptionist|nurse|hygienist|assistant|dental|practice manager|manager|interpreter|pharmacist|lab technician|technician|staff|front desk)/.test(n)) return "staff"; return "patient"; }
+function roleOf(name){ const n = name.toLowerCase().trim(); if (/^(dentist|dr\b|dr\.|doctor|specialist|periodontist|orthodontist|endodontist|surgeon|oral surgeon)/.test(n)) return "dentist"; if (/^(receptionist|nurse|hygienist|assistant|dental|practice manager|manager|interpreter|pharmacist|lab technician|technician|treatment coordinator|coordinator|staff|front desk)/.test(n)) return "staff"; return "patient"; }
 const ROLE_NAME = { dentist: "Dentist", patient: "Patient", staff: "Staff" };
 const STATUS = { draft: "Draft", reviewed: "Reviewed", ready: "Book-ready" };
 const SAY_ICON = '<svg class="i-say" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 5.2a3.6 3.6 0 0 1 0 5.6M12.4 3.4a6 6 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
@@ -1083,7 +1098,8 @@ const AV_LOOK = {
   ortho: { style: "bob", top: "coat", glasses: true },
   manager: { style: "short", top: "collar", glasses: true },
   hygienist: { style: "light", top: "scrubs" },
-  reception: { style: "curly", top: "collar", headset: true }
+  reception: { style: "curly", top: "collar", headset: true },
+  care: { style: "bun", top: "collar", badge: true }
 };
 function hashOf(s){ let h = 7; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
 function avatarSVG(o, crop){
@@ -1122,12 +1138,133 @@ function avatarSVG(o, crop){
   if (old) face += `<path d="M26 18.6q4-1 8 0M23.4 30.2q-1 1.2-.6 2.6M36.6 30.2q1 1.2.6 2.6" fill="none"/>`;
   if (o.glasses || old) acc += `<g fill="none"><circle cx="26" cy="25.8" r="3.2"/><circle cx="34" cy="25.8" r="3.2"/><path d="M29.2 25.6h1.6M22.8 25.2l-2-.8M37.2 25.2l2-.8"/></g>`;
   if (o.mask) acc += `<path d="M23.4 37q6.6 4 13.2 0l.4 3.4q-7 4.2-14 0z" fill="${PA}"/><path d="M23.4 37.4l-2.8-8.4M36.6 37.4l2.8-8.4" fill="none"/>`;
+  if (o.badge) acc += `<path d="M24.6 43.4l2.6 7.6M35.4 43.4l-2.6 7.6" fill="none"/><rect x="27.6" y="50.6" width="4.8" height="6" rx=".8" fill="${PA}"/>`;
   if (o.headset) acc += `<path d="M19.6 25c-.6-12.6 21.4-12.6 20.8 0" fill="none" stroke-width="2"/><rect x="17.6" y="23" width="3.6" height="6.2" rx="1.6" fill="${K}"/><path d="M19.4 29.4q.8 5.4 6.6 5.8" fill="none"/><circle cx="26.4" cy="35.2" r="1" fill="${K}"/>`;
   const ears = `<path d="M20.6 25.4c-1.8-.6-2.6 1.6-1.4 3 .6.8 1.4 1 1.9.9M39.4 25.4c1.8-.6 2.6 1.6 1.4 3-.6.8-1.4 1-1.9.9" fill="${PA}"/>`;
   const vb = crop ? "12 6 36 36" : "0 0 60 60";
   return `<svg viewBox="${vb}" aria-hidden="true"><g class="ln" stroke="${K}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${back}<path d="${neck}" fill="none"/><path d="${body}" fill="${PA}"/>${top}${ears}<path d="${head}" fill="${PA}"/>${front}${face}${acc}</g></svg>`;
 }
 const avatar = (o, cls) => `<span class="avt${cls ? " " + cls : ""}">${avatarSVG(o, cls === "hd")}</span>`;
+// Full-length figure in the same line style as avatarSVG: the same head, with a body, arms and legs.
+function figureSVG(o){
+  const K = "#1E1C1A", PA = "#FBF9F3", child = o.age === "child";
+  const head = avatarSVG(o, false).replace(/^<svg[^>]*><g[^>]*>/, "").replace(/<\/g><\/svg>$/, "");
+  // Drop the bust (body path and top details) from the avatar, keep the head and neck.
+  const headOnly = head.replace(/<path d="M7 60c[^"]*" fill="[^"]*"\/>|<path d="M14 60c[^"]*" fill="[^"]*"\/>/, "").replace(/<path d="M26\.4 42\.2l-3\.4[^"]*" fill="none"\/>|<path d="M25\.6 42\.6 30 49[^"]*" fill="none"\/>|<path d="M26\.4 42\.2l\.6 4\.6[^"]*" fill="none"\/>|<path d="M23\.6 42\.8c2[^"]*" fill="none"\/>|<path d="M15\.6 53\.6h28\.8[^"]*" fill="none"\/>|<path d="M26\.4 42\.2 30 54[^"]*" fill="none"\/>/, "");
+  const coat = o.top === "coat";
+  const P = (d, f) => `<path d="${d}" fill="${f === undefined ? PA : f}"/>`;
+  const mir = d => d.replace(/(-?\d*\.?\d+)\s+(-?\d*\.?\d+)/g, (m, x, y) => m); // placeholder (arms drawn explicitly)
+    const dark = !(o.top === "scrubs" || coat || child);
+  let legs = P("M14 94 L15.6 138 H28.2 L29.4 100 H30.6 L31.8 138 H44.4 L46 94 Z", dark ? K : PA) + (dark ? "" : `<path d="M30 100v-4" fill="none"/>`);
+  const shoes = P("M14.6 138h13.6c1.4 0 2.2 1.2 2 2.6l-.2 1.2H11.4c-.2-2 1.2-3.8 3.2-3.8z", K) + P("M45.4 138H31.8c-1.4 0-2.2 1.2-2 2.6l.2 1.2h18.6c.2-2-1.2-3.8-3.2-3.8z", K);
+  const armL = P("M12.4 47.6C8.4 56 6.6 72 7.6 90l5 .4c-.2-14 .8-26.4 3.6-34z"), armR = P("M47.6 47.6C51.6 56 53.4 72 52.4 90l-5 .4c.2-14-.8-26.4-3.6-34z");
+  const hands = `<circle cx="10" cy="93" r="2.9" fill="${PA}"/><circle cx="50" cy="93" r="2.9" fill="${PA}"/>`;
+  let torso = P("M10.6 50.4C11.6 45.4 18 42.8 26.4 42.2L30 45.8l3.6-3.6c8.4.6 14.8 3.2 15.8 8.2L47.4 96H12.6z");
+  let det = "";
+  if (o.top === "scrubs") det = `<path d="M25.6 42.6 30 49l4.4-6.4M38 60v5.4h6V60zM12.6 96h34.8" fill="none"/>`;
+  else if (o.top === "collar") det = `<path d="M26.4 42.2l.6 4.6 3-1.2 3 1.2.6-4.6M30 45.6V94M12.6 94h34.8" fill="none"/><circle cx="30" cy="56" r=".5" fill="${K}"/><circle cx="30" cy="68" r=".5" fill="${K}"/><circle cx="30" cy="80" r=".5" fill="${K}"/>`;
+  else if (o.top === "hoodie") det = `<path d="M23.6 42.8c2 3.6 10.8 3.6 12.8 0M27.6 46.2v6M32.4 46.2v6M19 78h22l-2 10H21zM12.6 94h34.8" fill="none"/>`;
+  else if (o.top === "stripes") det = `<path d="M12.2 58h35.6M12.4 66h35.2M12.6 74h34.8M12.8 82h34.4M13 90h34" fill="none"/>`;
+  else if (o.top === "cardigan") det = `<path d="M26.4 42.2 30 60V96M22 52v40M38 52v40" fill="none"/><circle cx="31.6" cy="66" r=".6" fill="${K}"/><circle cx="31.6" cy="76" r=".6" fill="${K}"/><circle cx="31.6" cy="86" r=".6" fill="${K}"/>`;
+  else det = `<path d="M25.6 42.6q4.4 3.6 8.8 0M12.6 94h34.8" fill="none"/>`;
+  if (coat){
+    torso = P("M10.6 50.4C11.6 45.4 18 42.8 26.4 42.2L30 52l3.6-9.8c8.4.6 14.8 3.2 15.8 8.2L51 114H9z");
+    det = `<path d="M26.4 42.2l-3.6 9 3.8 8.4M33.6 42.2l3.6 9-3.8 8.4M30 52v62M36.4 74h7v6M16.6 74h7v6M38.2 52.4h5.4" fill="none"/><circle cx="31.8" cy="66" r=".6" fill="${K}"/><circle cx="31.8" cy="80" r=".6" fill="${K}"/><circle cx="31.8" cy="94" r=".6" fill="${K}"/>`;
+  }
+  if (o.badge) det += `<path d="M24 43.6l3.8 13.4M36 43.6l-3.8 13.4" fill="none"/><rect x="27.4" y="57" width="5.2" height="6.8" rx=".8" fill="${PA}"/><path d="M28.6 61h2.8" fill="none"/>`;
+  const body = `${legs}${shoes}${armL}${armR}${torso}${det}${hands}`;
+  const inner = `<g class="ln" stroke="${K}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${body}${headOnly}</g>`;
+  const g = child ? `<g transform="translate(30 142) scale(.74) translate(-30 -142)">${inner}</g>` : inner;
+  return `<svg viewBox="0 0 60 146" aria-hidden="true">${g}</svg>`;
+}
+// Line drawings for the back matter and the clinic map, in the book's ink-on-paper style.
+const ART_K = "#1E1C1A", ART_PA = "#FBF9F3";
+const artText = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || "middle"}" font-size="${o.s || 7}" font-weight="${o.w || 600}" fill="${o.c || ART_K}" stroke="none" style="font-family:'Nunito Sans',sans-serif;letter-spacing:${o.ls || ".02em"}${o.up ? ";text-transform:uppercase" : ""}">${t}</text>`;
+function mouthChartSVG(){
+  // Both arches as seen when facing the patient: the patient's right is on the left of the page.
+  const MD = { u: [13, 10.6, 12, 10.6, 10, 15, 13.6, 12.6], l: [8.4, 9.2, 10.6, 10.6, 10.8, 15.6, 14.6, 14] };
+  const BL = [8.6, 8.6, 11, 12, 12, 14.6, 14.2, 13.4];
+  const a = 62, b = 104;
+  let s = "";
+  const arch = (upper, qs) => {
+    const md = upper ? MD.u : MD.l, y0 = upper ? 24 : 238, dir = upper ? 1 : -1;
+    qs.forEach((q, side) => {
+      const sx = side ? 1 : -1; let th = 0;
+      const walk = d => { let left = d; while (left > 0){ const dth = .002; left -= Math.hypot(a * Math.cos(th), b * Math.sin(th)) * dth; th += dth; } };
+      for (let i = 0; i < 8; i++){
+        walk((i ? md[i - 1] / 2 : 0) + md[i] / 2 + (i ? 1.2 : .7));
+        const x = 150 + sx * a * Math.sin(th), y = y0 + dir * b * (1 - Math.cos(th));
+        const tx = sx * a * Math.cos(th), ty = dir * b * Math.sin(th); const ang = Math.atan2(ty, tx) * 180 / Math.PI;
+        const nx = sx * b * Math.sin(th) * 0 + (sx * Math.sin(th)), ny = -dir * Math.cos(th);
+        const nl = Math.hypot(sx * a * Math.sin(th) / a, (1 - Math.cos(th))) || 1;
+        s += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${ang.toFixed(1)})"><rect x="${(-md[i] / 2).toFixed(1)}" y="${(-BL[i] / 2).toFixed(1)}" width="${md[i]}" height="${BL[i]}" rx="${i < 3 ? 2.4 : 3.2}" fill="${ART_PA}"/></g>`;
+        // Label outside the arch, along the outward normal.
+        const ox = sx * Math.sin(th) * b, oy = -dir * Math.cos(th) * a; const ol = Math.hypot(ox, oy) || 1; const off = BL[i] / 2 + 8;
+        const lx = x + ox / ol * off, ly = y + oy / ol * off;
+        s += artText(lx.toFixed(1), (ly + 2.2).toFixed(1), String(q * 10 + i + 1), { s: 6.2 });
+      }
+    });
+  };
+  arch(true, [1, 2]); arch(false, [4, 3]);
+  s += artText(150, 96, "UPPER", { s: 6.4, ls: ".24em", c: "#5E6664" }) + artText(150, 172, "LOWER", { s: 6.4, ls: ".24em", c: "#5E6664" });
+  s += `<path d="M40 132h220" stroke-dasharray="2 3" fill="none" stroke-width=".7"/>` + artText(38, 129, "patient's right", { s: 6.6, a: "start", w: 400 }) + artText(262, 129, "patient's left", { s: 6.6, a: "end", w: 400 });
+  return `<svg viewBox="0 6 300 252" class="art" aria-label="The upper and lower teeth with their FDI numbers"><g stroke="${ART_K}" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round">${s}</g></svg>`;
+}
+function toothSectionSVG(){
+  const K = ART_K, PA = ART_PA;
+  const enamel = "M60 40c4-12 18-16 26-10 6-6 18-6 24 0 8-6 22-2 26 10 4 14 2 30-4 42H64c-6-12-8-28-4-42z";
+  const crownDentine = "M66 44c3-8 13-11 19-7 6-5 17-5 23 0 6-4 16-1 19 7 3 11 1 24-4 34H70c-5-10-7-23-4-34z";
+  const roots = "M64 82c-2 30 2 58 10 80 3 8 9 6 10-2l4-46c1-6 6-8 8-8s7 2 8 8l4 46c1 8 7 10 10 2 8-22 12-50 10-80z";
+  const pulp = "M80 52c4-4 10-4 14-1 4-3 10-3 14 1 3 8 2 20-2 28l-3 8c-1 3-1 6 0 10l-1 58c0 3-3 3-3 0l-3-58c-1-3-3-4-4-4s-3 1-4 4l-3 58c0 3-3 3-3 0l-1-58c1-4 1-7 0-10l-3-8c-4-8-5-20-2-28z";
+  const bone = "M20 112c20-6 30-2 40 4 4 2 6 6 6 10l8 70H20z M180 112c-20-6-30-2-40 4-4 2-6 6-6 10l-8 70h54z";
+  const gum = "M20 96c18-4 32 2 42 12l2 10c-14-8-28-10-44-6z M180 96c-18-4-32 2-42 12l-2 10c14-8 28-10 44-6z";
+  let s = `<path d="${bone}" fill="#EDE8DC"/><path d="M28 140l6 4M40 150l5-5M30 172l6 3M150 140l-6 4M160 158l-5-5M168 176l-6 3" fill="none" stroke-width=".7"/>`;
+  s += `<path d="${roots}" fill="${PA}"/><path d="${enamel}" fill="${PA}"/><path d="${crownDentine}" fill="#F3EEE2"/><path d="${pulp}" fill="#E7C9C4"/><path d="${gum}" fill="#F2D9D3"/>`;
+  s += `<path d="M62 82h76" fill="none" stroke-dasharray="2 2" stroke-width=".6"/>`;
+  const lab = (x1, y1, x2, y2, t, a) => `<path d="M${x1} ${y1}L${x2} ${y2}" fill="none" stroke-width=".6"/>` + artText(x2 + (a === "end" ? -2 : 2), y2 + 2.4, t, { s: 7, a: a || "start", w: 600 });
+  s += lab(70, 34, 40, 20, "enamel", "end") + lab(76, 58, 38, 50, "dentine", "end") + lab(100, 60, 166, 30, "pulp (the nerve)") + lab(99, 132, 168, 112, "root canal");
+  s += lab(40, 100, 14, 80, "gum", "end") + lab(36, 160, 10, 182, "bone", "end") + lab(114, 160, 172, 186, "root tip (apex)");
+  s += artText(142, 79, "CROWN", { s: 5.6, a: "start", ls: ".16em", c: "#5E6664" }) + artText(142, 90, "ROOT", { s: 5.6, a: "start", ls: ".16em", c: "#5E6664" });
+  return `<svg viewBox="-34 6 264 200" class="art" aria-label="A back tooth cut in half"><g stroke="${K}" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round">${s}</g></svg>`;
+}
+const INSTR = {
+  mirror: ["Mouth mirror", "to see and to move the cheek or tongue", '<path d="M14 20h78" stroke-width="5"/><path d="M14 20h78" stroke="#FBF9F3" stroke-width="2.6"/><path d="M92 20l22-4"/><circle cx="122" cy="14.6" r="8" fill="#FBF9F3"/><circle cx="122" cy="14.6" r="5" fill="#E9EEF0"/>'],
+  probe: ["Probe (explorer)", "to feel the tooth surface", '<path d="M14 20h78" stroke-width="5"/><path d="M14 20h78" stroke="#FBF9F3" stroke-width="2.6"/><path d="M92 20h16c8 0 12-4 12-10 0-4-3-6-6-5" fill="none"/>'],
+  perio: ["Periodontal probe", "to measure gum pockets", '<path d="M14 20h78" stroke-width="5"/><path d="M14 20h78" stroke="#FBF9F3" stroke-width="2.6"/><path d="M92 20h14l18-8" fill="none"/><path d="M110 18l-1-3M114 16.2l-1-3M118 14.4l-1-3" fill="none" stroke-width=".8"/>'],
+  tweezers: ["Tweezers", "to pass cotton rolls and small items", '<path d="M14 20l92-6 10 4M14 20l92 6 10-4" fill="none"/>'],
+  excavator: ["Excavator", "to scoop out soft decay", '<path d="M14 20h78" stroke-width="5"/><path d="M14 20h78" stroke="#FBF9F3" stroke-width="2.6"/><path d="M92 20h14l8-8" fill="none"/><ellipse cx="116" cy="10" rx="3.4" ry="2.2" fill="#FBF9F3" transform="rotate(-45 116 10)"/>'],
+  scaler: ["Scaler", "to remove tartar", '<path d="M24 20h70" stroke-width="5"/><path d="M24 20h70" stroke="#FBF9F3" stroke-width="2.6"/><path d="M94 20h10c8 0 12-6 10-12l-3 2c1 4-2 7-7 7" fill="#FBF9F3"/><path d="M24 20H14c-8 0-12 6-10 12l3-2c-1-4 2-7 7-7" fill="#FBF9F3"/>'],
+  handpiece: ["Handpiece (the drill)", "with a bur at the tip", '<path d="M10 16h74l18 1v6l-18 1H10z" fill="#FBF9F3"/><path d="M30 16v8M60 16v8" fill="none" stroke-width=".7"/><path d="M102 15h8v10h-8z" fill="#FBF9F3"/><path d="M106 25v9" stroke-width="1.6"/><circle cx="106" cy="35" r="1.2" fill="#1E1C1A"/>'],
+  syringe3: ["Air-water syringe", "the \"water whistle\": air, water or spray", '<path d="M10 22h66l4-4h10l2 4h14l18-8" fill="none"/><path d="M10 26h70" fill="none"/><path d="M10 22v4" fill="none"/><rect x="40" y="16" width="6" height="6" rx="1.5" fill="#FBF9F3"/><rect x="50" y="16" width="6" height="6" rx="1.5" fill="#FBF9F3"/>'],
+  suction: ["Suction (saliva ejector)", "to keep the mouth dry", '<path d="M10 20h70c14 0 24-2 34-12" fill="none" stroke-width="4"/><path d="M10 20h70c14 0 24-2 34-12" fill="none" stroke="#FBF9F3" stroke-width="1.8"/><path d="M112 6l5 5" fill="none" stroke-width="2"/>'],
+  la: ["Local anaesthetic syringe", "for the numbing injection", '<path d="M8 12q-4 8 0 16M8 20h12" fill="none"/><rect x="20" y="14" width="64" height="12" rx="2" fill="#FBF9F3"/><rect x="38" y="16.5" width="30" height="7" rx="1.5" fill="#E9EEF0"/><path d="M84 18h6v4h-6M90 20h34" fill="none"/>'],
+  forceps: ["Forceps", "to take a tooth out", '<path d="M8 12c30 2 56 4 72 6M8 28c30-2 56-4 72-6" fill="none"/><path d="M80 18c10-2 18-2 24 2-4 0-10 0-14 2M80 22c10 2 18 2 24-2" fill="none"/><circle cx="80" cy="20" r="2" fill="#FBF9F3"/>'],
+  elevator: ["Elevator", "to loosen a tooth before it comes out", '<path d="M10 20c0-6 6-8 14-8h30c6 0 8 4 8 8s-2 8-8 8H24c-8 0-14-2-14-8z" fill="#FBF9F3"/><path d="M62 20h44l8-2v4l-8-2" fill="none"/>']
+};
+function instrumentSVG(k){ const v = INSTR[k]; return `<svg viewBox="0 0 132 40" class="art ins" aria-label="${v[0]}"><g stroke="${ART_K}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none">${v[2]}</g></svg>`; }
+function clinicMapSVG(av){
+  // av(kind) returns an avatar <svg> string for a staff member; it is placed in the room.
+  const K = ART_K, PA = ART_PA;
+  const room = (x, y, w, h, name, sub) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${PA}"/>` + artText(x + 6, y + 12, name, { s: 7.4, a: "start", w: 700 }) + (sub ? artText(x + 6, y + 21, sub, { s: 6, a: "start", w: 400, c: "#5E6664" }) : "");
+  const put = (kind, x, y, s = 26) => av(kind).replace("<svg ", `<svg x="${x}" y="${y}" width="${s}" height="${s}" `);
+  const chair = (x, y) => `<g transform="translate(${x} ${y})"><rect x="0" y="10" width="16" height="34" rx="6" fill="#E9EEF0"/><rect x="2" y="0" width="12" height="12" rx="5" fill="#E9EEF0"/><path d="M18 26h12M30 22v8" fill="none"/><circle cx="36" cy="18" r="5" fill="${PA}"/></g>`;
+  let s = `<rect x="4" y="4" width="392" height="272" rx="2" fill="#F4F1EA" stroke-width="2.4"/>`;
+  s += room(8, 8, 96, 118, "Surgery 1", "examination, treatment") + chair(40, 52);
+  s += room(108, 8, 96, 118, "Surgery 2", "treatment") + chair(140, 52);
+  s += room(208, 8, 90, 118, "Hygiene room", "cleaning, gum care") + chair(236, 52);
+  s += room(302, 8, 90, 56, "X-ray room", "panoramic, 3D scan");
+  s += room(302, 68, 90, 58, "Decontamination", "cleaning instruments");
+  s += `<rect x="8" y="130" width="384" height="30" fill="#F4F1EA" stroke="none"/>` + artText(200, 149, "CORRIDOR", { s: 6, ls: ".3em", c: "#5E6664" });
+  s += room(8, 164, 186, 108, "Reception and waiting room", "phone, front desk, payment") + `<path d="M18 230h60v12H18z" fill="${PA}"/><path d="M110 214h10v10h-10zM124 214h10v10h-10zM138 214h10v10h-10zM152 214h10v10h-10zM166 214h10v10h-10z" fill="#E9EEF0"/>`;
+  s += room(198, 164, 92, 52, "Coordinator", "plans, costs, calls");
+  s += room(198, 220, 92, 52, "Practice manager", "office, complaints");
+  s += room(294, 164, 98, 72, "Staff room");
+  s += room(294, 240, 46, 32, "WC") + room(344, 240, 48, 32, "Store");
+  s += `<path d="M60 272h40" stroke="${PA}" stroke-width="4"/><path d="M60 272v-12M100 272v-12" fill="none"/>` + artText(80, 288, "ENTRANCE", { s: 6, ls: ".3em", c: "#5E6664" });
+  s += `<path d="M40 126h24M140 126h24M236 126h24M318 64h24M318 126h24M90 164h24M230 164h24M230 220h24M320 164h24" stroke="${PA}" stroke-width="3"/>`;
+  s += put("dentist", 64, 84) + put("ortho", 164, 84) + put("hygienist", 260, 84) + put("assistant", 352, 96, 22) + put("reception", 30, 196) + put("care", 260, 186, 24) + put("manager", 260, 242, 24);
+  return `<svg viewBox="0 0 400 296" class="art map" aria-label="Plan of the clinic"><g stroke="${K}" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round">${s}</g></svg>`;
+}
 function patientProfile(t){
   if (t._pf) return t._pf;
   const B = build(t); const bs = B.secs.find(x => x.key === "B"); const tb = bs && bs.blocks.find(b => b.t === "table");
@@ -1154,6 +1291,7 @@ function castOf(t, who){
   if (/surgeon|specialist|endodont|periodont|dr\.? chen/.test(n)) return AV_LOOK.surgeon;
   if (/^(dentist|doctor|dr\b)/.test(n)) return AV_LOOK.dentist;
   if (/hygienist|nurse|assistant/.test(n)) return AV_LOOK.hygienist;
+  if (/coordinator|patient care/.test(n)) return AV_LOOK.care;
   if (/receptionist|front desk|staff|manager|coordinator|interpreter|pharmacist/.test(n)) return AV_LOOK.reception;
   const id = t ? t.id : "x", pf = t ? patientProfile(t) : { age: 35, sex: "" };
   if (/^child/.test(n)) return personLook(hashOf(id) % 2 ? "girl" : "boy", id + "ch");
@@ -1522,6 +1660,11 @@ const Book = (() => {
     });
     return { blocks: out, scenes, kp: kp.length };
   }
+  function mapHTML(){
+    const av = k => avatarSVG(k === "assistant" ? AV_LOOK.hygienist : AV_LOOK[k] || AV_LOOK.dentist, false);
+    const who = [["reception", "Aisha", "receptionist"], ["dentist", "Dr. Miller", "dentist"], ["ortho", "Dr. Kim", "orthodontist"], ["hygienist", "Tom", "hygienist"], ["assistant", "Sophie", "dental assistant"], ["care", "Maya", "treatment coordinator"], ["manager", "The practice manager", ""]];
+    return `<h1 class="toc-h">The Clinic</h1><p class="refi">Lingua Dental, where most of the book takes place. The calls and the front desk are in reception; history, examination and treatment are in the surgeries; plans and costs are explained in the treatment coordinator's room; complaints go to the practice manager.</p><figure class="apx-fig map">${clinicMapSVG(av)}</figure><div class="who">${who.map(w => `<span>${avatar(w[0] === "assistant" ? AV_LOOK.hygienist : AV_LOOK[w[0]], "hd")}<b>${esc(w[1])}</b>${w[2] ? `<i>${esc(w[2])}</i>` : ""}</span>`).join("")}</div>`;
+  }
   function partHTML(k){ const P_ = PARTS[k]; const x = trName(P_); return `<div class="pt"><div class="pn">Part ${P_.n}</div><h1>${esc(x.main)}</h1>${x.sub ? `<div class="ps">${esc(x.sub)}</div>` : ""}<div class="dia">◆</div><p>${k === 4 ? "Referrals, the patient's doctor and pharmacist, the dental lab, the team, interpreters, meetings and mistakes: the English a dentist uses with other professionals." : k === 2 ? "Each specialty follows its own patients from the first enquiry to the end of treatment, with a wide range of situations, key phrases for every step and the conversations that are hard to get right." : k === 1 ? "Nine places in the clinic, from the first phone call to the complaint at the desk. Each one gathers what is said there in every case, with the key phrases first." : "Each case told whole: the patient, the clinical background, other ways the visit can go, difficult moments and the follow-up. The main conversation of each case is in Part One, place by place."}</p></div>`; }
   function unitOpenerHTML(um){
     const u = um.u, x = trName(u);
@@ -1601,6 +1744,7 @@ const Book = (() => {
     const gi = pages.findIndex(p => p.kind === "guide"); if (gi > 0) bl.push({ html: `<div class="tcf" data-goto="${gi}"><span>Guide to this book</span><span>${pages[gi].folio || ""}</span></div>` });
     if (unitsG.length){
       bl.push({ html: `<div class="tpart">Part One · Around the clinic</div>`, keep: true });
+      bl.push({ html: `<div class="tcf" data-goto="@@A:map@@"><span>The clinic: a map and who works where</span><span>@@P:map@@</span></div>` });
       unitsG.forEach(um => { bl.push({ html: `<div class="tc tu" data-goto="${um.start}"><span class="n" style="background:${um.u.c}">${pad(um.n)}</span><span class="t">${placeIcon(um.u.id)}${esc(um.u.title)}</span><span class="f">${pages[um.start] ? pages[um.start].folio : "00"}</span></div>`, keep: true }); if (um.scenes.length) bl.push({ html: `<div class="tcs">${um.scenes.map(sc => `<a data-goto="${sc.idx}">${esc((SCENE_LABEL[um.u.id] || {})[sc.t.id] || sc.t.title)} <b>${pages[sc.idx] ? pages[sc.idx].folio : "00"}</b></a>`).join(" · ")}</div>` }); });
     }
     let lastSpec = null;
@@ -1624,7 +1768,7 @@ const Book = (() => {
     (d ? d.blocks : []).forEach(b => { if (b.t === "dlg"){ const k = b.who.replace(/\s*\(.*\)\s*$/, ""); if (!seen.has(k)) seen.set(k, b.role); } });
     if (!seen.size) return `<div class="orn">❦</div>`;
     const people = [...seen.keys()].slice(0, 5);
-    return `<div class="fp"><div class="fp-ch">${t.kind === "specialty" ? `<span>Part ${t.part === 4 ? "Four" : "Two"}</span><b class="spt">${esc(t.title)}</b>` : `<span>Chapter</span><b>${pad(t.number)}</b>`}</div><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet ${t.kind === "specialty" ? "in " + esc(t.title) : "in chapter " + t.number}</p></div>`;
+    return `<div class="fp"><div class="fp-ch">${t.kind === "specialty" ? `<span>Part ${t.part === 4 ? "Four" : "Two"}</span><b class="spt">${esc(t.title)}</b>` : `<span>Chapter</span><b>${pad(t.number)}</b>`}</div><div class="fp-panel">${people.map(k => `<figure><span class="fig">${figureSVG(castOf(t, k))}</span><figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet ${t.kind === "specialty" ? "in " + esc(t.title) : "in chapter " + t.number}</p></div>`;
   }
   function openerHTML(m){
     const spec = m.t.kind === "specialty";
@@ -1757,8 +1901,12 @@ const Book = (() => {
     const pk = s => s.replace(/<[^>]+>/g, "").replace(/^(a|an|the)\s+/i, "").replace(/^["'“‘(]+/, "").toLowerCase();
     const plainRows = [...pairs.values()].sort((x, y) => pk(x[0]).localeCompare(pk(y[0]))).map(p => [p[0], p[1] + (p[2] ? ` <span class="apx-src">${esc(p[2])}</span>` : "")]);
     return [
-      { id: "teeth", l: "A", title: "Teeth: Names and Numbers", blocks: [T("A", "Teeth: Names and Numbers"),
+      { id: "teeth", l: "A", title: "The Mouth, Teeth and Instruments", blocks: [T("A", "The Mouth, Teeth and Instruments"),
         I("Clinics write teeth as numbers, but patients know them by name or by place. The FDI two-digit system (ISO 3950) is used in most countries; the Universal system is used in the United States; many British clinicians still say teeth the Palmer way."),
+        S("The teeth, facing the patient"),
+        { html: `<figure class="apx-fig mouth">${mouthChartSVG()}</figure>` },
+        S("Inside a tooth"),
+        { html: `<figure class="apx-fig tooth">${toothSectionSVG()}</figure>` },
         S("The permanent teeth, upper right"),
         ...rows(["Tooth (plain words)", "FDI · Universal · Palmer"], [
           ["Central incisor (the big front tooth)", "11 · 8 · upper right 1"], ["Lateral incisor (the one next to it)", "12 · 7 · upper right 2"], ["Canine (the eye tooth)", "13 · 6 · upper right 3"],
@@ -1772,7 +1920,9 @@ const Book = (() => {
         ...V([["Say FDI numbers digit by digit", "\"Tooth three six\", not \"thirty-six\". To a patient: \"your lower left first molar\", or simply \"the big back tooth on the bottom left\"."],
           ["Say Universal numbers as numbers", "\"Number nineteen\"."], ["Point and show", "\"This one here,\" with the mirror, is often clearer than any number."]]),
         S("The surfaces of a tooth"),
-        ...rows(["Clinical word", "Plain words"], [["occlusal", "the biting surface of a back tooth"], ["incisal", "the biting edge of a front tooth"], ["buccal", "the side facing your cheek"], ["labial", "the side facing your lip"], ["lingual", "the side facing your tongue"], ["palatal", "the side facing the roof of your mouth"], ["mesial", "the side towards the middle of the front"], ["distal", "the side towards the back"], ["cervical", "at the neck of the tooth, near the gum"]]) ] },
+        ...rows(["Clinical word", "Plain words"], [["occlusal", "the biting surface of a back tooth"], ["incisal", "the biting edge of a front tooth"], ["buccal", "the side facing your cheek"], ["labial", "the side facing your lip"], ["lingual", "the side facing your tongue"], ["palatal", "the side facing the roof of your mouth"], ["mesial", "the side towards the middle of the front"], ["distal", "the side towards the back"], ["cervical", "at the neck of the tooth, near the gum"]]),
+        S("Instruments on the tray"),
+        ...(() => { const ks = Object.keys(INSTR), out = []; for (let i = 0; i < ks.length; i += 2) out.push({ html: `<div class="ins-row">${ks.slice(i, i + 2).map(k => `<div class="ins-c">${instrumentSVG(k)}<b>${INSTR[k][0]}</b><i>${INSTR[k][1]}</i></div>`).join("")}</div>` }); return out; })() ] },
       { id: "plain", l: "B", title: "Clinical Words and Plain Words", blocks: [T("B", "Clinical Words and Plain Words"),
         I("Every pair the book uses to link a clinical word with the words patients use, in alphabetical order. The arrow goes from the word used first in the book to the other way of saying it. The chapter is in small type."),
         ...rows(["Said one way", "→ said another way"], plainRows)] },
@@ -1936,7 +2086,7 @@ const Book = (() => {
       metas = []; const umetas = [];
       if (units.length){
         if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
-        pages.push({ kind: "part", html: partHTML(1), anchors: ["part:1"] });
+        pages.push({ kind: "part", html: partHTML(1), anchors: ["part:1"] }); pages.push({ kind: "content", html: mapHTML(), anchors: ["map"], rhL: "Part One · Around the clinic", rhR: "The clinic" });
         for (const uu of units){
           if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
           const start = pages.length; pages.push({ kind: "opener", html: "", anchors: ["unit:" + uu.u.id], unit: uu.u.id });

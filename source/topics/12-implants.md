@@ -50,7 +50,7 @@
 
 **Dentist:** Not quite. I'd say it's a long-term solution if you look after it and come for check-ups.
 
-**Receptionist:** I'll give you the written estimate with each stage and its cost, so you can see when you pay what.
+**Treatment coordinator:** I'm Maya, I look after treatment plans. I'll go through the written estimate with you, each stage and its cost, so you can see when you pay what. And if you have questions at home, you can call me directly.
 
 ### Key phrases
 
@@ -62,6 +62,7 @@
 - **HbA1c → the long-term sugar test**: "Do you know your last HbA1c?"
 - **bone medicines**: "Do you take any medicines for your bones?"
 - **a long-term solution**: "It's a long-term solution if you look after it."
+- **a treatment coordinator**: "I look after treatment plans. You can call me directly."
 - Instead of **"It lasts forever"**, try: "Most implants last many years, if you look after them."
 
 ## B. Planning

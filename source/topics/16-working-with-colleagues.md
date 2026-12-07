@@ -170,6 +170,8 @@
 
 **Assistant:** I checked them yesterday. All in date.
 
+**Treatment coordinator:** I have three follow-up calls to yesterday's extraction patients, and Mr. Becker is coming at twelve to go through his implant estimate.
+
 **Receptionist:** We have one emergency slot at four. I'll keep it free until two.
 
 **Practice manager:** Great. Thanks, everyone.
