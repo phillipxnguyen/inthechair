@@ -1093,7 +1093,7 @@ const pad = n => String(n).padStart(2, "0");
 const roman = n => { const m = [[10,"x"],[9,"ix"],[5,"v"],[4,"iv"],[1,"i"]]; let r = ""; for (const [v, s] of m) while (n >= v){ r += s; n -= v; } return r; };
 function toast(msg){ const t = document.getElementById("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 2800); }
 const SPEAKER = /^(dentist|dr\b|dr\.|doctor|patient|receptionist|nurse|hygienist|assistant|dental assistant|dental nurse|practice manager|manager|interpreter|parent|mother|father|mum|mom|dad|child|son|daughter|partner|wife|husband|caller|specialist|periodontist|orthodontist|endodontist|surgeon|oral surgeon|pharmacist|guardian|carer|caregiver|staff|front desk)\b/i;
-function roleOf(name){ const n = name.toLowerCase().trim(); if (/^(dentist|dr\b|dr\.|doctor|specialist|periodontist|orthodontist|endodontist|surgeon|oral surgeon)/.test(n)) return "dentist"; if (/^(receptionist|nurse|hygienist|assistant|dental|practice manager|manager|interpreter|pharmacist|staff|front desk)/.test(n)) return "staff"; return "patient"; }
+function roleOf(name){ const n = name.toLowerCase().trim(); if (/^(dentist|dr\b|dr\.|doctor|specialist|periodontist|orthodontist|endodontist|surgeon|oral surgeon)/.test(n)) return "dentist"; if (/^(receptionist|nurse|hygienist|assistant|dental|practice manager|manager|interpreter|pharmacist|lab technician|technician|staff|front desk)/.test(n)) return "staff"; return "patient"; }
 const ROLE_NAME = { dentist: "Dentist", patient: "Patient", staff: "Staff" };
 const STATUS = { draft: "Draft", reviewed: "Reviewed", ready: "Book-ready" };
 const SAY_ICON = '<svg class="i-say" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor"/><path d="M10.5 5.2a3.6 3.6 0 0 1 0 5.6M12.4 3.4a6 6 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
@@ -1509,7 +1509,7 @@ const Book = (() => {
     after: { t01: "Aftercare and the two-week check", t02: "Interdental brushes and re-evaluation", t03: "Salt-water rinses and planning surgery", t04: "Soft food before the wedding", t05: "A high bite and sealants" },
     complaints: { t01: "An insurance bill", t02: "Sensitive teeth after deep cleaning", t03: "Swelling and pain after surgery", t04: "The piece came off again", t05: "A father calls, upset" }
   };
-  const PARTS = { 2: { n: "Two", title: "By specialty", zh: "按专科", ko: "전문 분야별" }, 1: { n: "One", title: "Around the clinic", zh: "诊所里的每一个地方", ko: "진료실 곳곳에서" }, 3: { n: "Three", title: "Case files", zh: "完整病例", ko: "전체 사례" } };
+  const PARTS = { 2: { n: "Two", title: "By specialty", zh: "按专科", ko: "전문 분야별" }, 1: { n: "One", title: "Around the clinic", zh: "诊所里的每一个地方", ko: "진료실 곳곳에서" }, 3: { n: "Three", title: "Case files", zh: "完整病例", ko: "전체 사례" }, 4: { n: "Four", title: "Working with colleagues" } };
   const GROUP_UNIT = [[/phone|triage/, "phone"], [/front desk|reception|arrives late|without an appointment/, "desk"], [/x-ray|examination/, "exam"], [/during|anxiety|anxious|reassur|talking with children|child-friendly/, "procedure"], [/complaint|blame/, "complaints"], [/aftercare|home care|prevention|follow-up/, "after"], [/consent|option|risks and costs|^treatment|planning around|side effects/, "options"], [/asking about|symptom|danger|describing injur/, "history"]];
   const unitOfGroup = g => { const x = String(g).toLowerCase(); for (const [re, id] of GROUP_UNIT) if (re.test(x)) return id; return "findings"; };
   const PLACE = {
@@ -1544,7 +1544,7 @@ const Book = (() => {
     });
     return { blocks: out, scenes, kp: kp.length };
   }
-  function partHTML(k){ const P_ = PARTS[k]; const x = trName(P_); return `<div class="pt"><div class="pn">Part ${P_.n}</div><h1>${esc(x.main)}</h1>${x.sub ? `<div class="ps">${esc(x.sub)}</div>` : ""}<div class="dia">◆</div><p>${k === 2 ? "Each specialty follows its own patients from the first enquiry to the end of treatment, with a wide range of situations, key phrases for every step and the conversations that are hard to get right." : k === 1 ? "Nine places in the clinic, from the first phone call to the complaint at the desk. Each one gathers what is said there in every case, with the key phrases first." : "Each case told whole: the patient, the clinical background, other ways the visit can go, difficult moments and the follow-up. The main conversation of each case is in Part One, place by place."}</p></div>`; }
+  function partHTML(k){ const P_ = PARTS[k]; const x = trName(P_); return `<div class="pt"><div class="pn">Part ${P_.n}</div><h1>${esc(x.main)}</h1>${x.sub ? `<div class="ps">${esc(x.sub)}</div>` : ""}<div class="dia">◆</div><p>${k === 4 ? "Referrals, the patient's doctor and pharmacist, the dental lab, the team, interpreters, meetings and mistakes: the English a dentist uses with other professionals." : k === 2 ? "Each specialty follows its own patients from the first enquiry to the end of treatment, with a wide range of situations, key phrases for every step and the conversations that are hard to get right." : k === 1 ? "Nine places in the clinic, from the first phone call to the complaint at the desk. Each one gathers what is said there in every case, with the key phrases first." : "Each case told whole: the patient, the clinical background, other ways the visit can go, difficult moments and the follow-up. The main conversation of each case is in Part One, place by place."}</p></div>`; }
   function unitOpenerHTML(um){
     const u = um.u, x = trName(u);
     const rows = um.scenes.map(sc => `<a data-goto="${sc.idx}"><span class="l">${avatar(castOf(sc.t, "Patient"), "hd")}</span><span>${esc(sc.t.title)}</span><span class="f">${pages[sc.idx] ? pages[sc.idx].folio : ""}</span></a>`).join("");
@@ -1627,8 +1627,8 @@ const Book = (() => {
     }
     let lastSpec = null;
     metas.forEach((m, i) => {
-      if (unitsG.length || metas.some(x => x.spec)){ if (m.spec !== lastSpec) bl.push({ html: `<div class="tpart">${m.spec ? "Part Two · By specialty" : "Part Three · Case files"}</div>`, keep: true }); lastSpec = m.spec; }
-      if (m.spec){ const secs = build(m.t).secs.filter(sx => m.secStart[sx.key] != null); bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n" style="background:#9C3047">${esc(m.t.title.slice(0, 2).toUpperCase())}</span><span class="t">${avatar(castOf(m.t, specLead(m.t)), "hd")}${esc(m.t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true }); bl.push({ html: `<div class="tcs">${secs.map(sx => `<a data-goto="${m.secStart[sx.key]}">${esc(sx.title)} <b>${pages[m.secStart[sx.key]] ? pages[m.secStart[sx.key]].folio : "00"}</b></a>`).join(" · ")}</div>` }); return; }
+      const grp = m.prof ? 4 : m.spec ? 2 : 3; if (unitsG.length || metas.some(x => x.spec)){ if (grp !== lastSpec) bl.push({ html: `<div class="tpart">${grp === 4 ? "Part Four · Working with colleagues" : grp === 2 ? "Part Two · By specialty" : "Part Three · Case files"}</div>`, keep: true }); lastSpec = grp; }
+      if (m.spec){ const secs = build(m.t).secs.filter(sx => m.secStart[sx.key] != null); bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n" style="background:#9C3047">${m.prof ? "IV" : esc(m.t.title.slice(0, 2).toUpperCase())}</span><span class="t">${avatar(castOf(m.t, specLead(m.t)), "hd")}${esc(m.t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true }); bl.push({ html: `<div class="tcs">${secs.map(sx => `<a data-goto="${m.secStart[sx.key]}">${esc(sx.title)} <b>${pages[m.secStart[sx.key]] ? pages[m.secStart[sx.key]].folio : "00"}</b></a>`).join(" · ")}</div>` }); return; }
       const t = m.t; const sec = k => m.secStart[k] != null ? `<a data-goto="${m.secStart[k]}">${label(k)} <b>${pages[m.secStart[k]] ? pages[m.secStart[k]].folio : "00"}</b></a>` : "";
       bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n">${pad(t.number)}</span><span class="t">${avatar(castOf(t, "Patient"), "hd")}${esc(t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true });
       bl.push({ html: `<div class="tcs">${["A","E","F","G","I"].map(sec).filter(Boolean).join(" · ")}</div>` });
@@ -1646,7 +1646,7 @@ const Book = (() => {
     (d ? d.blocks : []).forEach(b => { if (b.t === "dlg"){ const k = b.who.replace(/\s*\(.*\)\s*$/, ""); if (!seen.has(k)) seen.set(k, b.role); } });
     if (!seen.size) return `<div class="orn">❦</div>`;
     const people = [...seen.keys()].slice(0, 5);
-    return `<div class="fp"><div class="fp-ch">${t.kind === "specialty" ? `<span>Part Two</span><b class="spt">${esc(t.title)}</b>` : `<span>Chapter</span><b>${pad(t.number)}</b>`}</div><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet ${t.kind === "specialty" ? "in " + esc(t.title) : "in chapter " + t.number}</p></div>`;
+    return `<div class="fp"><div class="fp-ch">${t.kind === "specialty" ? `<span>Part ${t.part === 4 ? "Four" : "Two"}</span><b class="spt">${esc(t.title)}</b>` : `<span>Chapter</span><b>${pad(t.number)}</b>`}</div><div class="fp-panel">${people.map(k => `<figure>${avatar(castOf(t, k))}<figcaption>${esc(k)}</figcaption></figure>`).join("")}</div><p class="fp-cap">Who you will meet ${t.kind === "specialty" ? "in " + esc(t.title) : "in chapter " + t.number}</p></div>`;
   }
   function openerHTML(m){
     const spec = m.t.kind === "specialty";
@@ -1659,11 +1659,11 @@ const Book = (() => {
     if (dx){ const txt = (ed.mode === "tr" && tu && tu[dx.u]) ? tu[dx.u] : dx.text; const mm = txt.match(/^\*\*(.+?)\*\*\s*(.*)$/); if (!mm || mm[2].trim()) gl.push(`<b>${inline(mm ? mm[1].replace(/[:：]\s*$/, "") : "Diagnosis")}</b><span>${inline(mm ? mm[2] : txt)}</span>`); }
     const inch = B.secs.map(s => m.secStart[s.key] != null ? `<a data-goto="${m.secStart[s.key]}"><span class="l">${esc(s.key)}</span><span>${esc(spec ? s.title : label(s.key))}</span><span class="f">${pages[m.secStart[s.key]] ? pages[m.secStart[s.key]].folio : ""}</span></a>` : "").join("");
     const note = m.wanted && !m.translated ? `<div class="note">This chapter has no ${esc(LANGS[ed.lang].name)} translation yet, so it is printed in English.</div>` : "";
-    const dSec = spec ? null : B.secs.find(s => s.key === "D"); const first = spec ? B.secs.flatMap(s => s.blocks).find(b => b.t === "dlg" && b.role === "patient") : dSec && dSec.blocks.find(b => b.t === "dlg" && b.role === "patient");
+    const dSec = spec ? null : B.secs.find(s => s.key === "D"); const first = spec ? B.secs.flatMap(s => s.blocks).find(b => b.t === "dlg" && (t.part === 4 ? b.who !== specLead(t) : b.role === "patient")) : dSec && dSec.blocks.find(b => b.t === "dlg" && b.role === "patient");
     let scene = "";
     if (first){ const q = (ed.mode === "tr" && tu && tu[first.u + 1]) ? inline(tu[first.u + 1]) : inline(first.say); const sub = ed.mode === "bi" && tu && tu[first.u + 1] ? `<span class="tr">${inline(tu[first.u + 1])}</span>` : "";
       scene = `<div class="scene">${avatar(castOf(t, spec ? specLead(t) : "Dentist"))}<div class="bub"><b>${esc(first.who)}</b><span class="q">“${q}”${sub}</span></div>${avatar(castOf(t, first.who))}</div>`; }
-    return `<div class="op" style="--sc:${secColor("D")}"><div class="chap"><span class="cn">${spec ? "II" : pad(t.number)}</span><span class="ck">${spec ? "Part Two · Specialty" : "Chapter"}</span></div><h1>${esc(t.title)}</h1>${t.subtitle ? `<p class="dek">${esc(t.subtitle)}</p>` : ""}${scene}
+    return `<div class="op" style="--sc:${secColor("D")}"><div class="chap"><span class="cn">${spec ? (t.part === 4 ? "IV" : "II") : pad(t.number)}</span><span class="ck">${spec ? (t.part === 4 ? "Part Four · Professional" : "Part Two · Specialty") : "Chapter"}</span></div><h1>${esc(t.title)}</h1>${t.subtitle ? `<p class="dek">${esc(t.subtitle)}</p>` : ""}${scene}
       ${gl.length ? `<div class="box"><div class="gh">Case at a glance</div><div class="gl">${gl.join("")}</div></div>` : ""}
       <div class="box"><div class="gh">In this chapter</div><div class="inch${spec ? " one" : ""}">${inch}</div></div>${note}
       <button class="rehearse" data-practice="${esc(t.id)}">Rehearse in the Role-play studio →</button></div>`;
@@ -1674,7 +1674,7 @@ const Book = (() => {
     const pt = sorted().find(t => t.kind !== "specialty") || null;
     const av = k => avatar(castOf(k === "Patient" ? pt : null, k), "hd");
     const row = (spec, title, text) => `<div class="gr"><div class="spec">${spec}</div><div class="call"><h5>${title}</h5><p>${text}</p></div></div>`;
-    const p1 = `<div class="gd"><div class="gk">Guide to this book · 1</div><h2>The parts of a chapter</h2><p class="gi">Every chapter is built the same way, so you always know where you are. The book has three parts: Part One follows a visit through the clinic, Part Two covers a specialty, and Part Three keeps each case whole.</p>
+    const p1 = `<div class="gd"><div class="gk">Guide to this book · 1</div><h2>The parts of a chapter</h2><p class="gi">Every chapter is built the same way, so you always know where you are. The book has four parts: Part One follows a visit through the clinic, Part Two covers a specialty, Part Three keeps each case whole, and Part Four is for talking with colleagues.</p>
       ${row(`<div class="mini-op"><div class="mc"><span class="cn">01</span><span class="ck">Chapter</span></div><div class="mt">Toothache at an International Dental Clinic</div><div class="mbx">In this chapter · A Scenario · B Patient · C Background · E Other responses · F Branches · G Difficult moments · I Follow-up</div></div>`, "Chapter opener", "The first page of each chapter names the <b>case</b>, shows the patient's first words and lists the <b>sections</b> with their page numbers. A coloured page before it shows <b>who you will meet</b>.")}
       ${row(`<h2 class="sec" style="--sc:${secColor("E")}"><span class="lt">E</span><span><span class="kk">The conversation</span>Alternative Patient Responses</span></h2>`, "Section heading", "Each section starts on a <b>new page</b> under a coloured band with its letter. Teal: the case. Red: the conversation. Orange: difficult moments. Blue: language. Green: after the visit.")}
       ${row(`<h3 class="sub" style="--sc:${secColor("D")};border:0;padding:0;margin:0"><span class="stg">Stage 7</span>Explaining the Findings</h3>`, "Stage", "A visit is told in <b>fifteen stages</b>, from the first phone call to a complaint. Each stage is set off by a rule and a coloured label.")}
@@ -1748,6 +1748,9 @@ const Book = (() => {
       R(`Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. <i>Cochrane Database of Systematic Reviews</i>. 2003;(1):CD003812 (withdrawn as out of date in 2016).`),
       R(`Parkin N, Benson PE, Thind B, Shah A, Khalil I, Ghafoor S. Open versus closed surgical exposure of canine teeth that are displaced in the roof of the mouth. <i>Cochrane Database of Systematic Reviews</i>. 2017;(8):CD006966.`),
       R(`Baik UB, Chun YS, Jung MH, Sugawara J. Protraction of mandibular second and third molars into missing first molar spaces for a patient with an anterior open bite and anterior spacing. <i>American Journal of Orthodontics and Dentofacial Orthopedics</i>. 2012;141:783–795.`),
+      R(`Müller M, Jürgens J, Redaèlli M, Klingberg K, Hautz WE, Stock S. Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. <i>BMJ Open</i>. 2018;8(8):e022202.`),
+      R(`Karliner LS, Jacobs EA, Chen AH, Mutha S. Do professional interpreters improve clinical care for patients with limited English proficiency? A systematic review of the literature. <i>Health Services Research</i>. 2007;42(2):727–754.`),
+      R(`General Dental Council and other UK healthcare regulators. <i>Joint statement on the professional duty of candour</i>. London; 2014.`),
       R(`International Organization for Standardization. <i>ISO 3950:2016 Dentistry — Designation system for teeth and areas of the oral cavity</i>. 4th ed. Geneva: ISO; 2016.`),
       R(`Resuscitation Council UK. <i>Quality Standards: Primary dental care</i>. London: RCUK; 2013 (updated May 2020). With the companion <i>Primary dental care equipment list</i>.`),
       H("Dictionaries"),
@@ -1760,7 +1763,7 @@ const Book = (() => {
     ];
   }
   let apxG = [];
-  // Back matter: appendices (A–H) before the References, and the index of key phrases at the very end.
+  // Back matter: appendices (A–I) before the References, and the index of key phrases at the very end.
   function appendixDefs(){
     const T = (l, t) => ({ html: `<div class="apx-k">Appendix ${l}</div><h1 class="toc-h">${t}</h1>`, keep: true });
     const I = t => ({ html: `<p class="refi">${t}</p>` });
@@ -1878,7 +1881,28 @@ const Book = (() => {
         S("After treatment"),
         ...rows(null, [["Numbness", "\"Don't eat anything hard until the feeling comes back.\""], ["Pain", "\"It may be sore for a day or two. Take the painkillers we discussed.\""], ["Warning signs", "\"If it swells or keeps you awake, call us.\""], ["Saying goodbye", "\"Take care. See you in two weeks.\""]]),
         S("When something goes wrong"),
-        ...rows(null, [["Listening", "\"Thank you for telling me. Let me make sure I understand.\""], ["Apologising", "\"I'm sorry. That shouldn't have happened.\""], ["Acting", "\"Here's what I'll do, and when you'll hear from me.\""]]) ] }
+        ...rows(null, [["Listening", "\"Thank you for telling me. Let me make sure I understand.\""], ["Apologising", "\"I'm sorry. That shouldn't have happened.\""], ["Acting", "\"Here's what I'll do, and when you'll hear from me.\""]]) ] },
+      { id: "says", l: "I", title: "When the Patient Says…", blocks: [T("I", "When the Patient Says…"),
+        I("Patients rarely use textbook English. These are things people really say in the clinic, what they usually mean, and a good way to answer. The meaning is in plain words; the reply follows the arrow."),
+        S("Describing pain"),
+        ...V([["\"My tooth is killing me.\"", "Very bad pain. → \"I'm sorry. Let's see you today. Can you show me where?\""], ["\"It's a dull ache.\" · \"It's throbbing.\"", "Constant, heavy pain · pain that beats like a pulse. → \"Does it keep you awake at night?\""],
+          ["\"It's a sharp, shooting pain.\"", "Short, strong pain, often with cold or biting. → \"Does it go away straight after, or does it linger?\""], ["\"It sets my teeth on edge.\"", "A sharp, unpleasant feeling, often with cold or a sound. → \"Is it the cold that does it?\""],
+          ["\"It comes and goes.\"", "The pain isn't constant. → \"When does it come? Is anything bringing it on?\""], ["\"I can't tell which tooth it is.\"", "Pain that spreads. This is common with nerve pain. → \"That's normal. A few simple tests will help us find it.\""],
+          ["\"It's a funny feeling.\" · \"It feels weird.\"", "Not exactly pain; they can't find the word. → \"Can you tell me more? Is it pressure, tingling, or something else?\""]]),
+        S("Feeling unwell"),
+        ...V([["\"I came over all dizzy.\" (UK)", "I suddenly felt dizzy. → \"Let's lie you back. When did it start?\""], ["\"I feel a bit off.\" · \"I'm under the weather.\"", "Slightly unwell. → \"Have you had a fever, or anything else we should know about?\""],
+          ["\"I'm going to be sick.\"", "In British English, sick here means vomit. → \"Sit up and lean forward. Here's a bowl.\""], ["\"My face has come up.\" (UK)", "My face is swollen. → \"How quickly did the swelling start? Can you swallow and breathe normally?\""],
+          ["\"I've got a gumboil.\"", "A small swelling or spot on the gum, often from an infection. → \"Let me have a look. Has it ever burst or tasted bad?\""], ["\"I'm on blood thinners.\"", "They take a medicine that affects bleeding. → \"Thank you. Which one, and what dose?\""]]),
+        S("Worries and fears"),
+        ...V([["\"I'm a bit of a wimp.\"", "I'm scared of pain. → \"Lots of people feel that way. We'll go at your pace.\""], ["\"I've had a bad experience before.\"", "Past treatment hurt or went wrong. → \"I'm sorry. Can you tell me what happened, so we can do it differently?\""],
+          ["\"Just pull it out.\"", "They want the quickest end to the pain, often because of fear or cost. → \"We can, but let me tell you what else is possible first.\""], ["\"I don't want to know.\"", "Details make them more anxious. → \"Okay. I'll tell you only what you need, and you can ask anytime.\""],
+          ["\"Will it hurt?\"", "The most common question. → \"You'll feel pressure, but it shouldn't hurt. If it does, raise your hand and I'll stop.\""]]),
+        S("Time and money"),
+        ...V([["\"What's the damage?\"", "How much will it cost? → \"Let me print the estimate so you can see each part.\""], ["\"That's a bit steep.\"", "It's expensive. → \"I understand. There are other options; let me go through them.\""],
+          ["\"I'm in a rush.\"", "They're short of time. → \"Thanks for telling me. Let's do the most important part today.\""], ["\"Can I sleep on it?\"", "Can I decide later? → \"Of course. Take the estimate home and call us.\""]]),
+        S("Saying \"yes\" without meaning it"),
+        ...V([["\"Yeah, yeah, fine.\"", "Sometimes real agreement, sometimes just wanting it to end. → \"Just so I know it's clear, could you tell me what you'll do tonight?\""], ["\"I suppose so.\" · \"If you think so.\"", "They're not convinced. → \"It sounds like you're not sure. What's worrying you?\""],
+          ["\"I'll see how it goes.\"", "They may not come back. → \"That's fine. If it gets worse, or you see swelling, please call us straight away.\""]]) ] }
     ];
   }
   function indexBlocks(){
@@ -1943,17 +1967,18 @@ const Book = (() => {
           um.end = pages.length; umetas.push(um);
         }
       }
-      const specCh = chapters.filter(c => c.t.kind === "specialty"), caseCh = chapters.filter(c => c.t.kind !== "specialty");
+      const specCh = chapters.filter(c => c.t.kind === "specialty" && c.t.part !== 4), caseCh = chapters.filter(c => c.t.kind !== "specialty"), profCh = chapters.filter(c => c.t.kind === "specialty" && c.t.part === 4);
       let partOf = new Map();
       if (specCh.length){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); pages.push({ kind: "part", html: partHTML(2), anchors: ["part:2"] }); }
-      for (const c of [...specCh, ...caseCh]){
+      for (const c of [...specCh, ...caseCh, ...profCh]){
+        if (c === profCh[0]){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); pages.push({ kind: "part", html: partHTML(4), anchors: ["part:4"] }); }
         if (c === caseCh[0] && (units.length || specCh.length)){ if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); pages.push({ kind: "part", html: partHTML(3), anchors: ["part:3"] }); }
         if (pages.length % 2 === 0) pages.push({ kind: "front", html: frontHTML(c.t), anchors: [], tid: c.t.id });
         const start = pages.length; pages.push({ kind: "opener", html: "", anchors: ["opener:" + c.t.id], tid: c.t.id });
         const secStart = {};
         const pIdx = [];
-        c.pages.forEach((cp, pi) => { if (cp.secHead && pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); const idx = pages.length; pIdx[pi] = idx; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: c.t.kind === "specialty" ? `Part Two · ${c.t.title}` : `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR, tid: c.t.id, sec: cp.sec, stage: cp.stage }); });
-        metas.push({ spec: c.t.kind === "specialty", t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: pIdx[x.pi] }, x)), translated: c.translated, wanted: c.wanted });
+        c.pages.forEach((cp, pi) => { if (cp.secHead && pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); const idx = pages.length; pIdx[pi] = idx; cp.secStarts.forEach(k => { if (secStart[k] == null) secStart[k] = idx; }); pages.push({ kind: "content", html: cp.html, anchors: cp.anchors, rhL: c.t.kind === "specialty" ? `Part ${c.t.part === 4 ? "Four" : "Two"} · ${c.t.title}` : `Chapter ${c.t.number} · ${c.t.title}`, rhR: cp.rhR, tid: c.t.id, sec: cp.sec, stage: cp.stage }); });
+        metas.push({ spec: c.t.kind === "specialty", prof: c.t.part === 4, t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: pIdx[x.pi] }, x)), translated: c.translated, wanted: c.wanted });
       }
       if (!chapters.length) pages.push({ kind: "note", html: `<p class="c"><em>The first chapter will appear here as soon as it is written. Ask Claude for a topic, or bring one in from another AI on the Import page.</em></p>`, anchors: ["empty"] });
       apxPages.forEach(x => { if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); x.pages.forEach((arr, k) => pages.push({ kind: "content", html: arr.map(b => b.html).join(""), anchors: k ? [] : ["app:" + x.a.id], rhL: "Appendix " + x.a.l, rhR: x.a.title })); });
@@ -2952,7 +2977,7 @@ function viewPhrases(){
   const hi = s => re ? ("<span>" + s + "</span>").replace(/>([^<]+)</g, (m, txt) => ">" + txt.replace(re, "<mark>$1</mark>") + "<") : s;
   for (const g of groups){
     const items = q ? g.items.filter(x => (plain(x.en) + " " + (x.tr || "")).toLowerCase().includes(q)) : g.items; if (!items.length) continue; n += items.length;
-    body += `<section class="phr-group"><h3>${inline(g.title)} <span class="src">${g.topic.kind === "specialty" ? "Part Two" : "Chapter " + pad(g.topic.number)} · ${esc(g.topic.title)}</span></h3><div class="phr">${items.map(x => `<div>${hi(inline(x.en))}${x.tr ? `<span class="tr">${hi(inline(x.tr))}</span>` : ""}</div>`).join("")}</div></section>`;
+    body += `<section class="phr-group"><h3>${inline(g.title)} <span class="src">${g.topic.kind === "specialty" ? (g.topic.part === 4 ? "Part Four" : "Part Two") : "Chapter " + pad(g.topic.number)} · ${esc(g.topic.title)}</span></h3><div class="phr">${items.map(x => `<div>${hi(inline(x.en))}${x.tr ? `<span class="tr">${hi(inline(x.tr))}</span>` : ""}</div>`).join("")}</div></section>`;
   }
   return `<p class="eyebrow">Phrasebook</p><h1 style="font:600 clamp(28px,4vw,40px)/1.1 var(--book)">Useful collocations</h1><p class="lede">Every expression from section H of every chapter, in one searchable list.</p>
     <div class="langbar" style="margin-top:14px"><span class="eyebrow">Translations</span><div class="seg" role="group" aria-label="Translation language"><button data-lang="" aria-pressed="${!P.lang}">None</button>${Object.entries(LANGS).map(([k, Lg]) => `<button data-lang="${k}" aria-pressed="${P.lang === k}" style="font-family:var(--cjk)">${Lg.name}</button>`).join("")}</div></div>
