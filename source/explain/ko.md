@@ -1691,8 +1691,8 @@
 #### Nên nhớ
 - **성함이 어떻게 되세요?** — cách hỏi tên lịch sự nhất.
 
-### 네, 실바 님. 저희 치과는 처음 오시는 거예요?
-**Dịch:** Vâng, anh Silva. Anh đến nha khoa chúng tôi lần đầu ạ?
+### 네, 페헤이라 님. 저희 치과는 처음 오시는 거예요?
+**Dịch:** Vâng, anh Ferreira. Anh đến nha khoa chúng tôi lần đầu ạ?
 - **성 + 님**: gọi người nước ngoài bằng họ + 님 · **처음 오시다**: lần đầu đến (kính ngữ) · **-는 거예요?**: có phải là… không?
 
 ### 네, 처음이에요. 직장 동료가 추천해 줬어요.
@@ -1750,8 +1750,8 @@
 **Dịch:** Vâng, lát nữa gặp anh ạ.
 - **뵙다**: gặp (khiêm nhường) · **-겠습니다**: (trang trọng, ý định)
 
-### 안녕하세요! 실바 님 맞으시죠?
-**Dịch:** Xin chào! Anh Silva đúng không ạ?
+### 안녕하세요! 페헤이라 님 맞으시죠?
+**Dịch:** Xin chào! Anh Ferreira đúng không ạ?
 - **맞으시죠?**: đúng phải không ạ? (xác nhận)
 
 ### 네, 맞아요. 죄송해요, 너무 일찍 왔나요?
@@ -1795,8 +1795,8 @@
 **Dịch:** Cảm ơn anh. Anh ngồi chờ một chút, bác sĩ Miller sẽ gọi ngay.
 - **앉아 계시다**: ngồi (kính ngữ) · **곧**: sắp, ngay · **부르다**: gọi
 
-### 실바 님? 안녕하세요, 원장 밀러입니다. 이쪽으로 오세요. 앉으세요. 얘기 나누는 동안은 의자 그대로 둘게요.
-**Dịch:** Anh Silva? Xin chào, tôi là bác sĩ Miller. Mời anh qua đây. Mời ngồi. Trong lúc nói chuyện tôi để ghế nguyên như vậy.
+### 페헤이라 님? 안녕하세요, 원장 밀러입니다. 이쪽으로 오세요. 앉으세요. 얘기 나누는 동안은 의자 그대로 둘게요.
+**Dịch:** Anh Ferreira? Xin chào, tôi là bác sĩ Miller. Mời anh qua đây. Mời ngồi. Trong lúc nói chuyện tôi để ghế nguyên như vậy.
 - **원장** (院長): bác sĩ trưởng (tự giới thiệu ở phòng khám Hàn) · **이쪽으로**: về phía này · **얘기(를) 나누다**: trò chuyện · **그대로 두다**: để nguyên
 
 ### 네. 죄송한데 좀 긴장되네요. 치과만 오면 겁이 나서요.
@@ -2368,7 +2368,7 @@
 ### 정말 다행이에요. 아이샤가 2주 뒤쯤으로 다음 예약 잡아 드릴 거예요.
 **Dịch:** Thật may quá. Aisha sẽ đặt hẹn tiếp theo cho anh khoảng hai tuần sau.
 
-### 실바 님, 다시 뵈니 반갑네요. 그동안 어떠셨어요?
+### 페헤이라 님, 다시 뵈니 반갑네요. 그동안 어떠셨어요?
 **Dịch:** Anh Lucas, gặp lại anh vui quá. Thời gian qua anh thế nào?
 - **뵈니**: gặp lại (khiêm nhường) thì… · **반갑다**: vui mừng (khi gặp) · **그동안**: thời gian qua
 
@@ -2435,7 +2435,7 @@
 **Dịch:** Tôi xem rồi. Bảo hiểm xếp điều trị tủy vào "điều trị lớn" chứ không phải "cơ bản". Báo giá của chúng tôi có ghi cả hai số tiền và có ghi chú, nhưng có vẻ chưa đủ rõ. Tôi mời bác sĩ Miller ra nhé?
 - **분류** (分類, phân loại) · **적혀 있다**: được ghi · **모셔 오다**: mời đến (kính ngữ)
 
-### 실바 님, 안녕하세요. 아이샤한테 얘기 들었어요. 우선 헷갈리게 해 드려서 정말 죄송해요. 생각하신 금액이랑 다르게 나오면 정말 짜증 나시죠.
+### 페헤이라 님, 안녕하세요. 아이샤한테 얘기 들었어요. 우선 헷갈리게 해 드려서 정말 죄송해요. 생각하신 금액이랑 다르게 나오면 정말 짜증 나시죠.
 **Dịch:** Chào anh Lucas. Tôi nghe Aisha kể rồi. Trước hết thật xin lỗi đã làm anh rối. Số tiền khác với mình nghĩ thì thật sự bực mình.
 - **헷갈리다**: bối rối · **짜증 나다**: bực mình
 
@@ -2845,7 +2845,7 @@
 **Dịch:** Chỉ trả phần làm hôm nay: khám cấp cứu, X-quang, và đặt thuốc. Không phải toàn bộ chi phí điều trị tủy. Số tiền chính xác Aisha sẽ cho anh xem. Tôi xếp anh giờ đầu tiên sáng thứ Năm, lúc tôi khỏe nhất và thong thả nhất.
 - **컨디션**: thể trạng · **여유** (餘裕, dư dụ): thong thả
 
-### 실바 님, 잠깐 멈추고 의자를 세워 드릴게요. 보여 드려야 할 게 있어서요. 괜찮으세요?
+### 페헤이라 님, 잠깐 멈추고 의자를 세워 드릴게요. 보여 드려야 할 게 있어서요. 괜찮으세요?
 **Dịch:** Anh Lucas, tôi dừng một chút và dựng ghế lên. Vì có thứ tôi phải cho anh xem. Được không?
 
 ### 어이쿠. 뭔데요?
@@ -7190,7 +7190,7 @@
 - **급성 악화로 보여요.** — gọi tên đợt bùng phát sau chữa tủy.
 - **약보다 그게 더 효과 있을 때가 많아요.** — giải thích vì sao cần đến khám.
 
-### 그리고 실바 님, 그 전에 붓기가 빨리 퍼지거나, 삼키기나 숨쉬기가 힘들거나, 몸이 많이 안 좋으면 저 기다리지 마시고 바로 응급실로 가세요.
+### 그리고 페헤이라 님, 그 전에 붓기가 빨리 퍼지거나, 삼키기나 숨쉬기가 힘들거나, 몸이 많이 안 좋으면 저 기다리지 마시고 바로 응급실로 가세요.
 **Dịch:** Và anh Lucas, trước lúc đó nếu sưng lan nhanh, khó nuốt hay khó thở, hoặc người rất mệt, thì đừng đợi tôi, đi thẳng phòng cấp cứu.
 - **퍼지다**: lan rộng · **-기가 힘들다**: khó mà… · **몸이 안 좋다**: người không khỏe
 - **-지 마시고**: đừng… mà · **응급실** (應急室, ứng cấp thất): phòng cấp cứu
@@ -9811,8 +9811,8 @@
 **Dịch:** Phòng ngừa: đến khoảng 8 tuổi người lớn chải giúp hoặc kiểm tra, kem 1450 ppm fluor, nhổ ra nhưng không súc, đồ ngọt chỉ trong bữa ăn, nước lọc thay nước ép.
 - **무렵**: khoảng (thời điểm) · **-되**: nhưng · **N 대신**: thay cho N
 
-### 루카스 실바예요. 외국 이름이라 헷갈리시죠? 가서 여권 보여 드릴게요.
-**Dịch:** Lucas Silva ạ. Tên nước ngoài nên dễ nhầm phải không? Lúc đến tôi đưa hộ chiếu cho chị xem.
+### 루카스 페헤이라예요. 외국 이름이라 헷갈리시죠? 가서 여권 보여 드릴게요.
+**Dịch:** Lucas Ferreira ạ. Tên nước ngoài nên dễ nhầm phải không? Lúc đến tôi đưa hộ chiếu cho chị xem.
 - **헷갈리다**: lẫn lộn, nhầm · **-시죠?**: … phải không ạ? · **여권** (旅券, lữ khoán): hộ chiếu · **보여 드리다**: cho xem (kính ngữ)
 
 #### Nên nhớ

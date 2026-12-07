@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **Name** | Lucas Silva |
+| **Name** | Leo Costa |
 | **Age / Sex** | 41, male |
 | **Nationality** | Brazilian. Moved abroad 8 months ago for work |
 | **Occupation** | Logistics manager |
@@ -78,9 +78,9 @@
 
 **Receptionist:** Oh no, I'm sorry. Let's see what we can do. Can I take your name first?
 
-**Patient:** Lucas Silva. That's S-I-L-V-A.
+**Patient:** Leo Costa. That's C-O-S-T-A.
 
-**Receptionist:** Thanks, Lucas. Have you been to us before?
+**Receptionist:** Thanks, Leo. Have you been to us before?
 
 **Patient:** No, first time. A colleague told me about you.
 
@@ -100,11 +100,11 @@
 
 **Patient:** Okay. Thank you, really.
 
-**Receptionist:** You're welcome. See you soon, Lucas.
+**Receptionist:** You're welcome. See you soon, Leo.
 
 ### Stage 2: Reception and Patient Registration
 
-**Receptionist:** Morning! You must be Lucas.
+**Receptionist:** Morning! You must be Leo.
 
 **Patient:** That's me. Sorry, am I too early?
 
@@ -138,7 +138,7 @@
 
 ### Stage 3: Medical and Dental History
 
-**Dentist:** Lucas? Hi, I'm Dr. Brian Miller. Come on through. Have a seat. We'll keep the chair upright for now while we talk.
+**Dentist:** Leo? Hi, I'm Dr. Brian Miller. Come on through. Have a seat. We'll keep the chair upright for now while we talk.
 
 **Patient:** Okay. Sorry, I'm a bit nervous. Dentists and me… we're not best friends.
 
@@ -460,7 +460,7 @@
 
 **Dentist:** I'm really glad. Aisha will book your next visit for about two weeks from now.
 
-**Receptionist:** How did it go, Lucas?
+**Receptionist:** How did it go, Leo?
 
 **Patient:** Better than I thought, honestly. So, what do I pay today?
 
@@ -480,7 +480,7 @@
 
 ### Stage 14: Follow-Up Appointment (Two Weeks Later)
 
-**Dentist:** Lucas, good to see you again. How has it been?
+**Dentist:** Leo, good to see you again. How has it been?
 
 **Patient:** Honestly? The first two days it was sore when I chewed. Day three, much better. Now nothing. I'm sleeping like a baby.
 
@@ -522,7 +522,7 @@
 
 **Patient:** Yes, please.
 
-**Dentist:** Hi, Lucas. Aisha's filled me in. First, I'm sorry this has been confusing. When you're expecting one figure and you get another, that's genuinely annoying.
+**Dentist:** Hi, Leo. Aisha's filled me in. First, I'm sorry this has been confusing. When you're expecting one figure and you get another, that's genuinely annoying.
 
 **Patient:** It's 190 dollars more than I planned. I asked about money at the start. I said no surprises.
 
@@ -776,7 +776,7 @@
 
 ### F7. Branch at Stage 12: A Deep Crack Is Found (Breaking Bad News)
 
-**Dentist:** Lucas, I'm going to stop for a moment and sit you up. I need to show you something. Is that okay?
+**Dentist:** Leo, I'm going to stop for a moment and sit you up. I need to show you something. Is that okay?
 
 **Patient:** Uh-oh. What is it?
 
@@ -998,7 +998,7 @@
 
 **Patient:** Yes. I'll come.
 
-**Dentist:** And Lucas, if before then the swelling spreads quickly, you have trouble swallowing or breathing, or you feel very unwell, go straight to the emergency department. Don't wait for me.
+**Dentist:** And Leo, if before then the swelling spreads quickly, you have trouble swallowing or breathing, or you feel very unwell, go straight to the emergency department. Don't wait for me.
 
 ### I2. The Temporary Filling Falls Out
 

@@ -2471,13 +2471,13 @@
 #### Nên nhớ
 - **哎呀，真不好受。** — câu đồng cảm khi nghe bệnh nhân đau.
 
-### 好的，席尔瓦先生。您之前来我们这儿看过吗？
-**Pinyin:** Hǎo de, Xí'ěrwǎ xiānsheng. Nín zhīqián lái wǒmen zhèr kàn guo ma?
-**Dịch:** Vâng, anh Silva. Trước đây anh đã đến chỗ chúng tôi khám chưa?
+### 好的，费雷拉先生。您之前来我们这儿看过吗？
+**Pinyin:** Hǎo de, Fèiléilā xiānsheng. Nín zhīqián lái wǒmen zhèr kàn guo ma?
+**Dịch:** Vâng, anh Ferreira. Trước đây anh đã đến chỗ chúng tôi khám chưa?
 - **姓 + 先生**: gọi lịch sự bằng họ, không gọi tên riêng như tiếng Anh · **之前** (zhīqián): trước đây · **我们这儿** (wǒmen zhèr): chỗ chúng tôi · **V + 过**: đã từng
 
 #### Nên nhớ
-- **席尔瓦先生** — lễ tân gọi khách bằng họ + 先生/女士.
+- **费雷拉先生** — lễ tân gọi khách bằng họ + 先生/女士.
 
 ### 没有，第一次。是同事推荐的。
 **Pinyin:** Méiyǒu, dì yī cì. Shì tóngshì tuījiàn de.
@@ -2564,9 +2564,9 @@
 #### Nên nhớ
 - **电话里我没办法给您医疗建议。** — giới hạn vai trò lễ tân, nói lịch sự.
 
-### 早上好！是席尔瓦先生吧？
-**Pinyin:** Zǎoshang hǎo! Shì Xí'ěrwǎ xiānsheng ba?
-**Dịch:** Chào buổi sáng! Là anh Silva phải không ạ?
+### 早上好！是费雷拉先生吧？
+**Pinyin:** Zǎoshang hǎo! Shì Fèiléilā xiānsheng ba?
+**Dịch:** Chào buổi sáng! Là anh Ferreira phải không ạ?
 - **是……吧?**: chắc là… phải không? (đoán và xác nhận)
 
 ### 是我。不好意思，我是不是来早了？
@@ -2627,9 +2627,9 @@
 **Dịch:** Vâng. Anh ngồi chờ một chút, bác sĩ Miller sẽ ra gọi anh ngay.
 - **叫** (jiào): gọi
 
-### 席尔瓦先生？您好，我是米勒医生。这边请，您先坐。椅子先不放倒，我们聊几句。
-**Pinyin:** Xí'ěrwǎ xiānsheng? Nín hǎo, wǒ shì Mǐlè yīshēng. Zhèbiān qǐng, nín xiān zuò. Yǐzi xiān bú fàng dǎo, wǒmen liáo jǐ jù.
-**Dịch:** Anh Silva? Chào anh, tôi là bác sĩ Miller. Mời anh bên này, anh ngồi trước đi. Ghế chưa ngả xuống, mình nói chuyện vài câu.
+### 费雷拉先生？您好，我是米勒医生。这边请，您先坐。椅子先不放倒，我们聊几句。
+**Pinyin:** Fèiléilā xiānsheng? Nín hǎo, wǒ shì Mǐlè yīshēng. Zhèbiān qǐng, nín xiān zuò. Yǐzi xiān bú fàng dǎo, wǒmen liáo jǐ jù.
+**Dịch:** Anh Ferreira? Chào anh, tôi là bác sĩ Miller. Mời anh bên này, anh ngồi trước đi. Ghế chưa ngả xuống, mình nói chuyện vài câu.
 - **这边请** (zhèbiān qǐng): mời đi bên này · **放倒** (fàng dǎo): ngả xuống · **聊几句** (liáo jǐ jù): nói vài câu
 
 ### 好的。不好意思，我有点紧张。我一看牙就发怵。
@@ -3475,9 +3475,9 @@
 **Dịch:** Vậy thì tốt. Aisha sẽ hẹn tái khám cho anh sau hai tuần.
 - **那就好**: vậy thì tốt · **复诊** (fùzhěn): tái khám
 
-### 席尔瓦先生，又见面了。这阵子怎么样？
-**Pinyin:** Xí'ěrwǎ xiānsheng, yòu jiànmiàn le. Zhè zhènzi zěnmeyàng?
-**Dịch:** Anh Silva, lại gặp nhau rồi. Dạo này thế nào?
+### 费雷拉先生，又见面了。这阵子怎么样？
+**Pinyin:** Fèiléilā xiānsheng, yòu jiànmiàn le. Zhè zhènzi zěnmeyàng?
+**Dịch:** Anh Ferreira, lại gặp nhau rồi. Dạo này thế nào?
 - **又见面了** (yòu jiànmiàn le): lại gặp rồi · **这阵子** (zhè zhènzi): dạo này
 
 ### 说实话？头两天一嚼东西就有点疼，第三天就好多了，现在一点感觉都没有。晚上也终于能睡个踏实觉了。
@@ -3558,9 +3558,9 @@
 - **把 A 算作 B** (suàn zuò): xếp A vào loại B · **大型** (dàxíng): loại lớn · **基础** (jīchǔ): cơ bản
 - **备注** (bèizhù): ghi chú · **不够清楚**: chưa đủ rõ
 
-### 席尔瓦先生，您好。情况艾莎都跟我说了。先跟您说声抱歉，让您这么糊涂。本来说好是一个数，结果变成另一个数，换谁都会窝火。
-**Pinyin:** Xí'ěrwǎ xiānsheng, nín hǎo. Qíngkuàng Àishā dōu gēn wǒ shuō le. Xiān gēn nín shuō shēng bàoqiàn, ràng nín zhème hútu. Běnlái shuō hǎo shì yí ge shù, jiéguǒ biàn chéng lìng yí ge shù, huàn shéi dōu huì wōhuǒ.
-**Dịch:** Chào anh Silva. Tình hình Aisha đã kể hết với tôi. Trước hết xin lỗi anh vì đã khiến anh rối như vậy. Vốn nói là một con số, rốt cuộc lại thành con số khác, ai gặp cũng bực.
+### 费雷拉先生，您好。情况艾莎都跟我说了。先跟您说声抱歉，让您这么糊涂。本来说好是一个数，结果变成另一个数，换谁都会窝火。
+**Pinyin:** Fèiléilā xiānsheng, nín hǎo. Qíngkuàng Àishā dōu gēn wǒ shuō le. Xiān gēn nín shuō shēng bàoqiàn, ràng nín zhème hútu. Běnlái shuō hǎo shì yí ge shù, jiéguǒ biàn chéng lìng yí ge shù, huàn shéi dōu huì wōhuǒ.
+**Dịch:** Chào anh Ferreira. Tình hình Aisha đã kể hết với tôi. Trước hết xin lỗi anh vì đã khiến anh rối như vậy. Vốn nói là một con số, rốt cuộc lại thành con số khác, ai gặp cũng bực.
 - **跟您说声抱歉** (shuō shēng bàoqiàn): xin lỗi anh một tiếng · **糊涂** (hútu): mơ hồ, rối · **本来说好** (běnlái shuō hǎo): vốn đã nói là · **换谁都** (huàn shéi dōu): ai cũng · **窝火** (wōhuǒ): bực tức
 
 #### Nên nhớ
@@ -4115,8 +4115,8 @@
 **Dịch:** Anh chỉ cần trả phần đã làm hôm nay: khám cấp cứu, X-quang và đặt thuốc, không phải chi phí cả ca điều trị tủy. Aisha sẽ cho anh xem số tiền cụ thể. Tôi hẹn anh sáng sớm thứ Năm, lúc đó tôi tỉnh táo nhất, cũng không vội.
 - **整个** (zhěnggè): toàn bộ · **一早** (yì zǎo): sáng sớm · **精神** (jīngshen): tinh thần, tỉnh táo · **赶时间**: vội
 
-### 席尔瓦先生，我先停一下，把您扶起来。我需要给您看样东西，可以吗？
-**Pinyin:** Xí'ěrwǎ xiānsheng, wǒ xiān tíng yíxià, bǎ nín fú qǐlai. Wǒ xūyào gěi nín kàn yàng dōngxi, kěyǐ ma?
+### 费雷拉先生，我先停一下，把您扶起来。我需要给您看样东西，可以吗？
+**Pinyin:** Fèiléilā xiānsheng, wǒ xiān tíng yíxià, bǎ nín fú qǐlai. Wǒ xūyào gěi nín kàn yàng dōngxi, kěyǐ ma?
 **Dịch:** Lucas, tôi dừng một chút, đỡ anh ngồi dậy. Tôi cần cho anh xem một thứ, được không?
 - **扶起来** (fú qǐlai): đỡ dậy — báo tin xấu khi bệnh nhân ngồi thẳng
 
@@ -9791,8 +9791,8 @@
 **Dịch:** Được. Tôi qua ngay.
 - **马上** (mǎshàng): ngay lập tức
 
-### 还有，席尔瓦先生，在这之前如果肿得很快、吞咽或呼吸困难，或者感觉很不舒服，直接去急诊，别等我。
-**Pinyin:** Hái yǒu, Xí'ěrwǎ xiānsheng, zài zhè zhīqián rúguǒ zhǒng de hěn kuài, tūnyàn huò hūxī kùnnan, huòzhě gǎnjué hěn bù shūfu, zhíjiē qù jízhěn, bié děng wǒ.
+### 还有，费雷拉先生，在这之前如果肿得很快、吞咽或呼吸困难，或者感觉很不舒服，直接去急诊，别等我。
+**Pinyin:** Hái yǒu, Fèiléilā xiānsheng, zài zhè zhīqián rúguǒ zhǒng de hěn kuài, tūnyàn huò hūxī kùnnan, huòzhě gǎnjué hěn bù shūfu, zhíjiē qù jízhěn, bié děng wǒ.
 **Dịch:** Còn nữa, Lucas, trước lúc đó nếu sưng nhanh, khó nuốt hoặc khó thở, hay thấy rất mệt, thì đi thẳng cấp cứu, đừng đợi tôi.
 - **在这之前** (zài zhè zhīqián): trước lúc đó · **肿得很快**: sưng rất nhanh (V + 得 + bổ ngữ mức độ)
 - **直接** (zhíjiē): đi thẳng · **急诊** (jízhěn): cấp cứu · **别 + V**: đừng…
@@ -13019,9 +13019,9 @@
 **Dịch:** Phòng ngừa: trước khoảng 8 tuổi phụ huynh chải giúp hoặc kiểm tra việc chải, dùng kem có 1450 ppm fluor, chải xong nhổ đi, không súc; đồ ngọt chỉ ăn trong bữa chính; dùng nước thay nước trái cây.
 - **预防** (yùfáng): phòng ngừa · **含氟** (hán fú): chứa fluor · **果汁** (guǒzhī): nước trái cây
 
-### 卢卡斯·席尔瓦。外国名字不好记，我到了把护照给您看吧。
-**Pinyin:** Lúkǎsī·Xí'ěrwǎ. Wàiguó míngzi bù hǎo jì, wǒ dào le bǎ hùzhào gěi nín kàn ba.
-**Dịch:** Lucas Silva. Tên nước ngoài khó nhớ, lúc đến tôi đưa hộ chiếu chị xem nhé.
+### 卢卡斯·费雷拉。外国名字不好记，我到了把护照给您看吧。
+**Pinyin:** Lúkǎsī·Fèiléilā. Wàiguó míngzi bù hǎo jì, wǒ dào le bǎ hùzhào gěi nín kàn ba.
+**Dịch:** Lucas Ferreira. Tên nước ngoài khó nhớ, lúc đến tôi đưa hộ chiếu chị xem nhé.
 - **不好记** (bù hǎo jì): khó nhớ · **到了** (dào le): khi đến nơi · **护照** (hùzhào): hộ chiếu · **吧**: nhé (đề nghị)
 
 #### Nên nhớ
@@ -13032,7 +13032,7 @@
 **Dịch:** Vâng, cảm ơn nhiều lắm.
 - **太 + adj + 了**: … quá
 
-### 不客气，席尔瓦先生，待会儿见。
-**Pinyin:** Bú kèqi, Xí'ěrwǎ xiānsheng, dāihuìr jiàn.
-**Dịch:** Không có gì, anh Silva, lát nữa gặp.
+### 不客气，费雷拉先生，待会儿见。
+**Pinyin:** Bú kèqi, Fèiléilā xiānsheng, dāihuìr jiàn.
+**Dịch:** Không có gì, anh Ferreira, lát nữa gặp.
 - **待会儿** (dāihuìr): lát nữa
