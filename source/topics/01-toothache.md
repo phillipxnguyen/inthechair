@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **Name** | Lucas Ferreira |
+| **Name** | Lucas Silva |
 | **Age / Sex** | 41, male |
 | **Nationality** | Brazilian. Moved abroad 8 months ago for work |
 | **Occupation** | Logistics manager |
@@ -78,7 +78,7 @@
 
 **Receptionist:** Oh no, I'm sorry. Let's see what we can do. Can I take your name first?
 
-**Patient:** Lucas Ferreira. That's F-E-R-R-E-I-R-A.
+**Patient:** Lucas Silva. That's S-I-L-V-A.
 
 **Receptionist:** Thanks, Lucas. Have you been to us before?
 
