@@ -101,6 +101,22 @@
 
 **Receptionist:** It affects the gums quite a lot, actually. Dr. Miller can explain it much better than I can.
 
+**Receptionist:** *(two days later, the phone rings)* Lingua Dental, Aisha speaking.
+
+**Patient:** Hi, it's Hannah Weber again. I'm sorry, I need to move Thursday morning. My boss has just called a meeting at eight.
+
+**Receptionist:** No problem, Ms. Weber, and thank you for calling early. Do you want to keep an early morning?
+
+**Patient:** Yes, please. Before nine, any day.
+
+**Receptionist:** I have Tuesday the 14th at 7:30, or Thursday the following week at 7:45.
+
+**Patient:** Tuesday. The sooner the better, if my gums are as bad as you think.
+
+**Receptionist:** Done. I've cancelled Thursday and booked you for Tuesday the 14th at 7:30. You'll get a new confirmation by text. And just so you know, if you ever need to cancel, we ask for 24 hours' notice. Otherwise there may be a fee.
+
+**Patient:** Understood. Thank you.
+
 ### Stage 2: Reception and Patient Registration
 
 **Receptionist:** Good morning! You must be Ms. Weber. You're very punctual.
@@ -409,7 +425,11 @@
 
 **Patient:** It's spreading. My tongue feels huge.
 
-**Dentist:** That's what we want. I'm going to use two types of instruments. One vibrates with water spray. It's noisy and a bit cold. The other is a set of hand instruments that I use to smooth the roots. You'll feel scraping and vibration, but nothing sharp.
+**Dentist:** That's what we want. I'm going to use two types of instruments. One vibrates with water spray. It's noisy and a bit cold. The other is a set of hand instruments that I use to smooth the roots. You'll feel scraping and vibration, but nothing sharp. If you need a break at any point, just raise your left hand and I'll stop.
+
+**Patient:** Okay.
+
+**Dentist:** Open a little wider for me… and turn your head towards me a bit. Chin up slightly. Perfect, stay just like that.
 
 **Patient:** *(after a few minutes)* Mm. There's a taste of blood.
 
@@ -429,7 +449,7 @@
 
 **Patient:** Better.
 
-**Dentist:** Good. I'm working on the lower front teeth on the right side now. They're the ones that move a little, so I'm supporting them with my finger while I clean.
+**Dentist:** Good. Close halfway for a moment and rest your jaw… Now open again, nice and wide. Turn away from me a little. Lovely. I'm working on the lower front teeth on the right side now. They're the ones that move a little, so I'm supporting them with my finger while I clean.
 
 **Patient:** Mm-hm.
 
@@ -918,6 +938,19 @@
 - "That's your decision."
 - "I'm not asking you to promise anything."
 - "Let's work it out together."
+
+### Changing an Appointment by Phone
+- **move an appointment**: "I need to move Thursday morning."
+- **thank you for calling early**: "No problem, and thank you for calling early."
+- **I've cancelled … and booked you for …**: "I've cancelled Thursday and booked you for Tuesday the 14th at 7:30."
+- **24 hours' notice**: "If you ever need to cancel, we ask for 24 hours' notice."
+- **a new confirmation by text**: "You'll get a new confirmation by text."
+
+### During the Procedure
+- **raise your left hand**: "If you need a break at any point, just raise your left hand and I'll stop."
+- **turn your head towards me / away from me**: "Turn your head towards me a bit."
+- **chin up slightly**: "Chin up slightly. Perfect, stay just like that."
+- **close halfway and rest your jaw**: "Close halfway for a moment and rest your jaw."
 
 ## I. Follow-Up and Complication Scenarios
 

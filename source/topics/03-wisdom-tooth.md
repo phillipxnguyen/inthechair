@@ -117,9 +117,13 @@
 
 **Receptionist:** Hi, Ji-ho, you made it. How's the pain?
 
-**Patient:** Same. Maybe a bit worse.
+**Patient:** Same. Maybe a bit worse. And sorry, I'm late. The bus didn't come.
 
-**Receptionist:** Sorry to hear that. Here's the medical form. Do you want an English version or a Korean one? We have both.
+**Receptionist:** Don't worry, you're here now. Dr. Miller has just started with another patient, but with pain like yours we'll fit you in as soon as he's finished. Next time, if you're running late, just give us a quick call so we can plan.
+
+**Patient:** Okay. Sorry.
+
+**Receptionist:** It's fine, really. Here's the medical form. Do you want an English version or a Korean one? We have both.
 
 **Patient:** Korean? Really? Korean, please. Thank you.
 
@@ -249,23 +253,23 @@
 
 **Patient:** *(nods)*
 
-**Dentist:** I'm also checking under your tongue and the floor of your mouth. That's soft and normal, which is good. And your throat looks okay. I'd like to take a panoramic X-ray. It's the big one where the machine goes around your head. It shows all your teeth and the nerve in your jaw.
+**Dentist:** I'm also checking under your tongue and the floor of your mouth. That's soft and normal, which is good. And your throat looks okay. I'd like to take a panoramic X-ray. It's the big one where the machine goes around your head. It shows all your teeth and the nerve in your jaw. Sophie, my assistant, will take it for you.
 
 **Patient:** Okay.
 
-**Dentist:** Could you take off your glasses and your necklace for me? Anything metal shows up on the X-ray as a shadow.
+**Assistant:** Hi, Ji-ho, I'm Sophie. Come with me, it's just next door. Could you take off your glasses and your necklace for me? And any earrings or hairpins. Anything metal shows up on the X-ray as a shadow.
 
 **Patient:** *(takes them off)* Okay.
 
-**Dentist:** Stand here and hold these two handles. Now bite on this plastic block with your front teeth, in the little groove. Can you open enough for that?
+**Assistant:** Thanks. I'll keep them safe here. Stand here and hold these two handles. Now bite on this plastic block with your front teeth, in the little groove. Can you open enough for that?
 
 **Patient:** It hurts a bit. But… okay.
 
-**Dentist:** Good. Chin on the rest, lips together, and press your tongue up against the roof of your mouth. The machine will go around your head for about fifteen seconds. It comes quite close to your face, but it won't touch you. Keep completely still.
+**Assistant:** Good. Chin on the rest, lips together, and press your tongue up against the roof of your mouth. Stand up nice and tall, and let your shoulders drop. The machine will go around your head for about fifteen seconds. It comes quite close to your face, but it won't touch you. Keep completely still.
 
 **Patient:** *(nods)*
 
-**Dentist:** Here it goes… All done. You can let go and come back to the chair.
+**Assistant:** Here it goes… All done. You can let go. Here are your glasses. Dr. Miller will show you the picture in the chair.
 
 ### Stage 7: Explaining Clinical Findings
 
@@ -863,6 +867,18 @@
 - "No one should have surgery in exam week."
 - "I can write a note for your university."
 - "Would you like to do both sides at once, so you only recover once?"
+
+### A Patient Who Arrives Late
+- **you made it**: "Hi, Ji-ho, you made it."
+- **running late**: "Next time, if you're running late, just give us a quick call."
+- **fit you in**: "With pain like yours we'll fit you in as soon as he's finished."
+
+### Taking an X-ray
+- **take off anything metal**: "Could you take off your glasses and your necklace for me?"
+- **bite on the block**: "Bite on this plastic block with your front teeth, in the little groove."
+- **chin on the rest**: "Chin on the rest, lips together."
+- **tongue against the roof of your mouth**: "Press your tongue up against the roof of your mouth."
+- **keep completely still**: "It won't touch you. Keep completely still."
 
 ## I. Follow-Up and Complication Scenarios
 

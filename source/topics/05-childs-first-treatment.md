@@ -119,6 +119,18 @@
 
 **Receptionist:** Not long. About ten minutes, and the check-up takes about half an hour. You'll be fine for school.
 
+**Patient's mother:** And… one more question. My own filling came out last week. Can the doctor look at my tooth also, today? I don't have an appointment.
+
+**Receptionist:** I'm sorry, today's list is full, so Dr. Brian can't fit in a proper check for you as well. Does it hurt?
+
+**Patient's mother:** No. Only sharp on my tongue.
+
+**Receptionist:** Okay. Then it isn't urgent, but it's best not to leave it. If you like, I can book you a short visit for the same day as Bao's next appointment, so you only come once.
+
+**Patient's mother:** *(hesitates)* I don't like dentists. But yes. Same day is easier.
+
+**Receptionist:** I'll put you straight after him. And if it starts to hurt before then, call us and we'll see you sooner.
+
 ### Stage 3: Medical and Dental History
 
 **Dentist:** Hi, Bao! I'm Dr. Brian. And you must be Mum. Bao, do you want to ride in my special chair? It goes up and down like a spaceship.
@@ -751,6 +763,12 @@
 - "You noticed it and brought him in. That's exactly right."
 - "Children often copy how we feel. If you breathe slowly, he will too."
 - "Crying and being brave can happen at the same time."
+
+### Asking to Be Seen Without an Appointment
+- **today's list is full**: "I'm sorry, today's list is full."
+- **fit in a check**: "Dr. Brian can't fit in a proper check for you as well."
+- **the same day as**: "I can book you a short visit for the same day as Bao's next appointment."
+- **see you sooner**: "If it starts to hurt before then, call us and we'll see you sooner."
 
 ## I. Follow-Up and Complication Scenarios
 

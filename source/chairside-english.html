@@ -1480,7 +1480,7 @@ const Book = (() => {
     complaints: { t01: "An insurance bill", t02: "Sensitive teeth after deep cleaning", t03: "Swelling and pain after surgery", t04: "The piece came off again", t05: "A father calls, upset" }
   };
   const PARTS = { 2: { n: "Two", title: "By specialty", zh: "按专科", ko: "전문 분야별" }, 1: { n: "One", title: "Around the clinic", zh: "诊所里的每一个地方", ko: "진료실 곳곳에서" }, 3: { n: "Three", title: "Case files", zh: "完整病例", ko: "전체 사례" } };
-  const GROUP_UNIT = [[/phone|triage/, "phone"], [/during|anxiety|anxious|reassur|talking with children|child-friendly/, "procedure"], [/complaint|blame/, "complaints"], [/aftercare|home care|prevention|follow-up/, "after"], [/consent|option|risks and costs|^treatment|planning around|side effects/, "options"], [/asking about|symptom|danger|describing injur/, "history"]];
+  const GROUP_UNIT = [[/phone|triage/, "phone"], [/front desk|reception|arrives late|without an appointment/, "desk"], [/x-ray|examination/, "exam"], [/during|anxiety|anxious|reassur|talking with children|child-friendly/, "procedure"], [/complaint|blame/, "complaints"], [/aftercare|home care|prevention|follow-up/, "after"], [/consent|option|risks and costs|^treatment|planning around|side effects/, "options"], [/asking about|symptom|danger|describing injur/, "history"]];
   const unitOfGroup = g => { const x = String(g).toLowerCase(); for (const [re, id] of GROUP_UNIT) if (re.test(x)) return id; return "findings"; };
   const PLACE = {
     phone: '<path d="M18 14c3-3 7-3 9 0l4 6c1.5 2.4.6 4.6-1.6 6l-3 2c2 5 6 9 11 11l2-3c1.4-2.2 3.6-3.1 6-1.6l6 4c3 2 3 6 0 9l-3 3c-3 3-9 3-15-1-7-4.6-13-10.6-17.6-17.6C12.4 26 12.4 20 15.4 17z"/><path d="M38 12q8 2 10 10M38 18q3 1 4 4"/>',

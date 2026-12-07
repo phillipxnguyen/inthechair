@@ -98,6 +98,10 @@
 
 **Receptionist:** I can't give medical advice over the phone. If you're already taking something, keep to the instructions on the packet and write down what you took and when, because the dentist will ask. If any swelling starts or you feel unwell before then, call us straight away or go to the emergency department.
 
+**Patient:** Okay. And if the pain stops before then, should I cancel?
+
+**Receptionist:** Please keep the appointment anyway. Pain that goes away doesn't always mean the problem has gone, and Dr. Miller still needs to find out what caused it. But if you can't come for any reason, just call us as early as you can. Then we can give the time to someone else who's in pain.
+
 **Patient:** Okay. Thank you, really.
 
 **Receptionist:** You're welcome. See you soon, Leo.
@@ -407,6 +411,10 @@
 **Dentist:** Thank you for telling me. That happens with very inflamed nerves. I'm going to put a little anesthetic directly into the nerve. It'll sting for two or three seconds and then it'll go. Ready? … How's that now?
 
 **Patient:** Okay. Nothing now.
+
+**Dentist:** Good. Let me know straight away if you feel anything sharp again. Just raise your hand like before. Open a little wider for me… Keep your tongue over to the side, away from the tooth.
+
+**Patient:** *(nods)*
 
 **Dentist:** Great. The old filling is out. I've had a careful look for cracks with the magnification. There's a tiny surface line, which most old filled teeth have, but nothing running down into the tooth. That's good news.
 
@@ -960,6 +968,9 @@
 - **keep your head still**: "Keep your head still for this part."
 - **bite down gently**: "Bite down gently for me."
 - **feel high**: "Does the filling feel high?"
+- **open a little wider**: "Open a little wider for me."
+- **keep your tongue to the side**: "Keep your tongue over to the side, away from the tooth."
+- **raise your hand to stop**: "Just raise your hand if you feel anything sharp."
 
 ### Aftercare
 - **avoid chewing on that side**: "Avoid chewing on that side until the crown is on."
@@ -975,6 +986,11 @@
 - "That's on us."
 - "Let me look into it and get back to you by…"
 - "I can't promise…, but I can make sure…"
+
+### Keeping or Cancelling an Appointment by Phone
+- **keep the appointment**: "Please keep the appointment anyway."
+- **call as early as you can**: "If you can't come, just call us as early as you can."
+- **give the time to someone else**: "Then we can give the time to someone else who's in pain."
 
 ## I. Follow-Up and Complication Scenarios
 
