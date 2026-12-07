@@ -1467,6 +1467,18 @@ const Book = (() => {
     { id: "after", title: "Aftercare and follow-up", zh: "术后护理与复诊", ko: "치료 후 관리와 재진", stages: [13, 14], who: ["Dentist", "Receptionist"], c: "#2F7A4F" },
     { id: "complaints", title: "When something goes wrong", zh: "出问题的时候", ko: "문제가 생겼을 때", stages: [15], who: ["Receptionist", "Dentist"], c: "#7A3B2E" }
   ];
+  // Short names for each case's scene in a Part One unit, listed under the unit in the contents.
+  const SCENE_LABEL = {
+    phone: { t01: "An urgent toothache call", t02: "Following up an online request", t03: "A caller with little English", t04: "A dental injury: seen the same day", t05: "A parent books for a child" },
+    desk: { t01: "Forms and medicines", t02: "Insurance and a patient short of time", t03: "Pain while waiting", t04: "Calming an upset patient", t05: "Welcoming a child" },
+    history: { t01: "A nervous patient and a throbbing tooth", t02: "Bleeding gums and a loose tooth", t03: "A swollen gum at the back", t04: "Safety questions after a fall", t05: "A shy child and a parent" },
+    exam: { t01: "Cold test and an X-ray", t02: "A full gum check", t03: "Temperature, swelling and opening", t04: "Face, lips and teeth after an injury", t05: "Tell, show, do with a child" },
+    findings: { t01: "An inflamed nerve under an old filling", t02: "Periodontitis: stage and grade", t03: "An impacted tooth and pericoronitis", t04: "A complicated crown fracture", t05: "Decay in baby teeth" },
+    options: { t01: "Root canal or extraction, and the cost", t02: "Gum treatment in steps, and the cost", t03: "Taking the tooth out later, and the nerve", t04: "Saving the nerve and the broken piece", t05: "A crown with no needle; both parents agree" },
+    procedure: { t01: "A root canal and an extra injection", t02: "Deep cleaning", t03: "Cleaning under the gum", t04: "Partial pulpotomy and reattaching the piece", t05: "Fitting a child's crown" },
+    after: { t01: "Aftercare and the two-week check", t02: "Interdental brushes and re-evaluation", t03: "Salt-water rinses and planning surgery", t04: "Soft food before the wedding", t05: "A high bite and sealants" },
+    complaints: { t01: "An insurance bill", t02: "Sensitive teeth after deep cleaning", t03: "Swelling and pain after surgery", t04: "The piece came off again", t05: "A father calls, upset" }
+  };
   const PARTS = { 2: { n: "Two", title: "By specialty", zh: "按专科", ko: "전문 분야별" }, 1: { n: "One", title: "Around the clinic", zh: "诊所里的每一个地方", ko: "진료실 곳곳에서" }, 3: { n: "Three", title: "Case files", zh: "完整病例", ko: "전체 사례" } };
   const GROUP_UNIT = [[/phone|triage/, "phone"], [/during|anxiety|anxious|reassur|talking with children|child-friendly/, "procedure"], [/complaint|blame/, "complaints"], [/aftercare|home care|prevention|follow-up/, "after"], [/consent|option|risks and costs|^treatment|planning around|side effects/, "options"], [/asking about|symptom|danger|describing injur/, "history"]];
   const unitOfGroup = g => { const x = String(g).toLowerCase(); for (const [re, id] of GROUP_UNIT) if (re.test(x)) return id; return "findings"; };
@@ -1581,7 +1593,7 @@ const Book = (() => {
     const gi = pages.findIndex(p => p.kind === "guide"); if (gi > 0) bl.push({ html: `<div class="tcf" data-goto="${gi}"><span>Guide to this book</span><span>${pages[gi].folio || ""}</span></div>` });
     if (unitsG.length){
       bl.push({ html: `<div class="tpart">Part One · Around the clinic</div>`, keep: true });
-      unitsG.forEach(um => bl.push({ html: `<div class="tc tu" data-goto="${um.start}"><span class="n" style="background:${um.u.c}">${pad(um.n)}</span><span class="t">${placeIcon(um.u.id)}${esc(um.u.title)}</span><span class="f">${pages[um.start] ? pages[um.start].folio : "00"}</span></div>` }));
+      unitsG.forEach(um => { bl.push({ html: `<div class="tc tu" data-goto="${um.start}"><span class="n" style="background:${um.u.c}">${pad(um.n)}</span><span class="t">${placeIcon(um.u.id)}${esc(um.u.title)}</span><span class="f">${pages[um.start] ? pages[um.start].folio : "00"}</span></div>`, keep: true }); if (um.scenes.length) bl.push({ html: `<div class="tcs">${um.scenes.map(sc => `<a data-goto="${sc.idx}">${esc((SCENE_LABEL[um.u.id] || {})[sc.t.id] || sc.t.title)} <b>${pages[sc.idx] ? pages[sc.idx].folio : "00"}</b></a>`).join(" · ")}</div>` }); });
     }
     let lastSpec = null;
     metas.forEach((m, i) => {
