@@ -743,6 +743,12 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .bk .refi{font-size:.78em;line-height:1.45;color:var(--pg-soft);font-style:italic;margin-bottom:.8em}
 .bk .refh{font:600 .6em/1 var(--read);letter-spacing:.22em;text-transform:uppercase;color:var(--pg-gold);margin:1em 0 .5em;padding-bottom:.35em;border-bottom:1px solid var(--pg-rule)}
 .bk p.ref{font-size:.74em;line-height:1.42;margin:0 0 .5em;padding-left:1.4em;text-indent:-1.4em}
+.bk .apx-k{font:600 .58em/1 var(--read);letter-spacing:.24em;text-transform:uppercase;color:var(--pg-gold);margin:0 0 .6em}
+.bk .apx-see{display:block;font-style:normal;font-size:.86em;color:var(--pg-soft);margin-top:.15em}
+.bk .apx-src{font-size:.78em;color:var(--pg-soft);font-style:italic;margin-left:.3em;font-weight:400}
+.bk .ix{columns:2;column-gap:1.6em;font-size:.72em;line-height:1.32;margin-bottom:.4em}
+.bk .ix .ixe{break-inside:avoid;padding-left:1.1em;text-indent:-1.1em;margin:0 0 .16em}
+.bk .ix .ixe b{font-weight:600;color:var(--pg-soft)}
 .rh{white-space:normal;overflow:visible;text-overflow:clip;max-width:calc(var(--pw) - var(--mo) - var(--mi));line-height:1.25;letter-spacing:.12em}
 .op .gl span,.op .scene .bub .q,.narrow .op .scene .bub .q{display:block;-webkit-line-clamp:unset;overflow:visible}
 .k-blank .ilb{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font:italic 400 calc(var(--fs) * .78) var(--read);color:var(--pg-soft);letter-spacing:.02em}
@@ -1628,7 +1634,9 @@ const Book = (() => {
       bl.push({ html: `<div class="tcs">${["A","E","F","G","I"].map(sec).filter(Boolean).join(" · ")}</div>` });
     });
     bl.push({ html: `<div class="tpart">Back matter</div>`, keep: true });
+    apxG.forEach(a => bl.push({ html: `<div class="tcf" data-goto="@@A:app:${a.id}@@"><span>Appendix ${a.l} · ${esc(a.title)}</span><span>@@P:app:${a.id}@@</span></div>` }));
     bl.push({ html: `<div class="tcf" data-goto="@@A:refs@@"><span>References</span><span>@@P:refs@@</span></div>` });
+    bl.push({ html: `<div class="tcf" data-goto="@@A:index@@"><span>Index of Key Phrases</span><span>@@P:index@@</span></div>` });
     return bl;
   }
   const family = k => ({ A: "The case", B: "The case", C: "The case", D: "The conversation", E: "The conversation", F: "The conversation", G: "Communication", H: "Language", I: "After the visit" }[k] || "");
@@ -1740,6 +1748,8 @@ const Book = (() => {
       R(`Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. <i>Cochrane Database of Systematic Reviews</i>. 2003;(1):CD003812 (withdrawn as out of date in 2016).`),
       R(`Parkin N, Benson PE, Thind B, Shah A, Khalil I, Ghafoor S. Open versus closed surgical exposure of canine teeth that are displaced in the roof of the mouth. <i>Cochrane Database of Systematic Reviews</i>. 2017;(8):CD006966.`),
       R(`Baik UB, Chun YS, Jung MH, Sugawara J. Protraction of mandibular second and third molars into missing first molar spaces for a patient with an anterior open bite and anterior spacing. <i>American Journal of Orthodontics and Dentofacial Orthopedics</i>. 2012;141:783–795.`),
+      R(`International Organization for Standardization. <i>ISO 3950:2016 Dentistry — Designation system for teeth and areas of the oral cavity</i>. 4th ed. Geneva: ISO; 2016.`),
+      R(`Resuscitation Council UK. <i>Quality Standards: Primary dental care</i>. London: RCUK; 2013 (updated May 2020). With the companion <i>Primary dental care equipment list</i>.`),
       H("Dictionaries"),
       R(`<b>CC-CEDICT</b> Chinese–English dictionary. MDBG and contributors. Licensed under Creative Commons Attribution-ShareAlike 4.0. Used for the Chinese word list in the study notes.`),
       R(`<b>Kengdic</b> Korean–English dictionary. Compiled by Joe Speigle and contributors; maintained at github.com/garfieldnate/kengdic. Mozilla Public License 2.0. Used for the Korean word list in the study notes.`),
@@ -1748,6 +1758,144 @@ const Book = (() => {
       H("This book"),
       R(`Conversations, cases, Chinese and Korean translations, Vietnamese sentence explanations and line illustrations were written and drawn for this book. Clinical details are for communication training and follow common practice; they are not treatment advice for a particular patient.`)
     ];
+  }
+  let apxG = [];
+  // Back matter: appendices (A–H) before the References, and the index of key phrases at the very end.
+  function appendixDefs(){
+    const T = (l, t) => ({ html: `<div class="apx-k">Appendix ${l}</div><h1 class="toc-h">${t}</h1>`, keep: true });
+    const I = t => ({ html: `<p class="refi">${t}</p>` });
+    const S = t => ({ html: `<h4 class="refh">${t}</h4>`, keep: true });
+    const rows = (head, list) => { const out = []; if (head) out.push({ html: `<div class="row2 th first"><span class="k">${head[0]}</span><span class="v">${head[1]}</span></div>`, keep: true }); list.forEach((r, i) => out.push({ html: `<div class="row2${!head && i === 0 ? " first" : ""}${i === list.length - 1 ? " lastrow" : ""}"><span class="k">${r[0]}</span><span class="v">${r[1]}</span></div>` })); return out; };
+    const V = list => list.map((r, i) => ({ html: `<div class="voc${i === 0 ? " first" : ""}${i === list.length - 1 ? " last" : ""}"><span class="term apx">${r[0]}</span><span class="ex">${r[1]}</span></div>` }));
+    const see = (id, what) => `<span class="apx-see">→ ${what}, p. @@P:${id}@@</span>`;
+    const ch = n => { const t = sorted().find(x => x.number === n); return t ? "opener:" + t.id : "refs"; };
+    const chT = n => { const t = sorted().find(x => x.number === n); return t ? esc(t.title) : ""; };
+    // Clinical and plain words, gathered from the key phrases of every chapter ("decay → a hole").
+    const pairs = new Map();
+    sorted().forEach(t => String(t.markdown || "").split("\n").forEach(l => { const m = l.match(/^- \*\*(.+?)\*\*\s*:/); if (m && m[1].includes("→")){ const [a, b] = m[1].split("→").map(x => x.trim()); if (a && b && !pairs.has(a.toLowerCase())) pairs.set(a.toLowerCase(), [inline(a), inline(b), t.kind === "specialty" ? t.title : ""]); } }));
+    const pk = s => s.replace(/<[^>]+>/g, "").replace(/^(a|an|the)\s+/i, "").replace(/^["'“‘(]+/, "").toLowerCase();
+    const plainRows = [...pairs.values()].sort((x, y) => pk(x[0]).localeCompare(pk(y[0]))).map(p => [p[0], p[1] + (p[2] ? ` <span class="apx-src">${esc(p[2])}</span>` : "")]);
+    return [
+      { id: "teeth", l: "A", title: "Teeth: Names and Numbers", blocks: [T("A", "Teeth: Names and Numbers"),
+        I("Clinics write teeth as numbers, but patients know them by name or by place. The FDI two-digit system (ISO 3950) is used in most countries; the Universal system is used in the United States; many British clinicians still say teeth the Palmer way."),
+        S("The permanent teeth, upper right"),
+        ...rows(["Tooth (plain words)", "FDI · Universal · Palmer"], [
+          ["Central incisor (the big front tooth)", "11 · 8 · upper right 1"], ["Lateral incisor (the one next to it)", "12 · 7 · upper right 2"], ["Canine (the eye tooth)", "13 · 6 · upper right 3"],
+          ["First premolar", "14 · 5 · upper right 4"], ["Second premolar", "15 · 4 · upper right 5"], ["First molar (the six-year molar)", "16 · 3 · upper right 6"],
+          ["Second molar (the twelve-year molar)", "17 · 2 · upper right 7"], ["Third molar (the wisdom tooth)", "18 · 1 · upper right 8"]]),
+        S("The four quarters of the mouth"),
+        ...rows(null, [["FDI", "The first digit is the quarter: 1 upper right, 2 upper left, 3 lower left, 4 lower right. Baby teeth use 5, 6, 7 and 8. The second digit counts back from the middle: 1 to 8 (1 to 5 for baby teeth)."],
+          ["Universal", "Adult teeth 1 to 32: 1 is the upper right wisdom tooth, 16 the upper left one, 17 the lower left one, 32 the lower right one. Baby teeth are letters A to T."],
+          ["Palmer", "A quarter and a number: \"upper right six\", \"lower left eight\". Baby teeth use letters A to E: \"lower left E\"."]]),
+        S("Saying a tooth"),
+        ...V([["Say FDI numbers digit by digit", "\"Tooth three six\", not \"thirty-six\". To a patient: \"your lower left first molar\", or simply \"the big back tooth on the bottom left\"."],
+          ["Say Universal numbers as numbers", "\"Number nineteen\"."], ["Point and show", "\"This one here,\" with the mirror, is often clearer than any number."]]),
+        S("The surfaces of a tooth"),
+        ...rows(["Clinical word", "Plain words"], [["occlusal", "the biting surface of a back tooth"], ["incisal", "the biting edge of a front tooth"], ["buccal", "the side facing your cheek"], ["labial", "the side facing your lip"], ["lingual", "the side facing your tongue"], ["palatal", "the side facing the roof of your mouth"], ["mesial", "the side towards the middle of the front"], ["distal", "the side towards the back"], ["cervical", "at the neck of the tooth, near the gum"]]) ] },
+      { id: "plain", l: "B", title: "Clinical Words and Plain Words", blocks: [T("B", "Clinical Words and Plain Words"),
+        I("Every pair the book uses to link a clinical word with the words patients use, in alphabetical order. The arrow goes from the word used first in the book to the other way of saying it. The chapter is in small type."),
+        ...rows(["Said one way", "→ said another way"], plainRows)] },
+      { id: "numbers", l: "C", title: "Numbers, Dates, Times and Prices", blocks: [T("C", "Numbers, Dates, Times and Prices"),
+        I("Numbers cause more mistakes at the desk than any clinical word. When it matters, say the number, then repeat it in another way, and write it down for the patient."),
+        S("Dates"),
+        ...rows(["Written", "Said"], [["14 May (UK) · May 14 (US)", "\"the fourteenth of May\" · \"May fourteenth\""], ["03/04", "3 April in the UK, March 4 in the US. Always say the month."], ["next Tuesday", "Can be unclear. Add the date: \"next Tuesday, the fourteenth\"."], ["a week on Tuesday (UK)", "\"Tuesday, the week after next\""]]),
+        S("Times"),
+        ...rows(["Written", "Said"], [["7:30", "\"seven thirty\" · \"half past seven\""], ["8:15 · 8:45", "\"quarter past eight\" · \"quarter to nine\""], ["9:05", "\"nine oh five\" · \"five past nine\""], ["16:00", "\"four o'clock\" · \"four in the afternoon\" · \"4 p.m.\""], ["1 hr 30 min", "\"an hour and a half\""]]),
+        S("Prices and payment"),
+        ...rows(["Written", "Said"], [["£250", "\"two hundred and fifty pounds\" (US: \"two hundred fifty dollars\")"], ["€1,250", "\"one thousand two hundred and fifty euros\" · \"twelve hundred and fifty euros\""], ["$89.50", "\"eighty-nine dollars fifty\" · \"eighty-nine fifty\""], ["80%", "\"eighty percent\": \"Your plan covers eighty percent.\""], ["deposit + 20 × €95", "\"a deposit, then twenty monthly payments of ninety-five euros\""]]),
+        S("Measurements and medicines"),
+        ...rows(["Written", "Said"], [["2 mm · 0.5 mm", "\"two millimetres\" · \"half a millimetre\""], ["4–5 mm", "\"four to five millimetres\""], ["400 mg", "\"four hundred milligrams\""], ["every 6–8 h", "\"every six to eight hours\""], ["three times a day", "\"three times a day, with food\""]]),
+        S("Phone numbers and email"),
+        ...rows(["Written", "Said"], [["020 7946 0123", "\"oh two oh, seven nine four six, oh one two three\""], ["44", "\"four four\" · \"double four\" (UK)"], ["@ . _ -", "\"at\" · \"dot\" · \"underscore\" · \"dash\" or \"hyphen\""]]) ] },
+      { id: "abbr", l: "D", title: "Abbreviations", blocks: [T("D", "Abbreviations"),
+        I("Abbreviations seen in notes, referral letters and on forms. Most are said letter by letter; the ones said as a word are shown. Use the full words with patients."),
+        ...rows(["Abbreviation", "Meaning"], [
+          ["AED", "automated external defibrillator"], ["BPE", "basic periodontal examination (the gum check)"], ["BW", "bitewing X-ray"], ["CBCT", "cone beam CT (a 3D scan)"], ["c/o", "complains of"],
+          ["DNA · FTA", "did not attend · failed to attend (a missed appointment)"], ["DOAC", "direct oral anticoagulant (a blood thinner); said \"DOE-ack\""], ["GA", "general anaesthetic (asleep)"], ["GP", "general practitioner (the family doctor)"],
+          ["Hx · Tx · Rx", "history · treatment · prescription"], ["INR", "international normalised ratio (a blood test for warfarin)"], ["IV", "intravenous (into a vein)"], ["LA", "local anaesthetic (numbing)"],
+          ["MH", "medical history"], ["MRONJ", "medication-related osteonecrosis of the jaw"], ["NAD", "nothing abnormal detected"], ["NSAID", "non-steroidal anti-inflammatory drug, such as ibuprofen; said \"EN-sed\""],
+          ["OHI", "oral hygiene instruction"], ["OPG · OPT", "panoramic X-ray of the whole mouth"], ["PA", "periapical X-ray (one or two teeth, with the roots)"], ["PFM", "porcelain fused to metal (a crown)"],
+          ["PMC · SSC", "preformed metal crown · stainless steel crown"], ["RBB", "resin-bonded bridge (an adhesive bridge)"], ["RCT", "root canal treatment"], ["S&amp;P", "scale and polish"],
+          ["SDF", "silver diamine fluoride"], ["TMD · TMJ", "temporomandibular disorder · temporomandibular joint (the jaw joint)"], ["TTP", "tender to percussion (sore when tapped)"], ["UR6 · LL8", "upper right six · lower left eight (Palmer)"]]) ] },
+      { id: "faq", l: "E", title: "Questions Patients Often Ask", blocks: [T("E", "Questions Patients Often Ask"),
+        I("Short answers in plain words, and where the book shows the full conversation."),
+        ...V([
+          ["\"It doesn't hurt. Do I really need a filling?\"", `"Decay often doesn't hurt until it's deep. Small spots can sometimes be watched; holes need filling." ${see(ch(7), chT(7))}`],
+          ["\"Are my silver fillings dangerous?\"", `"If they're in good condition, there's no need to replace them." ${see(ch(7), chT(7))}`],
+          ["\"Does a root canal hurt?\"", `"It's done with the tooth numb, and most people say it feels like a long filling." ${see(ch(8), chT(8))}`],
+          ["\"Why do I need a crown after a root canal?\"", `"Back teeth break more easily afterwards. A crown protects them." ${see(ch(11), chT(11))}`],
+          ["\"Why do my gums bleed when I brush?\"", `"Bleeding is usually a sign of inflammation from plaque. It's a reason to clean more, not less." ${see(ch(9), chT(9))}`],
+          ["\"Is gum disease contagious?\"", `"Not in the way a cold is. Your own cleaning and our care matter much more." ${see(ch(9), chT(9))}`],
+          ["\"Should I stop my blood thinner before an extraction?\"", `"Please don't stop it yourself. Most people keep taking it, and we plan the extraction with that in mind." ${see(ch(10), chT(10))}`],
+          ["\"What's a dry socket?\"", `"The healing clot is lost and the socket becomes very painful a few days later. We can treat it." ${see(ch(10), chT(10))}`],
+          ["\"How long does an implant last?\"", `"Most are still there after ten years, if you clean around them and come for check-ups." ${see(ch(12), chT(12))}`],
+          ["\"Am I too old for an implant?\"", `"Age itself isn't the problem. Your general health and your medicines are what matter." ${see(ch(12), chT(12))}`],
+          ["\"How much toothpaste for my child?\"", `"A smear under three years old, a pea-sized amount from three." ${see(ch(13), chT(13))}`],
+          ["\"Should I put a knocked-out baby tooth back?\"", `"No. An adult tooth, yes, as soon as possible, but never a baby tooth." ${see(ch(13), chT(13))}`],
+          ["\"Is whitening safe?\"", `"With a dentist's gel and trays that fit, yes. Some sensitivity for a few days is common." ${see(ch(14), chT(14))}`],
+          ["\"Why does my jaw click?\"", `"A click without pain is very common and often needs no treatment." ${see(ch(15), chT(15))}`],
+          ["\"How long will I wear braces?\"", `"We'll give you an estimate. It's a guide, not a promise." ${see(ch(6), chT(6))}`],
+          ["\"Do I have to wear retainers forever?\"", `"Teeth can move all your life, so most people wear them at night for the long term." ${see(ch(6), chT(6))}`],
+          ["\"My crown came off. What do I do?\"", `"Keep it safe, don't glue it yourself, and call us." ${see(ch(11), chT(11))}`]]) ] },
+      { id: "emergency", l: "F", title: "Emergency English", blocks: [T("F", "Emergency English"),
+        I("Words for the rare moments when a patient becomes unwell in the clinic. This is language, not a protocol: follow the clinic's own procedures and the Resuscitation Council UK quality standards for primary dental care, and practise them as a team."),
+        S("Calling for help"),
+        ...V([["To a colleague", "\"Sophie, I need help in Surgery 2, now. Bring the emergency kit, the oxygen and the defibrillator.\""], ["Giving jobs", "\"Please call an ambulance.\" · \"Note the time.\" · \"Meet the ambulance at the front door.\""],
+          ["To the emergency number", "\"Ambulance, please. I'm calling from Lingua Dental, 24 Market Street. A man of about sixty has collapsed in the dental chair. He's not breathing normally. We've started CPR.\""]]),
+        S("Fainting"),
+        ...V([["Lying the patient down", "\"You're feeling faint. I'm going to lay the chair back and lift your legs.\""], ["Reassuring", "\"Take slow breaths. You're safe. Stay lying down for a few minutes.\""]]),
+        S("Low blood sugar"),
+        ...V([["Asking", "\"When did you last eat? Do you feel shaky or sweaty?\""], ["Helping", "\"Here's a sugary drink. Sip it slowly.\""]]),
+        S("Asthma"),
+        ...V([["Asking", "\"Do you have your inhaler with you? Can you speak in full sentences?\""], ["Helping", "\"Sit up and lean forward a little. Take your inhaler now.\""]]),
+        S("An allergic reaction"),
+        ...V([["Asking", "\"Is your throat or tongue swelling? Is it hard to breathe? Do you feel itchy?\""], ["Telling", "\"We're giving you an injection in your thigh to help. An ambulance is on its way.\""]]),
+        S("Chest pain"),
+        ...V([["Asking", "\"Where is the pain? Does it spread to your arm, neck or jaw?\""], ["Telling", "\"Sit up and stay still. We've called an ambulance.\""]]),
+        S("A seizure"),
+        ...V([["To colleagues", "\"Don't hold him down. Move the tray away. Time how long it lasts.\""], ["Afterwards", "\"You had a seizure. You're in the dental clinic. You're safe.\""]]),
+        S("Something swallowed or breathed in"),
+        ...V([["Asking", "\"Did you swallow it, or did it go down the wrong way? Can you breathe?\""], ["Telling", "\"Cough hard. Keep coughing. Lean forward.\" · \"We need an X-ray to find out where it went.\""]]),
+        S("Afterwards"),
+        ...V([["Checking", "\"How are you feeling now?\""], ["Next steps", "\"Shall we call someone to collect you?\" · \"Please don't drive today.\""]]) ] },
+      { id: "sound", l: "G", title: "Words That Are Easy to Mispronounce", blocks: [T("G", "Words That Are Easy to Mispronounce"),
+        I("The stressed syllable is in capitals. Where British and American English differ, both are shown."),
+        ...rows(["Word", "Say it"], [
+          ["abscess", "AB-sess"], ["aligner", "uh-LY-ner"], ["amoxicillin", "uh-mok-sih-SIL-in"], ["anaesthetic (US anesthetic)", "an-us-THET-ik"], ["anaesthetist (US anesthesiologist)", "uh-NEES-thuh-tist · an-us-thee-zee-OL-uh-jist"],
+          ["calculus", "KAL-kyuh-lus"], ["canine", "KAY-nine"], ["caries", "KAIR-eez"], ["ceramic", "suh-RAM-ik"], ["chlorhexidine", "klor-HEK-sih-deen"], ["dentures", "DEN-cherz"],
+          ["fluoride", "FLOR-ide · FLOO-uh-ride"], ["gauze", "GAWZ"], ["gingivitis", "jin-jih-VY-tis"], ["ibuprofen", "eye-byoo-PROH-fen"], ["incisor", "in-SY-zer"], ["molar", "MOH-ler"],
+          ["numb", "NUM (the b is silent)"], ["orthodontist", "or-thuh-DON-tist"], ["palate", "PAL-ut"], ["paracetamol (US acetaminophen)", "pa-ruh-SEE-tuh-mol · uh-see-tuh-MIN-uh-fen"],
+          ["periodontitis", "peh-ree-oh-don-TY-tis"], ["plaque", "PLAK"], ["porcelain", "POR-suh-lin"], ["receipt", "rih-SEET (the p is silent)"], ["saliva", "suh-LY-vuh"], ["sinus", "SY-nus"],
+          ["suture", "SOO-cher"], ["swollen", "SWOH-lun"], ["temporary", "TEM-puh-ruh-ree · TEM-pruh-ree"], ["titanium", "ty-TAY-nee-um"], ["tongue", "TUNG"], ["veneer", "vuh-NEER"], ["wound (a cut)", "WOOND (not like \"wound up\")"]]) ] },
+      { id: "cheat", l: "H", title: "Phrase Cheat Sheets", blocks: [T("H", "Phrase Cheat Sheets"),
+        I("The lines used most often, one place at a time. Each is in a conversation somewhere in the book."),
+        S("On the phone"),
+        ...rows(null, [["Answering", "\"Good morning, Lingua Dental, Aisha speaking. How can I help you?\""], ["Checking urgency", "\"Is there any swelling, or a fever?\""], ["Booking", "\"The earliest I have is Thursday at nine. Would that work for you?\""], ["Confirming", "\"So that's Thursday the fourteenth, at nine, with Dr. Miller.\""], ["Moving an appointment", "\"No problem. Let me find you another time.\""], ["Spelling", "\"Could you spell your surname for me?\""]]),
+        S("At the front desk"),
+        ...rows(null, [["Greeting", "\"Hello, do you have an appointment with us today?\""], ["Forms", "\"Could you fill in this medical history form, both sides, please?\""], ["Waiting", "\"Dr. Miller is running about ten minutes behind. I'm sorry.\""], ["Paying", "\"Today's treatment comes to eighty-five pounds.\""], ["Next visit", "\"Would you like to book your next visit now?\""]]),
+        S("In the chair"),
+        ...rows(null, [["Starting", "\"Could you lie back for me? Let me know if you're comfortable.\""], ["Signals", "\"If you need me to stop, raise your left hand.\""], ["Instructions", "\"Open a little wider.\" · \"Turn towards me.\" · \"Close together gently.\""], ["Checking", "\"How are you doing?\" · \"Can you feel that?\""], ["Encouraging", "\"You're doing really well. Nearly done.\""]]),
+        S("After treatment"),
+        ...rows(null, [["Numbness", "\"Don't eat anything hard until the feeling comes back.\""], ["Pain", "\"It may be sore for a day or two. Take the painkillers we discussed.\""], ["Warning signs", "\"If it swells or keeps you awake, call us.\""], ["Saying goodbye", "\"Take care. See you in two weeks.\""]]),
+        S("When something goes wrong"),
+        ...rows(null, [["Listening", "\"Thank you for telling me. Let me make sure I understand.\""], ["Apologising", "\"I'm sorry. That shouldn't have happened.\""], ["Acting", "\"Here's what I'll do, and when you'll hear from me.\""]]) ] }
+    ];
+  }
+  function indexBlocks(){
+    const map = new Map();
+    pages.forEach(p => { if (p.kind !== "content" || !p.html || !p.folio) return; const re = /<span class="term">([\s\S]*?)<\/span>/g; let m; while ((m = re.exec(p.html))){ const txt = m[1].replace(/<[^>]+>/g, "").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").trim(); if (!txt) continue; const k = txt.toLowerCase().replace(/^(a|an|the|to)\s+/, ""); if (!map.has(k)) map.set(k, { txt, f: [] }); const e = map.get(k); if (!e.f.includes(p.folio)) e.f.push(p.folio); } });
+    map.forEach(e => e.f.sort((x, y) => (+x || 0) - (+y || 0)));
+    if (!map.size) return [];
+    const key = s => s.replace(/^(a|an|the|to)\s+/i, "").replace(/^["'“‘(…\s]+/, "").toLowerCase();
+    const all = [...map.values()].sort((a, b) => key(a.txt).localeCompare(key(b.txt)));
+    const groups = new Map(); all.forEach(e => { const c = key(e.txt).charAt(0).toUpperCase(); const g = /[A-Z]/.test(c) ? c : "#"; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(e); });
+    const bl = [{ html: `<h1 class="toc-h">Index of Key Phrases</h1>`, keep: true }, { html: `<p class="refi">Every key phrase in the book, with the pages where it is listed. Leading words such as "a", "the" and "to" are ignored in the order.</p>` }];
+    groups.forEach((list, g) => {
+      const mk = (lo, hi) => `<div class="ix">${list.slice(lo, hi).map(e => `<div class="ixe">${esc(e.txt)} <b>${e.f.join(", ")}</b></div>`).join("")}</div>`;
+      bl.push({ html: `<h4 class="refh">${g}</h4>`, keep: true });
+      bl.push({ html: mk(0, list.length), split: { n: list.length, mk: (lo, hi) => mk(lo, hi) } });
+    });
+    return bl;
   }
   function caseBlocks(t, cb){
     const out = [];
@@ -1779,7 +1927,7 @@ const Book = (() => {
       arr.forEach(b => { if (b.head) st = ""; if (b.stage){ st = b.stage; stages.push({ sec: b.sec, label: b.stage, pi }); } });
       return { secHead: !!(first && first.head), html: arr.map(b => b.html).join(""), anchors: arr.map(b => b.anchor).filter(Boolean), secStarts: secs, rhR: first && first.sec ? `${first.sec} · ${first.secTitle}` : "", sec: first ? first.sec : "", stage: top };
     }); return { t, pages: pg, stages, translated: cb.translated, wanted: cb.wanted }; });
-    let tocCount = 1, metas = []; const refPages = flow(refsBlocks());
+    let tocCount = 1, metas = []; const refPages = flow(refsBlocks()); const apxPages = appendixDefs().map(a => ({ a, pages: flow(a.blocks) })); apxG = apxPages.map(x => x.a);
     for (let pass = 0; pass < 4; pass++){
       pages = [{ kind: "endpaper", anchors: ["front"] }, { kind: "title", html: titleHTML(), anchors: ["title"] }, { kind: "about", html: aboutHTML(), anchors: ["about"] }, ...guidePages()];
       const tocStart = pages.length; for (let k = 0; k < tocCount; k++) pages.push({ kind: "toc", html: "", anchors: ["toc"] });
@@ -1808,6 +1956,7 @@ const Book = (() => {
         metas.push({ spec: c.t.kind === "specialty", t: c.t, start, end: pages.length, secStart, stages: c.stages.map(x => Object.assign({ idx: pIdx[x.pi] }, x)), translated: c.translated, wanted: c.wanted });
       }
       if (!chapters.length) pages.push({ kind: "note", html: `<p class="c"><em>The first chapter will appear here as soon as it is written. Ask Claude for a topic, or bring one in from another AI on the Import page.</em></p>`, anchors: ["empty"] });
+      apxPages.forEach(x => { if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] }); x.pages.forEach((arr, k) => pages.push({ kind: "content", html: arr.map(b => b.html).join(""), anchors: k ? [] : ["app:" + x.a.id], rhL: "Appendix " + x.a.l, rhR: x.a.title })); });
       if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
       refPages.forEach((arr, k) => pages.push({ kind: "content", html: arr.map(b => b.html).join(""), anchors: k ? [] : ["refs"], rhL: "References", rhR: "References" }));
       if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
@@ -1819,6 +1968,16 @@ const Book = (() => {
       const tp = flow(tocBlocks(metas));
       if (tp.length === tocCount){ tp.forEach((arr, k) => { pages[tocStart + k].html = arr.map(b => b.html).join(""); }); break; }
       tocCount = tp.length;
+    }
+    const ixPages = flow(indexBlocks());
+    if (ixPages.length){
+      const endp = pages.pop(); if (pages.length && pages[pages.length - 1].kind === "blank") pages.pop();
+      if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
+      ixPages.forEach((arr, k) => pages.push({ kind: "content", html: arr.map(b => b.html).join(""), anchors: k ? [] : ["index"], rhL: "Index", rhR: "Index" }));
+      if (pages.length % 2 === 0) pages.push({ kind: "blank", html: `<div class="ilb">This page intentionally left blank</div>`, anchors: [] });
+      pages.push(endp);
+      const bs = pages.findIndex(p => p.kind === "part" || p.kind === "opener" || p.kind === "front"), b0 = bs >= 0 ? bs : pages.length;
+      pages.forEach((p, i) => { p.folio = (p.kind === "endpaper" || p.kind === "blank" || p.kind === "title") ? "" : i >= b0 ? String(i - b0 + 1) : roman(i); });
     }
     metas.forEach(m => { pages[m.start].html = openerHTML(m); });
     unitsG.forEach(um => { pages[um.start].html = unitOpenerHTML(um); });
