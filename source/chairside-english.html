@@ -1139,6 +1139,8 @@ function personLook(kind, seed){
   else { o.style = (h >>> 9) % 2 ? "short" : "fringe"; o.beard = (h >>> 11) % 3 === 0; }
   return o;
 }
+// The clinician who leads a specialty chapter: its first speaker who is a dentist or specialist.
+function specLead(t){ const m = String((t && t.markdown) || "").match(/^\*\*((?:Orthodontist|Dentist|Endodontist|Periodontist|Surgeon|Specialist)[^*:]*):\*\*/m); return m ? m[1] : "Dentist"; }
 function castOf(t, who){
   const n = String(who || "").toLowerCase();
   if (/orthodont|dr\.? kim/.test(n)) return AV_LOOK.ortho;
@@ -1598,7 +1600,7 @@ const Book = (() => {
     let lastSpec = null;
     metas.forEach((m, i) => {
       if (unitsG.length || metas.some(x => x.spec)){ if (m.spec !== lastSpec) bl.push({ html: `<div class="tpart">${m.spec ? "Part Two · By specialty" : "Part Three · Case files"}</div>`, keep: true }); lastSpec = m.spec; }
-      if (m.spec){ const secs = build(m.t).secs.filter(sx => m.secStart[sx.key] != null); bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n" style="background:#9C3047">${esc(m.t.title.slice(0, 2).toUpperCase())}</span><span class="t">${avatar(castOf(m.t, "Orthodontist"), "hd")}${esc(m.t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true }); bl.push({ html: `<div class="tcs">${secs.map(sx => `<a data-goto="${m.secStart[sx.key]}">${esc(sx.title)} <b>${pages[m.secStart[sx.key]] ? pages[m.secStart[sx.key]].folio : "00"}</b></a>`).join(" · ")}</div>` }); return; }
+      if (m.spec){ const secs = build(m.t).secs.filter(sx => m.secStart[sx.key] != null); bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n" style="background:#9C3047">${esc(m.t.title.slice(0, 2).toUpperCase())}</span><span class="t">${avatar(castOf(m.t, specLead(m.t)), "hd")}${esc(m.t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true }); bl.push({ html: `<div class="tcs">${secs.map(sx => `<a data-goto="${m.secStart[sx.key]}">${esc(sx.title)} <b>${pages[m.secStart[sx.key]] ? pages[m.secStart[sx.key]].folio : "00"}</b></a>`).join(" · ")}</div>` }); return; }
       const t = m.t; const sec = k => m.secStart[k] != null ? `<a data-goto="${m.secStart[k]}">${label(k)} <b>${pages[m.secStart[k]] ? pages[m.secStart[k]].folio : "00"}</b></a>` : "";
       bl.push({ html: `<div class="tc" data-goto="${m.start}"><span class="n">${pad(t.number)}</span><span class="t">${avatar(castOf(t, "Patient"), "hd")}${esc(t.title)}</span><span class="f">${pages[m.start] ? pages[m.start].folio : "00"}</span></div>`, keep: true });
       bl.push({ html: `<div class="tcs">${["A","E","F","G","I"].map(sec).filter(Boolean).join(" · ")}</div>` });
@@ -1630,7 +1632,7 @@ const Book = (() => {
     const dSec = spec ? null : B.secs.find(s => s.key === "D"); const first = spec ? B.secs.flatMap(s => s.blocks).find(b => b.t === "dlg" && b.role === "patient") : dSec && dSec.blocks.find(b => b.t === "dlg" && b.role === "patient");
     let scene = "";
     if (first){ const q = (ed.mode === "tr" && tu && tu[first.u + 1]) ? inline(tu[first.u + 1]) : inline(first.say); const sub = ed.mode === "bi" && tu && tu[first.u + 1] ? `<span class="tr">${inline(tu[first.u + 1])}</span>` : "";
-      scene = `<div class="scene">${avatar(castOf(t, spec ? "Orthodontist" : "Dentist"))}<div class="bub"><b>${esc(first.who)}</b><span class="q">“${q}”${sub}</span></div>${avatar(castOf(t, first.who))}</div>`; }
+      scene = `<div class="scene">${avatar(castOf(t, spec ? specLead(t) : "Dentist"))}<div class="bub"><b>${esc(first.who)}</b><span class="q">“${q}”${sub}</span></div>${avatar(castOf(t, first.who))}</div>`; }
     return `<div class="op" style="--sc:${secColor("D")}"><div class="chap"><span class="cn">${spec ? "II" : pad(t.number)}</span><span class="ck">${spec ? "Part Two · Specialty" : "Chapter"}</span></div><h1>${esc(t.title)}</h1>${t.subtitle ? `<p class="dek">${esc(t.subtitle)}</p>` : ""}${scene}
       ${gl.length ? `<div class="box"><div class="gh">Case at a glance</div><div class="gl">${gl.join("")}</div></div>` : ""}
       <div class="box"><div class="gh">In this chapter</div><div class="inch${spec ? " one" : ""}">${inch}</div></div>${note}
@@ -1684,6 +1686,8 @@ const Book = (() => {
       R(`Office for Health Improvement and Disparities. <i>Delivering better oral health: an evidence-based toolkit for prevention</i>. 4th ed. London: OHID; 2021.`),
       R(`Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: clinical recommendations and regulatory considerations. <i>Journal of the American Dental Association</i>. 2024;155(4):280–293.`), // UNVERIFIED: written from memory, check against PubMed before printing
       R(`American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. <i>Obstetrics &amp; Gynecology</i>. 2013;122(2 Pt 1):417–422.`), // UNVERIFIED: written from memory, check against PubMed before printing
+      R(`Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. <i>Advances in Dental Research</i>. 2016;28(2):58–67.`),
+      R(`Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. <i>Official Journal of the European Union</i>. 2024;L 2024/1849.`),
       H("Dictionaries"),
       R(`<b>CC-CEDICT</b> Chinese–English dictionary. MDBG and contributors. Licensed under Creative Commons Attribution-ShareAlike 4.0. Used for the Chinese word list in the study notes.`),
       R(`<b>Kengdic</b> Korean–English dictionary. Compiled by Joe Speigle and contributors; maintained at github.com/garfieldnate/kengdic. Mozilla Public License 2.0. Used for the Korean word list in the study notes.`),
@@ -2377,7 +2381,7 @@ const Book = (() => {
     metasG.forEach(m => {
       if (m.spec !== lastSpec2){ h += `<div class="dpart">${m.spec ? "Part Two · By specialty" : "Part Three · Case files"}</div>`; lastSpec2 = m.spec; }
       const on = here && !uh && here.tid === m.t.id, fr = (P.prog && P.prog[m.t.id]) || 0;
-      h += `<div class="ch${on ? " on" : ""}"><button data-dgo="${m.start}"><span class="cn">${m.spec ? "II" : pad(m.t.number)}</span>${avatar(castOf(m.t, m.spec ? "Orthodontist" : "Patient"), "hd")}<span class="cht">${esc(m.t.title)}</span><span class="pc">${fr >= 0.995 ? "✓" : Math.round(fr * 100) + "%"}</span><span></span><span></span><span class="bar"><i style="width:${(fr * 100).toFixed(0)}%"></i></span></button>`;
+      h += `<div class="ch${on ? " on" : ""}"><button data-dgo="${m.start}"><span class="cn">${m.spec ? "II" : pad(m.t.number)}</span>${avatar(castOf(m.t, m.spec ? specLead(m.t) : "Patient"), "hd")}<span class="cht">${esc(m.t.title)}</span><span class="pc">${fr >= 0.995 ? "✓" : Math.round(fr * 100) + "%"}</span><span></span><span></span><span class="bar"><i style="width:${(fr * 100).toFixed(0)}%"></i></span></button>`;
       if (on){
         h += `<div class="secs">`;
         build(m.t).secs.forEach(sx => {
