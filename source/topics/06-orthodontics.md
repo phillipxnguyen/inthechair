@@ -331,7 +331,25 @@
 
 **Orthodontist:** There is. We could try without extractions, using some reshaping between the teeth. But I think the result would be less stable and her lips would be fuller. I'll give you both plans in writing. It's your decision, and you can take time to think about it.
 
-### D4. Duration, Visits and Fees
+### D4. Using the Wisdom Tooth to Fill a Gap
+
+**Patient:** I had a lower back tooth taken out when I was a teenager. I'd like to close the gap without an implant. Is that possible?
+
+**Orthodontist:** Often, yes. On your X-ray, your wisdom tooth behind it is healthy and coming forward. With braces, we can move the second molar forward into the gap, and the wisdom tooth follows and takes its place.
+
+**Patient:** So the wisdom tooth becomes a normal back tooth?
+
+**Orthodontist:** Exactly. Instead of taking it out, we use it. The gap closes with your own teeth, so there's nothing to replace later.
+
+**Patient:** How do you move a big back tooth that far?
+
+**Orthodontist:** Slowly. Back teeth have big roots, so it can take two years or more. Often I use a small titanium screw in the bone as an anchor. It's put in with a numbing gel and an injection and removed when we've finished.
+
+**Patient:** Two years is a long time.
+
+**Orthodontist:** It is. The other choice is an implant, which is quicker but needs surgery and a crown that may need replacing one day. Let's look at both plans side by side.
+
+### D5. Duration, Visits and Fees
 
 **Patient:** How long will it take?
 
@@ -351,7 +369,7 @@
 
 **Practice manager:** Yes. A deposit of eight hundred dollars, then twenty monthly payments of two hundred and fifty, interest-free.
 
-### D5. Risks, Responsibilities and Consent
+### D6. Risks, Responsibilities and Consent
 
 **Orthodontist:** Before you decide, I need to go through the risks. Most treatments go smoothly, but you should know what can happen.
 
@@ -383,6 +401,10 @@
 - **decalcification (white marks)**: "White marks can appear where plaque sits around the brackets."
 - **root resorption**: "Some root shortening can happen; we check it with an X-ray."
 - **retainers for life**: "Retainers are for life, at least at night."
+- **move the molar forward → protraction**: "We move the second molar forward into the gap."
+- **the wisdom tooth takes its place**: "The wisdom tooth follows and takes its place."
+- **an anchor screw → a mini-implant**: "A small titanium screw in the bone works as an anchor."
+- **side by side**: "Let's look at both plans side by side."
 
 ## E. Fitting Day: Braces
 
@@ -772,6 +794,26 @@
 
 **Patient's mother:** Okay. That's fair.
 
+### I5. A Canine That Hasn't Come Through
+
+**Orthodontist:** On the X-ray, her upper canine is lying across the roof of her mouth. The baby canine is still here, and the adult one is stuck above it.
+
+**Patient's mother:** She's thirteen. Won't it come down by itself?
+
+**Orthodontist:** At this age and in this position, it's unlikely. If we leave it, it can damage the roots of the front teeth. So the plan is to bring it down into place.
+
+**Patient's mother:** How do you do that?
+
+**Orthodontist:** First, I make space for it with braces. Then a surgeon does a small operation to uncover the tooth. Often they glue a tiny bracket with a gold chain onto it, then close the gum over it. Only the end of the chain shows.
+
+**Daughter:** A chain inside my mouth?
+
+**Orthodontist:** A very small one. I attach it to your braces and pull the tooth down very gently over many months. It usually takes about two years in total.
+
+**Daughter:** Does the operation hurt?
+
+**Orthodontist:** It's done with a local anaesthetic, or sometimes while you're asleep. It's sore for a few days afterwards, like having a tooth out.
+
 ### Key phrases
 
 - **a growth seam**: "The upper jaw has a growth seam in the middle that we can open gently."
@@ -784,6 +826,10 @@
 - **a habit appliance / reward chart**: "Some children like a reward chart."
 - **a wear indicator**: "A blue dot fades with wear, so we can see if they're worn."
 - **meet halfway**: "We start with aligners and switch to braces if wear is poor."
+- **impacted / stuck**: "The adult canine is stuck above the baby tooth."
+- **uncover the tooth → surgical exposure**: "A surgeon uncovers the tooth."
+- **a gold chain**: "They glue a tiny bracket with a gold chain onto it."
+- **bring it down into place**: "We pull the tooth down very gently over many months."
 
 ## J. Problems and Emergencies
 
