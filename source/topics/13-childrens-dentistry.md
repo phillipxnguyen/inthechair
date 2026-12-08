@@ -106,6 +106,22 @@
 
 **Patient's mother:** That's easier than I thought.
 
+### B4. Silver Diamine Fluoride
+
+**Dentist:** Max has three small soft spots on his back baby teeth. He's only three, and drilling would be hard for him. There's a liquid called silver diamine fluoride that can stop the decay.
+
+**Patient's father:** Does it hurt?
+
+**Dentist:** Not at all. No injection, no drilling. I dry the tooth and paint it on with a tiny brush. It takes a few seconds per tooth.
+
+**Patient's father:** What's the catch?
+
+**Dentist:** It turns the decayed part black, permanently. The healthy tooth stays white. On back baby teeth, most parents don't mind, but I want you to see a photo first.
+
+**Patient's father:** And it really works?
+
+**Dentist:** It stops most small cavities in baby teeth. We usually paint it again after six months, and if a tooth needs a filling later, we can still do one.
+
 ### Key phrases
 
 - **fluoride varnish**: "I'd like to paint some fluoride varnish on her teeth."
@@ -117,6 +133,9 @@
 - **between meals**: "Give water or milk between meals."
 - **how often, not how much**: "The real problem is how often she has sugar."
 - Instead of **"Juice is bad"**, try: "Juice is best kept for mealtimes."
+- **silver diamine fluoride (SDF) → a liquid that stops decay**: "There's a liquid that can stop the decay."
+- **turns the decay black**: "It turns the decayed part black, permanently."
+- **paint it again**: "We usually paint it again after six months."
 
 ## C. Helping a Child Through Treatment
 
@@ -332,6 +351,38 @@
 
 **Patient:** Okay. I'll try to cut down.
 
+### F4. A Front Tooth That Hasn't Come Through
+
+**Patient's mother:** Her other front tooth came through a year ago, but this one still hasn't.
+
+**Dentist:** Thank you for bringing her in. When one front tooth is more than six months behind the other, we take an X-ray to see why.
+
+**Dentist:** Here it is. There's an extra tooth up in the gum, a small cone-shaped one, sitting right in the way. It's called a supernumerary tooth. It's quite common.
+
+**Patient's mother:** Does it have to come out?
+
+**Dentist:** Yes. It's blocking the adult tooth. A surgeon takes it out through the gum, usually with a local anaesthetic, or with her asleep if she's very young or nervous.
+
+**Patient's mother:** Will the front tooth come down then?
+
+**Dentist:** Often it does by itself, but it can take a year or more. We'll check it with X-rays. If it doesn't move, the next step is to uncover it.
+
+### F5. Uncovering a Tooth That's Stuck Under the Gum
+
+**Dentist:** The extra tooth came out last year, and the adult tooth has moved down. Now it's sitting just under the gum, but the gum over it is thick and tough.
+
+**Child:** Can you see it?
+
+**Dentist:** I can feel it, a hard bump here. We can help it out by removing a small piece of gum over the tooth. It's called an exposure.
+
+**Patient's father:** Is that a big operation?
+
+**Dentist:** No. We numb the gum, and it takes about ten minutes. It's a bit sore for a couple of days. If the tooth is higher up, we glue a small bracket onto it so the orthodontist can bring it down.
+
+**Child:** Will I have a gap?
+
+**Dentist:** Only until the tooth comes down. Then you'll have a proper front tooth like the other one.
+
 ### Key phrases
 
 - **shark teeth → a double row of teeth**: "Some people call them shark teeth."
@@ -343,3 +394,8 @@
 - **thin and see-through**: "The edges of your front teeth are thin and see-through."
 - **cut down**: "I'll try to cut down."
 - Instead of **"Stop drinking those"**, try: "If you do have one, here's how to protect your teeth."
+- **more than six months behind**: "When one front tooth is more than six months behind the other, we take an X-ray."
+- **an extra tooth → a supernumerary tooth**: "There's an extra tooth up in the gum, sitting right in the way."
+- **blocking the adult tooth**: "It's blocking the adult tooth."
+- **uncover the tooth → an exposure**: "We can help it out by removing a small piece of gum."
+- **a hard bump**: "I can feel it, a hard bump here."

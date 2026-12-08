@@ -814,6 +814,66 @@
 
 **Orthodontist:** It's done with a local anaesthetic, or sometimes while you're asleep. It's sore for a few days afterwards, like having a tooth out.
 
+### I6. A Trainer for a Young Child
+
+**Patient's mother:** A friend's son wears a soft plastic trainer at night. Could Noah have one instead of braces?
+
+**Orthodontist:** A trainer is a ready-made soft appliance. Children wear it for an hour or so in the day and all night. It encourages them to breathe through the nose and rest the tongue in the right place.
+
+**Patient's mother:** So it straightens the teeth?
+
+**Orthodontist:** It can help a little while he's growing, and it's cheaper than a made-to-measure appliance. But I want to be honest: the research shows it usually does less than a custom appliance, and it only works if he wears it every night.
+
+**Patient's mother:** And if it doesn't work?
+
+**Orthodontist:** Then nothing is lost, and we look again when his adult teeth are in. Many children still need braces later. I'd rather you knew that now than be disappointed.
+
+### I7. An Expander and a Facemask
+
+**Orthodontist:** Mia's lower front teeth bite in front of the top ones. On the X-ray, it's mainly because her upper jaw is a bit small and set back.
+
+**Patient's father:** Her grandfather had the same chin. Can you fix it?
+
+**Orthodontist:** At eight, we have a good chance to help the upper jaw grow forward. First an expander loosens the upper jaw. Then she wears a facemask, a frame that rests on her forehead and chin, with elastics that pull the upper jaw forward.
+
+**Daughter:** On my face? At school?
+
+**Orthodontist:** No, only at home and while you sleep, about fourteen hours a day. Most children wear it for about a year.
+
+**Patient's father:** Will that mean she never needs surgery?
+
+**Orthodontist:** I can't promise that. In one large study, children treated this way were about half as likely to need jaw surgery later. But the lower jaw keeps growing until the late teens, so we'll watch her bite until then.
+
+### I8. A Twin Block for a Big Overjet
+
+**Orthodontist:** Jack's top front teeth stick out quite a lot. His lower jaw is a little behind. I'd like to use a twin block during his growth spurt.
+
+**Patient's mother:** What's a twin block?
+
+**Orthodontist:** Two plates, one on the top teeth and one on the bottom. They have small blocks that make him bite with his lower jaw forward. He wears it all day and all night, even when he eats, for about nine to twelve months.
+
+**Patient:** Even when I eat? That sounds hard.
+
+**Orthodontist:** For the first week, yes. After that most people forget it's there. There's also a fixed version that's glued on, if you think you'll forget to wear it.
+
+**Patient's mother:** Does it make his jaw grow?
+
+**Orthodontist:** A little. Most of the change comes from the teeth moving. Prominent front teeth are easier to knock and break, so bringing them back helps protect them. He'll need braces afterwards to finish.
+
+### I9. Widening the Jaw in an Older Teenager
+
+**Patient:** I'm seventeen and I have a crossbite. Another dentist said I'm too old for an expander.
+
+**Orthodontist:** At your age, the seam in the middle of the upper jaw is starting to fuse, so a normal expander often just tips the teeth. There's another option called MARPE. The expander is held by four small mini-screws in the roof of your mouth, so the force goes into the bone.
+
+**Patient:** Screws in my mouth? Does that hurt?
+
+**Orthodontist:** We numb the area first. Most people say it feels like pressure. Then you turn it a little each day, like a normal expander.
+
+**Patient:** Will it definitely work?
+
+**Orthodontist:** It often works in older teens and young adults, but not always. If the seam doesn't open, the other option is a small operation to help the jaw widen. We'll know within a few weeks.
+
 ### Key phrases
 
 - **a growth seam**: "The upper jaw has a growth seam in the middle that we can open gently."
@@ -830,6 +890,15 @@
 - **uncover the tooth → surgical exposure**: "A surgeon uncovers the tooth."
 - **a gold chain**: "They glue a tiny bracket with a gold chain onto it."
 - **bring it down into place**: "We pull the tooth down very gently over many months."
+- **a trainer → a prefabricated myofunctional appliance**: "A trainer is a ready-made soft appliance."
+- **made-to-measure / custom**: "It usually does less than a custom appliance."
+- **an underbite → a Class III bite**: "Her lower front teeth bite in front of the top ones."
+- **a facemask → a protraction facemask**: "The facemask helps the upper jaw grow forward."
+- **a growth spurt**: "I'd like to use a twin block during his growth spurt."
+- **a big overjet → prominent front teeth**: "His top front teeth stick out quite a lot."
+- **a twin block → a functional appliance**: "Two plates with small blocks that make him bite forward."
+- **mini-screws → MARPE**: "The expander is held by four small mini-screws."
+- Instead of **"You're too old for that"**, try: "At your age, there's another way to do it."
 
 ## J. Problems and Emergencies
 
