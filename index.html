@@ -1204,7 +1204,11 @@ function personBody(o){
   } else {
     fr += arm("M20.4 33 C17.4 33.4 16.2 35.4 16 38.6 L15.2 69.4 L20.2 69.4 L20.8 44 Z") + armL("M15.3 67.2 L20.25 67.2");
   }
-  fr += arm("M16 69.4 C15.4 72.4 15.7 75.6 17.4 77.4 C18.2 78.2 19.1 78.6 19.8 78.6 L19.8 69.4 Z") + armL("M17.6 71.4 L17.7 74 C17.8 75.2 18.9 75.4 19.8 74.4");
+  // The hand, with the thumb laid over its inner edge so that edge does not show through.
+  const thumbFill = d => `<path d="${d}" fill="${PW}" stroke="none"/>`;
+  fr += arm("M16.1 69.4 L16 74.4 C16 76.2 16.9 77.2 17.9 77.2 C18.9 77.2 19.8 76.2 19.8 74.4 L19.7 69.4 Z");
+  const th = "M19.1 70.2 C20.6 70.5 20.9 72 20.6 73 C20.3 73.8 19.6 74 19.1 73.7 Z";
+  fr += thumbFill(th) + thumbFill(mx(th)) + armL("M19.6 70.4 C20.6 70.8 20.9 72 20.6 73 C20.3 73.8 19.6 73.9 19.4 73.4");
   // Clothes details at the neck and on the body.
   const shirtCollar = pF("M27.8 29.8 30 34.2l2.2-4.4") + pF("M27.8 29.6 26.4 33.2l3.6.4z") + pF("M32.2 29.6l1.4 3.6-3.6.4z");
   let n = "";
