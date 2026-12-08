@@ -801,6 +801,10 @@ mark{background:var(--staff-soft);color:inherit;border-radius:3px}
 .bk .dlg.patient{grid-template-columns:minmax(0,1fr) 2.05em;margin:0 0 .5em 12%}
 .bk .dlg.patient>.avt{grid-column:2}
 .bk .dlg.patient>.say{grid-column:1;border-radius:.9em .25em .9em .9em}
+/* Each bubble is only as wide as its words: staff and dentist on the left, patient and family on the right. */
+.bk .dlg>.say{justify-self:start;width:fit-content;max-width:100%;box-sizing:border-box}
+.bk .dlg.patient>.say{justify-self:end}
+.bk .dlg>.say:has(.ruled){width:100%}
 .bk .dlg.cont{margin-top:-.15em}
 .bk .dlg.cont>.say{border-top-left-radius:.9em;border-top-right-radius:.9em}
 .bk .dlg .say .tr{margin-top:.15em}
