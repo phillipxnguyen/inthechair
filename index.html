@@ -1179,19 +1179,19 @@ function personHead(o){
   if (o.headset) f += pL("M21.6 18.4c-1.2-11.4 18-11.4 16.8 0") + `<rect x="20.2" y="16.6" width="2.6" height="4.6" rx="1.2" fill="${PK}"/>` + pL("M21.6 21.2q.4 3.4 5 3.4") + pDot(26.8, 24.6, .6);
   return { back, front: neck + ears + pF(face) + hair + f };
 }
-// Clothes and limbs for an adult, shoulders at y 30.4 meeting the neck, feet at y 137.
+// Clothes and limbs for an adult, shoulders at y 30.4 meeting the neck, feet at y 123.
 function personBody(o){
   const fem = isFem(o), child = o.age === "child", t = o.top || "plain";
   const coat = t === "coat", scrubs = t === "scrubs";
   const skirt = fem && !child && !coat && !scrubs && t !== "collar";
   let s = "", fr = "";
   // Legs and shoes.
-  if (skirt) s += pF("M22.4 90c-.6 8.6 0 16.4.8 23.6.6 5.4.8 11 .8 16.4h4.2c0-5.6.2-11 .8-16.4.8-7.2 1-15 .6-23.6z") + pF("M37.6 90c.6 8.6 0 16.4-.8 23.6-.6 5.4-.8 11-.8 16.4h-4.2c0-5.6-.2-11-.8-16.4-.8-7.2-1-15-.6-23.6z") + pF("M23.8 130h4.4c.8 1.8 1 3.6.6 5.4h-6.6c-.4-2 .4-3.8 1.6-5.4z") + pF("M36.2 130h-4.4c-.8 1.8-1 3.6-.6 5.4h6.6c.4-2-.4-3.8-1.6-5.4z");
-  else { const yt = coat ? 92 : 64, yc = coat ? 100 : 76, wl = coat ? 20.4 : 17.4, wr = coat ? 39.6 : 42.6; s += pF(`M${wl} ${yt} 20.8 131h7.8l.8-${131 - yc}h1.2l.8 ${131 - yc}h7.8L${wr} ${yt}z`); }
-  if (!skirt) s += pL("M20.8 128.6h7.8M31.4 128.6h7.8") + pF("M20.8 131c-1.4 1.6-3.2 3-3.2 4.6 0 1 1 1.4 2.4 1.4h7.8c1.2 0 1.4-1.2.8-6z") + pF("M39.2 131c1.4 1.6 3.2 3 3.2 4.6 0 1-1 1.4-2.4 1.4h-7.8c-1.2 0-1.4-1.2-.8-6z");
-  if (skirt) s += pF("M19.6 64 17.4 93h25.2L40.4 64z") + pL("M24 68l-1.2 24M36 68l1.2 24");
+  if (skirt) s += pF("M22.4 88c-.6 6.4 0 12.1.8 17.5.6 4 .8 8.1.8 12.1h4.2c0-4.1.2-8.1.8-12.1.8-5.3 1-11.1.6-17.5z") + pF("M37.6 88c.6 6.4 0 12.1-.8 17.5-.6 4-.8 8.1-.8 12.1h-4.2c0-4.1-.2-8.1-.8-12.1-.8-5.3-1-11.1-.6-17.5z") + pF("M23.8 117.6h4.4c.8 1.8 1 3.6.6 5.4h-6.6c-.4-2 .4-3.8 1.6-5.4z") + pF("M36.2 117.6h-4.4c-.8 1.8-1 3.6-.6 5.4h6.6c.4-2-.4-3.8-1.6-5.4z");
+  else { const yt = coat ? 86 : 64, yc = coat ? 92 : 74, wl = coat ? 20.4 : 17.4, wr = coat ? 39.6 : 42.6; s += pF(`M${wl} ${yt} L20.8 117 H28.6 L29.4 ${yc} H30.6 L31.4 117 H39.2 L${wr} ${yt} Z`); }
+  if (!skirt) s += pL("M20.8 114.6h7.8M31.4 114.6h7.8") + pF("M20.8 117c-1.4 1.6-3.2 3-3.2 4.6 0 1 1 1.4 2.4 1.4h7.8c1.2 0 1.4-1.2.8-6z") + pF("M39.2 117c1.4 1.6 3.2 3 3.2 4.6 0 1-1 1.4-2.4 1.4h-7.8c-1.2 0-1.4-1.2-.8-6z");
+  if (skirt) s += pF("M19.6 64 17.6 89h24.8L40.4 64z") + pL("M24 67l-1 21M36 67l1 21");
   // Torso.
-  const hem = coat ? 95 : 66;
+  const hem = coat ? 88 : 66;
   s += pF(`M26.4 29.6c-2.8 1.4-5.4 2-7 3.4-1.4 1.2-1.8 3.4-1.8 5.8L17 ${hem}h26l-.6-${hem - 38.8}c0-2.4-.4-4.6-1.8-5.8-1.6-1.4-4.2-2-7-3.4z`);
   // Arms: long sleeves to the wrist, or short sleeves with bare forearms.
   const shortSl = scrubs || t === "stripes";
@@ -1204,17 +1204,17 @@ function personBody(o){
   } else {
     fr += arm("M20.4 33 C17.4 33.4 16.2 35.4 16 38.6 L15.2 69.4 L20.2 69.4 L20.8 44 Z") + armL("M15.3 67.2 L20.25 67.2");
   }
-  fr += arm("M16.1 69.4 C15.7 71.8 15.9 74.4 16.7 75.9 C17.4 77.1 18.8 77.1 19.4 75.9 C20 74.4 20 71.8 19.7 69.4 Z") + armL("M19.5 70.6 C18.7 71.6 18.7 72.8 19.3 73.8");
+  fr += arm("M16.1 69.4 L16.2 74.6 C16.2 76 17 76.8 17.9 76.8 C18.8 76.8 19.6 76 19.6 74.6 L19.7 69.4 Z") + armL("M19.7 70.4 C18.6 71 18.4 72.6 18.8 74.2");
   // Clothes details at the neck and on the body.
   const shirtCollar = pF("M27.8 29.8 30 34.2l2.2-4.4") + pF("M27.8 29.6 26.4 33.2l3.6.4z") + pF("M32.2 29.6l1.4 3.6-3.6.4z");
   let n = "";
   switch (t){
     case "coat":
-      n = pF("M26.4 29.6 24.6 35.2l1.8.8L30 53l-2.8-19.4z") + pF("M33.6 29.6l1.8 5.6-1.8.8L30 53l2.8-19.4z") + pL("M30 53v42") + shirtCollar + pDot(30, 34.8, .35) + pL("M21.8 67.4h4.8M33.4 67.4h4.8M35 41h4.2");
+      n = pF("M26.4 29.6 24.6 35.2l1.8.8L30 53l-2.8-19.4z") + pF("M33.6 29.6l1.8 5.6-1.8.8L30 53l2.8-19.4z") + pL("M30 53v35") + shirtCollar + pDot(30, 34.8, .35) + pL("M21.8 67.4h4.8M33.4 67.4h4.8M35 41h4.2");
       break;
     case "scrubs": n = pL("M27.4 30.2 30 36.4l2.6-6.2M35.2 41.6v3.6h4v-3.6M17 66h26"); break;
     case "collar": n = shirtCollar + pL("M30 34.2V66") + pDot(30.7, 40, .35) + pDot(30.7, 47, .35) + pDot(30.7, 54, .35) + pL("M17 62.4h26"); break;
-    case "hoodie": n = pL("M24.6 31q5.4 6 10.8 0M28.4 34.4v4.4M31.6 34.4v4.4M22 52h16l-1.4 8H23.4z"); break;
+    case "hoodie": n = pL("M24.6 31q5.4 6 10.8 0M28.4 34.4v4.4M31.6 34.4v4.4M17 63.6h26") + pF("M24.2 53.4H35.8Q36.4 59 38.8 63.6H21.2Q23.6 59 24.2 53.4Z"); break;
     case "stripes": n = pL("M27.6 30.4q2.4 1.8 4.8 0M17.4 42h25.2M17.2 49h25.6M17.2 56h25.6"); break;
     case "cardigan": n = pL("M27.6 30.2q2.4 1.6 4.8 0M26.6 30 30 44v22M33.4 30 30 44M21.6 55h4v4.4M34.4 55h4v4.4") + pDot(31, 49, .35) + pDot(31, 56, .35); break;
     default: n = pL("M27.4 30.2q2.6 2.4 5.2 0M26.8 31.2q3.2 3 6.4 0M17 63.4h26");
@@ -1230,16 +1230,16 @@ function personSVG(o, vb, sw){
   const body = child ? `<g transform="translate(30 30.4) scale(${k}) translate(-30 -30.4)" stroke-width="${inv}">${b.back}</g>` : b.back;
   const bodyFront = child ? `<g transform="translate(30 30.4) scale(${k}) translate(-30 -30.4)" stroke-width="${inv}">${b.front}</g>` : b.front;
   const inner = `${body}${h.back}${h.front}${bodyFront}`;
-  const dy = child ? 30 : 0;
+  const dy = child ? 26 : 0;
   return `<svg viewBox="${vb}" aria-hidden="true"><g class="ln" stroke="${PK}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"${dy ? ` transform="translate(0 ${dy})"` : ""}>${inner}</g></svg>`;
 }
 // Head and shoulders (crop false) or the whole face for the round icon beside each line (crop true).
 function avatarSVG(o, crop){
-  const dy = o.age === "child" ? 30 : 0;
+  const dy = o.age === "child" ? 26 : 0;
   return crop ? personSVG(o, `18 ${5 + dy} 24 24`, .6) : personSVG(o, `8 ${2 + dy} 44 44`, .55);
 }
 const avatar = (o, cls) => `<span class="avt${cls ? " " + cls : ""}">${avatarSVG(o, cls === "hd")}</span>`;
-function figureSVG(o){ return personSVG(o, "0 0 60 146", .75); }
+function figureSVG(o){ return personSVG(o, "0 0 60 128", .75); }
 // Line drawings for the back matter and the clinic map, in the book's ink-on-paper style.
 const ART_K = "#1E1C1A", ART_PA = "#FBF9F3";
 const artText = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || "middle"}" font-size="${o.s || 7}" font-weight="${o.w || 600}" fill="${o.c || ART_K}" stroke="none" style="font-family:'Nunito Sans',sans-serif;letter-spacing:${o.ls || ".02em"}${o.up ? ";text-transform:uppercase" : ""}">${t}</text>`;
