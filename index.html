@@ -1116,10 +1116,10 @@ const STOP_ICON = '<svg class="i-stop" viewBox="0 0 16 16" aria-hidden="true"><r
 
 const AV_LOOK = {
   dentist: { style: "short", top: "coat", glasses: true, lanyard: true },
-  surgeon: { style: "cap", top: "scrubs" },
+  surgeon: { style: "light", top: "scrubs" },
   ortho: { style: "bob", top: "coat", glasses: true, lanyard: true, fem: true },
   manager: { style: "side", top: "collar", glasses: true },
-  hygienist: { style: "light", top: "scrubs" },
+  hygienist: { style: "cap", top: "scrubs" },
   reception: { style: "curly", top: "collar", headset: true, fem: true },
   care: { style: "bun", top: "collar", badge: true, fem: true }
 };
@@ -1183,7 +1183,7 @@ function personHead(o){
 function personBody(o){
   const fem = isFem(o), child = o.age === "child", t = o.top || "plain";
   const coat = t === "coat", scrubs = t === "scrubs";
-  const skirt = fem && !child && !coat && !scrubs && t !== "collar";
+  const skirt = fem && !child && o.age !== "old" && !coat && !scrubs && t !== "collar";
   let s = "", fr = "";
   // Legs and shoes.
   if (skirt) s += pF("M22.4 88c-.6 6.4 0 12.1.8 17.5.6 4 .8 8.1.8 12.1h4.2c0-4.1.2-8.1.8-12.1.8-5.3 1-11.1.6-17.5z") + pF("M37.6 88c.6 6.4 0 12.1-.8 17.5-.6 4-.8 8.1-.8 12.1h-4.2c0-4.1-.2-8.1-.8-12.1-.8-5.3-1-11.1-.6-17.5z") + pF("M23.8 117.6h4.4c.8 1.8 1 3.6.6 5.4h-6.6c-.4-2 .4-3.8 1.6-5.4z") + pF("M36.2 117.6h-4.4c-.8 1.8-1 3.6-.6 5.4h6.6c.4-2-.4-3.8-1.6-5.4z");
