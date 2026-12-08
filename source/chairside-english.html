@@ -220,7 +220,7 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .measure{position:fixed;left:-20000px;top:0;visibility:hidden;pointer-events:none}
 .avt{display:inline-block;flex:none;vertical-align:middle}
 .avt.hd{border-radius:50%;overflow:hidden;background:#FBF9F3;box-shadow:inset 0 0 0 1px var(--pg-rule,#D8D1C2)}
-.avt.hd g.ln{stroke-width:1.7}
+.avt.hd g.ln{stroke-width:.8}
 .avt svg{display:block;width:100%;height:100%}
 .bk .dlg{position:relative}
 .bk .dlg>.avt{position:absolute;left:-2.15em;top:0;width:1.75em;height:1.75em}
@@ -262,7 +262,7 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .op .scene .bub .q{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .k-front .pin{display:flex;align-items:center}
 .fp{width:100%;text-align:center}
-.fp-panel{display:flex;justify-content:center;align-items:flex-end;gap:0;padding:0}
+.fp-panel{display:flex;justify-content:center;align-items:flex-start;gap:0;padding:0}
 .fp figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:.5em;flex:1 1 0;min-width:0;max-width:7em}
 .fp .avt{width:100%;aspect-ratio:1;height:auto;max-width:6em;border-bottom:2px solid var(--pg-ink);box-sizing:content-box;padding:0 .5em}
 .fp figcaption{text-align:center;font:600 .56em/1.3 var(--read);letter-spacing:.14em;text-transform:uppercase;color:var(--pg-soft)}
@@ -1093,90 +1093,128 @@ const SAY_ICON = '<svg class="i-say" viewBox="0 0 16 16" aria-hidden="true"><pat
 const STOP_ICON = '<svg class="i-stop" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="4" width="8" height="8" rx="1.5" fill="currentColor"/></svg>';
 
 const AV_LOOK = {
-  dentist: { style: "short", top: "coat", glasses: true, mask: true, beard: true },
-  surgeon: { style: "cap", top: "scrubs", mask: true },
-  ortho: { style: "bob", top: "coat", glasses: true },
-  manager: { style: "short", top: "collar", glasses: true },
+  dentist: { style: "short", top: "coat", glasses: true, lanyard: true },
+  surgeon: { style: "cap", top: "scrubs" },
+  ortho: { style: "bob", top: "coat", glasses: true, lanyard: true, fem: true },
+  manager: { style: "side", top: "collar", glasses: true },
   hygienist: { style: "light", top: "scrubs" },
-  reception: { style: "curly", top: "collar", headset: true },
-  care: { style: "bun", top: "collar", badge: true }
+  reception: { style: "curly", top: "collar", headset: true, fem: true },
+  care: { style: "bun", top: "collar", badge: true, fem: true }
 };
 function hashOf(s){ let h = 7; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+// People are drawn once, full length, in thin black line on white, in the style of simple Japanese line
+// illustration: dark hair filled black, everything else in outline. The head and shoulders and the round
+// face beside each line are crops of the same drawing.
+const PK = "#1E1C1A", PW = "#FFFFFF";
+const pL = d => `<path d="${d}" fill="none"/>`, pF = (d, f) => `<path d="${d}" fill="${f || PW}"/>`;
+const pDot = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${PK}" stroke="none"/>`;
+const isFem = o => o.fem || ["bob", "long", "bun", "gbun", "curly"].includes(o.style);
+// Head and neck. The chin is at y 27.6, the base of the neck at y 30.4.
+function personHead(o){
+  const child = o.age === "child", old = o.age === "old", fem = isFem(o);
+  let back = "", hair = "", f = "";
+  const face = child ? "M22.4 17.2c0-5.8 3.4-9.2 7.6-9.2s7.6 3.4 7.6 9.2c0 6-3.2 9.6-7.6 9.6s-7.6-3.6-7.6-9.6z"
+    : fem ? "M22.8 17c0-5.6 3.2-9 7.2-9s7.2 3.4 7.2 9c0 6.2-2.8 10.6-7.2 10.6s-7.2-4.4-7.2-10.6z"
+    : "M22.6 17c0-5.6 3.2-9 7.4-9s7.4 3.4 7.4 9c0 6.2-3 10.6-7.4 10.6s-7.4-4.4-7.4-10.6z";
+  const neck = pF("M27.8 25v5.6q2.2 1 4.4 0V25z");
+  const ears = pF("M22.9 17c-1.6-.8-2.6.4-2.2 2.2.3 1.3 1.1 2.1 2.4 2.1") + pF("M37.1 17c1.6-.8 2.6.4 2.2 2.2-.3 1.3-1.1 2.1-2.4 2.1");
+  const W = `stroke="${PW}"`;
+  switch (o.style){
+    case "short": hair = pF("M22.4 18.6c-.9-7.4 2.8-12.2 8-12.2 5.2 0 8.4 4 7.4 11.8-.6-3-1.8-5-3.6-6-2.8 1.6-7 2.2-10 1.4-.8 1.4-1.4 3.2-1.8 5z", PK) + `<path d="M31.2 6.8q1.4 2.6 3.4 5" fill="none" ${W}/>`; break;
+    case "side": hair = pF("M22.4 18.4c-1-7.6 2.8-12 8-12 5.4 0 8.6 4.2 7.4 12-.8-3.2-2-5.2-3.6-6.2-2.6 0-5.4-.8-7.6-2.4-.6 2-2 3.6-4 4.4-.2 1.4-.2 2.8-.2 4.2z", PK) + `<path d="M26.6 9.8q3.4 1.6 7.4 1.8" fill="none" ${W}/>`; break;
+    case "fringe": hair = pF("M22.4 19c-1.2-8 3-12.6 8-12.6 5.2 0 8.8 4.4 7.4 12.4-.8-2.8-2-4.6-3.4-5.6-1 1-2.4 1.6-4 1.6.6-.6 1-1.4 1.2-2.2-2.4 1.8-5.6 2.8-8.4 2.6-.4 1.2-.8 2.4-.8 3.8z", PK); break;
+    case "tuft": hair = pF("M22.6 19.4c-.6-7.2 3.2-11.8 7.4-11.8 4.8 0 8.2 4.2 7.6 11.4-1-2.6-2.6-4.2-4.4-5-1.2 1-2.6 1.6-4.2 1.6l.8-1.6c-2.4 1.2-5 1.8-6.8 1.4-.2 1.2-.4 2.6-.4 4z", PK) + pF("M29.6 7.8c-.2-2 1.2-3 2.8-2.8-.6.8-.8 1.6-.4 2.6z", PK); break;
+    case "light": hair = pF("M22.4 18.6c-.9-7.4 2.8-12.2 8-12.2 5.2 0 8.4 4 7.4 11.8-.6-3-1.8-5-3.6-6-2.8 1.6-7 2.2-10 1.4-.8 1.4-1.4 3.2-1.8 5z") + pL("M26 9q1.6 1.8 1.4 3.8M30.4 7.2q1.6 2.2 1.2 5.2M34 8.6q1 1.6.8 3.6"); break;
+    case "bob":
+      back = pF("M21.4 19.6c-1.4-8.4 3-13.2 8.6-13.2s10 4.8 8.6 13.2l.8 7.2c-1.2.8-2.6.8-4 .2l-.2-2H25.8l-.2 2c-1.4.6-2.8.6-4-.2z", PK);
+      hair = pF("M22.8 19c.4-6.4 3.4-9.8 7.4-9.8 3.8 0 6.6 2.8 7.2 8.2-3-1-5.6-2.8-7.2-5.2-1.6 3.2-4.2 5.6-7.4 6.8z", PK); break;
+    case "long":
+      back = pF("M21.4 19.4c-1.2-8.2 3.2-13 8.6-13s9.8 4.8 8.6 13l1.4 16.4c-2.8 1-5.4.6-7.2-.6V27.6h-5.6v7.6c-1.8 1.2-4.4 1.6-7.2.6z", PK);
+      hair = pF("M22.8 18.8c.6-6 3.4-9.6 7.2-9.6 4 0 6.8 3.4 7.2 9.2-3.2-1.2-5.8-3.2-7.2-5.8-1.4 3-4 5.2-7.2 6.2z", PK); break;
+    case "bun":
+      back = `<ellipse cx="30" cy="6.8" rx="3.4" ry="3" fill="${PK}"/>`;
+      hair = pF("M22.8 18.6c-.4-6.8 3-10.6 7.2-10.6s7.6 3.8 7.2 10.6c-1.2-3.8-3.8-6-7.2-6-1.6 0-3 .4-4.2 1.4-1.4 1.2-2.4 2.8-3 4.6z", PK) + `<path d="M30 8.2q-2.6 1.6-4 4.4M30 8.2q2.6 1.6 4 4.4" fill="none" ${W}/>`; break;
+    case "gbun":
+      back = `<ellipse cx="30" cy="7" rx="3.2" ry="2.8" fill="${PW}"/>` + pL("M27.8 6.4q2.2-1.2 4.4 0");
+      hair = pF("M22.8 18.6c-.4-6.8 3-10.6 7.2-10.6s7.6 3.8 7.2 10.6c-1.2-3.8-3.8-6-7.2-6s-6 2.2-7.2 6z") + pL("M26 10.6q1.4 1.6 2 3.4M30 9.6v3M34 10.6q-1.4 1.6-2 3.4"); break;
+    case "curly":
+      back = `<g fill="${PK}"><circle cx="22.4" cy="16.4" r="3"/><circle cx="24.2" cy="11.8" r="3.4"/><circle cx="28.4" cy="8.6" r="3.6"/><circle cx="32.8" cy="8.8" r="3.6"/><circle cx="36.2" cy="12.2" r="3.4"/><circle cx="37.8" cy="16.6" r="3"/><circle cx="22" cy="20.6" r="2.4"/><circle cx="38.2" cy="21" r="2.4"/></g>`;
+      hair = pF("M24 17.6c.8-3.6 3.2-5.6 6-5.6s5.2 2 6 5.6c-1.2-1-2.2-1.6-3.2-1.8l-.8-1.4-.8 1.4h-2.4l-.8-1.4-.8 1.4c-1 .2-2 .8-3.2 1.8z", PK); break;
+    case "bald":
+      hair = pF("M22.8 20.4c-.6-2-.4-4 .6-5.6l1.6.8c-.4 1.6-.4 3.4 0 5z") + pF("M37.2 20.4c.6-2 .4-4-.6-5.6l-1.6.8c.4 1.6.4 3.4 0 5z") + pL("M27 11.4q3-.8 6 0"); break;
+    case "cap":
+      hair = pF("M22 17.6c-.4-7 3.4-10.8 8-10.8s8.4 3.8 8 10.8c-2.6-.8-5.2-1.2-8-1.2s-5.4.4-8 1.2z") + pL("M25.4 10q1 3 .8 6.6M30 8v8M34.6 10q-1 3-.8 6.6"); break;
+  }
+  // Features: brows, dot eyes, a small nose and mouth.
+  const ey = child ? 19.2 : 18.5, dx = child ? 3.2 : 2.9;
+  f += pDot(30 - dx, ey, child ? .62 : .55) + pDot(30 + dx, ey, child ? .62 : .55);
+  f += fem || child ? pL(`M${30 - dx - 1.4} ${ey - 2.6}q1.4-.6 2.8 0M${30 + dx - 1.4} ${ey - 2.6}q1.4-.6 2.8 0`) : pL(`M${30 - dx - 1.5} ${ey - 3.4}q1.5-.7 3 0M${30 + dx - 1.5} ${ey - 3.4}q1.5-.7 3 0`);
+  f += child ? pL("M30.2 21.4q.4.8-.4 1.2") : pL("M30.2 20.4q.6 1.6-.4 2.2");
+  f += pL(child ? "M28.6 23.8q1.4.9 2.8 0" : "M28.6 24.2q1.4.9 2.8 0");
+  if (old) f += pL("M25.8 22.6q-.4 1.6.6 2.8M34.2 22.6q.4 1.6-.6 2.8M27.6 12.2q2.4-.6 4.8 0");
+  if (o.beard) f += pF("M22.8 19.8c.4 4.8 3 7.8 7.2 7.8s6.8-3 7.2-7.8l-1 .4c-.6 3.2-2.6 5.4-6.2 5.4s-5.6-2.2-6.2-5.4z", PK) + pF("M28 23.2c.8-.8 1.4-.8 2-.4.6-.4 1.2-.4 2 .4-.8.2-1.4.2-2-.1-.6.3-1.2.3-2 .1z", PK);
+  if (o.glasses || old) f += `<circle cx="${30 - dx}" cy="${ey + .1}" r="2.4" fill="none"/><circle cx="${30 + dx}" cy="${ey + .1}" r="2.4" fill="none"/>` + pL(`M29.4 ${ey - .2}q.6-.5 1.2 0M${30 - dx - 2.4} ${ey - .3}l-1.6-.4M${30 + dx + 2.4} ${ey - .3}l1.6-.4`);
+  if (o.headset) f += pL("M21.6 18.4c-1.2-11.4 18-11.4 16.8 0") + `<rect x="20.2" y="16.6" width="2.6" height="4.6" rx="1.2" fill="${PK}"/>` + pL("M21.6 21.2q.4 3.4 5 3.4") + pDot(26.8, 24.6, .6);
+  return { back, front: neck + ears + pF(face) + hair + f };
+}
+// Clothes and limbs for an adult, shoulders at y 30.4 meeting the neck, feet at y 137.
+function personBody(o){
+  const fem = isFem(o), child = o.age === "child", t = o.top || "plain";
+  const coat = t === "coat", scrubs = t === "scrubs";
+  const skirt = fem && !child && !coat && !scrubs && t !== "collar";
+  let s = "", fr = "";
+  // Legs and shoes.
+  if (skirt) s += pL("M24.6 92v38M27.4 92v38M32.6 92v38M35.4 92v38") + pF("M24.4 130h3.2c.4 2.6.2 5-.4 5.8h-4.4c-.6-1.4.2-3.8 1.6-5.8z") + pF("M35.6 130h-3.2c-.4 2.6-.2 5 .4 5.8h4.4c.6-1.4-.2-3.8-1.6-5.8z");
+  else { const yt = coat ? 92 : 64, yc = coat ? 100 : 76, wl = coat ? 20.4 : 17.4, wr = coat ? 39.6 : 42.6; s += pF(`M${wl} ${yt} 20.8 131h7.8l.8-${131 - yc}h1.2l.8 ${131 - yc}h7.8L${wr} ${yt}z`); }
+  if (!skirt) s += pL("M20.8 128.6h7.8M31.4 128.6h7.8") + pF("M20.8 131c-1.4 1.6-3.2 3-3.2 4.6 0 1 1 1.4 2.4 1.4h7.8c1.2 0 1.4-1.2.8-6z") + pF("M39.2 131c1.4 1.6 3.2 3 3.2 4.6 0 1-1 1.4-2.4 1.4h-7.8c-1.2 0-1.4-1.2-.8-6z");
+  if (skirt) s += pF("M19.6 64 17.4 93h25.2L40.4 64z") + pL("M24 68l-1.2 24M36 68l1.2 24");
+  // Torso.
+  const hem = coat ? 95 : 66;
+  s += pF(`M26.4 29.6c-2.8 1.4-5.4 2-7 3.4-1.4 1.2-1.8 3.4-1.8 5.8L17 ${hem}h26l-.6-${hem - 38.8}c0-2.4-.4-4.6-1.8-5.8-1.6-1.4-4.2-2-7-3.4z`);
+  // Arms: long sleeves to the wrist, or short sleeves with bare forearms.
+  const shortSl = scrubs || t === "stripes";
+  if (shortSl){
+    fr += pF("M18.8 34.4c-1.6 1.4-1.8 3.8-2 6.6l-.4 7.4h4.6l.6-6") + pF("M41.2 34.4c1.6 1.4 1.8 3.8 2 6.6l.4 7.4H39l-.6-6");
+    fr += pF("M16.6 48.4c-.6 7.4-.8 14.6-.8 22.6h4.2c0-7.8.4-15 .8-22.6z") + pF("M43.4 48.4c.6 7.4.8 14.6.8 22.6H40c0-7.8-.4-15-.8-22.6z");
+  } else {
+    fr += pF("M18.8 34.4c-1.6 1.4-1.8 3.8-2 6.6-.6 9.4-1 19-1 30h4.6c0-8.6.4-16.6 1-24") + pF("M41.2 34.4c1.6 1.4 1.8 3.8 2 6.6.6 9.4 1 19 1 30h-4.6c0-8.6-.4-16.6-1-24");
+  }
+  fr += pF("M15.8 71c-.4 3.4.4 6 1.8 6.4 1.6.4 2.4-1.6 2.2-6.4") + pL("M18.6 72.2q.6 1.8-.4 3") + pF("M44.2 71c.4 3.4-.4 6-1.8 6.4-1.6.4-2.4-1.6-2.2-6.4") + pL("M41.4 72.2q-.6 1.8.4 3");
+  // Clothes details at the neck and on the body.
+  const shirtCollar = pF("M27.8 29.8 30 34.2l2.2-4.4") + pF("M27.8 29.6 26.4 33.2l3.6.4z") + pF("M32.2 29.6l1.4 3.6-3.6.4z");
+  let n = "";
+  switch (t){
+    case "coat":
+      n = pF("M26.4 29.6 24.6 35.2l1.8.8L30 53l-2.8-19.4z") + pF("M33.6 29.6l1.8 5.6-1.8.8L30 53l2.8-19.4z") + pL("M30 53v42") + shirtCollar + pDot(30, 34.8, .35) + pL("M19.6 67.4h5.2M35.2 67.4h5.2M35 41h4.2");
+      break;
+    case "scrubs": n = pL("M27.4 30.2 30 36.4l2.6-6.2M35.2 41.6v3.6h4v-3.6M17 66h26"); break;
+    case "collar": n = shirtCollar + pL("M30 34.2V66") + pDot(30.7, 40, .35) + pDot(30.7, 47, .35) + pDot(30.7, 54, .35) + pL("M17 62.4h26"); break;
+    case "hoodie": n = pL("M24.6 31q5.4 6 10.8 0M28.4 34.4v4.4M31.6 34.4v4.4M22 52h16l-1.4 8H23.4z"); break;
+    case "stripes": n = pL("M27.6 30.4q2.4 1.8 4.8 0M17.4 42h25.2M17.2 49h25.6M17.2 56h25.6"); break;
+    case "cardigan": n = pL("M27.6 30.2q2.4 1.6 4.8 0M26.6 30 30 44v22M33.4 30 30 44M19.6 56h4.6v4.6M35.8 56h4.6v4.6") + pDot(31, 49, .35) + pDot(31, 56, .35); break;
+    default: n = pL("M27.4 30.2q2.6 2.4 5.2 0M26.8 31.2q3.2 3 6.4 0M17 63.4h26");
+  }
+  if (o.lanyard) n += pL("M28.2 34.2l.6 8.2M31.8 34.2l-.6 8.2") + `<rect x="27.6" y="42.4" width="4.8" height="3.4" rx=".5" fill="${PW}"/>`;
+  if (o.badge) n += pL("M27.6 32l1.2 10.4M32.4 32l-1.2 10.4") + `<rect x="27.6" y="42.4" width="4.8" height="3.6" rx=".5" fill="${PW}"/>`;
+  return { back: s, front: fr + n };
+}
+// The whole person. Children have the same head on a smaller body.
+function personSVG(o, vb, sw){
+  const child = o.age === "child", h = personHead(o), b = personBody(o);
+  const k = .72, inv = (sw / k).toFixed(3);
+  const body = child ? `<g transform="translate(30 30.4) scale(${k}) translate(-30 -30.4)" stroke-width="${inv}">${b.back}</g>` : b.back;
+  const bodyFront = child ? `<g transform="translate(30 30.4) scale(${k}) translate(-30 -30.4)" stroke-width="${inv}">${b.front}</g>` : b.front;
+  const inner = `${body}${h.back}${h.front}${bodyFront}`;
+  const dy = child ? 30 : 0;
+  return `<svg viewBox="${vb}" aria-hidden="true"><g class="ln" stroke="${PK}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"${dy ? ` transform="translate(0 ${dy})"` : ""}>${inner}</g></svg>`;
+}
+// Head and shoulders (crop false) or the whole face for the round icon beside each line (crop true).
 function avatarSVG(o, crop){
-  const K = "#1E1C1A", PA = "#FBF9F3", child = o.age === "child", old = o.age === "old";
-  const body = child ? "M14 60c.6-7 5-11.2 12.5-12.8l3.5 3 3.5-3c7.5 1.6 11.9 5.8 12.5 12.8z" : "M7 60c.8-9.6 7.6-15.6 19.5-17.8l3.5 3.6 3.5-3.6C45.4 44.4 52.2 50.4 53 60z";
-  const neck = child ? "M27 37.6v6M33 37.6v6" : "M26.4 35.6v6.8M33.6 35.6v6.8";
-  const head = "M20.5 24.5c0-7.5 4.2-12.5 9.5-12.5s9.5 5 9.5 12.5c0 6.8-3.6 12.5-9.5 12.5s-9.5-5.7-9.5-12.5z";
-  let back = "", front = "", top = "", acc = "";
-  const H = (d, f) => `<path d="${d}" fill="${f === undefined ? K : f}"/>`;
-  if (o.style === "bob") back = H("M19 26c-1.4-10 4-15.4 11-15.4s12.4 5.4 11 15.4l.6 8.6c-2.4 1.2-4.6.4-5.6-1.4H24c-1 1.8-3.2 2.6-5.6 1.4z");
-  if (o.style === "long") back = H("M19 26c-1.4-10 4-15.4 11-15.4S42.4 16 41 26l2 19H17z");
-  if (o.style === "bun") back = `<circle cx="30" cy="9.6" r="4.4" fill="${K}"/>`;
-  if (o.style === "gbun") back = `<circle cx="30" cy="9.8" r="4.2" fill="${PA}"/><path d="M27 8.4q3-1.6 6 0M26.8 11q3.2 1.4 6.4 0" fill="none"/>`;
-  if (o.style === "curly") back = `<g fill="${K}"><circle cx="21" cy="19" r="4"/><circle cx="25" cy="14" r="4.4"/><circle cx="31" cy="12.4" r="4.4"/><circle cx="36.6" cy="15" r="4.2"/><circle cx="39.6" cy="20.4" r="3.6"/><circle cx="20" cy="24.4" r="3"/><circle cx="40.2" cy="25.4" r="2.6"/></g>`;
-  if (o.style === "short") front = H("M20.4 23.5c-1-7.8 3.4-12.8 9.8-12.8 6.2 0 10.2 4.4 9.4 12.4-1.2-3.6-3.2-5.6-5.6-6.4-2.4 1.6-7.4 2.6-11.4 1.8-1 1.2-1.8 3-2.2 5z");
-  if (o.style === "fringe") front = H("M20.2 25c-1.6-9 3.6-14.6 10-14.6s11.4 5 9.6 14.2c-.8-3-2-5.4-3.6-6.6-1.8 1.4-3.6 2-5.4 1.8 1-.8 1.6-1.8 1.8-2.8-2.6 2.4-7 3.8-10.4 3.6-.8 1.4-1.6 2.8-2 4.4z");
-  if (o.style === "light") front = H("M20.6 23c-.6-7.4 3.8-11.6 9.6-11.6 5.8 0 9.6 4.2 9 11.4-1.6-3.2-3.6-5-6.2-5.6-2.2 1.4-7.2 2.2-10.6 1.6-.8 1.2-1.4 2.6-1.8 4.2z", PA) + `<path d="M25 13.4q2 2.4 1.4 4.6M30 12.4q1.6 2.6.8 5M34.6 13.6q1.4 2.2.6 4.4" fill="none"/>`;
-  if (o.style === "bun") front = H("M20.6 24c-.8-7.6 3.6-12.2 9.4-12.2s10.2 4.6 9.4 12.2c-1.6-4-5-6.6-9.4-6.6s-7.8 2.6-9.4 6.6z");
-  if (o.style === "gbun") front = H("M20.6 24c-.8-7.6 3.6-12.2 9.4-12.2s10.2 4.6 9.4 12.2c-1.6-4-5-6.6-9.4-6.6s-7.8 2.6-9.4 6.6z", PA) + `<path d="M23.6 15.4q2.4 2 3.4 4.6M30 13.4v4.4M36.4 15.4q-2.4 2-3.4 4.6" fill="none"/>`;
-  if (o.style === "bob" || o.style === "long") front = H("M21 21.5c1.6-5.6 5-8 9-8s7.6 2.2 9 7.8c-3.8-.4-7.2-2.4-8.8-5-1.8 2.8-5.2 4.6-9.2 5.2z");
-  if (o.style === "tuft") front = H("M20.6 23.6c-.6-7.6 3.8-11.8 9.6-11.8s10.2 4.2 9.4 11.6c-1.4-2.8-3.4-4.4-5.6-5-1.6 1.4-3.4 2-5.4 1.8.8-.6 1.2-1.4 1.4-2.2-2.6 1.8-5.6 2.6-8 2.4-.6 1-1.2 2-1.4 3.2z") + `<path d="M29.4 12c.2-2.6 2-3.8 3.6-3.4" fill="none"/>`;
-  if (o.style === "bald") front = `<path d="M20.8 25c-.6-2.4-.2-4.4 1-5.6M39.2 25c.6-2.4.2-4.4-1-5.6M26 16.6q4-1.4 8 0" fill="none"/>`;
-  if (o.style === "cap") front = H("M20 22.6c-.4-7.8 4.2-12.8 10-12.8s10.4 5 10 12.8z", PA) + `<path d="M20 22.6h20M23.4 14.6l3.6 7.2M28.2 12.4l4.8 9.8M33.4 12.8l4 8.2" fill="none"/>`;
-  if (o.top === "coat") top = `<path d="M26.4 42.2l-3.4 8.6 4.2 9.2M33.6 42.2l3.4 8.6-4.2 9.2M38.6 52.4h5.6" fill="none"/>`;
-  if (o.top === "scrubs") top = `<path d="M25.6 42.6 30 49l4.4-6.4M40.4 51.6v4.4h5v-4.4" fill="none"/>`;
-  if (o.top === "collar") top = `<path d="M26.4 42.2l.6 4.6 3-1.2 3 1.2.6-4.6M30 45.6V60" fill="none"/>`;
-  if (o.top === "hoodie") top = `<path d="M23.6 42.8c2 3.6 10.8 3.6 12.8 0M27.6 46.2v5.4M32.4 46.2v5.4" fill="none"/>`;
-  if (o.top === "stripes") top = `<path d="M15.6 53.6h28.8M14.6 57.6h30.8" fill="none"/>`;
-  if (o.top === "cardigan") top = `<path d="M26.4 42.2 30 54l3.6-11.8M30 56.6v.2M30 59v.2" fill="none"/>`;
-  const ey = child ? 26.4 : 25.8, er = child ? 1.25 : 1;
-  let face = `<circle cx="26" cy="${ey}" r="${er}" fill="${K}" stroke="none"/><circle cx="34" cy="${ey}" r="${er}" fill="${K}" stroke="none"/>`;
-  face += `<path d="M23.8 22.6q2-1.2 4 0M32.2 22.6q2-1.2 4 0" fill="none"/>`;
-  if (!child) face += `<path d="M30.4 26.8q-1.4 3.2.6 3.6" fill="none"/>`;
-  if (o.beard) face += H("M21 28.6c.4 5.4 4 8.4 9 8.4s8.6-3 9-8.4c-1.4 2-3.2 2.8-4.6 2.6-1 1.6-7.8 1.6-8.8 0-1.4.2-3.2-.6-4.6-2.6z");
-  face += `<path d="M27.6 32.2q2.4 1.8 4.8 0" fill="none" stroke="${o.beard ? PA : K}"/>`;
-  if (old) face += `<path d="M26 18.6q4-1 8 0M23.4 30.2q-1 1.2-.6 2.6M36.6 30.2q1 1.2.6 2.6" fill="none"/>`;
-  if (o.glasses || old) acc += `<g fill="none"><circle cx="26" cy="25.8" r="3.2"/><circle cx="34" cy="25.8" r="3.2"/><path d="M29.2 25.6h1.6M22.8 25.2l-2-.8M37.2 25.2l2-.8"/></g>`;
-  if (o.mask) acc += `<path d="M23.4 37q6.6 4 13.2 0l.4 3.4q-7 4.2-14 0z" fill="${PA}"/><path d="M23.4 37.4l-2.8-8.4M36.6 37.4l2.8-8.4" fill="none"/>`;
-  if (o.badge) acc += `<path d="M24.6 43.4l2.6 7.6M35.4 43.4l-2.6 7.6" fill="none"/><rect x="27.6" y="50.6" width="4.8" height="6" rx=".8" fill="${PA}"/>`;
-  if (o.headset) acc += `<path d="M19.6 25c-.6-12.6 21.4-12.6 20.8 0" fill="none" stroke-width="2"/><rect x="17.6" y="23" width="3.6" height="6.2" rx="1.6" fill="${K}"/><path d="M19.4 29.4q.8 5.4 6.6 5.8" fill="none"/><circle cx="26.4" cy="35.2" r="1" fill="${K}"/>`;
-  const ears = `<path d="M20.6 25.4c-1.8-.6-2.6 1.6-1.4 3 .6.8 1.4 1 1.9.9M39.4 25.4c1.8-.6 2.6 1.6 1.4 3-.6.8-1.4 1-1.9.9" fill="${PA}"/>`;
-  const vb = crop ? "12 6 36 36" : "0 0 60 60";
-  return `<svg viewBox="${vb}" aria-hidden="true"><g class="ln" stroke="${K}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${back}<path d="${neck}" fill="none"/><path d="${body}" fill="${PA}"/>${top}${ears}<path d="${head}" fill="${PA}"/>${front}${face}${acc}</g></svg>`;
+  const dy = o.age === "child" ? 30 : 0;
+  return crop ? personSVG(o, `18 ${5 + dy} 24 24`, .6) : personSVG(o, `8 ${2 + dy} 44 44`, .55);
 }
 const avatar = (o, cls) => `<span class="avt${cls ? " " + cls : ""}">${avatarSVG(o, cls === "hd")}</span>`;
-// Full-length figure in the same line style as avatarSVG: the same head, with a body, arms and legs.
-function figureSVG(o){
-  const K = "#1E1C1A", PA = "#FBF9F3", child = o.age === "child";
-  const head = avatarSVG(o, false).replace(/^<svg[^>]*><g[^>]*>/, "").replace(/<\/g><\/svg>$/, "");
-  // Drop the bust (body path and top details) from the avatar, keep the head and neck.
-  const headOnly = head.replace(/<path d="M7 60c[^"]*" fill="[^"]*"\/>|<path d="M14 60c[^"]*" fill="[^"]*"\/>/, "").replace(/<path d="M26\.4 42\.2l-3\.4[^"]*" fill="none"\/>|<path d="M25\.6 42\.6 30 49[^"]*" fill="none"\/>|<path d="M26\.4 42\.2l\.6 4\.6[^"]*" fill="none"\/>|<path d="M23\.6 42\.8c2[^"]*" fill="none"\/>|<path d="M15\.6 53\.6h28\.8[^"]*" fill="none"\/>|<path d="M26\.4 42\.2 30 54[^"]*" fill="none"\/>/, "");
-  const coat = o.top === "coat";
-  const P = (d, f) => `<path d="${d}" fill="${f === undefined ? PA : f}"/>`;
-  const mir = d => d.replace(/(-?\d*\.?\d+)\s+(-?\d*\.?\d+)/g, (m, x, y) => m); // placeholder (arms drawn explicitly)
-    const dark = !(o.top === "scrubs" || coat || child);
-  let legs = P("M14 94 L15.6 138 H28.2 L29.4 100 H30.6 L31.8 138 H44.4 L46 94 Z", dark ? K : PA) + (dark ? "" : `<path d="M30 100v-4" fill="none"/>`);
-  const shoes = P("M14.6 138h13.6c1.4 0 2.2 1.2 2 2.6l-.2 1.2H11.4c-.2-2 1.2-3.8 3.2-3.8z", K) + P("M45.4 138H31.8c-1.4 0-2.2 1.2-2 2.6l.2 1.2h18.6c.2-2-1.2-3.8-3.2-3.8z", K);
-  const armL = P("M12.4 47.6C8.4 56 6.6 72 7.6 90l5 .4c-.2-14 .8-26.4 3.6-34z"), armR = P("M47.6 47.6C51.6 56 53.4 72 52.4 90l-5 .4c.2-14-.8-26.4-3.6-34z");
-  const hands = `<circle cx="10" cy="93" r="2.9" fill="${PA}"/><circle cx="50" cy="93" r="2.9" fill="${PA}"/>`;
-  let torso = P("M10.6 50.4C11.6 45.4 18 42.8 26.4 42.2L30 45.8l3.6-3.6c8.4.6 14.8 3.2 15.8 8.2L47.4 96H12.6z");
-  let det = "";
-  if (o.top === "scrubs") det = `<path d="M25.6 42.6 30 49l4.4-6.4M38 60v5.4h6V60zM12.6 96h34.8" fill="none"/>`;
-  else if (o.top === "collar") det = `<path d="M26.4 42.2l.6 4.6 3-1.2 3 1.2.6-4.6M30 45.6V94M12.6 94h34.8" fill="none"/><circle cx="30" cy="56" r=".5" fill="${K}"/><circle cx="30" cy="68" r=".5" fill="${K}"/><circle cx="30" cy="80" r=".5" fill="${K}"/>`;
-  else if (o.top === "hoodie") det = `<path d="M23.6 42.8c2 3.6 10.8 3.6 12.8 0M27.6 46.2v6M32.4 46.2v6M19 78h22l-2 10H21zM12.6 94h34.8" fill="none"/>`;
-  else if (o.top === "stripes") det = `<path d="M12.2 58h35.6M12.4 66h35.2M12.6 74h34.8M12.8 82h34.4M13 90h34" fill="none"/>`;
-  else if (o.top === "cardigan") det = `<path d="M26.4 42.2 30 60V96M22 52v40M38 52v40" fill="none"/><circle cx="31.6" cy="66" r=".6" fill="${K}"/><circle cx="31.6" cy="76" r=".6" fill="${K}"/><circle cx="31.6" cy="86" r=".6" fill="${K}"/>`;
-  else det = `<path d="M25.6 42.6q4.4 3.6 8.8 0M12.6 94h34.8" fill="none"/>`;
-  if (coat){
-    torso = P("M10.6 50.4C11.6 45.4 18 42.8 26.4 42.2L30 52l3.6-9.8c8.4.6 14.8 3.2 15.8 8.2L51 114H9z");
-    det = `<path d="M26.4 42.2l-3.6 9 3.8 8.4M33.6 42.2l3.6 9-3.8 8.4M30 52v62M36.4 74h7v6M16.6 74h7v6M38.2 52.4h5.4" fill="none"/><circle cx="31.8" cy="66" r=".6" fill="${K}"/><circle cx="31.8" cy="80" r=".6" fill="${K}"/><circle cx="31.8" cy="94" r=".6" fill="${K}"/>`;
-  }
-  if (o.badge) det += `<path d="M24 43.6l3.8 13.4M36 43.6l-3.8 13.4" fill="none"/><rect x="27.4" y="57" width="5.2" height="6.8" rx=".8" fill="${PA}"/><path d="M28.6 61h2.8" fill="none"/>`;
-  const body = `${legs}${shoes}${armL}${armR}${torso}${det}${hands}`;
-  const inner = `<g class="ln" stroke="${K}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${body}${headOnly}</g>`;
-  const g = child ? `<g transform="translate(30 142) scale(.74) translate(-30 -142)">${inner}</g>` : inner;
-  return `<svg viewBox="0 0 60 146" aria-hidden="true">${g}</svg>`;
-}
+function figureSVG(o){ return personSVG(o, "0 0 60 146", .75); }
 // Line drawings for the back matter and the clinic map, in the book's ink-on-paper style.
 const ART_K = "#1E1C1A", ART_PA = "#FBF9F3";
 const artText = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || "middle"}" font-size="${o.s || 7}" font-weight="${o.w || 600}" fill="${o.c || ART_K}" stroke="none" style="font-family:'Nunito Sans',sans-serif;letter-spacing:${o.ls || ".02em"}${o.up ? ";text-transform:uppercase" : ""}">${t}</text>`;
