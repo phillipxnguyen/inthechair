@@ -300,7 +300,9 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .op.uo .placebox{display:flex;align-items:flex-end;justify-content:space-between;gap:.6em;border-bottom:1.5px solid var(--pg-ink);margin:.2em 0 .9em;padding:0 .2em}
 .op.uo .placebox .place{width:5.6em;height:5.6em;margin-bottom:.4em}
 .op.uo .castrow{display:flex}
-.op.uo .castrow .avt{width:5em;height:5em;margin-bottom:-1px}
+.op.uo .castrow{gap:.5em}
+.op.uo .castrow .cfig{display:block;width:3.4em;margin-bottom:-.28em}
+.op.uo .castrow .cfig svg{display:block;width:100%;height:auto}
 .op .inch.one{grid-template-columns:1fr}
 .op .inch .l .avt{width:1.3em;height:1.3em}
 .op .inch a{align-items:center}
@@ -1741,7 +1743,7 @@ const Book = (() => {
     const u = um.u, x = trName(u);
     const rows = um.scenes.map(sc => `<a data-goto="${sc.idx}"><span class="l">${avatar(castOf(sc.t, "Patient"), "hd")}</span><span>${esc(sc.t.title)}</span><span class="f">${pages[sc.idx] ? pages[sc.idx].folio : ""}</span></a>`).join("");
     return `<div class="op uo" style="--sc:${u.c}"><div class="chap"><span class="cn">${pad(um.n)}</span><span class="ck">Part One · Around the clinic</span></div><h1>${esc(x.main)}</h1>${x.sub ? `<p class="dek">${esc(x.sub)}</p>` : ""}
-      <div class="placebox">${placeIcon(u.id)}<div class="castrow">${u.who.map(k => avatar(castOf(null, k))).join("")}</div></div>
+      <div class="placebox">${placeIcon(u.id)}<div class="castrow">${u.who.map(k => `<span class="cfig">${figureSVG(castOf(null, k))}</span>`).join("")}</div></div>
       <div class="box"><div class="gh">Stage${u.stages.length > 1 ? "s" : ""} ${u.stages.length > 1 ? u.stages[0] + "–" + u.stages[u.stages.length - 1] : u.stages[0]} of every case</div>${um.kp != null ? `<div class="inch one"><a data-goto="${um.kp}"><span class="l">★</span><span>Key phrases</span><span class="f">${pages[um.kp] ? pages[um.kp].folio : ""}</span></a></div>` : ""}<div class="gh" style="margin-top:.7em">Scenes</div><div class="inch one">${rows}</div></div></div>`;
   }
 
