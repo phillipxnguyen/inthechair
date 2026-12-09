@@ -15,11 +15,10 @@ for x in pp:
     if pk == 'P1' and cnt[pk] == 1: s = x['i']
     starts.append((s, f'{pk}-{cnt[pk]:02d}', partname[pk], f'{cnt[pk]:02d} {x["h1"]}'))
 seen = set()
-for x in pp[640:]:
-    m = re.match(r'Appendix ([A-Z])$', x['rh'])
+for x in pp[400:]:
+    m = re.search(r'Appendix ([A-Z])</div><h1 class="toc-h">([^<]*)', x['html'])
     if m and m.group(1) not in seen:
-        seen.add(m.group(1)); s = x['i'] - 1
-        starts.append((s, 'AP-' + m.group(1), 'Back matter', f'Appendix {m.group(1)} · {pp[s]["rh"]}'))
+        seen.add(m.group(1)); starts.append((x['i'], 'AP-' + m.group(1), 'Back matter', f'Appendix {m.group(1)} · {html.unescape(m.group(2))}'))
     if x['rh'] == 'References' and 'REF' not in seen: seen.add('REF'); starts.append((x['i'], 'REF', 'Back matter', 'References'))
     if x['rh'] == 'Index' and 'IDX' not in seen: seen.add('IDX'); starts.append((x['i'], 'IDX', 'Back matter', 'Index of Key Phrases'))
 starts.sort()
