@@ -183,7 +183,7 @@ h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em}
 .bk .dlg .who .trw{display:block;font:400 1.05em/1.2 var(--cjk);letter-spacing:.02em;text-transform:none;margin-top:-.35em}
 .bk .dlg.dentist .who{color:var(--pg-dentist)} .bk .dlg.patient .who{color:var(--pg-patient)} .bk .dlg.staff .who{color:var(--pg-staff)}
 .bk .dlg .say{position:relative;min-width:0}
-.can-say .bk .dlg .who{position:relative;cursor:pointer}
+.can-say .bk .dlg .who{cursor:pointer}
 .bk .speaking .main,.bk .dlg.speaking .main,.bk p.main.speaking,.bk .voc.speaking,.bk .row2.speaking,.bk h2.sec.speaking>span,.bk h3.sub.speaking{background:linear-gradient(transparent 8%,rgba(201,166,92,.28) 8%,rgba(201,166,92,.28) 92%,transparent 92%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .bk .dlg .say p{margin:0;text-align:left}
 .bk .dlg .hint{display:none}
@@ -1615,12 +1615,18 @@ const Book = (() => {
     for (const r of ["dentist","patient","staff"]) desk.classList.toggle("wb-" + r, P.wb === r);
   }
 
-  function sents(t, how){ const s0 = String(t || "").trim(); if (!s0) return []; const parts = how === "zh" ? s0.split(/(?<=[。！？!?])/) : how === "ko" ? s0.split(/(?<=[.!?…。]["”’)*]?)\s+/) : s0.split(/(?<=[.!?…]["”’)*]?)\s+(?=["“(*]?[A-Z0-9])/); return parts.map(x => x.trim()).filter(Boolean); }
   function splitter(mainSrc, subSrc, lang, mode, render){
-    const how = lang === "zh" ? "zh" : "ko", mainHow = mode === "tr" ? how : "en", gl = h => h === "zh" ? "" : " ";
-    const mainS = sents(mainSrc, mainHow), subS = sents(subSrc, how), nm = mainS.length, n = nm + subS.length;
-    const mk = (a, b, first) => render(mainS.slice(Math.min(a, nm), Math.min(b, nm)).join(gl(mainHow)), subS.slice(Math.max(0, a - nm), Math.max(0, b - nm)).join(gl(how)), first);
-    return { n, mk };
+    const how = lang === "zh" ? "zh" : "ko", mainHow = mode === "tr" ? how : "en";
+    const bits = (t, h) => { t = String(t || "").trim(); if (!t) return []; return h === "zh" ? t.split(/(?<=[，。！？!?；：、,])/).map(x => x.trim()).filter(Boolean) : t.split(/\s+/).filter(Boolean); };
+    const gl = h => h === "zh" ? "" : " ";
+    const mw = bits(mainSrc, mainHow), sw = bits(subSrc, how), nm = mw.length, n = nm + sw.length, cut = [true];
+    let star = 0;
+    mw.forEach((x, i) => { star += (x.match(/\*/g) || []).length; cut[i + 1] = star % 2 === 0 && !/^[—–-]$/.test(mw[i + 1] || ""); });
+    star = 0;
+    sw.forEach((x, i) => { star += (x.match(/\*/g) || []).length; cut[nm + i + 1] = star % 2 === 0 && !/^[—–-]$/.test(sw[i + 1] || ""); });
+    const MIN = 3, can = k => k >= Math.min(MIN, nm) && n - k >= Math.min(MIN, sw.length || nm) && cut[k] && (k !== nm || nm > 0);
+    const mk = (a, b, first) => render(mw.slice(Math.min(a, nm), Math.min(b, nm)).join(gl(mainHow)), sw.slice(Math.max(0, a - nm), Math.max(0, b - nm)).join(gl(how)), first);
+    return { n, can, mk };
   }
   function X(tu, mode, lang, u, en){ const t = tu && tu[u]; if (mode === "tr" && t) return { main: inline(t), sub: "" }; if (mode === "bi" && t) return { main: inline(en), sub: `<span class="tr" lang="${lang}">${inline(t)}</span>` }; return { main: inline(en), sub: "" }; }
   function chapterBlocks(t){
@@ -1764,7 +1770,11 @@ const Book = (() => {
       const sp = b.split, lo = b.lo || 0;
       if (sp && sp.n - lo > 1){
         let j = 0;
-        for (let k = sp.n - 1; k > lo; k--){ const nd = put(sp.mk(lo, k, !lo)); const ok = fits(); mPin.removeChild(nd); if (ok){ j = k; break; } }
+        const can = k => !sp.can || (sp.can(k) && k - lo >= 3);
+        const tryK = k => { const nd = put(sp.mk(lo, k, !lo)); const ok = fits(); mPin.removeChild(nd); return ok; };
+        let a = lo + 1, z = sp.n - 1, best = 0;
+        while (a <= z){ const m = (a + z) >> 1; if (tryK(m)){ best = m; a = m + 1; } else z = m - 1; }
+        for (let k = best; k > lo; k--) if (can(k)){ j = k; break; }
         if (j){
           curB.push(Object.assign({}, b, { html: sp.mk(lo, j, !lo) }));
           pagesOut.push(curB); curB = []; mPin.innerHTML = "";
@@ -1783,10 +1793,10 @@ const Book = (() => {
     for (let i = 1; i < pagesOut.length; i++){
       const pg = pagesOut[i], prev = pagesOut[i - 1], last = i === pagesOut.length - 1 || (pagesOut[i + 1][0] && pagesOut[i + 1][0].brk);
       if (!last || !pg.length || pg[0].brk || pg[0].head || prev.length < 3) continue;
-      if (hOf(pg) >= H * 0.3) continue;
+      if (hOf(pg) >= H * 0.12) continue;
       if (hOf(prev.concat(pg)) <= H * 1.08){ pagesOut[i - 1] = prev.concat(pg); pagesOut.splice(i, 1); i--; continue; }
       let cur = pg.slice(), pv = prev.slice();
-      while (pv.length > 2 && hOf(cur) < H * 0.3){ const m = [pv.pop()]; while (pv.length > 2 && pv[pv.length - 1].keep) m.unshift(pv.pop()); if (hOf(m.concat(cur)) > H + 1){ pv.push(...m); break; } cur = m.concat(cur); }
+      while (pv.length > 2 && hOf(cur) < H * 0.12){ const m = [pv.pop()]; while (pv.length > 2 && pv[pv.length - 1].keep) m.unshift(pv.pop()); if (hOf(m.concat(cur)) > H + 1){ pv.push(...m); break; } cur = m.concat(cur); }
       pagesOut[i - 1] = pv; pagesOut[i] = cur;
     }
     mPin.innerHTML = "";
